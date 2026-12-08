@@ -126,6 +126,70 @@
       "url": "https://huggingface.co/papers/2611.15777",
       "title": "SO-Arena: Benchmarking the Capability Spectrum and Reliability of System One Models (arXiv 2611.15777)",
       "accessed": "2026-11-14"
+    },
+    {
+      "id": 22,
+      "url": "https://www.youtube.com/watch?v=6nvGgKFUm_E&t=231",
+      "title": "Jason Beutler (Robosource), The Order Matters: Structuring AI Projects Around People, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "It's not the problem right now. The people are the change management's the problem.",
+          "added": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "url": "https://www.youtube.com/watch?v=6nvGgKFUm_E&t=276",
+      "title": "Jason Beutler (Robosource), The Order Matters: Structuring AI Projects Around People, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "let's get it working. Let's get it working right and I always have to look let's get it working efficiently.",
+          "added": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "url": "https://www.youtube.com/watch?v=6nvGgKFUm_E&t=477",
+      "title": "Jason Beutler (Robosource), The Order Matters: Structuring AI Projects Around People, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "we are about exposure here. We're not about ROI.",
+          "added": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "url": "https://www.youtube.com/watch?v=6nvGgKFUm_E&t=492",
+      "title": "Jason Beutler (Robosource), The Order Matters: Structuring AI Projects Around People, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "we are taking the process as they do it and we're helping to automate that essentially the way they're still doing the work currently.",
+          "added": "2026-12-08"
+        },
+        {
+          "text": "So, we need to get them bought in.",
+          "added": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "url": "https://www.youtube.com/watch?v=6nvGgKFUm_E&t=753",
+      "title": "Jason Beutler (Robosource), The Order Matters: Structuring AI Projects Around People, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "So get it working efficiently comes down to the idea of we need to rethink how we do our work",
+          "added": "2026-12-08"
+        }
+      ]
     }
   ]
 }

@@ -4,7 +4,7 @@ type: model
 created: 2026-11-14
 audience: senior leadership and engineering leads planning AI adoption
 status: checked
-last_checked: 2026-11-22
+last_checked: 2026-12-08
 as_of: "November 2026"
 ---
 
@@ -71,12 +71,14 @@ The stages follow SEP's four modes, which run along a scale of agent autonomy fr
 - **Looks like:** chat tools, and department-built tools that central IT can't police, like Excel macros in Mark Lay's analogy; someone must own each one.[11]
 - **Prerequisites:** none, which is the problem.
 - **Exit criteria:** a charter with a yes list and a never list, a named owner for each use, and candidates screened on reward and risk.
-- **Risks:** Jason Beutler argues the hardest part is getting people to buy into how AI changes their daily work.[12] Heidi Porter sees pilots stall when the LLM must hold the data, be the system of record, decide and check itself.[1]
+- **Risks:** Jason Beutler argues the hardest part is getting people to buy into how AI changes their daily work.[12][22] Heidi Porter sees pilots stall when the LLM must hold the data, be the system of record, decide and check itself.[1]
 
 ### B2: Governed pilots
 
 - **Looks like:** a few pilots, each with a charter, an owner and evals. Don Barger's charter came "before we ever write one line of code", and he asks "what will we never do?"[11] For Lay, accountability can't be handed over to AI, and data has named stewards.[11]
-- **Prerequisites:** build *with* the people who do the job, from a deliberately rough version they can correct (Kevin Solorio).[1] Beutler's three phases cover buy-in, the right solution and production costs.[12]
+- **Prerequisites:** build *with* the people who do the job, from a deliberately rough version they can correct (Kevin Solorio).[1]
+  Beutler's three phases are get it working, get it working right, then get it working efficiently.[23]
+  The first is for exposure, not ROI; the second automates the work as people already do it, with them, so that they buy in; only the third rethinks how the work is done.[24][25][26]
 - **Exit criteria:** evals on real cases built with users, because, in Kevin Solorio's view, without evals an agent is still only a proof of concept.[1] A known cost to reverse, and an owner with what Mark Lay calls "the capacity to keep running what they deployed".[11]
 - **Risks:** a tool that crosses the never list; Barger turned down an AI counsellor because "Something can be worse than nothing if you're doing the wrong things."[11]
 
@@ -165,4 +167,8 @@ A recommendation; swap in each team's own examples.
 [19] https://arxiv.org/abs/2610.17471 — arXiv 2610.17471, Scaling Inference-Time Compute with Teams of Coding Agents
 [20] https://strandsagents.com/blog/amazon-saves-millions-replacing-sonnet-with-strands-decider — Strands Agents blog, Amazon saves millions by replacing Sonnet 4.6 with Strands Decider
 [21] https://huggingface.co/papers/2611.15777 — SO-Arena: Benchmarking the Capability Spectrum and Reliability of System One Models (arXiv 2611.15777)
-
+[22] https://www.youtube.com/watch?v=6nvGgKFUm_E&t=231 — Jason Beutler (Robosource), The Order Matters: Structuring AI Projects Around People, Midwest AI Summit 2026 (recording)
+[23] https://www.youtube.com/watch?v=6nvGgKFUm_E&t=276 — Jason Beutler (Robosource), The Order Matters: Structuring AI Projects Around People, Midwest AI Summit 2026 (recording)
+[24] https://www.youtube.com/watch?v=6nvGgKFUm_E&t=477 — Jason Beutler (Robosource), The Order Matters: Structuring AI Projects Around People, Midwest AI Summit 2026 (recording)
+[25] https://www.youtube.com/watch?v=6nvGgKFUm_E&t=492 — Jason Beutler (Robosource), The Order Matters: Structuring AI Projects Around People, Midwest AI Summit 2026 (recording)
+[26] https://www.youtube.com/watch?v=6nvGgKFUm_E&t=753 — Jason Beutler (Robosource), The Order Matters: Structuring AI Projects Around People, Midwest AI Summit 2026 (recording)

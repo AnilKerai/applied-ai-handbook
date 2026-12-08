@@ -4,7 +4,7 @@ type: faq
 created: 2026-11-14
 audience: colleagues, engineering leads, senior leadership
 status: checked
-last_checked: 2026-11-27
+last_checked: 2026-12-08
 as_of: "November 2026"
 ---
 
@@ -63,9 +63,9 @@ See also [Will AI replace our developers?](#q-will-ai-replace-our-developers) fo
 **My recommendation:** Build it with the people who will use it, inside the tools they already use. Make a good shared tool the easy default, rather than ordering people to use it.
 
 **Why:**
-- Kevin Solorio (Focused) builds *with* frontline workers, not *for* them through proxies (go-betweens such as a product owner), and finds that people who helped build a tool become its champions.[1]
+- Kevin Solorio (Focused) builds *with* frontline workers, not *for* them through proxies (go-betweens such as a product owner), and says that people who helped build a tool can become its champions.[1]
 - AeroCore's data agent took off once it moved into Microsoft Teams: "No one likes an extra login."[2]
-- Ramp says it never had to mandate use of its shared coding agent,[5] and Jason Beutler (Robosource) called team buy-in the hardest part of any AI project (abstract only).[6]
+- Ramp says it never had to mandate use of its shared coding agent,[5] and Jason Beutler (Robosource) called team buy-in the hardest part of any AI project;[6] in his talk he says the technology is "not the problem right now", and people and change management are.[86]
 
 **How sure I am:** Fairly sure. The practitioners' stories agree, but none of them gives adoption figures.
 
@@ -76,7 +76,7 @@ See also [Will AI replace our developers?](#q-will-ai-replace-our-developers) fo
 **Why:**
 - Mark Lay saw one vendor upgrade break every app built on the old version.[2]
 - **For software teams:** Harvey runs off-the-shelf coding agents and invests in the harness around them: "We don't compete with it. We run them."[7]
-  Nick Kuhn (VMware Tanzu) called bespoke agent plumbing a platform problem that platform engineering already solved for ordinary apps (abstract only).[8]
+  Nick Kuhn (VMware Tanzu, which sells such a platform) called bespoke agent plumbing a platform problem that platform engineering already solved for ordinary apps,[8] and in his talk says his team sees an agent reaching production much as an application does.[87]
   Warp's chief executive, whose company sells agent tooling, said a software factory is overkill for a team of a few people, and that companies should benchmark agents on their own tasks.[66]
 
 **How sure I am:** Not very sure. The advice is consistent, but it often comes from vendors with a stake, and nobody compared total costs.
@@ -157,6 +157,7 @@ See also [Will AI replace our developers?](#q-will-ai-replace-our-developers) fo
 - Running a model ourselves has its own costs.[74]
   In security guidance, Australia's cyber security centre says self-hosting (running the model on an organisation's own systems) may cut usage costs at scale.[74]
   But it says organisations should assess the total cost of running it securely, including monitoring, maintenance and skilled staff.[74]
+  Hardware is part of that cost. Hugging Face's documentation puts an 8-billion-parameter model at about 16 GB of memory for its weights at the usual 2 bytes per parameter, and about 4–5 GB once [quantised](ai-glossary.md#q) to 4 bits, with fewer bits costing some accuracy.[88]
 - **For software teams:** Microsoft's .NET team tests each of its agent skills per model, and Copilot can hand subtasks such as validation to cheaper models.[17]
   In a study of agent teams, cheap planners recovered 47.5% of a strong team's gain for 13.9% of its extra cost, but cheap implementers hurt.[18]
   Newer evidence adds a caveat to practitioners' message that models are interchangeable: one study found that a harness one model built for itself scored sharply lower on a coding benchmark when another model ran it ([Evals playbook](../4-build/evals-playbook.md#8-when-to-re-run) has the figures).[20]
@@ -220,6 +221,7 @@ See also [Will AI replace our developers?](#q-will-ai-replace-our-developers) fo
   They said zero retention covers only qualifying enterprise accounts and excludes MCP (a standard way to connect AI to other tools).[57][58]
 - Tools leak too: a user reported a coding agent putting their email address in the headers of its web requests.[59] A security firm found passwords in 1,122 public agent settings files (the firm's count).[60]
 - **For software teams:** Barbara, a software engineer at Microsoft, said that in regulated industries, bringing your own model "can be what enables the usage of AI coding tools",[56] and Kuhn's abstract promises a demo with a self-hosted model in which no data leaves the environment.[8]
+  The recorded demo bound an agent to a model hosted on the platform, but named no model and made no claim about data staying inside.[89]
 
 **How sure I am:** Fairly sure. The engineering advice is consistent, but providers' terms change and need checking against our contract.
 
@@ -270,7 +272,8 @@ These questions are for teams building AI features or working with coding agents
 
 **Why:**
 - Stephen Halter (Microsoft) described its building blocks as tools, resources and prompts, with the C# SDK owned by a Linux Foundation body. One benefit: "you don't need to put tokens inside of your environment and stuff and give access to secrets to the agent."[33]
-- AeroCore's text-to-SQL agent reaches its database over MCP,[2] and Nick Kuhn's talk abstract describes binding an agent to its tools through a governed MCP gateway (no recording is available).[8]
+- AeroCore's text-to-SQL agent reaches its database over MCP,[2] and Nick Kuhn's talk abstract describes binding an agent to its tools through a governed MCP gateway.[8]
+  In the talk he describes the gateway as sitting in front of the MCP servers to handle authentication, logging and metrics, and his lab demo routed an agent's tool call through one.[90][91]
 - Practitioners disagree: Juergen Gutsch prefers skills as faster, cheaper and safer,[34] while Thariq Shihipar said "Like I actually prefer MCP to CLI now".[35] A November coding-agent release fixed leaking MCP sign-in tokens.[36]
 
 **How sure I am:** Fairly sure. MCP is well described, but when it beats simpler options is a matter of opinion.
@@ -419,3 +422,9 @@ These questions are for teams building AI features or working with coding agents
 [83] https://www.infoq.com/presentations/ai-software-engineering-pipeline — Alasdair Allan (organisation not stated), The Ladder is Missing Rungs: Engineering Progression When AI Ate the Middle, QCon London 2026
 [84] https://www.youtube.com/watch?v=ys6YQ2yfBpM&t=440 — Lance Martin (Anthropic), Your Old Prompts Are Making Claude Worse, AI Engineer YouTube channel
 [85] https://www.infoq.com/presentations/fine-tune-enterprise-rag-embeddings — Rachel Shalom (Dell), Finetuning Your Embedding Model for Better Search: Learning from Agentic Search at Dell, QCon AI Boston 2026
+[86] https://www.youtube.com/watch?v=6nvGgKFUm_E&t=231 — Jason Beutler (Robosource), The Order Matters: Structuring AI Projects Around People, Midwest AI Summit 2026 (recording)
+[87] https://www.youtube.com/watch?v=m8BfHMpJxHM&t=565 — Nick Kuhn (VMware Tanzu), Zero-Code Agents: What If Deploying AI Looked Like Deploying Any Other App?, Midwest AI Summit 2026 (recording)
+[88] https://huggingface.co/docs/transformers/v5.27.0/quantization/overview — Hugging Face, Transformers documentation (v5.27.0): Quantization overview
+[89] https://www.youtube.com/watch?v=m8BfHMpJxHM&t=973 — Nick Kuhn (VMware Tanzu), Zero-Code Agents: What If Deploying AI Looked Like Deploying Any Other App?, Midwest AI Summit 2026 (recording)
+[90] https://www.youtube.com/watch?v=m8BfHMpJxHM&t=269 — Nick Kuhn (VMware Tanzu), Zero-Code Agents: What If Deploying AI Looked Like Deploying Any Other App?, Midwest AI Summit 2026 (recording)
+[91] https://www.youtube.com/watch?v=m8BfHMpJxHM&t=982 — Nick Kuhn (VMware Tanzu), Zero-Code Agents: What If Deploying AI Looked Like Deploying Any Other App?, Midwest AI Summit 2026 (recording)

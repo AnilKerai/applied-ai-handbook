@@ -4,7 +4,7 @@ type: playbook
 created: 2026-11-14
 audience: "Engineering teams and product owners building AI features"
 status: checked
-last_checked: 2026-11-15
+last_checked: 2026-12-08
 as_of: "November 2026"
 ---
 
@@ -175,7 +175,7 @@ The practitioner sources in this playbook say little about statistics, so this s
 - Robinhood collects reasoned human replies daily; misses become new rules, and false escalations reveal missing context.[15]
 - Ara Khan (Cline) treats each human correction as a capability gap to cover, and buckets eval failures by type before fixing the harness.[11]
 
-**Current practice: tools that help a coding agent write evals from traces.** NVIDIA's tooling reads stored traces against a short file of expected behaviour, ranks the issues, helps a coding agent write evals, and compares the fix on held-out tasks. It reports malformed tool calls falling from 142 to zero with accuracy unchanged (NVIDIA's claim).[21] That automates the triage Solorio runs with people, but it does not answer his point that workers know cases no trace shows.[1] I recommend letting tooling fill the queue and keeping people deciding what enters the set. Live operation is in [Running AI in production](../5-run/ai-in-production-runbook.md).
+**Current practice: tools that help a coding agent write evals from traces.** NVIDIA's tooling reads stored traces against a short file of expected behaviour, ranks the issues, helps a coding agent write evals, and compares the fix on held-out tasks. It reports malformed tool calls falling from 142 to zero with accuracy unchanged (NVIDIA's claim).[21] That automates the triage Solorio runs with people, but it does not answer his point that blue-collar field work leaves no trail of emails or traces, so the cases have to come from the workers.[1] I recommend letting tooling fill the queue and keeping people deciding what enters the set. Live operation is in [Running AI in production](../5-run/ai-in-production-runbook.md).
 
 ## 7. Evals for coding agents and their context
 

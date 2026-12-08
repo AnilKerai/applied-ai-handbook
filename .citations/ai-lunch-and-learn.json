@@ -234,6 +234,18 @@
       "url": "https://ai.engineer/code/2026/talks/walden-yan",
       "title": "Walden Yan (Cognition), A New Age of Software Engineering, AI Engineer Code Summit 2026",
       "accessed": "2026-11-14"
+    },
+    {
+      "id": 40,
+      "url": "https://www.youtube.com/watch?v=6nvGgKFUm_E&t=231",
+      "title": "Jason Beutler (Robosource), The Order Matters: Structuring AI Projects Around People, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "It's not the problem right now. The people are the change management's the problem.",
+          "added": "2026-12-08"
+        }
+      ]
     }
   ]
 }

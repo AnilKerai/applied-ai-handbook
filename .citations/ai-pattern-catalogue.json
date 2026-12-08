@@ -236,6 +236,86 @@
           "added": "2026-11-24"
         }
       ]
+    },
+    {
+      "id": 38,
+      "url": "https://www.youtube.com/watch?v=CPFzXqnxIfk&t=33",
+      "title": "Utkarsh Shrivastava (Netflix), Scaling Enterprise AI: Platform Challenges Beyond MCP, AI Engineer YouTube channel",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "We did this with more than 10,000 employees",
+          "added": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "url": "https://www.youtube.com/watch?v=CPFzXqnxIfk&t=298",
+      "title": "Utkarsh Shrivastava (Netflix), Scaling Enterprise AI: Platform Challenges Beyond MCP, AI Engineer YouTube channel",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "Every connector, every tool that you add is another way for the agent to choose wrong.",
+          "added": "2026-12-08"
+        },
+        {
+          "text": "Both are correct.",
+          "added": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "url": "https://www.youtube.com/watch?v=CPFzXqnxIfk&t=845",
+      "title": "Utkarsh Shrivastava (Netflix), Scaling Enterprise AI: Platform Challenges Beyond MCP, AI Engineer YouTube channel",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "regardless the bad behavior is one confident answer because the the the right thing to do is you label both.",
+          "added": "2026-12-08"
+        },
+        {
+          "text": "This this is a fallback not a rule.",
+          "added": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "url": "https://www.youtube.com/watch?v=CPFzXqnxIfk&t=432",
+      "title": "Utkarsh Shrivastava (Netflix), Scaling Enterprise AI: Platform Challenges Beyond MCP, AI Engineer YouTube channel",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "Your LLM cannot solve this for you.",
+          "added": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "url": "https://www.youtube.com/watch?v=m8BfHMpJxHM&t=269",
+      "title": "Nick Kuhn (VMware Tanzu), Zero-Code Agents: What If Deploying AI Looked Like Deploying Any Other App?, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "an MCP gateway that routes and and and fronts all of those servers",
+          "added": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "url": "https://www.youtube.com/watch?v=m8BfHMpJxHM&t=982",
+      "title": "Nick Kuhn (VMware Tanzu), Zero-Code Agents: What If Deploying AI Looked Like Deploying Any Other App?, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "It's then going to talk to our MCP gateway and talk to the Northstar market catalog MCP server.",
+          "added": "2026-12-08"
+        }
+      ]
     }
   ]
 }

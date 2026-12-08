@@ -4,7 +4,7 @@ type: catalogue
 created: 2026-11-14
 audience: Engineers and architects designing AI features
 status: checked
-last_checked: 2026-11-15
+last_checked: 2026-12-08
 as_of: "November 2026"
 ---
 
@@ -93,11 +93,15 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
 ### 7. Governed query access to structured data (graph evidence contested)
 
 - **Problem:** People need answers from data they can't query, so analysts become the bottleneck.[13]
-- **Pattern:** An agent queries through read-only, governed access and shows the query with the result. Prefer fixed query tools for known questions, and measure model-written ones. Add a semantic layer where metrics are well defined, and a graph or ontology only for relationship questions.
+- **Pattern:** An agent queries through read-only, governed access and shows the query with the result. Prefer fixed query tools for known questions, and measure model-written ones. Add a semantic layer where metrics are well defined, and a graph or ontology only for relationship questions. Where two sources hold the same measure, show both answers, labelled, until an owner settles which is authoritative.
 - **Use when:** many people ask variations of known questions. **Avoid when:** a wrong number would drive a big decision unchecked.
-- **Pitfalls:** write access; assuming a semantic layer covers everything; crediting a graph for gains from the content.
+- **Pitfalls:** write access; assuming a semantic layer covers everything; crediting a graph for gains from the content; two sources that each give a defensible answer, with the agent silently picking one.
 - **Seen at:**
   - AeroCore's analysts had answered "how many washes did we do in Atlanta last night" 55 times. Its agent queries over MCP through a platform that "provides those guardrails", and shows "the actual query".[13]
+  - Utkarsh Shrivastava says Netflix rolled its internal agent suite out to more than 10,000 employees.[38]
+    Asked how many people watched a live fight, it answered 12.4 million from an analytics connector and, weeks later, nearly 12 million from a newly added transactional one; both were right, one the average across the card and the other closer to the peak.[39]
+    He says the suite sometimes picked one tool by recency or tenure; one confident answer is the bad behaviour, and "the right thing to do is you label both", which he calls "a fallback not a rule".[40]
+    Agreeing what a word such as *watched* means is company-specific work: "Your LLM cannot solve this for you."[41]
   - dbt Labs (vendor): its semantic layer beat text-to-SQL 72.7 to 64.5 on 11 questions, but scored 0 on those needing too many hops.[16]
   - The peer-reviewed defect-line study Porter cited retrieves evidence from a knowledge graph.[1]
   - Graphs, for: a vendor benchmark scored a graph with an ontology 54% against 16% for SQL, but gave the SQL arm only the bare schema.[17]
@@ -125,7 +129,9 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
 - **Seen at:**
   - Porter warns that a rule written in a prompt is not guaranteed to be enforced.[1]
   - Cam Soper (Pulumi) concluded that a rule in an agent's instructions is no more than a suggestion. He moved deploy policy into C# types and checks, so breaches fail before deployment.[20]
-  - Microsoft's AI Gateway applies per-client budgets, policies and hooks outside the agent's reach.[14] Nick Kuhn's (VMware Tanzu) abstract binds agents to tools through a governed MCP gateway.[21]
+  - Microsoft's AI Gateway applies per-client budgets, policies and hooks outside the agent's reach.[14]
+    Nick Kuhn's (VMware Tanzu) abstract binds agents to tools through a governed MCP gateway.[21]
+    In his talk he describes the gateway as handling authentication, logging and metrics in front of the tool servers, but his lab demo showed only a tool call routed through it, not a limit enforced.[42][43]
   - Newer evidence: Claude Code hooks can now fail closed.[22]
 
 ### 10. The execution dial, with staged actions
@@ -267,3 +273,9 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
 [35] https://www.anthropic.com/research/components-of-agent-memory — Anthropic, The components of agent memory
 [36] https://github.blog/changelog/2026-10-28-github-intelligence-puts-your-code-context-and-history-to-work — GitHub, GitHub Intelligence puts your code context and history to work (changelog, Copilot dreaming)
 [37] https://www.infoq.com/presentations/ai-agent-harness — Vinoth Govindarajan (OpenAI), The Agent Harness: Control Planes, Invariants, and Approval Boundaries for Production AI Agents, QCon AI Boston 2026
+[38] https://www.youtube.com/watch?v=CPFzXqnxIfk&t=33 — Utkarsh Shrivastava (Netflix), Scaling Enterprise AI: Platform Challenges Beyond MCP, AI Engineer YouTube channel
+[39] https://www.youtube.com/watch?v=CPFzXqnxIfk&t=298 — Utkarsh Shrivastava (Netflix), Scaling Enterprise AI: Platform Challenges Beyond MCP, AI Engineer YouTube channel
+[40] https://www.youtube.com/watch?v=CPFzXqnxIfk&t=845 — Utkarsh Shrivastava (Netflix), Scaling Enterprise AI: Platform Challenges Beyond MCP, AI Engineer YouTube channel
+[41] https://www.youtube.com/watch?v=CPFzXqnxIfk&t=432 — Utkarsh Shrivastava (Netflix), Scaling Enterprise AI: Platform Challenges Beyond MCP, AI Engineer YouTube channel
+[42] https://www.youtube.com/watch?v=m8BfHMpJxHM&t=269 — Nick Kuhn (VMware Tanzu), Zero-Code Agents: What If Deploying AI Looked Like Deploying Any Other App?, Midwest AI Summit 2026 (recording)
+[43] https://www.youtube.com/watch?v=m8BfHMpJxHM&t=982 — Nick Kuhn (VMware Tanzu), Zero-Code Agents: What If Deploying AI Looked Like Deploying Any Other App?, Midwest AI Summit 2026 (recording)

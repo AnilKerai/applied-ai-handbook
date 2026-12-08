@@ -2,6 +2,27 @@
 
 Newest first. Every correction lists what changed and the evidence.
 
+## 2026-12-08: corrections from seven new talk recordings, plus three additions
+
+Seven talks the handbook knew only from podcast excerpts or abstracts now have full recordings. Checking the handbook against them found lines that were wrong or out of date:
+
+- **Jason Beutler's three phases** ([maturity model](6-lead/ai-maturity-model.md), B2): the line, written from his abstract, said they cover buy-in, the right solution and production costs. None of the phases is about costs. They are get it working (for exposure, not ROI), get it working right (automating the work as people already do it, with them, so that they buy in), then get it working efficiently (rethinking the work). The recording is now cited beside the abstract here, in [AI questions answered](1-understand/ai-questions-answered.md) and in the lunch-and-learn notes.
+- **Nick Kuhn** ([AI questions answered](1-understand/ai-questions-answered.md), [pattern catalogue](4-build/ai-pattern-catalogue.md) pattern 9): "(abstract only)" and "(no recording is available)" are gone. The talk describes an MCP gateway handling authentication, logging and metrics in front of the tool servers, but the lab demo showed only a tool call routed through it, not a limit enforced. On data safety, the abstract's promise of a self-hosted model with no data leaving the environment now sits beside what the recording showed: an agent bound to a model hosted on the platform, with no model named and no claim about data staying inside.
+- **Glossary, Hallucination:** "the model may only answer yes, maybe or no" claimed more than Heidi Porter did. The entry now says the model's only job is to apply the hospital's rubric and say yes, maybe or no, which she says means it "can't hallucinate anything", and that every case still reaches the physician, flagged or not.
+- **Lunch-and-learn, slide 7:** Porter's warning about "rubber stamping fatigue" is no longer described as building on Jeff Schreiner's talk. She credits "Jeff", but his recording doesn't make the point.
+- **Kevin Solorio's champions line** (AI questions answered, the feature spec and the lunch-and-learn): people who helped build a tool *can* become its champions, as he said ("one of the things that can happen"), not *become* them.
+- **Solorio on traces** ([evals playbook](4-build/evals-playbook.md), section 6): his point is scoped as he made it, to blue-collar field work that leaves no trail of emails or traces.
+- **AeroCore's time saving** ([where AI goes first](2-decide/where-ai-goes-first.md)): "thirty minutes to a week" was one reading of unpunctuated speech. The line now quotes Darren Taillie's words.
+- **Lunch-and-learn sources note:** nine of the ten talks now have a transcript or recording, not six.
+
+Added:
+
+- **Overlapping tools** ([pattern catalogue](4-build/ai-pattern-catalogue.md), pattern 7): a new pitfall, two sources that each give a defensible answer with the agent silently picking one, and a line in the pattern to show both answers, labelled, until an owner settles which is authoritative. Seen at Netflix (Utkarsh Shrivastava): its internal agent suite gave 12.4 million and, weeks later, nearly 12 million for the same question from two connectors, both right.
+- **Quantisation:** a new glossary entry, defined from Hugging Face's documentation, with its sizing arithmetic (about 16 GB for an 8-billion-parameter model's weights at 2 bytes per parameter, about 4–5 GB at 4 bits) and its caveat that fewer bits cost some accuracy. The model question in AI questions answered adds the hardware cost of running a model ourselves.
+- **Why tools get abandoned** ([pre-mortem](2-decide/ai-failure-modes-premortem.md), mode 3): two more warning signs from Solorio, entries arriving in an end-of-day batch and users re-keying data from three or four other systems, with his reading of both.
+
+The lunch-and-learn deck is rebuilt from its outline.
+
 ## 2026-11-27: embeddings, delegated identity and prompt caching
 
 - **Glossary:** three new terms.

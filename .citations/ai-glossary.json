@@ -658,6 +658,30 @@
           "added": "2026-11-27"
         }
       ]
+    },
+    {
+      "id": 58,
+      "url": "https://huggingface.co/docs/transformers/v5.27.0/quantization/overview",
+      "title": "Hugging Face, Transformers documentation (v5.27.0): Quantization overview",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "Quantization stores a model’s weights, and sometimes its activations, in fewer bits so the model needs less memory.",
+          "added": "2026-12-08"
+        },
+        {
+          "text": "Models are usually loaded in bf16, which takes 2 bytes per parameter.",
+          "added": "2026-12-08"
+        },
+        {
+          "text": "An 8B model needs about 16GB for its weights in bf16, about 8GB at 8 bits, and about 4–5GB at 4 bits.",
+          "added": "2026-12-08"
+        },
+        {
+          "text": "Fewer bits cost some accuracy, and each quantization method makes a different tradeoff between memory, speed, and accuracy.",
+          "added": "2026-12-08"
+        }
+      ]
     }
   ]
 }

@@ -932,6 +932,90 @@
           "added": "2026-11-27"
         }
       ]
+    },
+    {
+      "id": 86,
+      "url": "https://www.youtube.com/watch?v=6nvGgKFUm_E&t=231",
+      "title": "Jason Beutler (Robosource), The Order Matters: Structuring AI Projects Around People, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "It's not the problem right now. The people are the change management's the problem.",
+          "added": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "url": "https://www.youtube.com/watch?v=m8BfHMpJxHM&t=565",
+      "title": "Nick Kuhn (VMware Tanzu), Zero-Code Agents: What If Deploying AI Looked Like Deploying Any Other App?, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "see an application getting to production and agent getting to production in a ve very similar manner.",
+          "added": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "url": "https://huggingface.co/docs/transformers/v5.27.0/quantization/overview",
+      "title": "Hugging Face, Transformers documentation (v5.27.0): Quantization overview",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "Quantization stores a model’s weights, and sometimes its activations, in fewer bits so the model needs less memory.",
+          "added": "2026-12-08"
+        },
+        {
+          "text": "Models are usually loaded in bf16, which takes 2 bytes per parameter.",
+          "added": "2026-12-08"
+        },
+        {
+          "text": "An 8B model needs about 16GB for its weights in bf16, about 8GB at 8 bits, and about 4–5GB at 4 bits.",
+          "added": "2026-12-08"
+        },
+        {
+          "text": "Fewer bits cost some accuracy, and each quantization method makes a different tradeoff between memory, speed, and accuracy.",
+          "added": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "url": "https://www.youtube.com/watch?v=m8BfHMpJxHM&t=973",
+      "title": "Nick Kuhn (VMware Tanzu), Zero-Code Agents: What If Deploying AI Looked Like Deploying Any Other App?, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "our hosted LLM all running on the platform.",
+          "added": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "url": "https://www.youtube.com/watch?v=m8BfHMpJxHM&t=269",
+      "title": "Nick Kuhn (VMware Tanzu), Zero-Code Agents: What If Deploying AI Looked Like Deploying Any Other App?, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "an MCP gateway that routes and and and fronts all of those servers",
+          "added": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "url": "https://www.youtube.com/watch?v=m8BfHMpJxHM&t=982",
+      "title": "Nick Kuhn (VMware Tanzu), Zero-Code Agents: What If Deploying AI Looked Like Deploying Any Other App?, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-08",
+      "quotes": [
+        {
+          "text": "It's then going to talk to our MCP gateway and talk to the Northstar market catalog MCP server.",
+          "added": "2026-12-08"
+        }
+      ]
     }
   ]
 }

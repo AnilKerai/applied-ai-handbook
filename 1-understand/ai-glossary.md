@@ -4,7 +4,7 @@ type: glossary
 created: 2026-11-14
 audience: anyone at work, technical or not
 status: checked
-last_checked: 2026-11-27
+last_checked: 2026-12-08
 as_of: "November 2026"
 ---
 
@@ -131,7 +131,7 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 
 **Hallucination**
 - When an AI model confidently states something false or made up, such as a fact, a source, or a step it never actually took.[15]
-- *Why it matters:* it cannot be fully prevented, so we narrow the job and check the output; in Porter's hospital example the model may only answer yes, maybe or no, so it "can't hallucinate anything" else.[8]
+- *Why it matters:* it cannot be fully prevented, so we narrow the job and check the output; in Porter's hospital example the model's only job is to apply the hospital's rubric and say yes, maybe or no, which she says means it "can't hallucinate anything"; every case still reaches the physician, flagged or not.[8]
 
 **Harness**
 - All the software around an AI model that turns it into a working tool: its instructions, the tools it may use, its permissions, and the checks on its work.[14]
@@ -217,6 +217,12 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 **Prompt injection**
 - Hidden instructions placed in something an AI reads, such as a web page, email or document, that trick it into doing what its user did not ask for. The UK's National Cyber Security Centre warns that these models do not separate instructions from data.[22]
 - *Why it matters:* we cannot fix it by asking the model to be careful; defences must be built in ordinary software, such as limits on what the AI can reach.
+
+## Q
+
+**Quantisation**
+- Storing a model's weights, and sometimes its activations, in fewer bits so that the model needs less memory.[58] Hugging Face's documentation gives the scale: at the usual 2 bytes per parameter, an 8-billion-parameter model needs about 16 GB for its weights, about 8 GB at 8 bits and about 4–5 GB at 4 bits.[58]
+- *Why it matters:* a quantised build can let an open-weight model run on cheaper hardware, but fewer bits cost some accuracy, and each method trades memory, speed and accuracy differently.[58] We should run our evals on the exact build we deploy, not on the full-size model it came from. See [Which model should we use?](ai-questions-answered.md#q-which-model-should-we-use-and-do-we-need-the-biggest-one).
 
 ## R
 
@@ -335,3 +341,4 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 [55] https://developers.openai.com/api/docs/guides/prompt-caching — OpenAI, Prompt caching (API guide)
 [56] https://platform.claude.com/docs/en/build-with-claude/prompt-caching — Anthropic, Prompt caching (Claude API documentation)
 [57] https://www.youtube.com/watch?v=ys6YQ2yfBpM&t=340 — Lance Martin (Anthropic), Your Old Prompts Are Making Claude Worse, AI Engineer YouTube channel
+[58] https://huggingface.co/docs/transformers/v5.27.0/quantization/overview — Hugging Face, Transformers documentation (v5.27.0): Quantization overview

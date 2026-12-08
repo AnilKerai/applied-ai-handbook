@@ -4,7 +4,7 @@ type: checklist
 created: 2026-11-14
 audience: Project teams and leads about to start or launch an AI project
 status: checked
-last_checked: 2026-11-22
+last_checked: 2026-12-08
 as_of: "November 2026"
 ---
 
@@ -91,9 +91,9 @@ Tick what the team can show is handled; plan the rest.
 
 #### 3. Built for them, not with them
 - **What goes wrong:** The tool is built without its users, or outside where they work, so they don't adopt it.
-- **Warning sign:** Nobody who does the job is in the room. Usage peaks at launch, then people go back to asking the analyst.
+- **Warning sign:** Nobody who does the job is in the room. Usage peaks at launch, then people go back to asking the analyst. Entries arrive in an end-of-day batch, or users re-key data from three or four other systems.[2]
 - **Prevention:** Show workers a rough version early, have them label the eval cases ([Evals playbook](../4-build/evals-playbook.md)), and put the tool where people already work.
-- **Seen in practice:** Users say the tool doesn't work, and drift away. Kevin Solorio (Focused) blames building through a proxy, such as a product owner whose reading "may oversimplify things".[2]
+- **Seen in practice:** Users say the tool doesn't work, and drift away. Kevin Solorio (Focused) blames building through a proxy, such as a product owner whose reading "may oversimplify things".[2] He reads two other complaints the same way: a tool built for someone else's metrics gets used "because they have to", often logged at the end of the day, and a cumbersome one was designed by someone who doesn't do the job.[2]
 
 #### 4. Scaling what isn't ready
 - **What goes wrong:** AI is scaled onto a process, knowledge or checks that aren't ready.

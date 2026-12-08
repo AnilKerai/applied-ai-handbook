@@ -4,7 +4,7 @@ type: deck
 created: 2026-11-14
 audience: colleagues across engineering and the business
 status: checked
-last_checked: 2026-11-15
+last_checked: 2026-12-08
 as_of: "November 2026"
 ---
 
@@ -36,7 +36,7 @@ A lunch-and-learn for colleagues across engineering and the business: 16 slides,
 
 This deck pulls together practical lessons about putting AI to work, for engineers and non-engineers alike.
 One set of sources is ten practitioner talks for people who build, scale or govern AI systems.[1][2]
-Six of them have transcripts; the other four are known only from their published abstracts.
+Nine of them now have a transcript or a recording; the other one is known only from its published abstract.
 A second set, for AI engineers, covers themes including fighting slop in software factories and building with System One (fast decision) models.[3]
 A third set covers Microsoft's .NET 11 AI stack as presented in November 2026, starting from what's new in .NET 11.[4]
 These practitioner reports were also checked against industry research and vendor announcements, and where the two disagree the slides say so.
@@ -170,7 +170,7 @@ If the evals aren't passing, the system doesn't get promoted.[5]
 **Speaker notes**
 
 Several practitioners warned that a human reviewer is a weak guardrail at volume.[5][6]
-Heidi Porter, building on Jeff Schreiner's talk, said people facing thousands of items to review can get tired and fall into "rubber stamping fatigue".[5]
+Heidi Porter said people facing thousands of items to review can get tired and fall into "rubber stamping fatigue".[5]
 Don Barger gets alerts on Faithbot's critical conversations and can take over, which was possible at 5,000 users but not at 2,500,000.[6]
 Lydia Hallie cited an Anthropic study in which about 14% of people caught a clearly dangerous command, while the automatic classifier blocked 89%; these are Anthropic's figures.[23]
 Stanford's tool over-flags by design and leaves every decision with the physician, who can confirm, decline or override each case; physicians agreed with its *no* answers 97% of the time.[5]
@@ -188,15 +188,15 @@ Chetas Joshi of Robinhood adds the counterweight: escalating everything saves no
 - Put it where people already work: "No one likes an extra login." — Darren Taillie [6]
 - Getting buy-in is the hardest part of an AI project [26]
 
-**Key line:** People who help build it become its champions.[5]
+**Key line:** People who help build it can become its champions.[5]
 
 **Speaker notes**
 
 Kevin Solorio's team built an agent for field technicians, and the client's CEO made adoption the number one requirement.[5]
 His lesson: tools fail when they are built for users through a proxy, such as a product owner who reinterprets what users said, so get the users in the room and make feedback cheap.[5]
-He shows people a deliberately rough version, because they correct a wrong answer much faster than they describe a right one, and the people who help build a tool become its champions.[5]
+He shows people a deliberately rough version, because they correct a wrong answer much faster than they describe a right one, and the people who help build a tool can become its champions.[5]
 At AeroCore, use of a database query agent took off once it moved into Microsoft Teams, because "No one likes an extra login."[6]
-Jason Beutler's abstract argues that getting a team to buy in is harder than the model or the tooling.[26]
+Jason Beutler argues that getting a team to buy in is harder than the model or the tooling;[26] in his talk he says the technology is "not the problem right now".[40]
 Ramp says it never had to mandate use of its shared coding agent, because it works as a ready-made baseline, and public-by-default sessions replaced formal training (Ramp's own account).[25]
 
 ---
@@ -441,4 +441,4 @@ The handbook has the longer versions: the intake checklist, the two decision tre
 [37] https://fion.ac/jellyfish.pdf — Fiona Chen & James Stratton (Harvard), Artificial Intelligence in the Firm: Bottlenecks in Software Production
 [38] https://claude.dev/blog/solving-code-review-at-anthropic — Anthropic (Claude Code team), How the Claude Code team does code review
 [39] https://ai.engineer/code/2026/talks/walden-yan — Walden Yan (Cognition), A New Age of Software Engineering, AI Engineer Code Summit 2026
-
+[40] https://www.youtube.com/watch?v=6nvGgKFUm_E&t=231 — Jason Beutler (Robosource), The Order Matters: Structuring AI Projects Around People, Midwest AI Summit 2026 (recording)
