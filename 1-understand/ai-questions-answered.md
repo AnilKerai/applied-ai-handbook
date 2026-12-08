@@ -157,7 +157,7 @@ See also [Will AI replace our developers?](#q-will-ai-replace-our-developers) fo
 - Running a model ourselves has its own costs.[74]
   In security guidance, Australia's cyber security centre says self-hosting (running the model on an organisation's own systems) may cut usage costs at scale.[74]
   But it says organisations should assess the total cost of running it securely, including monitoring, maintenance and skilled staff.[74]
-  Hardware is part of that cost. Hugging Face's documentation puts an 8-billion-parameter model at about 16 GB of memory for its weights at the usual 2 bytes per parameter, and about 4–5 GB once [quantised](ai-glossary.md#q) to 4 bits, with fewer bits costing some accuracy.[88]
+  On the hardware side, Hugging Face's documentation puts an 8-billion-parameter model at about 16 GB of memory for its weights at the usual 2 bytes per parameter, and about 4–5 GB once [quantised](ai-glossary.md#q) to 4 bits, with fewer bits costing some accuracy.[88]
 - **For software teams:** Microsoft's .NET team tests each of its agent skills per model, and Copilot can hand subtasks such as validation to cheaper models.[17]
   In a study of agent teams, cheap planners recovered 47.5% of a strong team's gain for 13.9% of its extra cost, but cheap implementers hurt.[18]
   Newer evidence adds a caveat to practitioners' message that models are interchangeable: one study found that a harness one model built for itself scored sharply lower on a coding benchmark when another model ran it ([Evals playbook](../4-build/evals-playbook.md#8-when-to-re-run) has the figures).[20]

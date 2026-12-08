@@ -101,7 +101,7 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
   - Utkarsh Shrivastava says Netflix rolled its internal agent suite out to more than 10,000 employees.[38]
     Asked how many people watched a live fight, it answered 12.4 million from an analytics connector and, weeks later, nearly 12 million from a newly added transactional one; both were right, one the average across the card and the other closer to the peak.[39]
     He says the suite sometimes picked one tool by recency or tenure; one confident answer is the bad behaviour, and "the right thing to do is you label both", which he calls "a fallback not a rule".[40]
-    Agreeing what a word such as *watched* means is company-specific work: "Your LLM cannot solve this for you."[41]
+    He adds that agreeing what a word such as *watched* means is company-specific work: "Your LLM cannot solve this for you."[41]
   - dbt Labs (vendor): its semantic layer beat text-to-SQL 72.7 to 64.5 on 11 questions, but scored 0 on those needing too many hops.[16]
   - The peer-reviewed defect-line study Porter cited retrieves evidence from a knowledge graph.[1]
   - Graphs, for: a vendor benchmark scored a graph with an ontology 54% against 16% for SQL, but gave the SQL arm only the bare schema.[17]

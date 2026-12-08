@@ -222,7 +222,7 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 
 **Quantisation**
 - Storing a model's weights, and sometimes its activations, in fewer bits so that the model needs less memory.[58] Hugging Face's documentation gives the scale: at the usual 2 bytes per parameter, an 8-billion-parameter model needs about 16 GB for its weights, about 8 GB at 8 bits and about 4–5 GB at 4 bits.[58]
-- *Why it matters:* a quantised build can let an open-weight model run on cheaper hardware, but fewer bits cost some accuracy, and each method trades memory, speed and accuracy differently.[58] We should run our evals on the exact build we deploy, not on the full-size model it came from. See [Which model should we use?](ai-questions-answered.md#q-which-model-should-we-use-and-do-we-need-the-biggest-one).
+- *Why it matters:* a quantised build needs less memory, so an open-weight model may fit on hardware that couldn't hold its full-size version, but fewer bits cost some accuracy, and each method trades memory, speed and accuracy differently.[58] We should run our evals on the exact build we deploy, not on the full-size model it came from. See [Which model should we use?](ai-questions-answered.md#q-which-model-should-we-use-and-do-we-need-the-biggest-one).
 
 ## R
 

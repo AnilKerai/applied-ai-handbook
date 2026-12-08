@@ -18,7 +18,7 @@ Seven talks the handbook knew only from podcast excerpts or abstracts now have f
 Added:
 
 - **Overlapping tools** ([pattern catalogue](4-build/ai-pattern-catalogue.md), pattern 7): a new pitfall, two sources that each give a defensible answer with the agent silently picking one, and a line in the pattern to show both answers, labelled, until an owner settles which is authoritative. Seen at Netflix (Utkarsh Shrivastava): its internal agent suite gave 12.4 million and, weeks later, nearly 12 million for the same question from two connectors, both right.
-- **Quantisation:** a new glossary entry, defined from Hugging Face's documentation, with its sizing arithmetic (about 16 GB for an 8-billion-parameter model's weights at 2 bytes per parameter, about 4–5 GB at 4 bits) and its caveat that fewer bits cost some accuracy. The model question in AI questions answered adds the hardware cost of running a model ourselves.
+- **Quantisation:** a new glossary entry, defined from Hugging Face's documentation, with its sizing arithmetic (about 16 GB for an 8-billion-parameter model's weights at 2 bytes per parameter, about 4–5 GB at 4 bits) and its caveat that fewer bits cost some accuracy. The model question in AI questions answered adds how much memory a model's weights need when we run it ourselves.
 - **Why tools get abandoned** ([pre-mortem](2-decide/ai-failure-modes-premortem.md), mode 3): two more warning signs from Solorio, entries arriving in an end-of-day batch and users re-keying data from three or four other systems, with his reading of both.
 
 The lunch-and-learn deck is rebuilt from its outline.
