@@ -58,8 +58,8 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 ## D
 
 **Dark factory**
-- A way of building software in which AI agents write, review, test and ship the code with no person involved, so the lights could be off.[8]
-- *Why it matters:* SEP, a firm that builds software for clients (Chris Shinkle and Andrew Dunlap), argues that not every team needs one; the right level depends on constraints such as budget, domain knowledge and how easily output can be checked.[8] See [Should we aim for a fully automated software factory?](../6-lead/should-we-build-a-software-factory.md).
+- A way of building software in which AI agents write, review, test and ship the code with no person involved, so the lights could be off.[8][59]
+- *Why it matters:* SEP, a firm that builds software for clients (Chris Shinkle and Andrew Dunlap), argues that not every team needs one; the right level depends on constraints such as budget, domain knowledge and how easily output can be checked.[8][60][61] See [Should we aim for a fully automated software factory?](../6-lead/should-we-build-a-software-factory.md).
 
 **Data flywheel**
 - A loop that keeps an AI feature improving: a sample of real use is scored, people review the failures, and those cases join the test set that the next version is measured against.[8]
@@ -263,7 +263,7 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 ## T
 
 **Token**
-- The small chunks of text, often parts of words, that AI models read and write and suppliers charge by. SEP saw one prototype stall partly because its token budget covered only a couple of days' work.[8]
+- The small chunks of text, often parts of words, that AI models read and write and suppliers charge by. SEP saw one prototype stall partly because the delivery team's token budget covered only a couple of days' work.[8][62]
 - *Why it matters:* tokens are a cost, not a measure of output; DORA warns that counting them invites gaming and recommends tracking cost per accepted change.[30]
 
 **Trace**
@@ -342,3 +342,7 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 [56] https://platform.claude.com/docs/en/build-with-claude/prompt-caching — Anthropic, Prompt caching (Claude API documentation)
 [57] https://www.youtube.com/watch?v=ys6YQ2yfBpM&t=340 — Lance Martin (Anthropic), Your Old Prompts Are Making Claude Worse, AI Engineer YouTube channel
 [58] https://huggingface.co/docs/transformers/v5.27.0/quantization/overview — Hugging Face, Transformers documentation (v5.27.0): Quantization overview
+[59] https://www.youtube.com/watch?v=qAME7NlVkvE&t=95 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[60] https://www.youtube.com/watch?v=qAME7NlVkvE&t=1220 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[61] https://www.youtube.com/watch?v=qAME7NlVkvE&t=407 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[62] https://www.youtube.com/watch?v=qAME7NlVkvE&t=481 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)

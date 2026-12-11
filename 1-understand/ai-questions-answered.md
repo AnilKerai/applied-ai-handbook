@@ -126,7 +126,7 @@ See also [Will AI replace our developers?](#q-will-ai-replace-our-developers) fo
 **Why:**
 - Simon Willison argues that pay-per-use services and APIs (services other software calls directly) should ship with hard spending caps on by default, since agents make runaway bills easier.[53]
 - Erik Peterson (CloudZero) also argues for limits, having seen budget alerts go unheeded, and for tracking unit economics, what it costs to do the thing you do, rather than making cost per token the main measure.[79]
-- SEP, a firm that builds software for clients (Chris Shinkle and Andrew Dunlap), saw one client's prototype stall partly because the token budget, its allowance for AI use, covered only a couple of days' work.[1]
+- SEP, a firm that builds software for clients (Chris Shinkle and Andrew Dunlap), saw one client's prototype stall partly because the token budget, its allowance for AI use, covered only a couple of days' work.[1][92]
 - One newer study found that teams of AI agents scored higher but cost 3-7 times as much as a single agent.[18]
 - **For software teams:** I'd also keep prompts cache-friendly, so the provider can reuse work it has already done ([Context engineering](../3-engineer/context-engineering.md#core-principles) explains how).
   Philipp Schmid's single-tool harness roughly matched richer ones on accuracy with fewer tokens.[16]
@@ -428,3 +428,4 @@ These questions are for teams building AI features or working with coding agents
 [89] https://www.youtube.com/watch?v=m8BfHMpJxHM&t=973 — Nick Kuhn (VMware Tanzu), Zero-Code Agents: What If Deploying AI Looked Like Deploying Any Other App?, Midwest AI Summit 2026 (recording)
 [90] https://www.youtube.com/watch?v=m8BfHMpJxHM&t=269 — Nick Kuhn (VMware Tanzu), Zero-Code Agents: What If Deploying AI Looked Like Deploying Any Other App?, Midwest AI Summit 2026 (recording)
 [91] https://www.youtube.com/watch?v=m8BfHMpJxHM&t=982 — Nick Kuhn (VMware Tanzu), Zero-Code Agents: What If Deploying AI Looked Like Deploying Any Other App?, Midwest AI Summit 2026 (recording)
+[92] https://www.youtube.com/watch?v=qAME7NlVkvE&t=481 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)

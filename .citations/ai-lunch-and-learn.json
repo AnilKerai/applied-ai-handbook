@@ -246,6 +246,146 @@
           "added": "2026-12-08"
         }
       ]
+    },
+    {
+      "id": 41,
+      "url": "https://www.youtube.com/watch?v=qAME7NlVkvE&t=206",
+      "title": "Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-10",
+      "quotes": [
+        {
+          "text": "these three sort of um have the same pattern or what comes out of it is the same and they all sort essentially say AI is not going to fix your team that amplifies what's already there",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "url": "https://www.youtube.com/watch?v=qAME7NlVkvE&t=407",
+      "title": "Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-10",
+      "quotes": [
+        {
+          "text": "So, there's six constraints that we found all our teams want to review when they're pinpointing the forces acting on them. So, we have token budget. This is a really common one.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Organizational readiness. Do you have a sponsor?",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Goal definition. Do we know where we're going with this?",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Domain knowledge. How much of the domain is written down versus how much is in people's heads?",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "A lot. Verifiability.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "And then code oversight. This is a big one for regulated industries.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "url": "https://www.youtube.com/watch?v=qAME7NlVkvE&t=618",
+      "title": "Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-10",
+      "quotes": [
+        {
+          "text": "So the team, we work on some software that uh designs components for a client that manufactures them.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "So high cost of failure, right?",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "we started in an individual mode and we wanted to move to the shared mode",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "could have gone further, but we didn't want to because verifiability was really important to us, right? Buildings don't fall down.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "url": "https://www.youtube.com/watch?v=qAME7NlVkvE&t=711",
+      "title": "Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-10",
+      "quotes": [
+        {
+          "text": "So, we have a team that worked on a mobile banking app",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "is a local credit union here.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "we don't care about tokens. Spend all the money you want.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "We have backing by the organization.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "And what we saw here was we had a greater level of autonomy and that was reflected in a 6x reduction of effort for the project.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "url": "https://www.youtube.com/watch?v=qAME7NlVkvE&t=95",
+      "title": "Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-10",
+      "quotes": [
+        {
+          "text": "what they call a dark factory, right? Hands off the keyboard. Um, agents writing all the code, agents reviewing the code, agents reviewing the agents, agents testing the code, agents shipping the code.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "turn off the lights and kick up the dark factory",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "There's no humans.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "url": "https://www.youtube.com/watch?v=qAME7NlVkvE&t=191",
+      "title": "Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-10",
+      "quotes": [
+        {
+          "text": "Now, if you've paid attention, there's lots of studies around AI. Here's three uh uh relatively recent ones. is the 2025 door is the oldest",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "url": "https://www.youtube.com/watch?v=qAME7NlVkvE&t=1009",
+      "title": "Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-10",
+      "quotes": [
+        {
+          "text": "Review is going to be a sticking point. If review is a sticking point, you need to make it not a bottleneck. And once you do that, it's going to move somewhere else. You have to keep chasing them.",
+          "added": "2026-12-11"
+        }
+      ]
     }
   ]
 }

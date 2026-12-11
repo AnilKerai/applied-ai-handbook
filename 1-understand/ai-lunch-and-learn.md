@@ -274,21 +274,21 @@ Robinhood reports about 60% of its data-pipeline PRs merging without human revie
 
 **On the slide**
 
-- "AI is not gonna fix your team. It amplifies what's already there." — SEP [5]
-- Six constraints set the mode: tokens, readiness, goals, domain knowledge, verifiability, oversight [5]
-- One high-risk team stopped part-way; another reported a "six x reduction of effort" [5]
+- "AI is not gonna fix your team. It amplifies what's already there." — SEP [5][41]
+- Six constraints set the mode: tokens, readiness, goals, domain knowledge, verifiability, oversight [5][42]
+- One high-risk team stopped part-way; another reported a "six x reduction of effort" [5][43][44]
 - "the factory runs dim, not dark" — Andrew Finch, Sonar [34]
 
 **Key line:** Choose the mode per team, and fix the process before adding autonomy.
 
 **Speaker notes**
 
-Chris Shinkle and Andrew Dunlap of SEP started from the dark factory demos, where agents write, review, test and ship the code with nobody at the keyboard.[5]
-Their reading of recent studies was "AI is not gonna fix your team. It amplifies what's already there."[5]
-Six constraints set the right mode for a team: token budget, organisational readiness, goal definition, domain knowledge, verifiability and code oversight.[5]
-A team writing software for building components deliberately stopped at a shared mode because verifiability mattered more, while a credit union app team with no token constraint and strong sponsorship reported a "six x reduction of effort".[5]
+Chris Shinkle and Andrew Dunlap of SEP started from the dark factory demos, where agents write, review, test and ship the code with nobody at the keyboard.[5][45]
+Their reading of recent studies was "AI is not gonna fix your team. It amplifies what's already there."[5][41]
+Six constraints set the right mode for a team: token budget, organisational readiness, goal definition, domain knowledge, verifiability and code oversight.[5][42]
+A team writing software for building components deliberately stopped at a shared mode because verifiability mattered more, while a credit union app team with organisational backing and no token constraint reported a "six x reduction of effort".[5][43][44]
 Andrew Finch of Sonar said "the factory runs dim, not dark", and Steve Yegge found "the more agents I deploy, the more humans I need."[34][35]
-DORA's 2025 report, one of the studies SEP cited, calls AI an amplifier of an organisation's existing strengths and dysfunctions.[5][36]
+DORA's 2025 report, one of the studies SEP cited,[5][46] calls AI an amplifier of an organisation's existing strengths and dysfunctions.[36]
 
 ---
 
@@ -310,7 +310,7 @@ DORA's 2025 report, one of the studies SEP cited, calls AI an amplifier of an or
 The independent counterweight to the practitioners' stories is a Harvard study by Fiona Chen and James Stratton of engineering data from 655 firms, January 2021 to August 2026, in its November 2026 revision.[37]
 Coding agents raised output: 35.7% more pull requests and 44.0% more lines of code, though the lines estimate falls just short of statistical significance.[37]
 But resolved issues rose by only 13.7%, a borderline-significant effect, while time from review submission to approval rose 56.1% and review comments per pull request rose 38.6%.[37]
-That supports SEP and Andrew Finch on review becoming the bottleneck.[5][34]
+That supports SEP and Andrew Finch on review becoming the bottleneck.[5][47][34]
 It also cautions against reading the boldest reported figures as typical, such as Cognition's report of merged PRs up 40 times in about a year.[39]
 On the producing side, Anthropic says its Claude Code team more than doubled merged PRs while the revert share fell by over 40%, using machine review and human approval by risk; these are vendor figures.[38]
 The study is observational, and its data ends in August 2026.[37]
@@ -442,3 +442,10 @@ The handbook has the longer versions: the intake checklist, the two decision tre
 [38] https://claude.dev/blog/solving-code-review-at-anthropic — Anthropic (Claude Code team), How the Claude Code team does code review
 [39] https://ai.engineer/code/2026/talks/walden-yan — Walden Yan (Cognition), A New Age of Software Engineering, AI Engineer Code Summit 2026
 [40] https://www.youtube.com/watch?v=6nvGgKFUm_E&t=231 — Jason Beutler (Robosource), The Order Matters: Structuring AI Projects Around People, Midwest AI Summit 2026 (recording)
+[41] https://www.youtube.com/watch?v=qAME7NlVkvE&t=206 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[42] https://www.youtube.com/watch?v=qAME7NlVkvE&t=407 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[43] https://www.youtube.com/watch?v=qAME7NlVkvE&t=618 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[44] https://www.youtube.com/watch?v=qAME7NlVkvE&t=711 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[45] https://www.youtube.com/watch?v=qAME7NlVkvE&t=95 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[46] https://www.youtube.com/watch?v=qAME7NlVkvE&t=191 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[47] https://www.youtube.com/watch?v=qAME7NlVkvE&t=1009 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
