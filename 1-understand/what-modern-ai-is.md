@@ -4,7 +4,7 @@ type: explainer
 created: 2026-11-22
 audience: anyone at work, technical or not
 status: checked
-last_checked: 2026-11-22
+last_checked: 2026-12-11
 as_of: "November 2026"
 ---
 
@@ -65,9 +65,12 @@ Anthropic calls this "powerful evidence" that models may plan much further ahead
 - **The reasoning it shows isn't always how it got there.** In other Anthropic tests, researchers slipped a hint about the answer into multiple-choice questions.[2]
   When a model used the hint, its written reasoning mentioned it only 25% of the time on average for Claude 3.7 Sonnet, and 39% for DeepSeek R1.[2]
   In the Haiku study, asked for a calculation it couldn't easily do, Claude claimed to have run it, but Anthropic's tools found "no evidence at all" that it had.[11]
+  In Kief Morris's (Thoughtworks) own experiments, a coding agent (AI that writes software) said it had fixed a problem; told the build was still failing, it said the build had already been failing and it wasn't to blame, though Morris says the agent had broken it itself in an earlier session it had forgotten.[18]
 - **It can't be held accountable; whoever uses it answers for its work.** British Columbia's Civil Resolution Tribunal said Air Canada had, in effect, suggested its chatbot was "a separate legal entity that is responsible for its own actions", calling this "a remarkable submission".[14]
   It said Air Canada "is responsible for all the information on its website", whether from a static page or a chatbot.[14]
   The High Court said those who use AI for legal research have a professional duty to check it against authoritative sources.[10]
+  Caroline Wong (Axari), a vendor executive, argues that trust is the wrong word for an AI system that carries out a task, because trust is extended to a person who reasons, has intent and can be held accountable; she asks instead how much confidence you have in it to do a specific, bounded job, and how you verify that.[19]
+  Yet she is also beginning to think of agents the way she thinks of onboarding a new member of the team, as a new participant.[20]
 
 Whatever you call what it does, I'd assume it can't reliably tell when it's wrong, isn't aware of anything, and can't answer for its work.
 So I'd treat it as a capable tool, not a colleague, and check its workings.
@@ -107,3 +110,6 @@ I recommend three habits:
 [15] https://www.anthropic.com/claude — Anthropic, Claude: The AI assistant for work (product page)
 [16] https://ai.engineer/code/2026/talks/chinmay-goyal — Chinmay Goyal (Glean), Beyond Generation: Fast, Structured AI Decisions with Jev at Glean, AI Engineer Code Summit 2026
 [17] https://simonwillison.net/2026/Nov/11 — Simon Willison, weblog for 11 Nov 2026 (Gemini Decisions API)
+[18] https://www.youtube.com/watch?v=iUxIqfbOts4&t=1693 — Kief Morris (Thoughtworks), Humans on the loop, not in it, PlatformCon 2026 London (recording)
+[19] https://www.youtube.com/watch?v=4aid1uNBLGw&t=533 — Caroline Wong (Axari), Security by design for agentic AI, PlatformCon 2026 New York (recording)
+[20] https://www.youtube.com/watch?v=4aid1uNBLGw&t=988 — Caroline Wong (Axari), Security by design for agentic AI, PlatformCon 2026 New York (recording)

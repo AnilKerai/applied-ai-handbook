@@ -65,7 +65,17 @@
       "id": 11,
       "url": "https://fion.ac/jellyfish.pdf",
       "title": "Chen & Stratton (Harvard), Artificial Intelligence in the Firm: Bottlenecks in Software Production",
-      "accessed": "2026-11-14"
+      "accessed": "2026-11-14",
+      "quotes": [
+        {
+          "text": "We leverage a novel proprietary dataset from Jellyfish (JF), an analytics platform that companies use to understand the activity of their software engineering teams.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "The conclusions of this study are those of the authors and do not represent the views of Jellyfish.",
+          "added": "2026-12-11"
+        }
+      ]
     },
     {
       "id": 12,
@@ -1025,6 +1035,510 @@
       "quotes": [
         {
           "text": "When we moved to our team, they had a budget that only allowed a couple days of work before the devs ran out of tokens.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "url": "https://www.youtube.com/watch?v=SomeXO3-NLk&t=841",
+      "title": "Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "what this really highlights is how much of this is a people problem and a change management problem",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "the technology you know I think many would agree is is for lack of a better word good enough",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "it's really about changing developer workflows and behaviors",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "url": "https://dora.dev/ai/gen-ai-report/dora-impact-of-generative-ai-in-software-development.pdf",
+      "title": "DORA, Impact of Generative AI in Software Development (v. 2025.2, PDF)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "simply giving developers dedicated time during work hours to explore and experiment with AI tools leads to a 131% increase in team AI adoption",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "organizations that take steps to alleviate developer anxieties are estimated to have 125% more team adoption of AI than those who ignore those concerns",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "We recommend that organizations work towards alleviating developer concerns about job displacement by increasing transparency and communication on how they plan to use AI",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "an estimated 11.4% increase in team adoption of AI compared to companies that do not openly communicate their AI plans to employees",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "measured by their response to the survey question",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "url": "https://www.youtube.com/watch?v=vIpYdL1HRXc&t=498",
+      "title": "Bruno Passos & Mansi Mittal (Booking.com), Building the GenAI platform behind 3000+ developers, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "why is it that you're not using it? Job loss, fear was a big one in the beginning",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "we started planning how we would enable trainings and enablement exercises for us to be able to start sharing what we were doing, what was coming next",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "url": "https://www.youtube.com/watch?v=vIpYdL1HRXc&t=1127",
+      "title": "Bruno Passos & Mansi Mittal (Booking.com), Building the GenAI platform behind 3000+ developers, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "If leaders of those organizations, we split into different business units inside of the the company didn't understand how it worked, they wouldn't be able to sponsor it. And if they didn't sponsor it, their work their workforce wouldn't adopt.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "We provided a lot of leadership all the way to sea level education on Gen AI with them actually building software as a fun experiment of like two two and a half hours",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "on a superficial sort of um product problem",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "url": "https://www.youtube.com/watch?v=vIpYdL1HRXc&t=1392",
+      "title": "Bruno Passos & Mansi Mittal (Booking.com), Building the GenAI platform behind 3000+ developers, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Today we have about 90% of our workforce using Genai and 70% of that is every day",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "url": "https://www.youtube.com/watch?v=vIpYdL1HRXc&t=126",
+      "title": "Bruno Passos & Mansi Mittal (Booking.com), Building the GenAI platform behind 3000+ developers, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "We have about 90% of our developers today using Gen AI almost on a daily basis",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "url": "https://www.youtube.com/watch?v=LQx3MOnk_-E&t=743",
+      "title": "Kouros Aliabadi (ClearRoute) & Alex Madden (Trading Technologies), The AI productivity paradox, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "about 18 months ago, we encouraged a number of seniors to be all in on AI",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "you can spend as many tokens as you like, but you have to share your knowledge and you have to tell people how you've done this, so we can try and standardize the processes for for late majority and laggards",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "url": "https://www.youtube.com/watch?v=LQx3MOnk_-E&t=766",
+      "title": "Kouros Aliabadi (ClearRoute) & Alex Madden (Trading Technologies), The AI productivity paradox, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "I'm the chief information security officer",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "We've introduced a walled garden for citizen developers um, to make sure that they can safely deploy things through cloud code with internal data but in a way that's safe",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "They use some slightly different pipelines but they can still move move move move as quick as they want to and that means they're not going out and doing their own thing",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "url": "https://www.youtube.com/watch?v=vIpYdL1HRXc&t=954",
+      "title": "Bruno Passos & Mansi Mittal (Booking.com), Building the GenAI platform behind 3000+ developers, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "we discovered the champions who were actively contributing to geni",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "program called Train the Trainer program, where we train those trainers to train more people how to use geni",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "url": "https://www.youtube.com/watch?v=yG-NYIjwNRs&t=370",
+      "title": "Liz Fong-Jones (Honeycomb), Why we auto-approve some pull requests, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "this turned out to not be a very effective um tool for us to be building because it wound up being undifferentiated heavy lifting",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "the effort to maintain it became greater than the effort to uh to keep it uh than the benefit they were getting",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "we as an organization understand our own standards best",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "we replaced it with Amp",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "url": "https://www.youtube.com/watch?v=ZYGrm-M2hWU&t=351",
+      "title": "Brendan Hopper (Commonwealth Bank of Australia), What is swarm engineering?, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "a good friend of mine, Steve Yegge, who's a co-developer on some of this work and some of the protocols",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Every, every single person I talked to, doesn't matter what company, it's never we actually have too many engineers. It's always I could do with some more engineering capability.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "url": "https://www.youtube.com/watch?v=iUxIqfbOts4&t=542",
+      "title": "Kief Morris (Thoughtworks), Humans on the loop, not in it, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "if I'm saying there's humans on the loop and we're not sort of going to be in the loop for every kind of change as it's happening in every line of code",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "url": "https://www.youtube.com/watch?v=iUxIqfbOts4&t=644",
+      "title": "Kief Morris (Thoughtworks), Humans on the loop, not in it, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "and the output is really what becomes the bottleneck",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "as developers, as engineers, as whatever we are software builders, we're working on that harness more than we're working on the code",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "url": "https://www.youtube.com/watch?v=iUxIqfbOts4&t=216",
+      "title": "Kief Morris (Thoughtworks), Humans on the loop, not in it, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Also, ideally, you shouldn't look at the code either, right? And this is a little bit extreme.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Depends on what it is that you're building and what your tolerances are",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "for the kind of the purpose of experimenting and trying to kind of push the envelope on this",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "url": "https://www.youtube.com/watch?v=vIpYdL1HRXc&t=388",
+      "title": "Bruno Passos & Mansi Mittal (Booking.com), Building the GenAI platform behind 3000+ developers, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "hours saved was the only metric that Kodi came with and that was an exorbitant number",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "sending a survey to a few developers, a handful of them, two handfuls of them",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "we decided to focus on what we call the AI measurement framework which is around utilization impact and cost",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "url": "https://www.youtube.com/watch?v=QctpbjIWfU4&t=1190",
+      "title": "Justin Reock (DX), Leadership in AI-assisted engineering, PlatformCon 2026 New York (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Driving a 100% utilization of AI in your organization does nothing except improperly incentivize users to spend tokens.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "url": "https://www.youtube.com/watch?v=SomeXO3-NLk&t=394",
+      "title": "Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "data from a study that we've updated that we originally did with OpenAI last year",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Y-axis is, um, PRs per engineer per week",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "if you go from, you know, a very low level, essentially nobody using these tools, to very high level, 100% you're talking in the neighborhood of between 2x and 3x um raw um PR throughput",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "url": "https://www.youtube.com/watch?v=SomeXO3-NLk&t=545",
+      "title": "Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "here we're looking at epics completed per 100 engineers",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "You see plus 27% as opposed to that 2x",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "url": "https://www.youtube.com/watch?v=ek8uHQOGodg&t=615",
+      "title": "Gene Kim, Jackson Aimiuwu (AWS), Nicky Pike (Coder), Sam Barlien and others, AI didn't remove the bottleneck. It moved it (panel), Platform Engineering channel (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "My name is Nikki Pike. I'm the field CTO at Coder.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "url": "https://www.youtube.com/watch?v=ek8uHQOGodg&t=1651",
+      "title": "Gene Kim, Jackson Aimiuwu (AWS), Nicky Pike (Coder), Sam Barlien and others, AI didn't remove the bottleneck. It moved it (panel), Platform Engineering channel (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "models should be an implementation detail. They shouldn't be a foundational aspect, not frontier, not open weight.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "export controls, regulatory environments, somebody finds a finding that makes your model uh unusable on a Tuesday, you want to be able to go in and trade those things out",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "url": "https://www.youtube.com/watch?v=ek8uHQOGodg&t=2039",
+      "title": "Gene Kim, Jackson Aimiuwu (AWS), Nicky Pike (Coder), Sam Barlien and others, AI didn't remove the bottleneck. It moved it (panel), Platform Engineering channel (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "we're we're talking about open weight models like they're a magic button and they're not",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "What we we allowed the frontiers to do for us, we now have to own if we want to bring that in things like what's the inference capability, our GPU scheduling",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "But when you're working in regulated industries or you're working in something where you you've really got to protect your IP, that becomes a necessary thing.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "url": "https://www.youtube.com/watch?v=yG-NYIjwNRs&t=1636",
+      "title": "Liz Fong-Jones (Honeycomb), Why we auto-approve some pull requests, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "we did an evaluation. We determined both uh both anecdotally and from and from hard data",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "it was writing about 50% more words than other models were for pull request descriptions and comments",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "wasting tokens and being long-winded",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "url": "https://www.youtube.com/watch?v=KY7kUeDHOsY&t=185",
+      "title": "Glenn Darkin (ClearRoute; name from captions), Evaluating the agentic platform (workshop), PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "the system that I built at the moment today uses uh haiku so nice and cheap to run",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "if I replace that haiku with GLM how do I know my system is still going to perform the same way",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "we now have a an open source model GLM 5.2 that's just been released",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "url": "https://www.youtube.com/watch?v=KY7kUeDHOsY&t=2528",
+      "title": "Glenn Darkin (ClearRoute; name from captions), Evaluating the agentic platform (workshop), PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "What's next for Talos?",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "having some concrete examples of swapping out the different models in the agents and seeing those regression packs fail",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "url": "https://www.youtube.com/watch?v=QctpbjIWfU4&t=1108",
+      "title": "Justin Reock (DX), Leadership in AI-assisted engineering, PlatformCon 2026 New York (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "security and compliance should always enable and not block",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "you want to make sure that you're looking at the possibility of leveraging self-hosted and private models",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "We do not need to throw frontier models at every problem.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "url": "https://www.youtube.com/watch?v=QctpbjIWfU4&t=91",
+      "title": "Justin Reock (DX), Leadership in AI-assisted engineering, PlatformCon 2026 New York (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "this data is fresh as of June of this year",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "We're seeing about 95% of those engineers show up in the telemetry.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "In that additional 5% not showing up officially in the telemetry, we're still seeing AI generated code come from those sources, which means that we still certainly have shadow AI happening too.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "They're probably using personal licenses and things like that",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Possibly leaking sensitive data",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "url": "https://www.youtube.com/watch?v=aHc_m2BApMI&t=213",
+      "title": "Kush Shah (Fortescue), The platform where every deploy ends with a human, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "the industrial operators have separated the systems that run the plant from the systems that run the company",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "a regulator drew these lines",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "a person is always in the loop from level three and lower, and that's just not optional",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 120,
+      "url": "https://www.youtube.com/watch?v=aHc_m2BApMI&t=581",
+      "title": "Kush Shah (Fortescue), The platform where every deploy ends with a human, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "has to be a named person within a change window with a rollback ready",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Your regulator might be asking for the same two things, controls that run every time and a named accountable person. So automate the control, keep the accountability.",
           "added": "2026-12-11"
         }
       ]

@@ -60,14 +60,23 @@ See also [Will AI replace our developers?](#q-will-ai-replace-our-developers) fo
 
 ### Q: How do we get people to actually use it?
 
-**My recommendation:** Build it with the people who will use it, inside the tools they already use. Make a good shared tool the easy default, rather than ordering people to use it.
+**My recommendation:** Build it with the people who will use it, inside the tools they already use. Make a good shared tool the easy default, rather than ordering people to use it. Give people working time to learn it, ask what holds them back, such as fear for their jobs, and be open about what AI is for. Get leaders using it first, so they can sponsor it.
 
 **Why:**
 - Kevin Solorio (Focused) builds *with* frontline workers, not *for* them through proxies (go-betweens such as a product owner), and says that people who helped build a tool can become its champions.[1]
 - AeroCore's data agent took off once it moved into Microsoft Teams: "No one likes an extra login."[2]
 - Ramp says it never had to mandate use of its shared coding agent,[5] and Jason Beutler (Robosource) called team buy-in the hardest part of any AI project;[6] in his talk he says the technology is "not the problem right now", and people and change management are.[86]
+  Nik Albarran (Jellyfish) also calls it a people and change-management problem: across Jellyfish's customers, he says, the technology is good enough, and the hard part is changing how developers work (a vendor's reading, with no figures).[93]
+- DORA's report on generative AI in software development estimates, from its survey data, that giving developers dedicated time during work hours to explore and experiment with AI tools raises team adoption of AI by 131%, and that easing their anxieties goes with 125% more team adoption.[94]
+  It recommends easing worries about job displacement by being open about how the organisation plans to use AI, and estimates that openly communicating those plans adds 11.4% to team adoption.[94]
+- When Booking.com asked its developers why they weren't using it, fear of losing their jobs was a big barrier at first; it answered with training and by sharing what it was doing and what was coming next.[95]
+  It also found that leaders who didn't understand how generative AI worked couldn't sponsor it, and without their sponsorship their staff wouldn't adopt it, so leaders up to the C-level spent two to two and a half hours building software on a superficial product problem.[96]
+  It trains the champions it found, people already actively contributing, to train others, in what it calls Train the Trainer.[101]
+  Booking.com now reports about 90% of its workforce using generative AI, 70% of them every day; early in the same talk it puts about 90% of its developers at almost daily use (its own figures, with no method given).[97][98]
+- **For software teams:** Alex Madden (Trading Technologies) says that about 18 months ago the firm encouraged a number of senior engineers to go all in on AI, with no limit on tokens, on condition that they shared how they did it, so that it could standardise their methods for later adopters; he reports no outcome for this.[99]
+  As its chief information security officer, he describes a walled garden for staff who aren't professional developers, in which they can safely deploy things built with a coding agent, using internal data, so they don't go off and do their own thing (the firm's account, with no figures).[100]
 
-**How sure I am:** Fairly sure. The practitioners' stories agree, but none of them gives adoption figures.
+**How sure I am:** Fairly sure. The practitioners' stories agree and DORA's survey-based estimates point the same way, but the only adoption figures, Booking.com's, are its own and come without a method.
 
 ### Q: Should we build or buy?
 
@@ -76,6 +85,7 @@ See also [Will AI replace our developers?](#q-will-ai-replace-our-developers) fo
 **Why:**
 - Mark Lay saw one vendor upgrade break every app built on the old version.[2]
 - **For software teams:** Harvey runs off-the-shelf coding agents and invests in the harness around them: "We don't compete with it. We run them."[7]
+  Liz Fong-Jones (Honeycomb) says Honeycomb built its own agent to turn tickets into pull requests, then deleted it once the effort to maintain it outgrew the benefit, calling it undifferentiated heavy lifting; it now uses a third-party agent, Amp, and builds its own automated review instead, because it understands its own standards best (Honeycomb's account).[102]
   Nick Kuhn (VMware Tanzu, which sells such a platform) called bespoke agent plumbing a platform problem that platform engineering already solved for ordinary apps,[8] and in his talk says his team sees an agent reaching production much as an application does.[87]
   Warp's chief executive, whose company sells agent tooling, said a software factory is overkill for a team of a few people, and that companies should benchmark agents on their own tasks.[66]
 
@@ -90,7 +100,9 @@ See also [Will AI replace our developers?](#q-will-ai-replace-our-developers) fo
   Its headline figure is a gap between young workers in more and less exposed jobs, and the authors call their findings "early, descriptive indicators" rather than causal estimates.[70]
 - A study of coding agents in 655 firms (revised November 2026; data to August 2026) found no detectable effect on employment, though its model projects long-run declines.[11]
 - Meta says about three quarters of its new code is now written with AI, yet its on-call work (responding to problems in live systems) did not get faster.[10]
-- Steve Yegge finds that the more agents he deploys, the more people he needs.[12] Against that, Cognition reports merged pull requests (accepted code changes) up 40-fold in a year while its headcount grew 2.7 times (Cognition's claim).[13]
+- Steve Yegge finds that the more agents he deploys, the more people he needs.[12] Brendan Hopper (Commonwealth Bank of Australia), who co-develops some of his work with Yegge, says that nobody he talks to, at any company, says they have too many engineers, only that they could do with more engineering capability (his impression from conversations, not data).[103] Against that, Cognition reports merged pull requests (accepted code changes) up 40-fold in a year while its headcount grew 2.7 times (Cognition's claim).[13]
+- Kief Morris (Thoughtworks) describes engineers working [on the loop](ai-glossary.md) rather than in it for every change: as reviewing what agents produce becomes the bottleneck, they work on the [harness](ai-glossary.md), the tests, scripts and other checks that steer the agent, more than on the code.[104][105]
+  In his own experiments he goes further and tries not to look at the code at all, which he calls a little bit extreme and dependent on what is being built and what the team can tolerate.[106]
 - **For software teams:** in the 655-firm study, pull requests opened rose far faster than resolved issues, and reviews took longer to approve ([Working with coding agents](../4-build/working-with-coding-agents.md#1-the-mindset-you-own-the-outcome) has the figures).[11]
 
 **How sure I am:** Fairly sure. One large independent study sees no effect on jobs yet, but projects long-run declines, and its data predate the newest models. Early-career jobs lag (a pattern, not proof), and practitioners disagree.
@@ -110,12 +122,15 @@ See also [Will AI replace our developers?](#q-will-ai-replace-our-developers) fo
   But it called its newer data "only very weak evidence for the size of this increase".[77]
   That is mainly because more developers who didn't want to work without AI stayed out of its follow-up study.[77]
   It adds that developers' own estimates of their speed-up "can be quite unreliable".[77]
+- Booking.com didn't believe the thousands of hours saved that its first AI coding assistant reported, because the figure came from surveying a couple of handfuls of developers; it set up its own measures of use, impact and cost instead (Booking.com's account).[107]
 - Kevin Solorio holds that, without evals, an agent is still only a proof of concept, and Heidi Porter warns that averages can mask a bad result ([Evals playbook](../4-build/evals-playbook.md)).[1]
 - The 655-firm study shows output rising far faster than completed work.[11]
 - **For software teams:** I'd track failure rates on real cases and cost per task, not lines of code, pull-request counts or tokens: those are not measures of success.
   DORA warns that token counts invite gaming and recommends tracking cost per accepted change and rework rates.[14]
   Lizzie Matusov (Quotient) goes further: she calls tokens, used as a proxy for AI's impact on productivity, a more dangerous measure than lines of code, because each token costs real money.[78]
+  Justin Reock (DX) adds that driving AI use to 100% across an organisation does nothing except encourage people to spend tokens (a vendor executive's view).[108]
   Factory tracks a *regret-free merge rate*, the share of changes that never need a revert or follow-up fix,[15] and Philipp Schmid (Google DeepMind) tells teams to report cost per task next to accuracy.[16]
+  Jellyfish, the analytics firm whose data the 655-firm study analysed,[11] reports a similar pattern in its own analysis of its customers: going from almost no regular AI users to all of them goes with about two to three times the pull requests per engineer, but 27% more epics (larger pieces of work scoped by product managers) completed per 100 engineers (Jellyfish's own observational figures, so not independent confirmation).[109][110]
 
 **How sure I am:** Very sure. Two research sources show that counting output misleads, and one trial found that developers' sense of their own speed misled them too. What to measure instead rests on what practitioners do.
 
@@ -154,11 +169,15 @@ See also [Will AI replace our developers?](#q-will-ai-replace-our-developers) fo
   The leader then scored 58 and the best open-weight model 46: a 12-point gap, up from 3 points before.[73]
   That model's weights were not yet released for download; the best model whose weights had been released was 26 points behind the leader.[73]
   The gaps were widest on hard reasoning and knowledge questions and on science tasks carried out by AI agents.[73]
+- Nicky Pike (Coder) argues that models should be an implementation detail, frontier or open-weight, that a team can swap when export controls, regulation or a new finding make one unusable (a vendor's view).[111][112]
 - Running a model ourselves has its own costs.[74]
   In security guidance, Australia's cyber security centre says self-hosting (running the model on an organisation's own systems) may cut usage costs at scale.[74]
   But it says organisations should assess the total cost of running it securely, including monitoring, maintenance and skilled staff.[74]
+  On the panel where Pike spoke, a panellist warns that open-weight models are no magic button: a team that runs one takes on what a frontier provider did for it, such as inference capacity and GPU scheduling, though the panellist calls that necessary in regulated work or to protect intellectual property.[113]
   On the hardware side, Hugging Face's documentation puts an 8-billion-parameter model at about 16 GB of memory for its weights at the usual 2 bytes per parameter, and about 4–5 GB once [quantised](ai-glossary.md#q) to 4 bits, with fewer bits costing some accuracy.[88]
 - **For software teams:** Microsoft's .NET team tests each of its agent skills per model, and Copilot can hand subtasks such as validation to cheaper models.[17]
+  Liz Fong-Jones (Honeycomb) says Honeycomb banned one model after an internal evaluation found, anecdotally and from data, that it wrote about 50% more words than other models in pull-request descriptions and comments, wasting tokens; she doesn't name the models it was compared with (Honeycomb's account).[114]
+  In a ClearRoute workshop, the presenter's demo agents run on Claude Haiku, and he asks how he would know his system still performs if he swapped in an open model; swapping models and seeing whether his regression evals fail is listed as a next step, so there is no result yet.[115][116]
   In a study of agent teams, cheap planners recovered 47.5% of a strong team's gain for 13.9% of its extra cost, but cheap implementers hurt.[18]
   Newer evidence adds a caveat to practitioners' message that models are interchangeable: one study found that a harness one model built for itself scored sharply lower on a coding benchmark when another model ran it ([Evals playbook](../4-build/evals-playbook.md#8-when-to-re-run) has the figures).[20]
   One developer compared two coding set-ups over two four-week periods, without randomising (a preprint).[75]
@@ -222,6 +241,8 @@ See also [Will AI replace our developers?](#q-will-ai-replace-our-developers) fo
 - Tools leak too: a user reported a coding agent putting their email address in the headers of its web requests.[59] A security firm found passwords in 1,122 public agent settings files (the firm's count).[60]
 - **For software teams:** Barbara, a software engineer at Microsoft, said that in regulated industries, bringing your own model "can be what enables the usage of AI coding tools",[56] and Kuhn's abstract promises a demo with a self-hosted model in which no data leaves the environment.[8]
   The recorded demo bound an agent to a model hosted on the platform, but named no model and made no claim about data staying inside.[89]
+  Justin Reock (DX) advises, for unblocking AI use, that security and compliance should enable rather than block, and that teams look at self-hosted and private models rather than throwing frontier models at every problem (a vendor executive's view).[117]
+  DX also reports, from its own telemetry to June 2026, that about 95% of engineers at companies that have rolled out coding assistants show up in the official tools, yet AI-written code still comes from the other 5%, probably through personal licences, outside the guardrails and possibly leaking sensitive data (DX's claim; it doesn't say how it detects that code).[118]
 
 **How sure I am:** Fairly sure. The engineering advice is consistent, but providers' terms change and need checking against our contract.
 
@@ -246,6 +267,8 @@ See also [Will AI replace our developers?](#q-will-ai-replace-our-developers) fo
 **Why:**
 - Mark Lay holds that accountability can't be handed over to AI, so the accountable role in a RACI chart (which records who is responsible, accountable, consulted and informed) is always a person. He adds that someone must own the tools staff build outside IT.[2]
 - Juergen Gutsch: "Errors agents do are my errors".[34] Robinhood: "Scripts prove what can be proven. An agent judges what needs context and people own the calls only they should make."[38]
+- Kush Shah (Fortescue) describes software deploys to the company's industrial sites, where its regulator requires a person in the loop for the systems that run the plant: each promotion to production on site needs a named person, within a change window and with a rollback ready.[119][120]
+  He tells others that their regulators may be asking for the same two things, controls that run every time and a named accountable person, and advises automating the control and keeping the accountability.[120]
 - **For software teams:** Anthropic's Claude Code team holds a person accountable for every change that ships, whoever typed it, and counts the person directing an agent as one of the required reviewers wherever a change's risk tier requires any (Anthropic's account).[37]
 
 **How sure I am:** Very sure as a principle, though it is a stance on how to govern AI rather than a measured finding.
@@ -429,3 +452,31 @@ These questions are for teams building AI features or working with coding agents
 [90] https://www.youtube.com/watch?v=m8BfHMpJxHM&t=269 — Nick Kuhn (VMware Tanzu), Zero-Code Agents: What If Deploying AI Looked Like Deploying Any Other App?, Midwest AI Summit 2026 (recording)
 [91] https://www.youtube.com/watch?v=m8BfHMpJxHM&t=982 — Nick Kuhn (VMware Tanzu), Zero-Code Agents: What If Deploying AI Looked Like Deploying Any Other App?, Midwest AI Summit 2026 (recording)
 [92] https://www.youtube.com/watch?v=qAME7NlVkvE&t=481 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[93] https://www.youtube.com/watch?v=SomeXO3-NLk&t=841 — Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)
+[94] https://dora.dev/ai/gen-ai-report/dora-impact-of-generative-ai-in-software-development.pdf — DORA, Impact of Generative AI in Software Development (v. 2025.2, PDF)
+[95] https://www.youtube.com/watch?v=vIpYdL1HRXc&t=498 — Bruno Passos & Mansi Mittal (Booking.com), Building the GenAI platform behind 3000+ developers, PlatformCon 2026 London (recording)
+[96] https://www.youtube.com/watch?v=vIpYdL1HRXc&t=1127 — Bruno Passos & Mansi Mittal (Booking.com), Building the GenAI platform behind 3000+ developers, PlatformCon 2026 London (recording)
+[97] https://www.youtube.com/watch?v=vIpYdL1HRXc&t=1392 — Bruno Passos & Mansi Mittal (Booking.com), Building the GenAI platform behind 3000+ developers, PlatformCon 2026 London (recording)
+[98] https://www.youtube.com/watch?v=vIpYdL1HRXc&t=126 — Bruno Passos & Mansi Mittal (Booking.com), Building the GenAI platform behind 3000+ developers, PlatformCon 2026 London (recording)
+[99] https://www.youtube.com/watch?v=LQx3MOnk_-E&t=743 — Kouros Aliabadi (ClearRoute) & Alex Madden (Trading Technologies), The AI productivity paradox, PlatformCon 2026 London (recording)
+[100] https://www.youtube.com/watch?v=LQx3MOnk_-E&t=766 — Kouros Aliabadi (ClearRoute) & Alex Madden (Trading Technologies), The AI productivity paradox, PlatformCon 2026 London (recording)
+[101] https://www.youtube.com/watch?v=vIpYdL1HRXc&t=954 — Bruno Passos & Mansi Mittal (Booking.com), Building the GenAI platform behind 3000+ developers, PlatformCon 2026 London (recording)
+[102] https://www.youtube.com/watch?v=yG-NYIjwNRs&t=370 — Liz Fong-Jones (Honeycomb), Why we auto-approve some pull requests, PlatformCon 2026 (recording)
+[103] https://www.youtube.com/watch?v=ZYGrm-M2hWU&t=351 — Brendan Hopper (Commonwealth Bank of Australia), What is swarm engineering?, PlatformCon 2026 (recording)
+[104] https://www.youtube.com/watch?v=iUxIqfbOts4&t=542 — Kief Morris (Thoughtworks), Humans on the loop, not in it, PlatformCon 2026 London (recording)
+[105] https://www.youtube.com/watch?v=iUxIqfbOts4&t=644 — Kief Morris (Thoughtworks), Humans on the loop, not in it, PlatformCon 2026 London (recording)
+[106] https://www.youtube.com/watch?v=iUxIqfbOts4&t=216 — Kief Morris (Thoughtworks), Humans on the loop, not in it, PlatformCon 2026 London (recording)
+[107] https://www.youtube.com/watch?v=vIpYdL1HRXc&t=388 — Bruno Passos & Mansi Mittal (Booking.com), Building the GenAI platform behind 3000+ developers, PlatformCon 2026 London (recording)
+[108] https://www.youtube.com/watch?v=QctpbjIWfU4&t=1190 — Justin Reock (DX), Leadership in AI-assisted engineering, PlatformCon 2026 New York (recording)
+[109] https://www.youtube.com/watch?v=SomeXO3-NLk&t=394 — Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)
+[110] https://www.youtube.com/watch?v=SomeXO3-NLk&t=545 — Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)
+[111] https://www.youtube.com/watch?v=ek8uHQOGodg&t=615 — Gene Kim, Jackson Aimiuwu (AWS), Nicky Pike (Coder), Sam Barlien and others, AI didn't remove the bottleneck. It moved it (panel), Platform Engineering channel (recording)
+[112] https://www.youtube.com/watch?v=ek8uHQOGodg&t=1651 — Gene Kim, Jackson Aimiuwu (AWS), Nicky Pike (Coder), Sam Barlien and others, AI didn't remove the bottleneck. It moved it (panel), Platform Engineering channel (recording)
+[113] https://www.youtube.com/watch?v=ek8uHQOGodg&t=2039 — Gene Kim, Jackson Aimiuwu (AWS), Nicky Pike (Coder), Sam Barlien and others, AI didn't remove the bottleneck. It moved it (panel), Platform Engineering channel (recording)
+[114] https://www.youtube.com/watch?v=yG-NYIjwNRs&t=1636 — Liz Fong-Jones (Honeycomb), Why we auto-approve some pull requests, PlatformCon 2026 (recording)
+[115] https://www.youtube.com/watch?v=KY7kUeDHOsY&t=185 — Glenn Darkin (ClearRoute; name from captions), Evaluating the agentic platform (workshop), PlatformCon 2026 (recording)
+[116] https://www.youtube.com/watch?v=KY7kUeDHOsY&t=2528 — Glenn Darkin (ClearRoute; name from captions), Evaluating the agentic platform (workshop), PlatformCon 2026 (recording)
+[117] https://www.youtube.com/watch?v=QctpbjIWfU4&t=1108 — Justin Reock (DX), Leadership in AI-assisted engineering, PlatformCon 2026 New York (recording)
+[118] https://www.youtube.com/watch?v=QctpbjIWfU4&t=91 — Justin Reock (DX), Leadership in AI-assisted engineering, PlatformCon 2026 New York (recording)
+[119] https://www.youtube.com/watch?v=aHc_m2BApMI&t=213 — Kush Shah (Fortescue), The platform where every deploy ends with a human, PlatformCon 2026 (recording)
+[120] https://www.youtube.com/watch?v=aHc_m2BApMI&t=581 — Kush Shah (Fortescue), The platform where every deploy ends with a human, PlatformCon 2026 (recording)

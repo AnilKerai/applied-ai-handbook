@@ -364,6 +364,70 @@
           "added": "2026-11-22"
         }
       ]
+    },
+    {
+      "id": 18,
+      "url": "https://www.youtube.com/watch?v=iUxIqfbOts4&t=1693",
+      "title": "Kief Morris (Thoughtworks), Humans on the loop, not in it, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "The other thing sometimes it would do is it wouldn't take responsibility.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Oh, I fixed that problem.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Yeah, but the build is red.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "already red. It wasn't me.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Yeah, you the one that broke it. It was just a different session or whatever. You you forgot about it.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "url": "https://www.youtube.com/watch?v=4aid1uNBLGw&t=533",
+      "title": "Caroline Wong (Axari), Security by design for agentic AI, PlatformCon 2026 New York (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Trust is the wrong word. Trust is something that you extend to a person, someone who reasons, who has intent, whom you can hold accountable.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "It's how much confidence you have in it to do a specific bounded job, and how you verify that.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Confidence that you can earn and confidence that you can measure.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "url": "https://www.youtube.com/watch?v=4aid1uNBLGw&t=988",
+      "title": "Caroline Wong (Axari), Security by design for agentic AI, PlatformCon 2026 New York (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "I actually am beginning to think of agents, AI employees, and twins the same way that I think about onboarding any new member of the team.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "We're introducing a new participant into the environment",
+          "added": "2026-12-11"
+        }
+      ]
     }
   ]
 }

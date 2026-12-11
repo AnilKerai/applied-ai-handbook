@@ -43,9 +43,21 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 
 ## C
 
+**Change fail rate (change failure rate)**
+- DORA's measure of how often deployments go wrong: "The ratio of deployments that require immediate intervention following a deployment", typically a rollback or a hotfix.[63] It is one of DORA's two measures of instability, which it sets beside its measures of throughput.[63]
+- *Why it matters:* DORA finds that speed and stability are not trade-offs: for most teams its measures are correlated.[63] I'd track it for agent-written changes beside human ones, so that faster delivery can't hide more failures. See the [AI metrics scorecard](../5-run/ai-metrics-scorecard.md).
+
+**Cognitive surrender**
+- Steven Shaw and Gideon Nave's (Wharton) term for "adopting AI outputs with minimal scrutiny, overriding intuition (System 1) and deliberation (System 2)", which their theory predicts.[64] In their three preregistered experiments, with 1,372 participants, accuracy rose when the AI they consulted was right and fell when it was wrong (an SSRN working paper).[64]
+- *Why it matters:* Liz Fong-Jones (Honeycomb) and Kief Morris (Thoughtworks) use the term for engineers who can no longer understand or reverse what agents decided.[65][66] Morris's example is reading an agent's plan, not understanding it, and telling it to go ahead anyway.[66] In my view, approving AI work you don't understand is the warning sign: being at the helm means people can still explain and undo what the AI did. See [Can AI replace our people?](../6-lead/can-ai-replace-our-people.md).
+
 **Compaction**
 - When an AI conversation grows too long for the model to keep track of, the tool replaces the earlier part with a summary and carries on from that.[6]
 - *Why it matters:* a summary can lose where an instruction came from; in one study, a fake user approval planted in content the agent read survived compaction as a genuine instruction 87–100% of the time on five open-source coding tools, but never on four that keep each message labelled by role.[6]
+
+**Context development lifecycle**
+- Patrick Debois's (Tessl) term for treating the context given to AI agents like code, with its own loop: generating it, evaluating whether it is good, distributing it to people and agents, and observing whether it works (a vendor's framing).[67][68]
+- *Why it matters:* in my view, context files and skills need the same care as code: test each change, share them deliberately and check that they still help. See [Context engineering](../3-engineer/context-engineering.md), and the tests with and without context in the [Evals playbook](../4-build/evals-playbook.md).
 
 **Context engineering**
 - Deciding what information an AI model is given at each step (instructions, facts it has looked up, results from tools, the conversation so far) and what is left out, rather than polishing one perfect instruction.[7]
@@ -69,8 +81,8 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 - An AI model that does not write text: it picks one answer from a fixed list, such as yes or no or one of several routes, and says how sure it is.[9] UiPath calls these quick calls *system one*; in its fraud demo they hand over to slower *system two* agents only when evidence is missing.[10]
 - *Why it matters:* we should use one, or plain code, wherever the possible answers can be listed in advance.
 
-**Delegation (acting on someone's behalf)**
-- Giving an AI agent part of a person's access so that it can act for them while keeping its own identity, so records show the agent acting for that person, not as them. In the OAuth 2.0 Token Exchange standard's terms, an actor with delegation "still has its own identity separate from" the person it represents, while one that impersonates them is treated as that person.[51]
+**Delegation (acting on someone's behalf; on-behalf-of token)**
+- Giving an AI agent part of a person's access so that it can act for them while keeping its own identity, so records show the agent acting for that person, not as them. In the OAuth 2.0 Token Exchange standard's terms, an actor with delegation "still has its own identity separate from" the person it represents, while one that impersonates them is treated as that person.[51] One way to do it is an on-behalf-of (OBO) token: in Sriharsha Rayasa's (ClearRoute) demo, an orchestrating agent exchanges the person's token for one limited to the part of their access the request needs, and he explains that each further agent in a chain fetches its own, so every call can be traced back to the person (a consultancy's reference design).[69][70]
 - *Why it matters:* without it, an agent's claim to act for someone is only text. In a vendor demo, Kim Maida (Keycard) asked an agent to file an expense on her behalf; its memo named her, but she hadn't signed in, so the system recorded the agent as the filer.[52] We should tie an agent's limits to the identity the system has checked, and log both the agent and the person it acts for.
 
 **Deterministic check**
@@ -115,7 +127,7 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 
 **Frontmatter (front matter)**
 - A short block of settings at the very top of a text file, for software to read rather than people, written in a plain-text format called YAML with one setting per line, such as `title: AI glossary`. Jekyll's documentation says it "must be the first thing in the file and must take the form of valid YAML set between triple-dashed lines".[48]
-- *Why it matters:* AI tools read it. A skill's main file (see **Skill**, below) must start with frontmatter giving its `name` and `description`, and Anthropic says that "At startup, the agent pre-loads the `name` and `description` of every installed skill into its system prompt", which is how the agent knows when to use each skill.[49] So I'd write a skill's description as carefully as its instructions. Every page in this handbook starts with frontmatter too; it holds the page's `last_checked` date.
+- *Why it matters:* AI tools read it. A skill's main file (see **Skill**, below) must start with frontmatter giving its `name` and `description`, and Anthropic says that "At startup, the agent pre-loads the `name` and `description` of every installed skill into its system prompt", which is how the agent knows when to use each skill.[49] Patrick Debois (Tessl) advises stating in a skill's header the problem it solves, rather than describing what the team does, because that is what lets it be triggered when a user has that problem.[71] So I'd write a skill's description as carefully as its instructions. Every page in this handbook starts with frontmatter too; it holds the page's `last_checked` date.
 
 ## G
 
@@ -148,6 +160,10 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 **Human in the loop**
 - A design in which a person checks or approves the AI's work before it takes effect.[8]
 - *Why it matters:* it only works at volumes people can handle with care; Porter warns that reviewers facing thousands of items can tire and start waving them through.[8] Paula Goldman of Salesforce also warns that "simply having a human in the loop can create false confidence" (a vendor executive's view).[42] For agents doing many steps, see **Human at the helm**, above.
+
+**Human on the loop**
+- A way of working in which people oversee the loop an AI agent works in, rather than taking part in every step: Kief Morris (Thoughtworks) uses the phrase for people who are not "in the loop for every kind of change as it's happening in every line of code".[72]
+- *Why it matters:* the person's work moves to the checks around the agent; Morris describes engineers working on the harness more than on the code.[73] In my view it keeps people at the helm only while they still understand what is being built (see **Cognitive surrender** and **Human at the helm**, above).
 
 ## J
 
@@ -188,6 +204,10 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 **Model swap**
 - Replacing the AI model inside a product with a newer, cheaper or different supplier's model, without rebuilding the rest. Syngenta built its system to survive a model change, though "you have to reevaluate afterwards".[8]
 - *Why it matters:* newer evidence sharpens this; in ByteDance Seed's HarnessDev study, one agent harness fell from 69.3 to 33.0 when a different model ran it (the paper's figures).[20]
+
+**Mutation testing**
+- Testing the tests: a tool makes many small, deliberate changes to the code and checks whether the test suite fails for each. Birgitta Böckeler (Thoughtworks) says it "can find missing assertions, by introducing small code mutations and checking whether the test suite catches them".[74]
+- *Why it matters:* when AI writes the tests, a suite can pass while checking little. Böckeler notes that it has become normal to let AI generate lots of tests without much review, and calls mutation testing crucial once most of the testing is left to AI, though it is resource-intensive to run.[74] In my reading, it is the automated form of breaking something on purpose to see whether the tests notice (see [Working with coding agents](../4-build/working-with-coding-agents.md#2-before-you-start-decide-how-it-will-be-checked)).
 
 ## O
 
@@ -272,6 +292,10 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 
 ## W
 
+**Workload identity**
+- An identity given to a piece of software rather than a person, so that it can prove who it is to other systems. Microsoft's documentation, noting that the terminology is inconsistent across the industry, describes one as "an identity you assign to a software workload (such as an application, service, script, or container) to authenticate and access other services and resources".[75]
+- *Why it matters:* Sriharsha Rayasa (ClearRoute) argues for giving each agent a cryptographic identity when it starts, rather than a shared service account, a long-lived token or an API key, partly because with thousands of agents nobody wants to create and rotate thousands of service accounts (a consultancy's view).[76] I'd give each agent its own short-lived identity, so its actions can be told apart and its access withdrawn on its own. See **Delegation**, above.
+
 **Worktree**
 - A separate working copy of a code project, so several AI agents or people can work on different changes at once. Visual Studio now fully supports them, and Mads Kristensen (Microsoft) said "we can have multiple agents work in the same code base without stepping on each other's toes".[32]
 - *Why it matters:* it keeps parallel AI work apart cheaply, but each run still needs its own sandbox.
@@ -346,3 +370,17 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 [60] https://www.youtube.com/watch?v=qAME7NlVkvE&t=1220 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
 [61] https://www.youtube.com/watch?v=qAME7NlVkvE&t=407 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
 [62] https://www.youtube.com/watch?v=qAME7NlVkvE&t=481 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[63] https://dora.dev/guides/dora-metrics — DORA (Nathen Harvey), DORA's software delivery performance metrics (guide)
+[64] https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6097646 — Steven D. Shaw & Gideon Nave (Wharton), Thinking—Fast, Slow, and Artificial: How AI is Reshaping Human Reasoning and the Rise of Cognitive Surrender (SSRN working paper, January 2026)
+[65] https://www.youtube.com/watch?v=QlVaAZQopcc&t=590 — Liz Fong-Jones (Honeycomb), Olga Mirensky (Ping Identity) & Sean Huntley (Broadcom), Who's watching the agents?, PlatformCon 2026 Sydney panel (recording)
+[66] https://www.youtube.com/watch?v=iUxIqfbOts4&t=282 — Kief Morris (Thoughtworks), Humans on the loop, not in it, PlatformCon 2026 London (recording)
+[67] https://www.infoq.com/presentations/context-as-code-devops-agents — Patrick Debois (Tessl), Context is the New Code, QCon London 2026
+[68] https://www.youtube.com/watch?v=OWQaYeJePrU&t=91 — Patrick Debois (Tessl), Context is the new code: the context development lifecycle, PlatformCon 2026 London (recording)
+[69] https://www.youtube.com/watch?v=7ZtXRUkg7pA&t=2244 — Sriharsha Rayasa (ClearRoute), Who is that agent? Identity and authentication for agentic workloads, PlatformCon 2026 workshop (recording)
+[70] https://www.youtube.com/watch?v=7ZtXRUkg7pA&t=1327 — Sriharsha Rayasa (ClearRoute), Who is that agent? Identity and authentication for agentic workloads, PlatformCon 2026 workshop (recording)
+[71] https://www.youtube.com/watch?v=OWQaYeJePrU&t=433 — Patrick Debois (Tessl), Context is the new code: the context development lifecycle, PlatformCon 2026 London (recording)
+[72] https://www.youtube.com/watch?v=iUxIqfbOts4&t=542 — Kief Morris (Thoughtworks), Humans on the loop, not in it, PlatformCon 2026 London (recording)
+[73] https://www.youtube.com/watch?v=iUxIqfbOts4&t=644 — Kief Morris (Thoughtworks), Humans on the loop, not in it, PlatformCon 2026 London (recording)
+[74] https://martinfowler.com/articles/sensors-for-coding-agents.html — Birgitta Böckeler, Maintainability sensors for coding agents (martinfowler.com)
+[75] https://learn.microsoft.com/en-us/entra/workload-id/workload-identities-overview — Microsoft, Workload identities (Microsoft Entra Workload ID documentation)
+[76] https://www.youtube.com/watch?v=7ZtXRUkg7pA&t=2690 — Sriharsha Rayasa (ClearRoute), Who is that agent? Identity and authentication for agentic workloads, PlatformCon 2026 workshop (recording)

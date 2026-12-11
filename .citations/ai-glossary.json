@@ -762,6 +762,250 @@
           "added": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": 63,
+      "url": "https://dora.dev/guides/dora-metrics",
+      "title": "DORA (Nathen Harvey), DORA's software delivery performance metrics (guide)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "The ratio of deployments that require immediate intervention following a deployment.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Likely resulting in a rollback of the changes or a “hotfix” to quickly remediate any issues.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "DORA uses two factors to measure software delivery instability",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "DORA’s research has repeatedly demonstrated that speed and stability are not tradeoffs. In fact, we see that the metrics are correlated for most teams.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6097646",
+      "title": "Steven D. Shaw & Gideon Nave (Wharton), Thinking—Fast, Slow, and Artificial: How AI is Reshaping Human Reasoning and the Rise of Cognitive Surrender (SSRN working paper, January 2026)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "A key prediction of the theory is \"cognitive surrender\"-adopting AI outputs with minimal scrutiny, overriding intuition (System 1) and deliberation (System 2).",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Across three preregistered experiments using an adapted Cognitive Reflection Test (N = 1,372; 9,593 trials)",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "accuracy significantly rose when AI was accurate and fell when it erred",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "url": "https://www.youtube.com/watch?v=QlVaAZQopcc&t=590",
+      "title": "Liz Fong-Jones (Honeycomb), Olga Mirensky (Ping Identity) & Sean Huntley (Broadcom), Who's watching the agents?, PlatformCon 2026 Sydney panel (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "I think one thing that I do worry about is kind of cognitive surrender disempowerment",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "how do we still make sure that we are aware of what's going on, able to understand, and able to reverse and remand kind of design decisions that agents are making",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Liz, stick it, stay with you then",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "url": "https://www.youtube.com/watch?v=iUxIqfbOts4&t=282",
+      "title": "Kief Morris (Thoughtworks), Humans on the loop, not in it, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "we need need need to think about cognitive debt",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "not have that cognitive surrender um where we're just like you know you get the agent to kind of create a plan to build something and you read it I don't really understand it but yeah just go ahead and do it",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "url": "https://www.infoq.com/presentations/context-as-code-devops-agents",
+      "title": "Patrick Debois (Tessl), Context is the New Code, QCon London 2026",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "The Software Development Life Cycle is the Context Development Life Cycle.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "We're generating context. We're evaluating whether that context is good. We're distributing that to team members, the organization to agents, and then we'll observe whether that actually is working, yes or no",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "url": "https://www.youtube.com/watch?v=OWQaYeJePrU&t=91",
+      "title": "Patrick Debois (Tessl), Context is the new code: the context development lifecycle, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "It's the new loop for generating, testing, evaluating, distributing context, and observing whether that context work.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "url": "https://www.youtube.com/watch?v=7ZtXRUkg7pA&t=2244",
+      "title": "Sriharsha Rayasa (ClearRoute), Who is that agent? Identity and authentication for agentic workloads, PlatformCon 2026 workshop (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "the orchestrator is intelligent enough to understand okay for this prompt I need to invoke the downstream data read",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "it is more like a subset of user's scope and uh if the user doesn't have it then they will be straight away rejected",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "url": "https://www.youtube.com/watch?v=7ZtXRUkg7pA&t=1327",
+      "title": "Sriharsha Rayasa (ClearRoute), Who is that agent? Identity and authentication for agentic workloads, PlatformCon 2026 workshop (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Every time it invokes another one, it will go fetch another OBO token",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "you can trace it back to the user as well",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "url": "https://www.youtube.com/watch?v=OWQaYeJePrU&t=433",
+      "title": "Patrick Debois (Tessl), Context is the new code: the context development lifecycle, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "a typical problem with skills is that you explain the thing like",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "It's usually more better that you describe in your skill in the header like,",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Because then it actually can trigger the right words when a user is having that problem.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "url": "https://www.youtube.com/watch?v=iUxIqfbOts4&t=542",
+      "title": "Kief Morris (Thoughtworks), Humans on the loop, not in it, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "if I'm saying there's humans on the loop and we're not sort of going to be in the loop for every kind of change as it's happening in every line of code",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "url": "https://www.youtube.com/watch?v=iUxIqfbOts4&t=644",
+      "title": "Kief Morris (Thoughtworks), Humans on the loop, not in it, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "and the output is really what becomes the bottleneck",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "as developers, as engineers, as whatever we are software builders, we're working on that harness more than we're working on the code",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "url": "https://martinfowler.com/articles/sensors-for-coding-agents.html",
+      "title": "Birgitta Böckeler, Maintainability sensors for coding agents (martinfowler.com)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "can find missing assertions, by introducing small code mutations and checking whether the test suite catches them",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "how crucial mutation testing becomes when we make the decision to leave most of the testing to AI",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Mutation testing has a practical limitation of course: It is quite resource intensive.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "it has become quite normal for developers to just let AI generate lots of tests, without much review",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "url": "https://learn.microsoft.com/en-us/entra/workload-id/workload-identities-overview",
+      "title": "Microsoft, Workload identities (Microsoft Entra Workload ID documentation)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "A workload identity is an identity you assign to a software workload (such as an application, service, script, or container) to authenticate and access other services and resources.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "The terminology is inconsistent across the industry",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "url": "https://www.youtube.com/watch?v=7ZtXRUkg7pA&t=2690",
+      "title": "Sriharsha Rayasa (ClearRoute), Who is that agent? Identity and authentication for agentic workloads, PlatformCon 2026 workshop (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "you need that cryptographic identity at startup uh you don't want to be sharing a service account",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "if you are looking at thousands of agents, you don't want to be creating thousand service accounts. Think about auto rotating",
+          "added": "2026-12-11"
+        }
+      ]
     }
   ]
 }
