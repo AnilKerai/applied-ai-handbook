@@ -128,6 +128,170 @@
           "added": "2026-11-24"
         }
       ]
+    },
+    {
+      "id": 20,
+      "url": "https://www.youtube.com/watch?v=qAME7NlVkvE&t=113",
+      "title": "Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-10",
+      "quotes": [
+        {
+          "text": "I'm guessing somewhere somebody in your organization has seen that demo Here. Yeah. and has asked you like, \"Hey, when when are we going to start working like that?",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "url": "https://www.youtube.com/watch?v=qAME7NlVkvE&t=787",
+      "title": "Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-10",
+      "quotes": [
+        {
+          "text": "because the goal here is fit, right? That's how we started. Constraints lead to modes. The mode is your fit.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "But it's about identifying those constraints and picking the mode that best operates for you",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "url": "https://www.youtube.com/watch?v=qAME7NlVkvE&t=1161",
+      "title": "Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-10",
+      "quotes": [
+        {
+          "text": "and if the knowledge still is in individual's heads and it's not written down and um nobody can say whether the output is right or not. The system is ultimately going to pull you back um to the mode that it can support.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "url": "https://www.youtube.com/watch?v=qAME7NlVkvE&t=206",
+      "title": "Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-10",
+      "quotes": [
+        {
+          "text": "these three sort of um have the same pattern or what comes out of it is the same and they all sort essentially say AI is not going to fix your team that amplifies what's already there",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "url": "https://www.youtube.com/watch?v=qAME7NlVkvE&t=561",
+      "title": "Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-10",
+      "quotes": [
+        {
+          "text": "So there's four modes that we commonly find our teams operating in. And now there may be more, there may be less, but this is a good delineation of very distinct different modes of operation.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "and they're spread out by a level of agent autonomy.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "url": "https://www.youtube.com/watch?v=qAME7NlVkvE&t=407",
+      "title": "Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-10",
+      "quotes": [
+        {
+          "text": "So, there's six constraints that we found all our teams want to review when they're pinpointing the forces acting on them.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "So, we have token budget. This is a really common one.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Organizational readiness. Do you have a sponsor?",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Goal definition. Do we know where we're going with this?",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Domain knowledge. How much of the domain is written down versus how much is in people's heads?",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Verifiability. Can you automate how if you've gotten to write yet? Do the agents know?",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "And then code oversight. This is a big one for regulated industries.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "url": "https://www.youtube.com/watch?v=qAME7NlVkvE&t=481",
+      "title": "Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-10",
+      "quotes": [
+        {
+          "text": "When we moved to our team, they had a budget that only allowed a couple days of work before the devs ran out of tokens.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "There was too much domain knowledge in heads.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "the prototype could be verified by one person but when we scaled it to production then we had millions of input parameters and we didn't have a great way to scale that up to verify every output was good.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "url": "https://www.youtube.com/watch?v=qAME7NlVkvE&t=695",
+      "title": "Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-10",
+      "quotes": [
+        {
+          "text": "We could have gone further, but we didn't want to because verifiability was really important to us, right? Buildings don't fall down. That's the goal. So, we weren't comfortable going further. We made that choice.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "url": "https://www.youtube.com/watch?v=qAME7NlVkvE&t=713",
+      "title": "Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-10",
+      "quotes": [
+        {
+          "text": "So, we have a team that worked on a mobile banking app uh for Forum. If you're not familiar, Forum is a local credit union here.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "So, they had a banking app. It worked. It was in C. And they said, \"Hey, we wanted to go to iOS and Android native.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Oh, we don't care about tokens. Spend all the money you want.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "We have backing by the organization.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "we had a greater level of autonomy and that was reflected in a 6x reduction of effort for the project.",
+          "added": "2026-12-11"
+        }
+      ]
     }
   ]
 }

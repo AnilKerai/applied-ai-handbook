@@ -23,44 +23,50 @@ This page gives two ladders, for AI in engineering (coding agents) and AI in the
 
 ## 1. How to use it
 
-- **Assess per team or per workflow, never company-wide.** SEP, a firm that builds software for clients, finds its teams working in four modes, ways of working with AI agents that differ in how much autonomy the agents have (section 2).[1]
-  Its Andrew Dunlap says a team's constraints decide its mode: "The mode is your fit."[1]
-- **Aim for fit, not the top stage.** SEP's Chris Shinkle, summing up recent studies, says AI "amplifies what's already there", and "More AI won't fix the AI fit."[1] In my view, a team that stops at E2 on purpose is mature, not behind.
+- **Assess per team or per workflow, never company-wide.** SEP, a firm that builds software for clients, commonly finds its teams working in four modes, ways of working with AI agents that differ in how much autonomy the agents have (section 2), and allows that there may be more or fewer.[1][27]
+  Its Andrew Dunlap says a team's constraints decide its mode: "The mode is your fit."[1][28]
+- **Aim for fit, not the top stage.** SEP's Chris Shinkle, summing up recent studies, says AI "amplifies what's already there".[1][29]
+  When a team's way of working doesn't fit its situation, he adds, "More AI won't fix the AI fit."[1][30] In my view, a team that stops at E2 on purpose is mature, not behind.
 - **Set autonomy per kind of action.** The levels adapt Meta's and Factory's ladders.[3][4] Definitions follow [Agent-written pull requests and agent autonomy](../5-run/agent-pr-policy.md): L1 investigate, L2 draft with approval, L3 act alone on low-risk work, L4 auto-merge.
 - **Promote on exit criteria, demote when they lapse,** and re-assess quarterly.
 
 ## 2. Engineering track: coding agents
 
-The stages follow SEP's four modes, which run along a scale of agent autonomy from individual, human-in-the-loop work to a *dark factory*; SEP names the individual and shared modes and the dark factory, and stresses that the goal is fit, not the last mode.[1] The E2 and E3 names, the prerequisites and exit criteria, the autonomy levels, and the last stage's name are my additions. That stage is named after Andrew Finch's line that the factory "runs dim, not dark".[2]
+The stages follow SEP's four modes, which run along a scale of agent autonomy from individual, human-in-the-loop work to a *dark factory*.[1][27]
+SEP names the individual, shared and orchestrated modes as well as the dark factory, and stresses that the goal is fit, not the last mode.[1][31][28] E3's name adapts SEP's *orchestrated* mode; the E2 name, the prerequisites and exit criteria, the autonomy levels, and the last stage's name are my additions. That stage is named after Andrew Finch's line that the factory "runs dim, not dark".[2]
 
 ### E1: Individual
 
 - **Looks like:** each developer uses an agent their own way, and a human reads every line. L1–L2.
-- **Prerequisites:** none. SEP puts the most constrained work here, such as prototypes or code where every line must be right.[1]
-- **Exit criteria:** conventions are in the repo, and the team regularly reviews how the tooling works (SEP's *deliberate iteration*, one of five principles SEP applies in every mode).[1] Corrections to agents become lint rules or tests rather than more instructions, as Lauren Tan advises for every correction.[6]
-- **Risks:** small gains (Doug Clauson saw 10–20% at Amazon while teams bolted AI onto an unchanged process).[8] Review overload ("All I do all day is review code", one of the signs Chris Shinkle gives of a team in the wrong mode), and prototypes that stall at scale.[1]
+- **Prerequisites:** none. SEP puts the most constrained work here, such as prototypes or code where every line must be right.[1][32]
+- **Exit criteria:** conventions are in the repo, and the team regularly reviews how the tooling works (SEP's *deliberate iteration*, one of five principles SEP applies in every mode[1][33]). Corrections to agents become lint rules or tests rather than more instructions, as Lauren Tan advises for every correction.[6]
+- **Risks:** small gains (Doug Clauson saw 10–20% at Amazon while teams bolted AI onto an unchanged process).[8]
+  Review overload ("All I do all day is review code", one of the signs Chris Shinkle gives of a team in the wrong mode), and prototypes that stall at scale.[1][34][35]
 
 ### E2: Shared knowledge base
 
-- **Looks like:** one body of domain rules, architecture and workflows that every developer and agent uses.[1] Mostly L2.
-- **Prerequisites:** the domain-knowledge constraint eased: rules pulled into one shared body of knowledge (SEP's *shared infrastructure* principle), with subject-matter experts brought in where knowledge sits in people's heads.[1] Finch adds a loop that feeds review and outage lessons back to agents.[2]
+- **Looks like:** one body of domain rules, architecture and workflows that everyone has access to.[1][36] Mostly L2.
+- **Prerequisites:** the domain-knowledge constraint eased: rules pulled into one shared body of knowledge (SEP's *shared infrastructure* principle), with subject-matter experts brought in where knowledge sits in people's heads.[1][37] Finch adds a loop that feeds review and outage lessons back to agents.[2]
 - **Exit criteria:** verification runs against tests that predate the work; Jarred Sumner trusts such suites because the agent couldn't have changed them, and warns that rewritten tests can't be trusted.[10] Review is tiered by risk (Lydia Hallie: after an AI review, no person for docs, maybe one reviewer normally, and perhaps two for risky changes).[5] Budget and sponsor are agreed.
-- **Risks:** knowledge left as prose nobody enforces.[6] Stopping here can be right: Andrew Dunlap's building-components team at SEP stayed because verifiability mattered more ("Buildings don't fall down.").[1]
+- **Risks:** knowledge left as prose nobody enforces.[6] Stopping here can be right: Andrew Dunlap's building-components team at SEP stayed because verifiability mattered more ("Buildings don't fall down.").[1][38]
 
 ### E3: Orchestrated agent team
 
-- **Looks like:** agents take roles under an orchestrator, and the team supplies intent and context.[1] Autonomy rises per action from L2 to L3.
-- **Prerequisites:** SEP's six constraints (token budget, organisational readiness, goal definition, domain knowledge, verifiability and code oversight) are loose enough; SEP ties more autonomy to looser constraints but sets no threshold.[1] SEP's team rebuilding a credit union's mobile banking app had no real token limit and strong backing, and reported a "six x reduction of effort" (SEP's figure).[1]
+- **Looks like:** agents take roles under an orchestrator, and the team supplies intent and context.[1][39] Autonomy rises per action from L2 to L3.
+- **Prerequisites:** SEP's six constraints (token budget, organisational readiness, goal definition, domain knowledge, verifiability and code oversight) are loose enough; SEP ties more autonomy to looser constraints but sets no threshold.[1][40][41]
+  SEP's team rebuilding a credit union's mobile banking app had no real token limit and organisational backing, and reported a "six x reduction of effort" (SEP's figure).[1][42]
 - **Exit criteria, per action:**
   - Meta's test: what a mistake would cost, and how easily it would be caught ([How much should an agent be trusted to do on its own?](../2-decide/how-much-autonomy-for-an-agent.md)).[3]
   - Factory's L4 bar: agent changes break things less often than human ones, measured by "the regret-free merge rate, the share of changes that merge and never need a revert or a follow-up fix."[4]
   - The merge gate judges recorded evidence against written criteria.[2]
-- **Risks:** review becomes the bottleneck, and fixing it moves the bottleneck elsewhere.[1] Slop at scale: Lauren Tan warns that "if your inner coding loop produces slop, then automating that loop just produces more slop".[6] Steve Yegge found that the more agents he deployed, the more people he needed.[7]
+- **Risks:** review becomes the bottleneck, and fixing it moves the bottleneck elsewhere.[1][43]
+  Slop at scale: Lauren Tan warns that "if your inner coding loop produces slop, then automating that loop just produces more slop".[6] Steve Yegge found that the more agents he deployed, the more people he needed.[7]
 
 ### E4: Dim factory
 
 - **Looks like:** standing workstreams auto-merge (L4) ordinary-tier changes for named actions and areas only; risky-tier work stays at L2 or below, as in the policy. Factory's Luke Alvoeiro: "The owner gets to set the level, but the confidence to raise it comes from watching the work."[4] Humans audit risky code, handle incidents, review architecture and engineer the factory.[2]
-- **Prerequisites:** all six constraints relaxed, plus post-deploy checks and rollback (my reading). None of SEP's three example teams worked in this mode.[1] Finch says post-deploy verification is still early.[2] Justin McCarthy points factories at brownfield products, not uncertain greenfield ideas.[9]
+- **Prerequisites:** all six constraints relaxed, plus post-deploy checks and rollback (my reading). None of SEP's three example teams worked in this mode.[1][31]
+  Finch says post-deploy verification is still early.[2] Justin McCarthy points factories at brownfield products, not uncertain greenfield ideas.[9]
 - **Exit criteria:** none upward; [the memo](should-we-build-a-software-factory.md) explains why. A traced incident or revert, or a month below the human regret-free baseline, moves an action down at least one rung, as in the policy.
 - **Risks:** no automatic brake. The Claude Code team does not yet have circuit breakers that tighten approval when reverts rise.[18]
 
@@ -172,3 +178,20 @@ A recommendation; swap in each team's own examples.
 [24] https://www.youtube.com/watch?v=6nvGgKFUm_E&t=477 — Jason Beutler (Robosource), The Order Matters: Structuring AI Projects Around People, Midwest AI Summit 2026 (recording)
 [25] https://www.youtube.com/watch?v=6nvGgKFUm_E&t=492 — Jason Beutler (Robosource), The Order Matters: Structuring AI Projects Around People, Midwest AI Summit 2026 (recording)
 [26] https://www.youtube.com/watch?v=6nvGgKFUm_E&t=753 — Jason Beutler (Robosource), The Order Matters: Structuring AI Projects Around People, Midwest AI Summit 2026 (recording)
+[27] https://www.youtube.com/watch?v=qAME7NlVkvE&t=561 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[28] https://www.youtube.com/watch?v=qAME7NlVkvE&t=787 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[29] https://www.youtube.com/watch?v=qAME7NlVkvE&t=206 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[30] https://www.youtube.com/watch?v=qAME7NlVkvE&t=301 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[31] https://www.youtube.com/watch?v=qAME7NlVkvE&t=1076 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[32] https://www.youtube.com/watch?v=qAME7NlVkvE&t=807 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[33] https://www.youtube.com/watch?v=qAME7NlVkvE&t=938 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[34] https://www.youtube.com/watch?v=qAME7NlVkvE&t=267 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[35] https://www.youtube.com/watch?v=qAME7NlVkvE&t=498 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[36] https://www.youtube.com/watch?v=qAME7NlVkvE&t=661 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[37] https://www.youtube.com/watch?v=qAME7NlVkvE&t=946 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[38] https://www.youtube.com/watch?v=qAME7NlVkvE&t=695 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[39] https://www.youtube.com/watch?v=qAME7NlVkvE&t=745 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[40] https://www.youtube.com/watch?v=qAME7NlVkvE&t=407 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[41] https://www.youtube.com/watch?v=qAME7NlVkvE&t=797 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[42] https://www.youtube.com/watch?v=qAME7NlVkvE&t=713 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[43] https://www.youtube.com/watch?v=qAME7NlVkvE&t=1009 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)

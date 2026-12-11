@@ -21,11 +21,12 @@ as_of: "November 2026"
 
 ## Question
 
-Demos of *dark factories*, where agents write, review, test and ship code with nobody involved, raise an obvious question for leadership.[1] Should that be our goal, and how fast should we move towards it?
+Demos of *dark factories*, where agents write, review, test and ship code with nobody involved, raise an obvious question for leadership.[1][20] Should that be our goal, and how fast should we move towards it?
 
 ## Short answer
 
-No: a fully automated factory should not be a goal in itself. The evidence says to match agent autonomy to our constraints, and to let each kind of action earn more autonomy from a measured track record.[1][3] Even Andrew Finch (Sonar), who argues for automating review, keeps people auditing risky code, reviewing architecture and engineering the factory itself: the factory "runs dim, not dark".[4]
+No: a fully automated factory should not be a goal in itself. The evidence says to match agent autonomy to our constraints, and to let each kind of action earn more autonomy from a measured track record.[1][21][3]
+Even Andrew Finch (Sonar), who argues for automating review, keeps people auditing risky code, reviewing architecture and engineering the factory itself: the factory "runs dim, not dark".[4]
 
 ## Recommendation
 
@@ -38,18 +39,18 @@ No: a fully automated factory should not be a goal in itself. The evidence says 
 
 ## Options considered
 
-- **Aim for a dark factory now.** Highest potential throughput, but it needs a generous token budget, written-down domain knowledge and automated verification; without them AI amplifies whatever is weak today.[1]
+- **Aim for a dark factory now.** In my view, this has the highest potential throughput. But it needs a generous token budget, written-down domain knowledge and automated verification; without them AI amplifies whatever is weak today.[1][22][23]
 - **Keep agents as individual assistants, with humans reading every line.** Lowest risk and least disruption, but Doug Clauson reports that Amazon teams bolting AI onto an unchanged process saw 10–20% gains, and a person acting as the agent's feedback loop becomes the bottleneck.[6]
 - **Match autonomy to constraints and earn it per action (my recommendation).** Slower headline gains and up-front investment in measurement and verification, but gains are kept and risk stays in proportion to the work.
 
 ## What the evidence says
 
-- **Fit beats maximum autonomy.** SEP, a firm that builds software for clients, finds its teams working in four modes, spread along a scale of agent autonomy from individual agentic coding to a dark factory (Chris Shinkle and Andrew Dunlap).[1]
-  Shinkle sums up three recent studies as "AI is not gonna fix your team. It amplifies what's already there."[1]
+- **Fit beats maximum autonomy.** SEP, a firm that builds software for clients, commonly finds its teams working in four modes, spread along a scale of agent autonomy from individual agentic coding to a dark factory, and allows that there may be more or fewer (Chris Shinkle and Andrew Dunlap).[1][24]
+  Shinkle sums up three recent studies as "AI is not gonna fix your team. It amplifies what's already there."[1][23]
   Nathen Harvey (DORA) summarises DORA's 2025 report as AI acting mainly as an amplifier: without a strong organisational foundation, its local productivity gains are often lost downstream.[19]
-  Six constraints set a team's mode: token budget, organisational readiness, goal definition, domain knowledge, verifiability and code oversight.[1]
-  A two-day prototype stalled on the way to production because tokens ran out, knowledge sat in people's heads and millions of input parameters left outputs unverifiable at scale.[1]
-  Dunlap's own building-components team chose to stop part-way ("Buildings don't fall down"), while a team rebuilding a credit union's mobile banking app, with no token limit, reported a "six x reduction of effort".[1]
+  Six constraints set a team's mode: token budget, organisational readiness, goal definition, domain knowledge, verifiability and code oversight.[1][25]
+  A two-day prototype stalled on the way to production because tokens ran out, knowledge sat in people's heads, and with millions of input parameters there was no good way to verify every output at scale.[1][26]
+  Dunlap's own building-components team chose to stop part-way ("Buildings don't fall down"), while a team rebuilding a credit union's mobile banking app, with no token limit, reported a "six x reduction of effort".[1][27][28]
 - **Autonomy is earned per action.** Meta's on-call agent climbs from investigating and reporting, to drafting fixes that ship only with approval, to clearing low-criticality work alone. Promotion turns on what a mistake would cost and how easily it would be caught ([How much should an agent be trusted to do on its own?](../2-decide/how-much-autonomy-for-an-agent.md)).[3] Factory's workstreams run from L1, which pauses for a human at the spec, the PR and the merge, to L4 auto-merge, reached only when agent PRs break things less often than human ones, measured as "the regret-free merge rate".[2]
   These are Factory's own levels: in my reading, its L1 is close to L2 on the ladder in recommendation 3, since it already drafts work for a person to approve.
 - **Review moves; it doesn't vanish.** Andrew Finch argues that once coding is automated the bottleneck moves to review, so the merge gate should judge recorded evidence against criteria the team writes down, letting low-risk PRs be auto-approved.[4] Lydia Hallie says her Anthropic team tiers human review by risk: no person for docs or copy, perhaps one reviewer for ordinary changes, and maybe two for risky ones.[5] Kiro's team uses six specialised agent reviewers and says "we've stopped reviewing code a long time ago", but people own the review record and fix the process.[6]
@@ -94,3 +95,12 @@ No: a fully automated factory should not be a goal in itself. The evidence says 
 [17] https://deepmind.google/blog/introducing-alphaproof-code — Google DeepMind, Introducing AlphaProof Code: a breakthrough in verifying complex software at depth
 [18] https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature — Google Research, Advancing science & engineering with Antigravity's /teamwork
 [19] https://www.infoq.com/presentations/dora-ai-adoption-engineering-performance — Nathen Harvey (DORA), AI is an Amplifier: Scale High Performance, Not Dysfunction, QCon London 2026
+[20] https://www.youtube.com/watch?v=qAME7NlVkvE&t=113 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[21] https://www.youtube.com/watch?v=qAME7NlVkvE&t=787 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[22] https://www.youtube.com/watch?v=qAME7NlVkvE&t=1161 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[23] https://www.youtube.com/watch?v=qAME7NlVkvE&t=206 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[24] https://www.youtube.com/watch?v=qAME7NlVkvE&t=561 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[25] https://www.youtube.com/watch?v=qAME7NlVkvE&t=407 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[26] https://www.youtube.com/watch?v=qAME7NlVkvE&t=481 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[27] https://www.youtube.com/watch?v=qAME7NlVkvE&t=695 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[28] https://www.youtube.com/watch?v=qAME7NlVkvE&t=713 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
