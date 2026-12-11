@@ -66,17 +66,17 @@ See also [Will AI replace our developers?](#q-will-ai-replace-our-developers) fo
 - Kevin Solorio (Focused) builds *with* frontline workers, not *for* them through proxies (go-betweens such as a product owner), and says that people who helped build a tool can become its champions.[1]
 - AeroCore's data agent took off once it moved into Microsoft Teams: "No one likes an extra login."[2]
 - Ramp says it never had to mandate use of its shared coding agent,[5] and Jason Beutler (Robosource) called team buy-in the hardest part of any AI project;[6] in his talk he says the technology is "not the problem right now", and people and change management are.[86]
-  Nik Albarran (Jellyfish) also calls it a people and change-management problem: across Jellyfish's customers, he says, the technology is good enough, and the hard part is changing how developers work (a vendor's reading, with no figures).[93]
+  Nik Albarran (Jellyfish), asked why results vary so much between Jellyfish's customers, also calls it a people and change-management problem: many would agree, he says, that the technology is good enough with the right guidance, context and infrastructure, and the hard part is changing how developers work (a vendor's reading, with no figures).[93]
 - DORA's report on generative AI in software development estimates, from its survey data, that giving developers dedicated time during work hours to explore and experiment with AI tools raises team adoption of AI by 131%, and that easing their anxieties goes with 125% more team adoption.[94]
   It recommends easing worries about job displacement by being open about how the organisation plans to use AI, and estimates that openly communicating those plans adds 11.4% to team adoption.[94]
 - When Booking.com asked its developers why they weren't using it, fear of losing their jobs was a big barrier at first; it answered with training and by sharing what it was doing and what was coming next.[95]
   It also found that leaders who didn't understand how generative AI worked couldn't sponsor it, and without their sponsorship their staff wouldn't adopt it, so leaders up to the C-level spent two to two and a half hours building software on a superficial product problem.[96]
   It trains the champions it found, people already actively contributing, to train others, in what it calls Train the Trainer.[101]
   Booking.com now reports about 90% of its workforce using generative AI, 70% of them every day; early in the same talk it puts about 90% of its developers at almost daily use (its own figures, with no method given).[97][98]
-- **For software teams:** Alex Madden (Trading Technologies) says that about 18 months ago the firm encouraged a number of senior engineers to go all in on AI, with no limit on tokens, on condition that they shared how they did it, so that it could standardise their methods for later adopters; he reports no outcome for this.[99]
+- **For software teams:** Alex Madden (Trading Technologies) says that about 18 months ago the firm encouraged a number of senior engineers to go all in on AI, with no limit on tokens, on condition that they shared how they did it, so that it could try to standardise their methods for later adopters; he reports no outcome for this.[99]
   As its chief information security officer, he describes a walled garden for staff who aren't professional developers, in which they can safely deploy things built with a coding agent, using internal data, so they don't go off and do their own thing (the firm's account, with no figures).[100]
 
-**How sure I am:** Fairly sure. The practitioners' stories agree and DORA's survey-based estimates point the same way, but the only adoption figures, Booking.com's, are its own and come without a method.
+**How sure I am:** Fairly sure. The practitioners' stories agree and DORA's survey-based estimates point the same way, but the only adoption levels a practitioner reports, Booking.com's, are its own and come without a method.
 
 ### Q: Should we build or buy?
 
@@ -102,7 +102,7 @@ See also [Will AI replace our developers?](#q-will-ai-replace-our-developers) fo
 - Meta says about three quarters of its new code is now written with AI, yet its on-call work (responding to problems in live systems) did not get faster.[10]
 - Steve Yegge finds that the more agents he deploys, the more people he needs.[12] Brendan Hopper (Commonwealth Bank of Australia), who co-develops some of his work with Yegge, says that nobody he talks to, at any company, says they have too many engineers, only that they could do with more engineering capability (his impression from conversations, not data).[103] Against that, Cognition reports merged pull requests (accepted code changes) up 40-fold in a year while its headcount grew 2.7 times (Cognition's claim).[13]
 - Kief Morris (Thoughtworks) describes engineers working [on the loop](ai-glossary.md) rather than in it for every change: as reviewing what agents produce becomes the bottleneck, they work on the [harness](ai-glossary.md), the tests, scripts and other checks that steer the agent, more than on the code.[104][105]
-  In his own experiments he goes further and tries not to look at the code at all, which he calls a little bit extreme and dependent on what is being built and what the team can tolerate.[106]
+  In his own experiments he goes further and aims, ideally, not to look at the code at all, which he calls a little bit extreme and dependent on what is being built and what the team can tolerate.[106]
 - **For software teams:** in the 655-firm study, pull requests opened rose far faster than resolved issues, and reviews took longer to approve ([Working with coding agents](../4-build/working-with-coding-agents.md#1-the-mindset-you-own-the-outcome) has the figures).[11]
 
 **How sure I am:** Fairly sure. One large independent study sees no effect on jobs yet, but projects long-run declines, and its data predate the newest models. Early-career jobs lag (a pattern, not proof), and practitioners disagree.
@@ -122,7 +122,7 @@ See also [Will AI replace our developers?](#q-will-ai-replace-our-developers) fo
   But it called its newer data "only very weak evidence for the size of this increase".[77]
   That is mainly because more developers who didn't want to work without AI stayed out of its follow-up study.[77]
   It adds that developers' own estimates of their speed-up "can be quite unreliable".[77]
-- Booking.com didn't believe the thousands of hours saved that its first AI coding assistant reported, because the figure came from surveying a couple of handfuls of developers; it set up its own measures of use, impact and cost instead (Booking.com's account).[107]
+- Booking.com didn't believe the thousands of hours saved that its first AI coding assistant reported, and found that the figure came from surveying a couple of handfuls of developers; it switched to a measurement framework of use, impact and cost instead (Booking.com's account).[107]
 - Kevin Solorio holds that, without evals, an agent is still only a proof of concept, and Heidi Porter warns that averages can mask a bad result ([Evals playbook](../4-build/evals-playbook.md)).[1]
 - The 655-firm study shows output rising far faster than completed work.[11]
 - **For software teams:** I'd track failure rates on real cases and cost per task, not lines of code, pull-request counts or tokens: those are not measures of success.

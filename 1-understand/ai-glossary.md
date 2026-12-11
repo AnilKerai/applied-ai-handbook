@@ -49,7 +49,7 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 
 **Cognitive surrender**
 - Steven Shaw and Gideon Nave's (Wharton) term for "adopting AI outputs with minimal scrutiny, overriding intuition (System 1) and deliberation (System 2)", which their theory predicts.[64] In their three preregistered experiments, with 1,372 participants, accuracy rose when the AI they consulted was right and fell when it was wrong (an SSRN working paper).[64]
-- *Why it matters:* Liz Fong-Jones (Honeycomb) and Kief Morris (Thoughtworks) use the term for engineers who can no longer understand or reverse what agents decided.[65][66] Morris's example is reading an agent's plan, not understanding it, and telling it to go ahead anyway.[66] In my view, approving AI work you don't understand is the warning sign: being at the helm means people can still explain and undo what the AI did. See [Can AI replace our people?](../6-lead/can-ai-replace-our-people.md).
+- *Why it matters:* Liz Fong-Jones (Honeycomb) and Kief Morris (Thoughtworks) use the term for the risk that engineers can no longer understand or reverse what agents decided.[65][66] Morris's example is reading an agent's plan, not understanding it, and telling it to go ahead anyway.[66] In my view, approving AI work you don't understand is the warning sign: being at the helm means people can still explain and undo what the AI did. See [Can AI replace our people?](../6-lead/can-ai-replace-our-people.md).
 
 **Compaction**
 - When an AI conversation grows too long for the model to keep track of, the tool replaces the earlier part with a summary and carries on from that.[6]
@@ -127,7 +127,7 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 
 **Frontmatter (front matter)**
 - A short block of settings at the very top of a text file, for software to read rather than people, written in a plain-text format called YAML with one setting per line, such as `title: AI glossary`. Jekyll's documentation says it "must be the first thing in the file and must take the form of valid YAML set between triple-dashed lines".[48]
-- *Why it matters:* AI tools read it. A skill's main file (see **Skill**, below) must start with frontmatter giving its `name` and `description`, and Anthropic says that "At startup, the agent pre-loads the `name` and `description` of every installed skill into its system prompt", which is how the agent knows when to use each skill.[49] Patrick Debois (Tessl) advises stating in a skill's header the problem it solves, rather than describing what the team does, because that is what lets it be triggered when a user has that problem.[71] So I'd write a skill's description as carefully as its instructions. Every page in this handbook starts with frontmatter too; it holds the page's `last_checked` date.
+- *Why it matters:* AI tools read it. A skill's main file (see **Skill**, below) must start with frontmatter giving its `name` and `description`, and Anthropic says that "At startup, the agent pre-loads the `name` and `description` of every installed skill into its system prompt", which is how the agent knows when to use each skill.[49] Patrick Debois (Tessl) says it is usually better to state in a skill's header the problem it solves than to describe what the team does, because that is what lets it be triggered when a user has that problem.[71] So I'd write a skill's description as carefully as its instructions. Every page in this handbook starts with frontmatter too; it holds the page's `last_checked` date.
 
 ## G
 
