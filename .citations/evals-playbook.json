@@ -298,6 +298,66 @@
           "added": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": 41,
+      "url": "https://www.youtube.com/watch?v=KY7kUeDHOsY&t=1545",
+      "title": "Glenn Darkin (ClearRoute) (name from captions), Evaluating the agentic platform (workshop), PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "you may have to rebuild your ground truth because a lot of your tests may become invalidated. For example, if we take the release notes agent as an example, I have a limit of 300 characters. As I said, I may decide that I want to expand my release notes now and have 450 characters. But if I've got a whole load of specifications, a whole load of eval say over 300 is a failure, they're now not relevant anymore.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "So I have to manually trigger and rebuild that.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "url": "https://www.youtube.com/watch?v=KY7kUeDHOsY&t=1377",
+      "title": "Glenn Darkin (ClearRoute) (name from captions), Evaluating the agentic platform (workshop), PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "so one is the gate so if I change uh one of my agents and I deploy that change I want to run that against a regression pack effectively which is the gate and if it fails that regression pack I don't go any further",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "This tends to be a lot more expensive to run, it will take longer. So, this is the type of thing that would be run on a on a schedule rather than every time I would do a commit.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "url": "https://martinfowler.com/articles/sensors-for-coding-agents.html",
+      "title": "Birgitta Böckeler, Maintainability sensors for coding agents (martinfowler.com)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "can find missing assertions, by introducing small code mutations and checking whether the test suite catches them.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "url": "https://www.youtube.com/watch?v=KY7kUeDHOsY&t=1491",
+      "title": "Glenn Darkin (ClearRoute) (name from captions), Evaluating the agentic platform (workshop), PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "as you start to do your S SDLC runs, you want to harvest each of all of those runs and then that data you will build into your regression pack. So, every successful pass all the way through that basically becomes a regression test data set for you.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "I capture those as a data set. I then fix my agent. So I've tweaked the system prompt or I've given it more tools and then I've got a data set so that I can protect myself from a regression.",
+          "added": "2026-12-11"
+        }
+      ]
     }
   ]
 }

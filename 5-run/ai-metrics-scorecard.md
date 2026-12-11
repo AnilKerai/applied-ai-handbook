@@ -11,7 +11,7 @@ as_of: "November 2026"
 # What to measure: AI metrics scorecard
 
 > **In one minute**
-> - Compare against a baseline, such as human work or the pre-AI process, and pair every speed measure with a quality one.
+> - Compare against a baseline, such as human work or the pre-AI process, and pair every speed measure with a quality one. Report per team or workflow, never per person.
 > - For coding agents (AI that writes code), measure whether changes hold up without being undone, and whether real work finishes sooner.
 > - For business AI, measure task success on real cases, how bad the worst errors are, cost, and the business outcome.
 > - Treat tokens (units of AI billing), lines of code and usage counts as cost or context, never as targets.
@@ -26,7 +26,15 @@ This scorecard expands section 9 of [Agent-written pull requests and agent auton
 ## Ground rules
 
 - Compare with a baseline: human PRs in the same areas, or the process before AI. Heidi Porter (Moyer Group AI): "measure quality against your own baselines".[10]
+  Booking.com aimed from the start to set baselines on its own metrics, and didn't believe the thousands of hours saved claimed for one coding assistant, a figure taken from a survey of a handful of developers (its own account).[28][29]
 - Report monthly per workflow or feature; pair every speed metric with a quality one.
+  Jovana Dunisijevic (Atlassian, which owns the measurement vendor DX) shows why: a target of ten pull requests a week can be met by editing a README ten times, so, following the SPACE framework's authors, she favours several metrics in tension with one another.[30][31]
+  A panellist advises never making decisions on one metric alone.[32]
+- Never report per person, and keep AI metrics out of performance reviews.
+  Dunisijevic argues that looking at productivity metrics per individual makes measurement psychologically unsafe, as engineers start asking whether it will go into their performance review (a vendor's view).[33]
+  DORA, writing about token use, calls individual scores harmful and suggests measuring by team, application or use case.[6]
+- Treat comparisons of heavy and light AI users as observational, because heavy users differ in more than their AI use; prefer before-and-after on the same teams, or the agent-vs-human comparisons below.
+  DX's reports compare such cohorts, and its own documentation warns that the differences can have causes unrelated to AI use.[34]
 
 ## A. AI in engineering (coding agents)
 
@@ -34,12 +42,14 @@ This scorecard expands section 9 of [Agent-written pull requests and agent auton
 - *Tells you:* whether agent changes hold up as well as human ones; the policy's auto-merge bar.
 - *Formula:* merged agent PRs with no revert or follow-up fix within 30 days ÷ merged agent PRs, beside the human figure.
 - *Watch out for:* untraced follow-up fixes; an easy work mix flatters it.
+  Jellyfish, which sees no dramatic quality problems in its customers' data, suggests that one reason is that AI is pointed at safer work, such as bug backlogs and prototypes, until people are comfortable (its own explanation).[35]
 - *Evidence:* Factory auto-merges only once agent PRs beat human ones on this measure, tracing reverts and errors to their PRs.[1] Duolingo warns "agents sometimes take the shortest path to green CI."[3]
 
 **2. Revert and rework rate**
 - *Tells you:* how much work had to be undone or redone.
 - *Formula:* reverted PRs ÷ merged PRs; rework is change-request rounds and commits after first review, per merged PR.
 - *Watch out for:* fixes landed as new PRs rather than reverts; count both.
+  Jellyfish reports a single-digit percentage rise in fixing forward rather than rolling back (its own data; no base rate given).[36]
 - *Evidence:* Lauren Tan reports reverts of about half a percent in a month of 11,000 PRs.[2] Anthropic's Claude Code team reports merged PRs more than doubling from June to September while the reverted share fell over 40% (its claim).[4]
 
 **3. Review time and review load**
@@ -51,26 +61,37 @@ This scorecard expands section 9 of [Agent-written pull requests and agent auton
 **4. Cost per accepted change**
 - *Tells you:* what a kept change really costs.
 - *Formula:* spend on all runs, failed ones included, plus review time ÷ merged changes not reverted within 30 days (extends the policy's cost per merged PR).
-- *Watch out for:* dropping failed runs or review time.
+- *Watch out for:* dropping failed runs or review time; an average that hides a long tail, so report the median and top percentiles of spend too.
 - *Evidence:* DORA recommends pairing outcome metrics with "cost per accepted change and code rework rates".[6] Steve Yegge's factory burns about 5 billion tokens a day, yet he finds that the more agents he deploys, the more people he needs.[9]
+  Jellyfish puts its customers' median developer at about $50 to $100 a month in token spend, the 90th percentile at about $1,000 and the 95th to 99th at $5,000 or more (its own figures; no sample or tool mix given).[37]
+  Rob Whiteley (Coder), hosting a panel, says that at Coder 1% of engineers drive 40% of token cost and 5% drive 80%, and that those heavy users are arguably creating a lot of value, without giving a measure (Coder's own figures; no period given).[38]
 
 **5. Lead time for real outcomes**
 - *Tells you:* whether requested work finishes sooner, not whether more code moves.
 - *Formula:* median time from issue or alert to fix live in production; resolved issues per month.
-- *Watch out for:* issue-splitting; the bottleneck moving elsewhere, as SEP, a firm that builds software for clients, warns.[10][26]
+- *Watch out for:* issue-splitting (track issues per epic over time); the bottleneck moving elsewhere, as SEP, a firm that builds software for clients, warns.[10][26]
+  In a contest project of his own, Gene Kim found that once software development wasn't the bottleneck, it moved to merging, integration and deployment, then upstream to writing good feature requests; he left 72 branches unmerged.[39]
+  Justin Reock (DX) argues that measured time savings from AI are eclipsed by meetings, context switching, toil and other bottlenecks, many unrelated to AI, and, paraphrasing Eliyahu Goldratt, that an hour saved on something that isn't the bottleneck is worthless (a vendor executive's view).[40]
 - *Evidence:* In the Harvard study, agents raised PRs by 35.7% but resolved issues by only 13.7%, a borderline-significant rise.[5] Meta says about three quarters of its new code is now written with AI, yet on-call did not speed up.[20]
+  Jellyfish reports, from another version of its own customer study, epic throughput up about 25% with no change in the number of issues per epic (its own data; no figures shown for the distribution).[41]
+  Kouros Aliabadi (ClearRoute, a consultancy) says change frequency has to be measured all the way through to the end customer, not only to a user-acceptance environment.[42]
 
-**6. Escaped defects**
+**6. Escaped defects and change fail rate**
 - *Tells you:* what got past every gate.
-- *Formula:* incidents and bugs traced to agent PRs ÷ merged agent PRs, by severity, beside the human figure.
+- *Formula:* incidents and bugs traced to agent PRs ÷ merged agent PRs, by severity, beside the human figure; DORA's [change fail rate](../1-understand/ai-glossary.md) (deployments needing immediate intervention ÷ deployments), agent vs human.
 - *Watch out for:* without provenance on each PR, the agent column reads zero.
 - *Evidence:* Andrew Finch (Sonar) describes post-deploy checks (still early) and scheduled scans that catch slow drift, quoting Sonar's CEO: "code is abundant, confidence is not."[11] Robinhood reports about a 2% miss rate for its review agent, mostly rule gaps (its claim).[12]
+  DORA defines change fail rate as the share of deployments that need immediate intervention afterwards, likely a rollback or a hotfix.[43]
+  Justin Reock (DX) reports some organisations' change failure rate rising by 2% or more against an industry benchmark of about 4%, potentially 50% more defects; he says this can't purely be laid at AI's feet, though he sees slop starting to show in quality metrics (a vendor's observation; no sample given).[44]
+  Jellyfish, by contrast, finds no dramatic difference in its customers' revert rates across levels of AI adoption, and no strong signal that quality in the wild is affected (its own data).[45]
 
 **7. Human override and pushback rate**
 - *Tells you:* where people know more than the agent, and whether they still check.
 - *Formula:* agent PRs with changes requested or closed unmerged ÷ agent PRs; AI review comments marked wrong ÷ all; false escalations ÷ escalations.
 - *Watch out for:* near-zero pushback may be fatigue: Anthropic reports users accept 93% of permission prompts,[14] and in an Anthropic study Lydia Hallie cited, only about 14% caught a clearly dangerous command.[15]
+  Separate pushback from duplicate attempts and abandoned fixes among the PRs closed unmerged.
 - *Evidence:* Brian Douglas reads an expert colleague's pushback as a sign "he has knowledge that the agent does not."[13] Anthropic sorts each AI review comment by response: fixed, wrong, intentional or not mattering.[4]
+  Jellyfish reports about 80-85% of human-opened PRs getting merged and agent PRs going unmerged at about double that rate; among possible reasons it lists several versions of one change and proactive fixes nobody prioritised, and it says these tokens spent on work that doesn't ship need looking into (its own data; no sample given).[46]
 
 **8. Agent PR share by risk tier**
 - *Tells you:* where agents work, and whether light review stays on low-risk work.
@@ -133,15 +154,19 @@ This scorecard expands section 9 of [Agent-written pull requests and agent auton
 ## Vanity metrics to avoid
 
 - **Tokens.** DORA calls token counts an easily gamed input metric; the biggest spenders often gain little throughput at ten times the cost.[6]
+  Jellyfish published the same ten-times figure from its customer data in April 2026 (nearly ten times the tokens for about twice the throughput), so don't count the two as separate sources.[47]
+  Jellyfish calls it diminishing returns: in its data, the top tenth of token spenders used about ten times the median's tokens for about twice the merged code.[48]
   Lizzie Matusov (Quotient) argues that using tokens as a proxy for AI's impact on productivity is a much more dangerous measure than lines of code.[23]
+  Kelsey Hightower argues that a team that treats burning tokens as the objective will probably lose by default, because it isn't thinking about outcomes.[49]
 - **Lines of code and PR counts.** In the Harvard study pull requests rose 35.7% against 13.7% for resolved issues, and lines of code rose 44.0%, though the paper puts that estimate just short of statistical significance.[5] DORA lists lines of code and commit counts among past vanity metrics.[6]
+  Booking.com says it created vanity metrics to measure generative AI before deciding that software is still being written and should be measured as before (its own account).[50]
 - **Usage for its own sake.** Among the complaints SEP says teams may hear: "We should be using more AI. Well, I don't know what more is".[10][27]
 - Show these as cost or context, never as targets.
 
 ## Leading and lagging indicators
 
 - **Leading** (weekly): eval pass^k, judge agreement with hand labels (kappa), review load, pushback, override and escalation rates, cost per task, active use.
-- **Lagging** (monthly or quarterly): regret-free merge rate, escaped defects, incidents, lead time, outcome metrics.
+- **Lagging** (monthly or quarterly): regret-free merge rate, escaped defects, change fail rate, incidents, lead time, outcome metrics.
 - Steer on leading indicators and promote autonomy only on lagging ones, as the policy does.
 
 ## Monthly scorecard template
@@ -151,7 +176,7 @@ AI scorecard: <team or feature>, <month>. Owner: <name>
 
 A. Engineering (agent vs human)
 - Regret-free merge rate (30 days): __% vs __%
-- Revert rate __% vs __% | escaped defects __ vs __
+- Revert rate __% vs __% | escaped defects __ vs __ | change fail rate __% vs __%
 - Review time p50/p95: __ / __ hours
 - Cost per accepted change: £__
 - Issue to production p50: __ days
@@ -203,3 +228,26 @@ Related: [Running AI in production](ai-in-production-runbook.md) · [AI maturity
 [25] https://www.youtube.com/watch?v=ys6YQ2yfBpM&t=340 — Lance Martin (Anthropic), Your Old Prompts Are Making Claude Worse, AI Engineer YouTube channel
 [26] https://www.youtube.com/watch?v=qAME7NlVkvE&t=1009 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
 [27] https://www.youtube.com/watch?v=qAME7NlVkvE&t=270 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[28] https://www.youtube.com/watch?v=vIpYdL1HRXc&t=186 — Bruno Passos & Mansi Mittal (Booking.com), Building the GenAI platform behind 3000+ developers, PlatformCon 2026 London (recording)
+[29] https://www.youtube.com/watch?v=vIpYdL1HRXc&t=388 — Bruno Passos & Mansi Mittal (Booking.com), Building the GenAI platform behind 3000+ developers, PlatformCon 2026 London (recording)
+[30] https://www.youtube.com/watch?v=l0aK6s02t6s&t=1433 — Jovana Dunisijevic (Atlassian/DX), AI made some teams ship 50% more defects, Platform Engineering channel (recording)
+[31] https://www.atlassian.com/blog/announcements/atlassian-acquires-dx — Atlassian, Atlassian + DX (announcement of the agreement to acquire DX)
+[32] https://www.youtube.com/watch?v=U54TrYaeeys&t=1305 — Jovana Dunisijevic (Atlassian), Sarndeep Nijjar (ClearRoute), Brad McCoy (Cuscal) and others, The future of platform engineering, PlatformCon 2026 Sydney panel (recording)
+[33] https://www.youtube.com/watch?v=l0aK6s02t6s&t=1672 — Jovana Dunisijevic (Atlassian/DX), AI made some teams ship 50% more defects, Platform Engineering channel (recording)
+[34] https://docs.getdx.com/reports/ai-impact — DX, AI impact (DX reports documentation)
+[35] https://www.youtube.com/watch?v=SomeXO3-NLk&t=1941 — Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)
+[36] https://www.youtube.com/watch?v=SomeXO3-NLk&t=1728 — Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)
+[37] https://www.youtube.com/watch?v=SomeXO3-NLk&t=1505 — Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)
+[38] https://www.youtube.com/watch?v=ek8uHQOGodg&t=343 — Rob Whiteley (Coder; host), Gene Kim, Jackson Aimiuwu (AWS), Sam Barlien and others, AI didn't remove the bottleneck. It moved it (panel), Platform Engineering channel (recording)
+[39] https://www.youtube.com/watch?v=ek8uHQOGodg&t=2270 — Gene Kim, Jackson Aimiuwu (AWS), Sam Barlien and others, AI didn't remove the bottleneck. It moved it (panel), Platform Engineering channel (recording)
+[40] https://www.youtube.com/watch?v=QctpbjIWfU4&t=1433 — Justin Reock (DX), Leadership in AI-assisted engineering, PlatformCon 2026 New York (recording)
+[41] https://www.youtube.com/watch?v=SomeXO3-NLk&t=2499 — Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)
+[42] https://www.youtube.com/watch?v=LQx3MOnk_-E&t=1267 — Kouros Aliabadi (ClearRoute) & Alex Madden (Trading Technologies), The AI productivity paradox, PlatformCon 2026 London (recording)
+[43] https://dora.dev/guides/dora-metrics — DORA, DORA's software delivery performance metrics (guide)
+[44] https://www.youtube.com/watch?v=QctpbjIWfU4&t=304 — Justin Reock (DX), Leadership in AI-assisted engineering, PlatformCon 2026 New York (recording)
+[45] https://www.youtube.com/watch?v=SomeXO3-NLk&t=1670 — Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)
+[46] https://www.youtube.com/watch?v=SomeXO3-NLk&t=1972 — Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)
+[47] https://jellyfish.co/blog/is-tokenmaxxing-cost-effective-new-data-from-jellyfish-explains — Jellyfish, Is tokenmaxxing cost effective? New data from Jellyfish explains (15 April 2026)
+[48] https://www.youtube.com/watch?v=SomeXO3-NLk&t=1397 — Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)
+[49] https://www.youtube.com/watch?v=FkINzbnGyyM&t=290 — Kelsey Hightower, Most platforms are terrible (interview), The Agentic Enterprise (recording)
+[50] https://www.youtube.com/watch?v=vIpYdL1HRXc&t=1358 — Bruno Passos & Mansi Mittal (Booking.com), Building the GenAI platform behind 3000+ developers, PlatformCon 2026 London (recording)

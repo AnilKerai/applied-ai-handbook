@@ -35,7 +35,13 @@
       "id": 6,
       "url": "https://dora.dev/insights/finding-balance-in-the-era-of-tokenmaxxing",
       "title": "DORA (Evan Conaway), Finding balance in the era of tokenmaxxing",
-      "accessed": "2026-11-14"
+      "accessed": "2026-11-14",
+      "quotes": [
+        {
+          "text": "At DORA, we believe company-wide aggregates are meaningless, and individual scores are harmful. So consider: instead of measuring tokens across an entire company or comparing individuals, what might be the impacts of measuring token usage by team, by application, or by use case?",
+          "added": "2026-12-11"
+        }
+      ]
     },
     {
       "id": 7,
@@ -247,6 +253,318 @@
       "quotes": [
         {
           "text": "So you may hear something like this. Uh, we're we're shipping AI slop and uh nobody knows what right looks like. Or uh we should be using more AI. I don't know what more, you know, is but like we should be doing more.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "url": "https://www.youtube.com/watch?v=vIpYdL1HRXc&t=186",
+      "title": "Bruno Passos & Mansi Mittal (Booking.com), Building the GenAI platform behind 3000+ developers, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "we found that data beats that hype. And what we tried to do from the beginning is be able to throw baselines on some metrics that we believe",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "url": "https://www.youtube.com/watch?v=vIpYdL1HRXc&t=388",
+      "title": "Bruno Passos & Mansi Mittal (Booking.com), Building the GenAI platform behind 3000+ developers, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "hours saved was the only metric that Kodi came with and that was an exorbitant number. We were in thousands of hours saved and we knew that that wasn't true. That wasn't and so we started double clicking into that and he the the way that was measured was by sending a survey to a few developers, a handful of them, two handfuls of them",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "url": "https://www.youtube.com/watch?v=l0aK6s02t6s&t=1433",
+      "title": "Jovana Dunisijevic (Atlassian/DX), AI made some teams ship 50% more defects, Platform Engineering channel (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "if my metric is to have 10 pull requests per week, I can just go and build 10 pull requests before lunch. How? I'm just going to update my readme file 10 times and call it even.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "the space authors would say, a constellation of metric in tension with one another, we can avoid goal hearts law.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "url": "https://www.atlassian.com/blog/announcements/atlassian-acquires-dx",
+      "title": "Atlassian, Atlassian + DX (announcement of the agreement to acquire DX)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "we’ve entered into a definitive agreement to acquire DX, a leader in engineering intelligence.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "url": "https://www.youtube.com/watch?v=U54TrYaeeys&t=1305",
+      "title": "Jovana Dunisijevic (Atlassian), Sarndeep Nijjar (ClearRoute), Brad McCoy (Cuscal) and others, The future of platform engineering, PlatformCon 2026 Sydney panel (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "you should never make judgment and you should never make decisions based on one metric alone.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "url": "https://www.youtube.com/watch?v=l0aK6s02t6s&t=1672",
+      "title": "Jovana Dunisijevic (Atlassian/DX), AI made some teams ship 50% more defects, Platform Engineering channel (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "But we should never look at these at an individual level because the minute we start looking at an individual level, it becomes psychologically unsafe for engineers",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Is this going to go into my performance review?",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "url": "https://docs.getdx.com/reports/ai-impact",
+      "title": "DX, AI impact (DX reports documentation)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Use it to identify differences associated with AI usage levels across your organization.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Metric differences can have causes unrelated to AI usage. Use the chart tooltips to understand each metric, and investigate other factors before drawing conclusions.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "url": "https://www.youtube.com/watch?v=SomeXO3-NLk&t=1941",
+      "title": "Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "the reason we're not seeing such dramatic quality issues in the wild is people are good stewards of this thing. Companies are good at at looking after their own interests and worrying about what's good for their customers and their business. And so, you know, a lot of AI is not being pointed at dangerous things until people have a certain comfort level. So, we see AI being pointed at bug backlogs or at prototypes or things that are not necessarily in the in the line of fire, but feel safer.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "url": "https://www.youtube.com/watch?v=SomeXO3-NLk&t=1728",
+      "title": "Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "we are seeing a you know a you know single digit percentage increase in the the amount of fixed forwarding that's happening, right? And so I think you know >> So rather than roll something back, you just apply a new you just build build through play through and fix it.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "url": "https://www.youtube.com/watch?v=SomeXO3-NLk&t=1505",
+      "title": "Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "the median sort of developer right now is is spending, you know, 50 to $100 a month, which, you know, you'd say, \"Okay, compared to their compared to what we pay them, that's that's negligible.\" But, we're we're seeing the P90 up at about $1,000 a month and the P uh you know, P95, P99 around, you know, $5,000 plus a month.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "url": "https://www.youtube.com/watch?v=ek8uHQOGodg&t=343",
+      "title": "Rob Whiteley (Coder; host), Gene Kim, Jackson Aimiuwu (AWS), Sam Barlien and others, AI didn't remove the bottleneck. It moved it (panel), Platform Engineering channel (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "1% of my engineers drive 40% of my token cost, 5% drive 80% of the cost.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "And they're arguably, at least in our world, they're creating a ton of value.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "url": "https://www.youtube.com/watch?v=ek8uHQOGodg&t=2270",
+      "title": "Gene Kim, Jackson Aimiuwu (AWS), Sam Barlien and others, AI didn't remove the bottleneck. It moved it (panel), Platform Engineering channel (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "during the kill my SAS project, it was wild to see where the bottleneck moved when it wasn't software development. It was like merging and integration and deployment. And then it was like, oh my gosh, it was upstream.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "there was 72 branches I never merged before the contest",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "url": "https://www.youtube.com/watch?v=QctpbjIWfU4&t=1433",
+      "title": "Justin Reock (DX), Leadership in AI-assisted engineering, PlatformCon 2026 New York (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "although we are seeing time savings from AI that are measured, they are still eclipsed fundamentally by meeting heavy days, other sources of context switching and interruption and the cumulative effects of toil and and bottlenecks within the dev environment. Right? So although we are saving time, these time savings are absolutely being eclipsed by other things, many of which are nonAI factors in the organization. Um, as Ellie Goldroat would put it, an hour saved on something that isn't the bottleneck is worthless",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "url": "https://www.youtube.com/watch?v=SomeXO3-NLk&t=2499",
+      "title": "Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "another version of that study I showed earlier that shows kind of the same about you know, 25% increase in epic throughput. Um it does the actual the the distribution of number of issues within an epic doesn't change.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "url": "https://www.youtube.com/watch?v=LQx3MOnk_-E&t=1267",
+      "title": "Kouros Aliabadi (ClearRoute) & Alex Madden (Trading Technologies), The AI productivity paradox, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "It's really important to make sure that we extend what we're measuring beyond just the quantity of code that is merged. We really need to think about that change frequency end to end. It's not really enough now to measure change frequency say, you know, I've worked at places where we've done it through to UAT. Really, it has to be all the way through to the end customer.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "url": "https://dora.dev/guides/dora-metrics",
+      "title": "DORA, DORA's software delivery performance metrics (guide)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "The ratio of deployments that require immediate intervention following a deployment. Likely resulting in a rollback of the changes or a “hotfix” to quickly remediate any issues.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "url": "https://www.youtube.com/watch?v=QctpbjIWfU4&t=304",
+      "title": "Justin Reock (DX), Leadership in AI-assisted engineering, PlatformCon 2026 New York (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "we also see a ton of volatility in change failure rate. Uh this is the accepted DORA metric for quality. How often do we try to ship uh value and break stuff? Every line on this graph represents a single company affected over that same period of time. And this is what's happened to their change failure rate. We can't purely lay this at the feet of AI.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "We see some organizations going up 2% or even more. doesn't sound like a lot until you realize that the industry benchmark is about 4%. So that means shipping potentially 50% more defects than we were shipping before. Okay, so we are starting to see the slop indicators show up in our quality metrics now.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "url": "https://www.youtube.com/watch?v=SomeXO3-NLk&t=1670",
+      "title": "Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "y-axis is a fraction of PRs that were reverted because of a quality issue. So, things that were shipped that were then rolled back. Um the different lines here are just different um uh cohorts of AI adoption. So, these are are company trends by the the company's level of AI adoption. And you can see there's not a dramatic difference between um the you know, it's generally noisy uh the differences between these things. We track these lots of different ways. We don't we don't see really strong signal that um actual quality in the wild is being affected.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "url": "https://www.youtube.com/watch?v=SomeXO3-NLk&t=1972",
+      "title": "Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "typical for humans is in around, you know, 80 to 85% of code uh PRs that get opened ultimately get merged, and the rest of them, you know, either get closed out without merging for reasons. Um you decided it was a bad idea, um or they just die on the vine. They never get merged. They get left open. With agents, it's about double the rate of these things not getting merged.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "It could be that people are authoring multiple versions of the thing. It could be that this is very proactive perspective work that was triggered by some agentic workflow, you know, a uh a bug came in and you coded a proactive fix, but then you either couldn't prioritize the work to actually get it over the finish line",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "you're spending tokens on things that aren't making it out the door, uh and there's kind of a you need to look deeper to understand is is this what you want?",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "url": "https://jellyfish.co/blog/is-tokenmaxxing-cost-effective-new-data-from-jellyfish-explains",
+      "title": "Jellyfish, Is tokenmaxxing cost effective? New data from Jellyfish explains (15 April 2026)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "We analyzed 12,000 developers across 200 companies in Q1 of this year.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "That’s nearly ten times more tokens for about two times the throughput.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "url": "https://www.youtube.com/watch?v=SomeXO3-NLk&t=1397",
+      "title": "Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "the median versus the top 10% in terms of token spend, you're talking about a 10x difference in the amount of tokens you spend. You're talking about a 2x difference in the amount of merged code. So, as you spend more tokens, there are diminishing returns on that spend.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "url": "https://www.youtube.com/watch?v=FkINzbnGyyM&t=290",
+      "title": "Kelsey Hightower, Most platforms are terrible (interview), The Agentic Enterprise (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "So when people got access to things like you know, whatever LLM or harness you're using, if you think burning tokens is the objective, then you're probably going to lose by default, mainly because you're not thinking about outcomes.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "url": "https://www.youtube.com/watch?v=vIpYdL1HRXc&t=1358",
+      "title": "Bruno Passos & Mansi Mittal (Booking.com), Building the GenAI platform behind 3000+ developers, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "if you don't know what matter to your business and organization, you're going to start to create vanity metrics to be able to measure Genai. And so we we we did that. We went into the whole vanity piece. And we were like, okay, well, no software doesn't change. It's still being written. We still need to measure the same way that we did before.",
           "added": "2026-12-11"
         }
       ]

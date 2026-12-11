@@ -470,6 +470,78 @@
           "added": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": 44,
+      "url": "https://www.youtube.com/watch?v=OWQaYeJePrU&t=1554",
+      "title": "Patrick Debois (Tessl), Context is the new code: the context development lifecycle, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "So, if the developer new job is not to build the thing, but to build the thing that builds the thing, your new job as a platform team is to build for teams that build the thing that builds the thing.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "url": "https://www.youtube.com/watch?v=LQx3MOnk_-E&t=804",
+      "title": "Kouros Aliabadi (ClearRoute) & Alex Madden (Trading Technologies), The AI productivity paradox, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "We've introduced a walled garden for citizen developers um, to make sure that they can safely deploy things through cloud code with internal data but in a way that's safe and we can let them do what they want. They use some slightly different pipelines but they can still move move move move as quick as they want to and that means they're not going out and doing their own thing",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "because I'm chief information security officer",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "url": "https://www.youtube.com/watch?v=KY7kUeDHOsY&t=2875",
+      "title": "Glenn Darkin (ClearRoute) (name from captions), Evaluating the agentic platform (workshop), PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "in other scenarios where we're provisioning environments um that is not really that's a deterministic automation. So you're probably just going to use a standard automation to provision those environments. It won't necessarily be an agent to do that. And I think this is one of the balances that we will have to play, which is we will probably use agents. We're going to end up using agents a lot to build deterministic automations.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "where it's just a straight automation that I'm going to use uh because I don't want to burn my token budget.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "url": "https://www.youtube.com/watch?v=SomeXO3-NLk&t=396",
+      "title": "Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "each dot represents on the x-axis the percentage of frequent AI users, so people who are consistently using these tools, going from zero up to 100%, everybody in the org is using them uh on a regular basis.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "if you go from, you know, a very low level, essentially nobody using these tools, to very high level, 100% you're talking in the neighborhood of between 2x and 3x um raw um PR throughput",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "url": "https://www.youtube.com/watch?v=SomeXO3-NLk&t=545",
+      "title": "Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "here we're looking at epics completed per 100 engineers. So, this is further down the line, you know, work that was originally scoped by PMs and then resolved as completed. And we see a much less dramatic change. You see plus 27% as opposed to that 2x.",
+          "added": "2026-12-11"
+        }
+      ]
     }
   ]
 }

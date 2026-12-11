@@ -65,6 +65,7 @@ SEP names the individual, shared and orchestrated modes as well as the dark fact
 ### E4: Dim factory
 
 - **Looks like:** standing workstreams auto-merge (L4) ordinary-tier changes for named actions and areas only; risky-tier work stays at L2 or below, as in the policy. Factory's Luke Alvoeiro: "The owner gets to set the level, but the confidence to raise it comes from watching the work."[4] Humans audit risky code, handle incidents, review architecture and engineer the factory.[2]
+  Patrick Debois (Tessl) predicts that a platform team's new job is to build for the teams that build the thing that builds the software (a vendor's prediction).[44]
 - **Prerequisites:** all six constraints relaxed, plus post-deploy checks and rollback (my reading). None of SEP's three example teams worked in this mode.[1][31]
   Finch says post-deploy verification is still early.[2] Justin McCarthy points factories at brownfield products, not uncertain greenfield ideas.[9]
 - **Exit criteria:** none upward; [the memo](should-we-build-a-software-factory.md) explains why. A traced incident or revert, or a month below the human regret-free baseline, moves an action down at least one rung, as in the policy.
@@ -75,6 +76,7 @@ SEP names the individual, shared and orchestrated modes as well as the dark fact
 ### B1: Ad-hoc assistants
 
 - **Looks like:** chat tools, and department-built tools that central IT can't police, like Excel macros in Mark Lay's analogy; someone must own each one.[11]
+  One firm's answer: Trading Technologies' CISO, Alex Madden, describes what he calls a walled garden for citizen developers, who can deploy what they build with a coding agent, using internal data, through slightly different pipelines (his account; he gives no details of the controls).[45]
 - **Prerequisites:** none, which is the problem.
 - **Exit criteria:** a charter with a yes list and a never list, a named owner for each use, and candidates screened on reward and risk.
 - **Risks:** Jason Beutler argues the hardest part is getting people to buy into how AI changes their daily work.[12][22] Heidi Porter sees pilots stall when the LLM must hold the data, be the system of record, decide and check itself.[1]
@@ -110,6 +112,7 @@ SEP names the individual, shared and orchestrated modes as well as the dark fact
 - **Looks like:** on repeated per-record jobs, an expensive model learns and a cheap one runs.
   - At AgentRun, Opus wrote its path down as a workflow for a cheap model; a judge hands back answers whose quote isn't on a page that was read.[15] It reports cost per merchant falling from $0.89 to $0.124, at 96% correct against 93% for Opus alone (its own claims).[15]
   - UiPath designs categories with an LLM offline: "we basically removed the LLM completely from the picture on this one."[14]
+  - The presenter of a ClearRoute workshop expects teams to use agents a lot to build deterministic automations, and to run a plain automation rather than an agent where a job is deterministic, partly to save token budget (a prediction).[46]
 - **Prerequisites:** a stable, high-volume, checkable job, run side by side on live traffic before cut-over.
 - **Exit criteria:** top stage for fitting jobs; keep measuring hand-backs (answers passed back to the expensive model) and reliability.
 - **Risks:** a weak check, and technical debt while the stack keeps changing.[11]
@@ -118,7 +121,7 @@ SEP names the individual, shared and orchestrated modes as well as the dark fact
 
 Answer per team or workflow; any no means stay.
 
-- **E1 → E2:** Are our conventions in the repo? Do we review the tooling regularly? Have our corrections to agents become checks?
+- **E1 → E2:** Are our conventions in the repo? Do we review the tooling regularly? Have our corrections to agents become checks? Do builds and tests give an agent a fast, reliable answer?
 - **E2 → E3:** Would existing tests catch a planted bug? Is review tiered by risk? Are budget and sponsor agreed?
 - **E3 → E4:** Do we compare regret-free merges per action with humans'? Does the gate read evidence? Is review time flat as output rises?
 - **At E4:** Is every L4 action named, owned and demotable? Was rollback rehearsed this quarter? Who reviews architecture?
@@ -142,6 +145,7 @@ A recommendation; swap in each team's own examples.
   - Ars Technica reported that Fiona Chen and James Stratton's Harvard study of Jellyfish engineering data first covered over 700 firms to March 2026.[17] In that version agents raised lines of code 30% and pull requests 23%, with no significant change in resolved issues, while review time rose 49%.[17]
   - The November revision (the current copy is dated 14 November 2026) covers 655 firms to August 2026: 35.7% more pull requests, a borderline-significant 13.7% rise in resolved issues, and 56.1% longer from review submission to approval ([the software factory memo](should-we-build-a-software-factory.md) has every figure).[16]
   - The study is observational, based on adoption timing.[16] In my reading, the revision softens October's no-change finding, but code still far outruns delivered work, and both versions back SEP and Finch on review as the limit. So we should treat SEP's six-fold and vendor figures as best cases, not plans.
+  - Jellyfish's own analysis of its customers' data puts PRs per engineer two to three times higher where all engineers use AI regularly than where almost none do, against 27% more epics completed (Jellyfish's figures, not an independent check).[47][48]
 - **Risk-tiered review is documented practice.** The Claude Code team sets human approvals with a risk classifier, and reports merged PRs more than doubling over June–September as the revert share fell over 40% (vendor figures).[18]
 - **More agents cost more.** One preprint found agent teams beat solo agents at three to seven times the cost.[19]
 - **Decision models are checked on live traffic.** Amazon engineers ran Sonnet 4.6 and Strands Decider side by side, judging every disagreement, with a 45-second switch back. They report equal results at 98% less cost (their claim).[20]
@@ -195,3 +199,8 @@ A recommendation; swap in each team's own examples.
 [41] https://www.youtube.com/watch?v=qAME7NlVkvE&t=797 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
 [42] https://www.youtube.com/watch?v=qAME7NlVkvE&t=713 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
 [43] https://www.youtube.com/watch?v=qAME7NlVkvE&t=1009 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[44] https://www.youtube.com/watch?v=OWQaYeJePrU&t=1554 — Patrick Debois (Tessl), Context is the new code: the context development lifecycle, PlatformCon 2026 London (recording)
+[45] https://www.youtube.com/watch?v=LQx3MOnk_-E&t=804 — Kouros Aliabadi (ClearRoute) & Alex Madden (Trading Technologies), The AI productivity paradox, PlatformCon 2026 London (recording)
+[46] https://www.youtube.com/watch?v=KY7kUeDHOsY&t=2875 — Glenn Darkin (ClearRoute) (name from captions), Evaluating the agentic platform (workshop), PlatformCon 2026 (recording)
+[47] https://www.youtube.com/watch?v=SomeXO3-NLk&t=396 — Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)
+[48] https://www.youtube.com/watch?v=SomeXO3-NLk&t=545 — Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)

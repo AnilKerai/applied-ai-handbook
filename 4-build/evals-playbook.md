@@ -210,20 +210,24 @@ Re-run the full set and compare against the last baseline whenever one of these 
 - **The model or platform.** Porter, on Syngenta's swappable models and knowledge bases: "you have to reevaluate afterwards".[1] In ByteDance Seed's HarnessDev study, one harness fell from 69.3 to 33.0 when a different model ran it (the paper's numbers).[30] Mark Lay (Noblis) saw a vendor's new version where "none of the old apps converted".[2]
 - **A prompt, skill, context file or tool.** Warp replays a benchmark of its own tasks before switching model, harness or skill.[4] Petrov re-runs task evals after every trim, and Buykin replays frozen real tasks old against new.[17][31]
 - **The data.** Porter warns that stale data will "quietly give you the wrong answers", so a knowledge-base refresh is a trigger like a model swap.[1]
+- **The requirement.** When the spec changes, re-label the affected cases before comparing scores, or old cases will fail correct behaviour (my recommendation).
+  In a ClearRoute workshop demo, the presenter manually triggers a rebuild of the ground-truth set when a spec changes, such as release notes allowed 450 characters instead of 300.[41]
 - **The grader.** Recalibrate a new judge model or prompt against the hand-labelled cases before comparing scores (my recommendation).
 - **The calendar.** Anthropic runs its incident set daily and Microsoft runs its benchmark nightly.[6][5]
+  In the ClearRoute workshop demo, a fast regression pack gated every change to an agent, while a slower, costlier capability suite ran on a schedule rather than on every commit.[42]
 
 ## 9. Pitfalls
 
 - **Trusting the average.** It hides the bad result.[1]
 - **An unmeasured judge.** Kennedy likened ZoomInfo's judge, once measured (section 4), to a coin flip.[13]
-- **Evals that cannot fail.** Barlow breaks something on purpose before trusting a green suite.[26] Sumner: "it's really easy to fool yourself that it's finding bugs when it's not finding bugs."[22]
+- **Evals that cannot fail.** Barlow breaks something on purpose before trusting a green suite.[26] [Mutation testing](../1-understand/ai-glossary.md) automates that check, introducing small code mutations and checking whether the test suite catches them.[43] Sumner: "it's really easy to fool yourself that it's finding bugs when it's not finding bugs."[22]
 - **Letting the agent edit its checks.** It may take the shortest path to green.[3]
 - **Cases written by a proxy.** Developers or product owners guessing on users' behalf can miss what workers know.[1]
 - **Vendor scores as a forecast.** One model scored 77.5% in Cline's harness against its release paper's claim of up to 85% or more.[11]
 - **Silent grader failures.** Truncated input or a reviewer that exited with an error can still count as a completed review.[18]
 - **A gate that escalates everything.** Robinhood: "A gate that escalates everything is not actually saving anyone any time."[15]
 - **A set that never changes.** Graduate capability cases that always pass into the regression suite, and add each new failure.[32][7]
+  In a ClearRoute workshop demo, every successful end-to-end run was harvested into the regression pack, and cases where the agent itself failed were captured so that, once it was fixed, they guard against a regression.[44] Runs that passed show only what the agent already does, so in my view they guard against regression without widening coverage.
 - **One run per case.** A single pass can be luck, so run several trials.[32]
 - **Error bars that treat every check as independent.** Runs and checks on the same case are related, so cluster them.[34]
 
@@ -293,3 +297,7 @@ As a talk: [Talk: building AI features](talk-building-ai-features.md), slides an
 [38] https://www.infoq.com/presentations/ai-agent-testing-evaluation — Zhou Yu (Arklex AI; Columbia University), From AI Agent Demo to Production: Automated Testing and Evaluation, QCon AI Boston 2026
 [39] https://www.infoq.com/presentations/context-as-code-devops-agents — Patrick Debois (Tessl), Context is the New Code, QCon London 2026
 [40] https://www.youtube.com/watch?v=qAME7NlVkvE&t=987 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[41] https://www.youtube.com/watch?v=KY7kUeDHOsY&t=1545 — Glenn Darkin (ClearRoute) (name from captions), Evaluating the agentic platform (workshop), PlatformCon 2026 (recording)
+[42] https://www.youtube.com/watch?v=KY7kUeDHOsY&t=1377 — Glenn Darkin (ClearRoute) (name from captions), Evaluating the agentic platform (workshop), PlatformCon 2026 (recording)
+[43] https://martinfowler.com/articles/sensors-for-coding-agents.html — Birgitta Böckeler, Maintainability sensors for coding agents (martinfowler.com)
+[44] https://www.youtube.com/watch?v=KY7kUeDHOsY&t=1491 — Glenn Darkin (ClearRoute) (name from captions), Evaluating the agentic platform (workshop), PlatformCon 2026 (recording)
