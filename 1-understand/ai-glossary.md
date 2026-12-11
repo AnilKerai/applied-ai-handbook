@@ -15,7 +15,7 @@ as_of: "November 2026"
 > - Look up terms as you meet them; each entry explains the term, then says why it matters to us.
 > - New to AI? Start with *Agent*, *Harness*, *Eval* and *Human at the helm*: most of the handbook builds on them.
 
-*Reading time: about 20 minutes · Best for: everyone*
+*Reading time: about 25 minutes · Best for: everyone*
 
 Each term comes with a practitioner or industry source that uses it. *Why it matters* lines are my advice unless they cite a source; company figures are the company's own claims. See also the [AI intake checklist](../2-decide/ai-intake-checklist.md) and the [AI feature spec template](../2-decide/ai-feature-spec.md).
 

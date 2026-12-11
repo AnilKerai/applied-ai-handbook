@@ -4,7 +4,7 @@ type: memo
 created: 2026-11-14
 audience: senior leadership and engineering leads
 status: checked
-last_checked: 2026-11-27
+last_checked: 2026-12-11
 as_of: "November 2026"
 ---
 

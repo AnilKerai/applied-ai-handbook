@@ -17,7 +17,7 @@ as_of: "November 2026"
 > - Each proposed change must carry proof it works, and reviewers judge the code itself, not the agent's description.
 > - Review riskier changes more heavily; give agents more freedom per kind of action only on evidence, and cut it after incidents.
 
-*Reading time: about 10 minutes · Best for: engineering leads*
+*Reading time: about 15 minutes · Best for: engineering leads*
 
 *A starting standard: adapt it to your team.* MUST: required before a change merges or an action runs. SHOULD: expected unless the team records why not. MAY: optional. Rules are recommendations; Basis and Current practice notes give the evidence. Company figures are their own claims.
 

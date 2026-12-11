@@ -10,7 +10,7 @@ Practical, evidence-backed guidance for bringing AI into a business or an engine
 
 ## Start here: pick a route
 
-**New to AI** (about 60 minutes)
+**New to AI** (about 75 minutes)
 
 1. [What modern AI is, in plain English](1-understand/what-modern-ai-is.md)
 2. [AI glossary](1-understand/ai-glossary.md)
@@ -20,7 +20,7 @@ Practical, evidence-backed guidance for bringing AI into a business or an engine
 
 Skim the glossary and keep it open. In the questions, start with the ones for everyone, then strategy and risk. If you're proposing an AI project, add [The big picture](3-engineer/the-big-picture.md), the [intake checklist](2-decide/ai-intake-checklist.md) and the [pre-mortem](2-decide/ai-failure-modes-premortem.md).
 
-**Engineer building AI features or using coding agents** (about 90 minutes)
+**Engineer building AI features or using coding agents** (about 95 minutes)
 
 1. [The big picture](3-engineer/the-big-picture.md)
 2. [Harness engineering](3-engineer/harness-engineering.md)
@@ -33,7 +33,7 @@ Skim the glossary and keep it open. In the questions, start with the ones for ev
 
 Add the .NET guide if you work in .NET, and the rest of the Engineer section for each discipline in depth.
 
-**Leader planning AI adoption** (about 55 minutes)
+**Leader planning AI adoption** (about 70 minutes)
 
 1. [Where should AI go in our product or operations first?](2-decide/where-ai-goes-first.md)
 2. [How much should an agent be trusted to do on its own?](2-decide/how-much-autonomy-for-an-agent.md)

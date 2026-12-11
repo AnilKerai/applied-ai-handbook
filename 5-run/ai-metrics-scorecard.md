@@ -17,7 +17,7 @@ as_of: "November 2026"
 > - Treat tokens (units of AI billing), lines of code and usage counts as cost or context, never as targets.
 > - Steer week to week on early signals, but give AI more freedom only on longer-term results, such as bugs and incidents.
 
-*Reading time: about 10 minutes · Best for: engineering leads and leadership*
+*Reading time: about 15 minutes · Best for: engineering leads and leadership*
 
 *A starting scorecard: adapt it to your team.* How to tell whether AI is working: (A) coding agents in engineering, (B) AI features and agents in the business. The formulas and the template are recommendations; Evidence lines report sources, and company figures are their own, mostly unbaselined, claims.
 

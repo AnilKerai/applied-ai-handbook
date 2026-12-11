@@ -2,6 +2,22 @@
 
 Newest first. Every correction lists what changed and the evidence.
 
+## 2026-12-11: twenty sessions from the Platform Engineering channel
+
+A new tracked source: 20 talks, panels, workshops and interviews on AI from the Platform Engineering community's YouTube channel (Honeycomb, Fortescue, Booking.com, Trading Technologies, Thoughtworks, Jellyfish, DX, Coder and others). Each was checked against its recording and sorted against the handbook. Most of it backs existing advice and is now cited beside it on 18 pages. Vendors' figures are labelled as theirs. Corrections and additions:
+
+- **The Harvard study is not independent data** ([factory memo](6-lead/should-we-build-a-software-factory.md), *Newer evidence*): it is an independent analysis of Jellyfish's customer data, and the bullet now says so. Jellyfish's, DX's and Honeycomb's own throughput counts follow it, labelled as not independent.
+- **DORA's ten-times token figure** ([scorecard](5-run/ai-metrics-scorecard.md), metric 4): Jellyfish published the same figure from its customer data in April 2026, so the page no longer lets the two read as separate sources. Spend is now reported by percentile as well as per change, since a small share of engineers drive much of it.
+- **Change fail rate** (scorecard, metric 6): added as DORA defines it, agent against human. A vendor chart of some companies' defects rising sits beside Jellyfish's noisy revert data, with its presenter's hedge.
+- **Two new scorecard ground rules:** report per team or workflow, never per person, and treat heavy-against-light user comparisons as observational.
+- **An inventory of agents and owners, and audit logs out of the agent's reach** ([before agents act in production](6-lead/before-agents-act-in-production.md), recommendations 2 and 3).
+- **Cognitive surrender** ([Can AI replace our people?](6-lead/can-ai-replace-our-people.md) and the [glossary](1-understand/ai-glossary.md)): people who can no longer understand or reverse what agents decided. A risk to the human at the helm that Liz Fong-Jones and Kief Morris both raise. The memo also gains Fortescue's regulator-required human deploy step, Gus Paul's model approvals at Morgan Stanley (as a book recounts them) under what would change the advice, and other practitioner voices.
+- **Getting people to use it** ([AI questions answered](1-understand/ai-questions-answered.md)): DORA's estimates that dedicated time to learn and easing worries about jobs raise adoption, with Booking.com's account of both.
+- **Contrary practice, labelled** ([agent PR policy](5-run/agent-pr-policy.md)): Honeycomb auto-approves some dependency upgrades, which the policy keeps in its Risky tier. The rule is unchanged. Also a toil tag, a provenance line saying how much effort went in and what review is wanted, and a diff-only reviewer that blocked a correct change.
+- **Smaller additions:** treat shared context like code ([context engineering](3-engineer/context-engineering.md)); a shared skills hub that retires unused skills, and mutation testing as the automated form of breaking something on purpose ([working with coding agents](4-build/working-with-coding-agents.md), [evals playbook](4-build/evals-playbook.md)); the delivery pipeline as an operability harness ([harness engineering](3-engineer/harness-engineering.md)); and glossary entries for change fail rate, cognitive surrender, context development lifecycle, human on the loop, mutation testing and workload identity.
+
+Nothing in these sessions backs an open-weight-first model choice; they support treating the model as a replaceable part and testing every swap, and the model answer's rating is unchanged.
+
 ## 2026-12-11: SEP's full talk recording
 
 The handbook knew Chris Shinkle and Andrew Dunlap's talk (SEP) only from a podcast excerpt. The full recording is now online. Every handbook sentence about SEP was checked against it, and each one it supports now cites the recording beside the podcast, on 12 pages. Corrections:

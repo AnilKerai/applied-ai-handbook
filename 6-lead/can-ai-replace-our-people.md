@@ -4,7 +4,7 @@ type: memo
 created: 2026-11-21
 audience: senior leadership and engineering leads
 status: checked
-last_checked: 2026-11-24
+last_checked: 2026-12-11
 as_of: "November 2026"
 ---
 
@@ -15,7 +15,7 @@ as_of: "November 2026"
 > - Set limits in advance, have judgement calls escalated, and name an owner for each outcome.
 > - Redesign jobs around checking and judgement; keep hiring and growing juniors.
 
-*Reading time: about 5 minutes · Best for: leaders*
+*Reading time: about 10 minutes · Best for: leaders*
 
 ## Question
 

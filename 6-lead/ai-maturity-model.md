@@ -17,7 +17,7 @@ as_of: "November 2026"
 > - Set how much an AI agent may do on its own separately for each kind of action.
 > - Move up a stage only once its exit criteria (agreed tests for moving on) are met; move back when they lapse.
 
-*Reading time: about 10 minutes · Best for: leaders planning adoption*
+*Reading time: about 15 minutes · Best for: leaders planning adoption*
 
 This page gives two ladders, for AI in engineering (coding agents) and AI in the business (features and operations), plus a roadmap template. It builds on [Should we aim for a fully automated software factory?](should-we-build-a-software-factory.md) and [How much should an agent be trusted to do on its own?](../2-decide/how-much-autonomy-for-an-agent.md) without repeating their arguments. Stages and risks are cited; exit criteria, questions and the roadmap are my advice.
 
