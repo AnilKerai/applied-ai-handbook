@@ -46,7 +46,8 @@ Write the spec, then check it.
 Rajath Kotyal (AWS) showed specs hiding conflicts, gaps and ambiguities such as *remove the record* (delete it, or hide it?): "Check the spec always before you pass it down to the agent."[10]
 McKenna Barlow (Microsoft) warns that if an agent "misunderstands a requirement, that same misunderstanding can actually show up in both places", code and tests.[11]
 She anchors new tests to the written requirements and breaks something on purpose to see whether the suite notices.[11]
-[Mutation testing](../1-understand/ai-glossary.md) automates that check, introducing small code mutations and checking whether the test suite catches them.[46]
+[Mutation testing](../1-understand/ai-glossary.md) introduces small code mutations and checks whether the test suite catches them.[46]
+In my reading, that is the same check, automated.
 
 Plan in proportion to risk.
 Horthy scales planning to *expected pain*, the likelihood of a change times how hard it is to change later: plan schemas, not button colours.[7]
@@ -68,8 +69,8 @@ Anthropic's Claude Code team keeps these for people: whether to build at all, ri
 
 Foundations matter more with agents, not less.
 Lauren Tan calls the codebase a garden: agents copy the established pattern, so one workaround spreads like weeds.[14]
-Liz Fong-Jones (Honeycomb) saw agents blindly copying a hard-to-read argument pattern from Honeycomb's codebase, one the team should have rooted out first; a linter that fails the build on it now has the agents enforce it themselves.[47]
 She bans easily misused APIs, because "anything that requires nuance to use well often leads to slop."[14]
+Liz Fong-Jones (Honeycomb) saw agents blindly copying a hard-to-read argument pattern from Honeycomb's codebase, one the team should have rooted out first; a linter that fails the build on it now has the agents enforce it themselves.[47]
 
 Discovery and brownfield work differ.
 Justin McCarthy (Diffusion) says "please stop building software factories" for uncertain new products; point factories at brownfield work, where customers have shown what matters and the job is the same but faster, cheaper or safer.[15]

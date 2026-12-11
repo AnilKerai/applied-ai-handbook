@@ -426,6 +426,14 @@
         {
           "text": "it's an artifact, so we version that",
           "added": "2026-12-11"
+        },
+        {
+          "text": "A lot of people put their personal skills up, \"I built a thing,\" but they don't have any testing.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Registries alone are not the solution.",
+          "added": "2026-12-11"
         }
       ]
     }

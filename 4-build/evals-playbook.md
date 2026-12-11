@@ -214,20 +214,20 @@ Re-run the full set and compare against the last baseline whenever one of these 
   In a ClearRoute workshop demo, the presenter manually triggers a rebuild of the ground-truth set when a spec changes, such as release notes allowed 450 characters instead of 300.[41]
 - **The grader.** Recalibrate a new judge model or prompt against the hand-labelled cases before comparing scores (my recommendation).
 - **The calendar.** Anthropic runs its incident set daily and Microsoft runs its benchmark nightly.[6][5]
-  In the ClearRoute workshop demo, a fast regression pack gated every change to an agent, while a slower, costlier capability suite ran on a schedule rather than on every commit.[42]
+  In the ClearRoute workshop demo, a fast regression pack gated every change to an agent, while the presenter would run a slower, costlier capability suite on a schedule rather than on every commit.[42]
 
 ## 9. Pitfalls
 
 - **Trusting the average.** It hides the bad result.[1]
 - **An unmeasured judge.** Kennedy likened ZoomInfo's judge, once measured (section 4), to a coin flip.[13]
-- **Evals that cannot fail.** Barlow breaks something on purpose before trusting a green suite.[26] [Mutation testing](../1-understand/ai-glossary.md) automates that check, introducing small code mutations and checking whether the test suite catches them.[43] Sumner: "it's really easy to fool yourself that it's finding bugs when it's not finding bugs."[22]
+- **Evals that cannot fail.** Barlow breaks something on purpose before trusting a green suite.[26] [Mutation testing](../1-understand/ai-glossary.md) introduces small code mutations and checks whether the test suite catches them.[43] In my reading, that is the same check, automated. Sumner: "it's really easy to fool yourself that it's finding bugs when it's not finding bugs."[22]
 - **Letting the agent edit its checks.** It may take the shortest path to green.[3]
 - **Cases written by a proxy.** Developers or product owners guessing on users' behalf can miss what workers know.[1]
 - **Vendor scores as a forecast.** One model scored 77.5% in Cline's harness against its release paper's claim of up to 85% or more.[11]
 - **Silent grader failures.** Truncated input or a reviewer that exited with an error can still count as a completed review.[18]
 - **A gate that escalates everything.** Robinhood: "A gate that escalates everything is not actually saving anyone any time."[15]
 - **A set that never changes.** Graduate capability cases that always pass into the regression suite, and add each new failure.[32][7]
-  In a ClearRoute workshop demo, every successful end-to-end run was harvested into the regression pack, and cases where the agent itself failed were captured so that, once it was fixed, they guard against a regression.[44] Runs that passed show only what the agent already does, so in my view they guard against regression without widening coverage.
+  In a ClearRoute workshop demo, the presenter advises harvesting every successful end-to-end run into the regression pack, and captures cases where the agent itself failed so that, once it is fixed, they guard against a regression.[44] Runs that passed show only what the agent already does, so in my view they guard against regression without widening coverage.
 - **One run per case.** A single pass can be luck, so run several trials.[32]
 - **Error bars that treat every check as independent.** Runs and checks on the same case are related, so cluster them.[34]
 

@@ -91,7 +91,7 @@ He says that for Claude Code, Anthropic tracks the prompt cache hit rate "very v
 
 **Treat shared context like code.**
 Patrick Debois (Tessl) looks past what one agent sees in a run to context as an artifact shared across an organisation, such as AGENTS.md rules and skills, and applies the software lifecycle to it: generate it, evaluate whether it is good, distribute it to teams and agents, and observe whether it works (a vendor's framing).[24]
-He calls this the [context development lifecycle](../1-understand/ai-glossary.md), and argues for sharing context as versioned packages pulled from a registry, not pasted into Slack.[24]
+He calls this the [context development lifecycle](../1-understand/ai-glossary.md), and argues for sharing context as versioned packages pulled from a registry, not pasted into Slack, though he warns that registries alone are not the solution, since shared skills often come untested.[24]
 I recommend versioning shared context files, testing each change with and without them (see the [Evals playbook](../4-build/evals-playbook.md)), sharing them from one place with an owner, and watching how they perform; [Working with coding agents](../4-build/working-with-coding-agents.md), section 4, covers what to put in them and one organisation's shared skills hub.
 
 ## Where it shows up in this handbook

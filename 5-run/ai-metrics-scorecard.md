@@ -28,8 +28,8 @@ This scorecard expands section 9 of [Agent-written pull requests and agent auton
 - Compare with a baseline: human PRs in the same areas, or the process before AI. Heidi Porter (Moyer Group AI): "measure quality against your own baselines".[10]
   Booking.com aimed from the start to set baselines on its own metrics, and didn't believe the thousands of hours saved claimed for one coding assistant, a figure taken from a survey of a handful of developers (its own account).[28][29]
 - Report monthly per workflow or feature; pair every speed metric with a quality one.
-  Jovana Dunisijevic (Atlassian, which owns the measurement vendor DX) shows why: a target of ten pull requests a week can be met by editing a README ten times, so, following the SPACE framework's authors, she favours several metrics in tension with one another.[30][31]
-  A panellist advises never making decisions on one metric alone.[32]
+  Jovana Dunisijevic (Atlassian, which agreed to buy the measurement vendor DX) shows why: a target of ten pull requests a week can be met by editing a README ten times, so, following the SPACE framework's authors, she favours several metrics in tension with one another.[30][31]
+  A panellist, probably Dunisijevic again, advises never making decisions on one metric alone.[32]
 - Never report per person, and keep AI metrics out of performance reviews.
   Dunisijevic argues that looking at productivity metrics per individual makes measurement psychologically unsafe, as engineers start asking whether it will go into their performance review (a vendor's view).[33]
   DORA, writing about token use, calls individual scores harmful and suggests measuring by team, application or use case.[6]
@@ -91,7 +91,7 @@ This scorecard expands section 9 of [Agent-written pull requests and agent auton
 - *Watch out for:* near-zero pushback may be fatigue: Anthropic reports users accept 93% of permission prompts,[14] and in an Anthropic study Lydia Hallie cited, only about 14% caught a clearly dangerous command.[15]
   Separate pushback from duplicate attempts and abandoned fixes among the PRs closed unmerged.
 - *Evidence:* Brian Douglas reads an expert colleague's pushback as a sign "he has knowledge that the agent does not."[13] Anthropic sorts each AI review comment by response: fixed, wrong, intentional or not mattering.[4]
-  Jellyfish reports about 80-85% of human-opened PRs getting merged and agent PRs going unmerged at about double that rate; among possible reasons it lists several versions of one change and proactive fixes nobody prioritised, and it says these tokens spent on work that doesn't ship need looking into (its own data; no sample given).[46]
+  Jellyfish reports about 80-85% of human-opened PRs getting merged and agent PRs going unmerged about twice as often as human ones; among possible reasons it lists several versions of one change and proactive fixes nobody prioritised, and it says these tokens spent on work that doesn't ship need looking into (its own data; no sample given).[46]
 
 **8. Agent PR share by risk tier**
 - *Tells you:* where agents work, and whether light review stays on low-risk work.
@@ -154,7 +154,8 @@ This scorecard expands section 9 of [Agent-written pull requests and agent auton
 ## Vanity metrics to avoid
 
 - **Tokens.** DORA calls token counts an easily gamed input metric; the biggest spenders often gain little throughput at ten times the cost.[6]
-  Jellyfish published the same ten-times figure from its customer data in April 2026 (nearly ten times the tokens for about twice the throughput), so don't count the two as separate sources.[47]
+  Jellyfish published a ten-times figure from its customer data in April 2026 (nearly ten times the tokens for about twice the throughput).[47]
+  DORA's ten-times figure probably traces to it, so don't count the two as separate sources.
   Jellyfish calls it diminishing returns: in its data, the top tenth of token spenders used about ten times the median's tokens for about twice the merged code.[48]
   Lizzie Matusov (Quotient) argues that using tokens as a proxy for AI's impact on productivity is a much more dangerous measure than lines of code.[23]
   Kelsey Hightower argues that a team that treats burning tokens as the objective will probably lose by default, because it isn't thinking about outcomes.[49]

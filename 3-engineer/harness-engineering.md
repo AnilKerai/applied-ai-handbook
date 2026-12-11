@@ -79,8 +79,8 @@ Florian Mair (Dynatrace) demonstrates a similar loop, written as a skill: the co
 **What can go wrong.**
 Böckeler argues that either half alone fails: "Separately, you get either an agent that keeps repeating the same mistakes (feedback-only) or an agent that encodes rules but never finds out whether they worked (feed-forward-only)."[6]
 Where a sensor is an LLM judge, Zheng et al.'s study of such judges names "position, verbosity, and self-enhancement biases, as well as limited reasoning ability".[10]
-Morris's deployment loop has its own problems: agents rarely write infrastructure code that works, loop on failures, and building and tearing down cloud environments got expensive; he says local testing and emulation are not there yet.[30]
-Pointing it at production he calls aspirational, something he hasn't done and doesn't advise for software you care about.[28]
+Morris's deployment loop has its own problems: agents rarely write infrastructure code that works first time, loop on failures, and building and tearing down cloud environments got expensive; he says local testing and emulation are not there yet.[30]
+Pointing it at production he calls aspirational, something he hasn't done and doesn't advise today for software you care about.[28]
 I recommend a computational sensor wherever one can answer the question, and an inferential one only where judgement is needed.
 I also recommend turning each repeated mistake into a guide or a computational check, using the ladder in [Working with coding agents](../4-build/working-with-coding-agents.md), section 7.
 
