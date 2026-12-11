@@ -4,7 +4,7 @@ type: glossary
 created: 2026-11-14
 audience: anyone at work, technical or not
 status: checked
-last_checked: 2026-12-08
+last_checked: 2026-12-11
 as_of: "November 2026"
 ---
 
@@ -263,7 +263,7 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 ## T
 
 **Token**
-- The small chunks of text, often parts of words, that AI models read and write and suppliers charge by. SEP saw one prototype stall partly because the delivery team's token budget covered only a couple of days' work.[8][62]
+- The small chunks of text, often parts of words, that AI models read and write and suppliers charge by. SEP saw one prototype stall partly because the team's token budget covered only a couple of days' work.[8][62]
 - *Why it matters:* tokens are a cost, not a measure of output; DORA warns that counting them invites gaming and recommends tracking cost per accepted change.[30]
 
 **Trace**

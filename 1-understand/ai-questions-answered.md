@@ -4,7 +4,7 @@ type: faq
 created: 2026-11-14
 audience: colleagues, engineering leads, senior leadership
 status: checked
-last_checked: 2026-12-08
+last_checked: 2026-12-11
 as_of: "November 2026"
 ---
 

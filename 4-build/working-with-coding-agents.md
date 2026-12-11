@@ -4,7 +4,7 @@ type: guide
 created: 2026-11-14
 audience: Software engineers using coding agents day to day (Claude Code, GitHub Copilot, Codex, Cursor and similar); tool-agnostic
 status: checked
-last_checked: 2026-11-15
+last_checked: 2026-12-11
 as_of: "November 2026"
 ---
 
@@ -182,7 +182,7 @@ A ladder for each correction (my recommendation):
 3. Keeps happening, or matters: a lint rule, analyser, type, test or API change that makes it impossible.
 4. Log corrections and bring them to the team's regular review.
 
-SEP calls that review *deliberate iteration*, time set aside each week to discuss the tools;[41] the policy's monthly session is the minimum.[1]
+SEP calls that review *deliberate iteration*, time set aside each week to discuss the tools;[1][41] the policy's monthly session is the minimum.
 
 ## 8. Parallel agents and cost
 

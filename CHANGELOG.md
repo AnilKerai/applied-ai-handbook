@@ -2,6 +2,23 @@
 
 Newest first. Every correction lists what changed and the evidence.
 
+## 2026-12-11: SEP's full talk recording
+
+The handbook knew Chris Shinkle and Andrew Dunlap's talk (SEP) only from a podcast excerpt. The full recording is now online. Every handbook sentence about SEP was checked against it, and each one it supports now cites the recording beside the podcast, on 12 pages. Corrections:
+
+- **The third mode** ([maturity model](6-lead/ai-maturity-model.md), section 2): the page said SEP names only the individual and shared modes and the dark factory. Shinkle also names the *orchestrated* mode, in the closing the podcast cut. E3's name now adapts SEP's, and only the E2 name and the last stage's name are the page's own.
+- **Four modes, "more or fewer"** (maturity model and the [factory memo](6-lead/should-we-build-a-software-factory.md)): SEP *commonly* finds its teams working in four modes, and Dunlap allows that there may be more or fewer. Both pages had dropped the hedge.
+- **"More AI won't fix the AI fit"** (maturity model): no longer presented as part of Shinkle's summary of recent studies. He says it about teams whose way of working doesn't fit their situation.
+- **"Highest potential throughput"** (factory memo, options considered): the phrase sat under the SEP citation but is in neither source. It is now marked as an opinion and left uncited.
+- **Verifying at scale** (factory memo and the [pre-mortem](2-decide/ai-failure-modes-premortem.md)): outputs "unverifiable at scale" and "nobody could verify every output" now say there was no good way to verify every output, as Dunlap put it.
+- **Token budgets** ([autonomy guide](2-decide/how-much-autonomy-for-an-agent.md)): "SEP advises raising it with the organisation" read SEP's experience as advice. The line now says SEP found that naming a too-small token budget as a constraint got the organisation to weigh in. The [glossary](1-understand/ai-glossary.md)'s *Token* entry now says the team's budget ran out, not "its" (the prototype's).
+- **Backing** (maturity model E3 and the [lunch-and-learn](1-understand/ai-lunch-and-learn.md)'s slide 12 notes): "strong backing" and "strong sponsorship" are now organisational backing. The speaker didn't say strong.
+- **Shared knowledge base** (maturity model E2): one body of knowledge that everyone has access to, as SEP put it, rather than one "that every developer and agent uses".
+- **"Verification before velocity"** (autonomy guide): one of SEP's principles, not "the rule".
+- **Citations moved onto the clause they support:** in the lunch-and-learn's slide 12 notes, SEP's sources sit on "one of the studies SEP cited", with DORA's own report alone on what DORA says. In [working with coding agents](4-build/working-with-coding-agents.md), section 7, the podcast sits on SEP's *deliberate iteration*, not on the policy's monthly minimum.
+
+The lunch-and-learn deck is rebuilt from its outline.
+
 ## 2026-12-08: corrections from seven new talk recordings, plus three additions
 
 Seven talks the handbook knew only from podcast excerpts or abstracts now have full recordings. Checking the handbook against them found lines that were wrong or out of date:

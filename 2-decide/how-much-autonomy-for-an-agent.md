@@ -4,7 +4,7 @@ created: 2026-11-14
 type: decision-tree
 audience: "Anyone about to let an AI agent take actions"
 status: checked
-last_checked: 2026-11-22
+last_checked: 2026-12-11
 as_of: "November 2026"
 ---
 

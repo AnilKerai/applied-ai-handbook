@@ -33,7 +33,7 @@ Skim the glossary and keep it open. In the questions, start with the ones for ev
 
 Add the .NET guide if you work in .NET, and the rest of the Engineer section for each discipline in depth.
 
-**Leader planning AI adoption** (about 50 minutes)
+**Leader planning AI adoption** (about 55 minutes)
 
 1. [Where should AI go in our product or operations first?](2-decide/where-ai-goes-first.md)
 2. [How much should an agent be trusted to do on its own?](2-decide/how-much-autonomy-for-an-agent.md)

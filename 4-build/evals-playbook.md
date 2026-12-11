@@ -4,7 +4,7 @@ type: playbook
 created: 2026-11-14
 audience: "Engineering teams and product owners building AI features"
 status: checked
-last_checked: 2026-12-08
+last_checked: 2026-12-11
 as_of: "November 2026"
 ---
 

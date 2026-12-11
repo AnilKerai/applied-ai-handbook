@@ -4,7 +4,7 @@ type: checklist
 created: 2026-11-14
 audience: Project teams and leads about to start or launch an AI project
 status: checked
-last_checked: 2026-12-08
+last_checked: 2026-12-11
 as_of: "November 2026"
 ---
 

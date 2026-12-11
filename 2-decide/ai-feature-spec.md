@@ -4,7 +4,7 @@ type: template
 created: 2026-11-14
 audience: Product owners and engineers proposing an AI feature
 status: checked
-last_checked: 2026-12-08
+last_checked: 2026-12-11
 as_of: "November 2026"
 ---
 

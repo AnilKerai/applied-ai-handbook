@@ -4,7 +4,7 @@ type: memo
 created: 2026-11-14
 audience: senior leadership and engineering leads
 status: checked
-last_checked: 2026-11-22
+last_checked: 2026-12-11
 as_of: "November 2026"
 ---
 
@@ -17,7 +17,7 @@ as_of: "November 2026"
 > - Let agents earn freedom one kind of action at a time, based on a measured track record.
 > - Point early automation at existing products, such as small bug fixes, and keep new-product discovery led by people.
 
-*Reading time: about 5 minutes · Best for: leaders*
+*Reading time: about 10 minutes · Best for: leaders*
 
 ## Question
 
