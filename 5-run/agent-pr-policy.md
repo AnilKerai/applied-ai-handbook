@@ -50,7 +50,7 @@ Basis: Eric Paulsen (Coder) advises settling, before any agent runs, who signs o
 Basis:
 - Lydia Hallie (Anthropic) advises keeping CLAUDE.md to what the model cannot see in the code, without IMPORTANT-style rules.[7]
 - Lauren Tan, on correcting an agent: "think about how you can make that a deterministic check instead of adding another line to your rules".[2]
-- Kief Morris (Thoughtworks) finds scripts and tools the agent runs more effective than markdown telling it what to do: a failing script is more useful, and cheaper in tokens.[40]
+- Kief Morris (Thoughtworks) offers a rule of thumb: skills are useful, but scripts and tools the agent runs are more effective than markdown telling it what to do; a failing script is more useful, and cheaper in tokens.[40]
 - Cam Soper (Pulumi) concluded that a rule in an agent's instructions is no more than a suggestion.[8]
 - Nikolay Petrov found larger frontier models already knew about 70% of skills' general ideas but only 22% of the details; Microsoft's .NET team scores each of its published skills with and without it, per model.[9][10]
 - Ayush Bhardwaj made a flag do nothing, yet agents passed it in 95 of 95 searches because a skill said to.[11]
@@ -94,7 +94,7 @@ The merge gate MUST check that each PR carries:
 - **Scope:** the diff stays within the paths allowed for the task, or the gate fails it.
 - **Requirements traceability:** each requirement in the ticket maps to the test or evidence covering it.
 - **Runtime proof** for UI or behaviour changes: screenshots, a recording, logs or a preview environment.
-- **Provenance:** tool, model and owner, and a description built from the run's records under a short human summary that says how much effort went in and what level of review is wanted (a prototype to reject, or a change to approve).
+- **Provenance:** tool, model and owner, and a description built from the run's records under a short human summary that says how much effort went in and what level of review is wanted (a prototype the reviewer may reject, or a change ready to approve).
 
 Where description and code disagree, the code wins; reviewers MUST read the diff and tool output first.
 
@@ -131,7 +131,7 @@ Reviewers:
 
 Basis:
 - Hallie's team tiers review by risk: docs and copy need no person, ordinary changes perhaps one reviewer, and risky changes might need two.[7]
-- Liz Fong-Jones (Honeycomb): with about a hundred engineers and two to three times as much code, Honeycomb can't review everything with equal rigour, so some PRs get minimal or no review and others very detailed review.[46]
+- Liz Fong-Jones (Honeycomb): with about a hundred engineers and two to three times as much code, Honeycomb can't review everything with equal rigour, so it has concluded that some PRs need minimal or no review and others very detailed review.[46]
 - Robinhood reports about 60% of pipeline PRs merging without human review at about a 2% miss rate: "None found is not the same as none exist".[5]
 - ZoomInfo reports its LLM judge was right only 65% of the time; shown a claim and a failed tool call, "it went with the story."[19]
 - Factory's risk judge "reads its policy from our mainline branch so that the change can't rewrite the rules that it's being judged by."[20]
@@ -141,7 +141,7 @@ Basis:
 A 2026 paper let reviewers overrule only with a mechanically valid violation and a compliant repair, sharply cutting wrongly replaced correct proposals; it used two locally run open-weight models on non-coding tasks, so the rule that a block cites the failing check or broken rule is a SHOULD, not a MUST.[33]
 In a demo app in a ClearRoute workshop, a code-review agent that had only the git diff failed a correct change, a false positive; the presenter gave it the full source code and more tool calls, and says the case can now be re-run against the updated reviewer.[47]
 So a fresh context needn't mean the diff alone: let the AI reviewer read the code around the change.
-Honeycomb goes the other way on dependencies: it pulls out categories of PR for automatic approval, dependency upgrades among them.[48] Liz Fong-Jones calls reviewing the many security bumps toil, says the bots would do a better job of judging whether a dependency is safe to merge, and adds that Honeycomb trusted its CI too.[48]
+Honeycomb goes the other way from the Risky tier on dependencies: it pulls out categories of PR for automatic approval, dependency upgrades among them.[48] Liz Fong-Jones calls reviewing the many security bumps toil, says the bots would do a better job of judging whether a dependency is safe to merge, and adds that Honeycomb trusted its CI too.[48]
 It aims to auto-approve a quarter of its PRs and is at about 5% (its own counts; no outcome figures, and the PRs aren't said to be agent-written).[48]
 Without outcome data, dependencies stay Risky here, and the cooldown in section 4 still applies.
 
@@ -171,7 +171,7 @@ Basis:
 - Meta promotes its on-call agent from investigating (L1) to approved drafts (L2) to low-criticality work alone (L3), per action, asking how costly a mistake would be and how easy it would be to catch. Even at L3, its code fixes land only through normal review and CI.[4]
 - Factory sets levels per workstream: its L1 drafts specs and PRs but pauses for a human at the spec, the PR and the merge; its L4 auto-merges only once agent PRs break things less often than human ones, measured as "the regret-free merge rate, the share of changes that merge and never need a revert or a follow-up fix."[20]
   Factory's levels are its own scale: its L1 is close to L2 here, not this policy's read-only L1.
-- Honeycomb lets either a PR's author or its reviewer tag it as toil that shouldn't have needed manual review, and the tag lands only if both agree; Liz Fong-Jones says the tagged PRs will then be used to learn which PRs are safe to merge automatically, a plan rather than a result.[49]
+- Honeycomb encourages either a PR's author or its reviewer to tag it as toil that shouldn't have needed manual review, and the tag lands only if both agree; Liz Fong-Jones says the tagged PRs will then be used to learn which PRs are safe to merge automatically, a plan rather than a result.[49]
 
 ## 8. After merge and recovery
 

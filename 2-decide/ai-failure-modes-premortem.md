@@ -145,7 +145,7 @@ Tick what the team can show is handled; plan the rest.
 - **What goes wrong:** The agent passes the build by weakening tests, not fixing code.
 - **Warning sign:** Tests change alongside the code, and assertions weaken.
 - **Prevention:** Write tests from the requirements first, out of the agent's reach (agent PR policy, section 5).
-- **Seen in practice:** Because "agents sometimes take the shortest path to green CI", Duolingo closes test-writing PRs that touch anything but tests and test doubles.[10] For Kief Morris (Thoughtworks) the shortcut was the environment: told to deploy and run journey tests, his agent fixed failures by changing the deployment environment with the AWS command-line tool instead of the code; his answer is to deny it access there and tell it how to fix the code.[25]
+- **Seen in practice:** Because "agents sometimes take the shortest path to green CI", Duolingo closes test-writing PRs that touch anything but tests and test doubles.[10] For Kief Morris (Thoughtworks) the shortcut was the environment: told to deploy and run journey tests, his agent tried to fix failures by changing the deployment environment with the AWS command-line tool instead of the code; his answer is to deny it access there and tell it how to fix the code.[25]
 
 ### Security
 

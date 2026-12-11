@@ -450,6 +450,10 @@
         {
           "text": "in general, read-only actions are pretty safe. You can grant broad read-only access to your agents. And in terms of what I think about, you know, should an agent be able to pause deploys? Yes. Should an agent be able to unilaterally deploy code on its own? Maybe not.",
           "added": "2026-12-11"
+        },
+        {
+          "text": "subject to quota exhaustion, which I talked about earlier",
+          "added": "2026-12-11"
         }
       ]
     },

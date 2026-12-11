@@ -62,7 +62,7 @@ flowchart TD
 If nothing can check its results automatically, build the checks first; until then, a person checks every result.
 Kevin Solorio (Focused) warns that without [evals](../1-understand/ai-glossary.md), repeatable tests on real cases, "you cannot confirm for sure that the agent is behaving as expected".[4]
 Lydia Hallie (Anthropic) has agents check their work at points along the way, using anything that passes or fails, such as tests, a build or a screenshot.[5]
-A panellist argues that an agent taking a different valid route each time doesn't matter, as long as a deterministic test decides whether it worked.[17]
+A panellist argues that an agent taking a different valid route on another run doesn't matter, as long as a deterministic test decides whether it worked.[17]
 For SEP, a firm that builds software for clients, one principle is "verification before velocity".[4][15]
 
 ### 2. Is it a significant decision about a person?
@@ -104,7 +104,7 @@ Climb one step at a time, per kind of action:
 Meta's on-call agent, which handles system alerts for engineers, climbs the first three steps.[7]
 Meta's rule: an action climbs only when "mistakes are cheap", they're caught by tests, automated build checks (CI) or review, and the agent "already has a track record on that exact action".[7]
 So the agent can close a noisy alert on its own "while a production mitigation still waits for a human".[7]
-Liz Fong-Jones (Honeycomb) draws the same line by action: broad read-only access is generally safe, and an agent may pause deploys, but should it deploy code on its own? "Maybe not."[22]
+Liz Fong-Jones (Honeycomb) also draws the line by action: broad read-only access is generally safe (subject to quota exhaustion), and an agent may pause deploys, but should it deploy code on its own? "Maybe not."[22]
 
 ### At every step
 
