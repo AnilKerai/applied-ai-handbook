@@ -83,7 +83,25 @@
       "id": 14,
       "url": "https://fion.ac/jellyfish.pdf",
       "title": "Fiona Chen & James Stratton (Harvard), Artificial Intelligence in the Firm: Bottlenecks in Software Production",
-      "accessed": "2026-11-14"
+      "accessed": "2026-11-14",
+      "quotes": [
+        {
+          "text": "novel proprietary dataset from Jellyfish (JF), an analytics platform that companies use to understand the activity of their software engineering teams",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "The conclusions of this study are those of the authors and do not represent the views of Jellyfish.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "The manuscript was reviewed by the data partner solely to verify that it does not disclose proprietary information, as required by the research agreement; it was not reviewed for its scientific content.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "for 720,542 workers at 655 firms",
+          "added": "2026-12-11"
+        }
+      ]
     },
     {
       "id": 15,
@@ -289,6 +307,234 @@
         },
         {
           "text": "we had a greater level of autonomy and that was reflected in a 6x reduction of effort for the project.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "url": "https://dora.dev/ai/gen-ai-report/dora-impact-of-generative-ai-in-software-development.pdf",
+      "title": "DORA (Google Cloud), Impact of Generative AI in Software Development (report, v. 2025.2)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Contrary to our expectations, our findings indicate that AI adoption is negatively impacting software delivery performance.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "negative (an estimated 1.5% reduction for every 25% increase in AI adoption).",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "is larger (an estimated 7.2% reduction for every 25% increase in AI adoption).",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "This report builds on and extends DORA's research published in the Accelerate State of DevOps Report.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "We wanted to figure out if the way respondents answered these questions changes as a function of adopting AI.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "1. Accelerate State of DevOps Report 2024",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Figure 1 is a visualization that shows our best estimates about the impact of adopting AI",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "url": "https://www.youtube.com/watch?v=yG-NYIjwNRs&t=655",
+      "title": "Liz Fong-Jones (Honeycomb), Why we auto-approve some pull requests, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "So AI really amplifies our existing practices rather than necessarily being something that is completely transformative to our organizations.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "url": "https://www.youtube.com/watch?v=yG-NYIjwNRs&t=193",
+      "title": "Liz Fong-Jones (Honeycomb), Why we auto-approve some pull requests, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "We also, it should be pointed out, both at Intercom Fin and at Honeycomb, had very good base platform engineering principles, which I'll talk about in a minute. We're using feature flags. We are We had high quality observability. We had very fast CI and these things all enabled us to safely do this.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "url": "https://www.youtube.com/watch?v=LQx3MOnk_-E&t=1297",
+      "title": "Kouros Aliabadi (ClearRoute) & Alex Madden (Trading Technologies), The AI productivity paradox, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "AI is an amplifier. It's not really an accelerator by its nature. All it's doing is turning up the volume of what's already there.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "url": "https://www.youtube.com/watch?v=LQx3MOnk_-E&t=521",
+      "title": "Kouros Aliabadi (ClearRoute) & Alex Madden (Trading Technologies), The AI productivity paradox, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "You have a safe pipeline for changes to go through, and all of a sudden you can start to push more through more through the pipes, right?",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "If you have a brittle process, there's lots of manual processes, AI just compounds the issue.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "self-service to provision its own infrastructure, maybe in a sandbox environment",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "it's platform engineering maturity, which is a great marker for the potential success of AI coding agents. It's not necessarily the maturity of your applications themselves or how skilled your development team are.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "url": "https://www.youtube.com/watch?v=LQx3MOnk_-E&t=769",
+      "title": "Kouros Aliabadi (ClearRoute) & Alex Madden (Trading Technologies), The AI productivity paradox, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "I'm the chief information security officer, so I obviously believe in guardrails and automation",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "the more of those processes that you can embed into the pipelines, the less you reduce well, the more you reduce the developer's scope,",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "a lot of great test and and deployment automation again decreasing the scope what developers have to do so they can focus on delivering business value rather than the processes that nobody well you know that are that are that are basically friction. This has enabled us to go faster with greater up time and improved security without breaking the iron triangle.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "url": "https://www.youtube.com/watch?v=ZYGrm-M2hWU&t=105",
+      "title": "Brendan Hopper (Commonwealth Bank of Australia), What is swarm engineering?, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "encourages people to do independent research on their own time",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "this is my personal research and I'm going philosophical.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "url": "https://www.youtube.com/watch?v=ZYGrm-M2hWU&t=1153",
+      "title": "Brendan Hopper (Commonwealth Bank of Australia), What is swarm engineering?, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "so they all went into berserk mode every time they ran into an open AI, an anthropic key, a Gemini key uh a hugging face key they would report it to the security incident, pull forwards and on call, stop the whole colony and stop all work.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "anytime there's uh incident that gets reported as an incident they added a rule which means they have to describe not just the risk of what happens if they do it but the risk of what happens if they don't do it.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "url": "https://www.youtube.com/watch?v=SomeXO3-NLk&t=396",
+      "title": "Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "data from a study that we've updated that we originally did with OpenAI last year",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "percentage of frequent AI users, so people who are consistently using these tools, going from zero up to 100%, everybody in the org is using them uh on a regular basis.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "PRs per engineer per week, so normalized by the the number of engineers in the the company. These are weekly PR counts.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "you're talking in the neighborhood of between 2x and 3x um raw um PR throughput",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "url": "https://www.youtube.com/watch?v=SomeXO3-NLk&t=545",
+      "title": "Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "here we're looking at epics completed per 100 engineers. So, this is further down the line, you know, work that was originally scoped by PMs and then resolved as completed. And we see a much less dramatic change. You see plus 27% as opposed to that 2x.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "you're seeing huge gains in raw coding throughput, but a very small fraction of that is translating to things that um you know, PMs or product teams decided to build",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "url": "https://www.youtube.com/watch?v=QctpbjIWfU4&t=674",
+      "title": "Justin Reock (DX), Leadership in AI-assisted engineering, PlatformCon 2026 New York (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "This is a long-term longitudinal study, not as fresh as the other data. This one ended in February of 2026.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "In that same weighted PR throughput, and this is increased, we found a median P50 uh improvement in throughput of about 7.76% and an an average of 13.1. obviously suggesting that we had outliers in the P90, P95, but the highest performer that we had in this study saw a 70% gain in PR throughput over this 16-month period. 70%, not even 2x, nobody got 5x. Nobody came close to 10x.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "url": "https://www.youtube.com/watch?v=yG-NYIjwNRs&t=290",
+      "title": "Liz Fong-Jones (Honeycomb), Why we auto-approve some pull requests, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "And the velocity of the number of code changes shipped by our organization has stayed sustainable. And yes, you know, it's now gone from about 2x to 3x, but like we still are not seeing 10x benefits, nor do we think that it's realistic for organizations to expect that",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "url": "https://www.youtube.com/watch?v=SomeXO3-NLk&t=905",
+      "title": "Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "I'm seeing some companies where they actually went from, you know, 10% auto merge PRs to 80% in the course of under 2 months, right? They made a a drastic change, but they had to sort of rip the band-aid off, wipe the slate clean, and build up their processes sort of to be AI-centric or AI-first, right?",
           "added": "2026-12-11"
         }
       ]

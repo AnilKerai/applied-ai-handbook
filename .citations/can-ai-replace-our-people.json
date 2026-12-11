@@ -572,6 +572,230 @@
           "added": "2026-11-24"
         }
       ]
+    },
+    {
+      "id": 26,
+      "url": "https://www.youtube.com/watch?v=QctpbjIWfU4&t=524",
+      "title": "Justin Reock (DX), Leadership in AI-assisted engineering, PlatformCon 2026 New York (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "we have to reduce the fear of AI. We have to proactively be having conversations that the reason that we're putting AI is to streamline our engineering workflows, not to replace engineers. This tech is not ready to replace engineers. It may never be ready to replace engineers.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "url": "https://www.youtube.com/watch?v=yG-NYIjwNRs&t=1207",
+      "title": "Liz Fong-Jones (Honeycomb), Why we auto-approve some pull requests, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "great effect of having built our own review automation that enforces our standards,",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "which is I spend a lot more of my time doing design review and thinking about the broader system, and I spend a lot less time looking at edge cases, a lot less looking for off-by-one errors, because honestly, the robots are better at finding those problems than I can.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "url": "https://www.youtube.com/watch?v=yG-NYIjwNRs&t=1110",
+      "title": "Liz Fong-Jones (Honeycomb), Why we auto-approve some pull requests, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "So humans being empowered to push back on slop and to enforce standards is really, really key because otherwise your standards will slip over time.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "url": "https://www.youtube.com/watch?v=yG-NYIjwNRs&t=1448",
+      "title": "Liz Fong-Jones (Honeycomb), Why we auto-approve some pull requests, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "when code review for bugs stops being a thing, we do think that the review needs to shift left. The review needs to shift earlier to the design phase of making sure that we're building the right thing and that we're specifying it correctly.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "url": "https://www.youtube.com/watch?v=aHc_m2BApMI&t=229",
+      "title": "Kush Shah (Fortescue), The platform where every deploy ends with a human, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "a regulator drew these lines and unfortunately, I don't get a choice or I don't get to move them. And a person is always in the loop from level three and lower, and that's just not optional.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "url": "https://www.youtube.com/watch?v=aHc_m2BApMI&t=558",
+      "title": "Kush Shah (Fortescue), The platform where every deploy ends with a human, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "So we need to automate the path, keep the decision and make the manual step cheap. The things that you'd want to promote, sorry, automate always are build, scan, sign, replicate stage. A human decision for promotion to production on site is has to be a named person within a change window with a rollback ready. Making that manual step a one click to deploy, one to rollback and an automated audit trail.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "url": "https://www.youtube.com/watch?v=aHc_m2BApMI&t=609",
+      "title": "Kush Shah (Fortescue), The platform where every deploy ends with a human, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "So automate the control, keep the accountability. And the agent conversation will go the same way. Everyone tries Oh, right. Everyone will try to automate the decision. But the ones who get it right will be automating the control.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "You might want to keep it, but just make that step very cheap instead.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "url": "https://www.youtube.com/watch?v=SomeXO3-NLk&t=1781",
+      "title": "Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "there's there's a human responsible for the code that's being shipped. Whether it's a person that's reviewing it, uh whether it's a person that's that's kicking off the agent. Like there's still a human in the loop here that's responsible for that code",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "the AI written code actually gets more scrutiny, right? Than the human code",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "url": "https://www.youtube.com/watch?v=U54TrYaeeys&t=127",
+      "title": "Jovana Dunisijevic (Atlassian), Sarndeep Nijjar (ClearRoute), Brad McCoy (Cuscal) and others, The future of platform engineering, PlatformCon 2026 Sydney panel (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "I didn't quite believe the amount of automation I would see among the community. Um I still believe that we should be not shipping without ownership. We should still very much be like very cautious about how we set up our automations with AI and like you should not have anyone merge your pull requests and get them into the production without your consent. But I feel like that is like somewhat changing.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "url": "https://www.youtube.com/watch?v=FkINzbnGyyM&t=1233",
+      "title": "Kelsey Hightower, Most platforms are terrible (interview), The Agentic Enterprise (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "You're actually trying to give a thing permission to make decisions. So, it sounds fun and cute when you say pick a song for me to listen to. Book my flight. No problem. But when this thing decides who gets a job and who doesn't, who is allowed to get a driver's license and who doesn't, then it gets real serious.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Software runs on a computer, you can unplug it. You literally can unplug it. You you just unplug it and it stops. That's the current state, the reality of the world. It just stops. No one's afraid of that. We're afraid of the power we've given these tools in the hands of certain people.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "url": "https://www.youtube.com/watch?v=QlVaAZQopcc&t=590",
+      "title": "Liz Fong-Jones (Honeycomb), Olga Mirensky (Ping Identity) & Sean Huntley (Broadcom), Who's watching the agents?, PlatformCon 2026 Sydney panel (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "I think one thing that I do worry about is kind of cognitive surrender disempowerment, right? Like the more we delegate to agents, how do we still make sure that we are aware of what's going on, able to understand, and able to reverse and remand kind of design decisions that agents are making? Because if we're not familiar with the system, we're going to a really difficult time functioning if the agents are broken or if, you know, someone asks, why did the agent do that?",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "url": "https://www.youtube.com/watch?v=iUxIqfbOts4&t=282",
+      "title": "Kief Morris (Thoughtworks), Humans on the loop, not in it, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "think about cognitive debt, but how do we make sure that we understand okay even if I'm not looking at the code, how do I understand um you know what's happening, what is it built and how is it put together so it doesn't kind of run ahead of me and then you you you know you kind of um lose track of of it and it becomes harder to make changes to it and fix things because you just you're kind of you're not in control anymore.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "not have that cognitive surrender um where we're just like you know you get the agent to kind of create a plan to build something and you read it I don't really understand it but yeah just go ahead and do it just do it right",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "url": "https://www.youtube.com/watch?v=OWQaYeJePrU&t=1407",
+      "title": "Patrick Debois (Tessl), Context is the new code: the context development lifecycle, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "it's also like the more you get into that async loop, you as a human that has to jump into that loop when something fails is getting harder.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "what we see is that people are building more custom interfaces to make decisions. So, it's almost like we got the coding interface that build things, but now we need a custom review interface to make that faster situational awareness. I I'm sure that rings a bell if you're having incidents, right? It's the same thing here. If your pipeline has issues, that is what it needs to have. You need to understand what was changed, what did that impact happen",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "url": "https://reader.itrevolution.com/case-studies/morgan-stanley-risk-based-change-approvals-6d27f95275",
+      "title": "IT Revolution, Morgan Stanley: Risk-based change approvals (case study from Gene Kim & Steve Yegge's book Vibe Coding, chapter 16: The Outer Developer Loop)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "It could predict with remarkable accuracy whether a change would cause production issues or customer incidents within the following seven days.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "By demonstrating with data which changes were low-risk, they created a “fast lane” where certain deployments could bypass the full gauntlet of approvals,",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "The result of their model approving changes: zero change-related incidents (versus 1.5% incident rate for human reviews),",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Gus Paul’s team trained a machine learning model",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Pilot across fifty-eight systems and 1,500 changes · Six months",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "url": "https://www.youtube.com/watch?v=ek8uHQOGodg&t=2630",
+      "title": "Gene Kim, Jackson Aimiuwu (AWS), Sam Barlien and others, AI didn't remove the bottleneck. It moved it (panel), Platform Engineering channel (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "gentleman named Gus Paul. He's an ex executive director of Morgan Stanley",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "there actually did a year-long contest you know person versus machine and [snorts] uh you know it was actually this phenomenal success for the AI model to say hey look if you have good change hygiene right uh you're going to get into change production faster you're going to have fewer problems customer impact less uh and it gave decisive evidence to the humans [laughter] who insisted that they could approve changes better uh than a machine could",
+          "added": "2026-12-11"
+        }
+      ]
     }
   ]
 }

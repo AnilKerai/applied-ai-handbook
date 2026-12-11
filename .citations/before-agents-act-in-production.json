@@ -228,6 +228,198 @@
           "added": "2026-11-27"
         }
       ]
+    },
+    {
+      "id": 21,
+      "url": "https://www.youtube.com/watch?v=4aid1uNBLGw&t=1399",
+      "title": "Caroline Wong (Axari), Security by design for agentic AI, PlatformCon 2026 New York (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "You can't govern agents that you don't know exist. And we are already seeing the early version of a shadow agent problem, just like we saw shadow IT and shadow SaaS.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "new agents are showing up faster than most organizations can track them.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "url": "https://www.youtube.com/watch?v=7ZtXRUkg7pA&t=2685",
+      "title": "Sriharsha Rayasa (ClearRoute), Who is that agent? Identity and authentication for agentic workloads, PlatformCon 2026 workshop (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "you need that cryptographic identity at startup uh you don't want to be sharing a service account which is the usual mentality that in traditional sense or traditional uh apps we always used to have service account. Service account is the one which is not used by a uh user and it used to have a long token.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "We also used to have this uh API key and client ID whatnot. So we are not depending on on any such thing. One of the main reason is scaling as well because if you are looking at thousands of agents, you don't want to be creating thousand service accounts. Think about auto rotating or think about okay how to rotate.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "url": "https://www.youtube.com/watch?v=7ZtXRUkg7pA&t=2935",
+      "title": "Sriharsha Rayasa (ClearRoute), Who is that agent? Identity and authentication for agentic workloads, PlatformCon 2026 workshop (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "using claude or cursor u th those are not deployable right. So when I say not deployable, these agents are very tied to those infrastructure.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "you will be using uh frameworks like um lang chain, langraph, crew AI",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "this is mainly uh for uh custom agents that you build using any of the framework.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "url": "https://www.youtube.com/watch?v=QlVaAZQopcc&t=572",
+      "title": "Liz Fong-Jones (Honeycomb), Olga Mirensky (Ping Identity) & Sean Huntley (Broadcom), Who's watching the agents?, PlatformCon 2026 Sydney panel (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "there's just simple things like a network request required to go through, for example, an agent gateway that is governing our platform, but the network path allows the agent to skip and not go through that gateway, right? So it's just configuration controls and little oopsies that we just need to get right.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "url": "https://www.youtube.com/watch?v=aHc_m2BApMI&t=955",
+      "title": "Kush Shah (Fortescue), The platform where every deploy ends with a human, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "You need to fund repeatability and rollback, not automation. I'm sure automation is what your engineers are asking for.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "url": "https://www.youtube.com/watch?v=aHc_m2BApMI&t=484",
+      "title": "Kush Shah (Fortescue), The platform where every deploy ends with a human, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "In most platforms, that's game over. Because the orchestrator holds the credentials to every single cluster it manages.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "It can only answer when a cluster dials out and asks for instructions because the like the orchestrator can't reach in. And the cluster on site decides whether it's in a state to accept. The worst case, a bad instruction arrives to a TSS and a human on site is still the one who presses sync.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "So the blast radius of a compromised control plane is nothing happens on site until a person says so.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "url": "https://www.youtube.com/watch?v=aHc_m2BApMI&t=645",
+      "title": "Kush Shah (Fortescue), The platform where every deploy ends with a human, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Would they let us automate the deployment into OT? And the answer was always no. Every single meeting ended the same way.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "One policy that's set by Cyber enforced in one place.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "asked them to own the policy.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "And the manual steps stays. Yes. Great. They actually went from the team that was blocking us to the team that's promoting the platform right now.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "url": "https://www.youtube.com/watch?v=4aid1uNBLGw&t=1102",
+      "title": "Caroline Wong (Axari), Security by design for agentic AI, PlatformCon 2026 New York (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "But it's harder to design for when an agent is supposed to help perform an entire role.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "We build AI employees for security teams.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "if you keep removing access, then you no longer have a twin. You're creating a different worker with a different job.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "The twin has its own identity. Its actions are attributable. Its activity is logged. High-risk actions require my involvement and my approval.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "meaningful human oversight for high-risk or irreversible actions. And second, strong controls around the information and the tools that the agent is allowed to consume and act on.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "If we aren't confident in those controls, we shouldn't be deploying broadly privileged twins.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "url": "https://www.youtube.com/watch?v=4aid1uNBLGw&t=1460",
+      "title": "Caroline Wong (Axari), Security by design for agentic AI, PlatformCon 2026 New York (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "build an inventory. Every organization should make sure that you can find the agents, the automation, the service accounts, and the non-human identities that already exist in an environment, because you cannot govern what you cannot see.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html",
+      "title": "OWASP Cheat Sheet Series, Logging Cheat Sheet",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "The logging mechanisms and collected event data must be protected from mis-use such as tampering in transit, and unauthorized access, modification and deletion once stored.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "url": "https://www.youtube.com/watch?v=QlVaAZQopcc&t=1094",
+      "title": "Liz Fong-Jones (Honeycomb), Olga Mirensky (Ping Identity) & Sean Huntley (Broadcom), Who's watching the agents?, PlatformCon 2026 Sydney panel (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "everything hinges on identity.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "capture everything the audit logs that is always outside of the outside of the agentic system that you observe so that no one can tamper with these logs.",
+          "added": "2026-12-11"
+        }
+      ]
     }
   ]
 }
