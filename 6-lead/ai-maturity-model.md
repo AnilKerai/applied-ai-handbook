@@ -52,7 +52,7 @@ SEP names the individual, shared and orchestrated modes as well as the dark fact
 
 ### E3: Orchestrated agent team
 
-- **Looks like:** agents take roles under an orchestrator, and the team supplies intent and context.[1][39] Autonomy rises per action from L2 to L3.
+- **Looks like:** agents take roles under an orchestrator, and the team supplies intent and maybe some context.[1][39] Autonomy rises per action from L2 to L3.
 - **Prerequisites:** SEP's six constraints (token budget, organisational readiness, goal definition, domain knowledge, verifiability and code oversight) are loose enough; SEP ties more autonomy to looser constraints but sets no threshold.[1][40][41]
   SEP's team rebuilding a credit union's mobile banking app had no real token limit and organisational backing, and reported a "six x reduction of effort" (SEP's figure).[1][42]
 - **Exit criteria, per action:**

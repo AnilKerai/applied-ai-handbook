@@ -106,7 +106,7 @@ So the agent can close a noisy alert on its own "while a production mitigation s
   Personal review stops scaling: Don Barger (International Mission Board) could take over his chatbot's critical conversations at 5,000 users, but not at 2,500,000.[8]
 - **Cap what it can start,** and switch it off after repeated failures.
   Harvey's automations switch off after five failures in a row and can carry a budget or expiry date.[9]
-  SEP found that naming a too-small token budget as a constraint got the organisation to weigh in.[4][16]
+  SEP found that naming a too-small token budget as a constraint showed the organisation that it needed to weigh in.[4][16]
 - **Test the undo** before an action runs alone.
   Tanmay and Dolly Sah warn that a timeout doesn't mean an action failed, so a blind retry can repeat it.[10]
 - **Turn corrections into checks.** Lauren Tan advises making each correction "a deterministic check instead of adding another line to your rules".[11]
