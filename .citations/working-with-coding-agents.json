@@ -314,6 +314,182 @@
           "added": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": 44,
+      "url": "https://www.youtube.com/watch?v=LQx3MOnk_-E&t=377",
+      "title": "Kouros Aliabadi (ClearRoute) & Alex Madden (Trading Technologies), The AI productivity paradox, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "from what we've observed with working with a number of clients, especially in sort of like large software projects or where you have very like gnarly, complex, legacy environments, especially in sort of regulated enterprises,",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "writing the code probably only takes up about 20% of the time. Actually, the vast majority of the time, especially if you haven't invested in a a lot of, you know, the sort of fundamentals of platform engineering, it's going to be taken up by, you know, testing cycles. It's going to be a lot of compliance that has to happen. Just coordinating the release itself as well is going to be kind of uh you know, a lengthy exercise.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "url": "https://www.youtube.com/watch?v=QctpbjIWfU4&t=477",
+      "title": "Justin Reock (DX), Leadership in AI-assisted engineering, PlatformCon 2026 New York (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "the biggest payoffs are are coming to organizations who realize that generating code was never the bottleneck in the first place.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "url": "https://martinfowler.com/articles/sensors-for-coding-agents.html",
+      "title": "Birgitta Böckeler, Maintainability sensors for coding agents (martinfowler.com)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "can find missing assertions, by introducing small code mutations and checking whether the test suite catches them.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "url": "https://www.youtube.com/watch?v=yG-NYIjwNRs&t=950",
+      "title": "Liz Fong-Jones (Honeycomb), Why we auto-approve some pull requests, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "the agents were repeating this pattern because they'd seen it in our codebase and we really should have rooted it out from our codebase in the first place, but the agents were just blindly copy pasting this.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "we worked together to add a linter that automatically reformats that, that actually fails the build if there is one of these dangling uh dangling arguments.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "And now we don't have to fight the agents all the time because the agents are self enforcing",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "url": "https://www.youtube.com/watch?v=QlVaAZQopcc&t=836",
+      "title": "Liz Fong-Jones (Honeycomb), Olga Mirensky (Ping Identity) & Sean Huntley (Broadcom), Who's watching the agents?, PlatformCon 2026 Sydney panel (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "huge opportunity to have agents automate a lot of the toil, right? Like to do actions that are broadly speaking, right? Like we understand what needs to happen, right? Like and it's just a matter of of making sure that they're performing the actions that we that we requested.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "I worry a lot more about having handing agents more ambiguous and define problems where I don't know what the solution looks like.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "copy an existing workflow even when that hasn't been fully automated in the form of shell scripts, like as long as you have an English English description of it.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "url": "https://www.youtube.com/watch?v=vIpYdL1HRXc&t=816",
+      "title": "Bruno Passos & Mansi Mittal (Booking.com), Building the GenAI platform behind 3000+ developers, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "people were building a lot of capabilities that were actually staying within the isolation within the team.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "So we built a centralized hub skills repository where people can contribute those skills.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "this hub is not only limited to skills but we also store agents and profiles in there.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Again we do a lot of CI/CD validation. We also do life cycle management because we don't want to just treat this as a dumping ground. So we also do life cycle management. How many people are actually referencing those skills? How many people are actually um installing with skills? If any skill is not usable anymore, we delete it.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "And we do collect a lot of usage telemetry. We do circulate that data with everybody to build the trust",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "url": "https://www.youtube.com/watch?v=iUxIqfbOts4&t=282",
+      "title": "Kief Morris (Thoughtworks), Humans on the loop, not in it, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "not have that cognitive surrender um where we're just like you know you get the agent to kind of create a plan to build something and you read it I don't really understand it but yeah just go ahead and do it just do it right",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "url": "https://www.youtube.com/watch?v=QctpbjIWfU4&t=748",
+      "title": "Justin Reock (DX), Leadership in AI-assisted engineering, PlatformCon 2026 New York (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Whether that's agent markdown, whether it's cursor rules, whether it's copilot system prompt, doesn't really matter.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "The big takeaway here is to build the feedback loop. Somebody needs to gatekeep feedback from the engineering teams when models are misbehaving and then take that feedback and assimilate it into the system prompts, the durable prompts",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "contents of this are not as important as actually building the feedback loop.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "There just needs to be somebody who owns that and isn't accountable for keeping the durable prompts up to date.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "url": "https://www.youtube.com/watch?v=OWQaYeJePrU&t=739",
+      "title": "Patrick Debois (Tessl), Context is the new code: the context development lifecycle, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "that kind of observation right now is quite hard. It's anecdotal messaging on Slack.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "We can learn from agent logs, for example. If your agent is always arguing with your developers and you parse your logs and say, \"Over and over again, this asked this question.\" Oh, it's missing this piece of context.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "url": "https://www.youtube.com/watch?v=SomeXO3-NLk&t=1010",
+      "title": "Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "when you're in an interactive mode, human attention is just throttles how much you can do.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "84% of people are running one to two agents and it's a diminishing fraction of developers that are able to get higher than that.",
+          "added": "2026-12-11"
+        }
+      ]
     }
   ]
 }

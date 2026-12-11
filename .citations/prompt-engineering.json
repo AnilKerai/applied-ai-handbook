@@ -136,6 +136,18 @@
           "added": "2026-11-15"
         }
       ]
+    },
+    {
+      "id": 11,
+      "url": "https://www.youtube.com/watch?v=iUxIqfbOts4&t=1864",
+      "title": "Kief Morris (Thoughtworks), Humans on the loop, not in it, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "skills are useful, but scripts scripts and tools for agents to run are more effective than markdown telling it what to do. you know, a script that actually fails, um, is is more useful and also it's cheaper in tokens.",
+          "added": "2026-12-11"
+        }
+      ]
     }
   ]
 }

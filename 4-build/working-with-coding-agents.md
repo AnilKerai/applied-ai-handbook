@@ -29,6 +29,8 @@ Juergen Gutsch: "Errors agents do are my errors".[6]
 
 Writing code is no longer the slow part. Checking it is.
 Duolingo: "writing code isn't the hard part anymore, verifying it is."[2]
+From ClearRoute's clients, especially large, legacy and regulated enterprises, Kouros Aliabadi estimates that writing code probably takes only about 20% of the time, with testing cycles, compliance and release coordination taking most of the rest, especially where teams haven't invested in platform-engineering fundamentals (a consultancy's estimate).[44]
+Justin Reock (DX) argues that generating code was never the bottleneck in the first place.[45]
 A Harvard study of 655 firms (revised November 2026; observational data to August 2026) found coding agents raised pull requests by 35.7% but resolved issues by only 13.7% (borderline significant), while time from review submission to approval rose 56.1%.[4]
 Chris Shinkle of SEP, a firm that builds software for clients, treats "the joy's all gone. All I do all day is review code." as a sign a team is working in the wrong mode; SEP's principles include "verification before velocity" and chasing review bottlenecks.[1][39][40]
 Dexter Horthy (Factory): "AI cannot replace human judgment. It can only amplify our judgment".[7]
@@ -44,6 +46,7 @@ Write the spec, then check it.
 Rajath Kotyal (AWS) showed specs hiding conflicts, gaps and ambiguities such as *remove the record* (delete it, or hide it?): "Check the spec always before you pass it down to the agent."[10]
 McKenna Barlow (Microsoft) warns that if an agent "misunderstands a requirement, that same misunderstanding can actually show up in both places", code and tests.[11]
 She anchors new tests to the written requirements and breaks something on purpose to see whether the suite notices.[11]
+[Mutation testing](../1-understand/ai-glossary.md) automates that check, introducing small code mutations and checking whether the test suite catches them.[46]
 
 Plan in proportion to risk.
 Horthy scales planning to *expected pain*, the likelihood of a change times how hard it is to change later: plan schemas, not button colours.[7]
@@ -65,11 +68,13 @@ Anthropic's Claude Code team keeps these for people: whether to build at all, ri
 
 Foundations matter more with agents, not less.
 Lauren Tan calls the codebase a garden: agents copy the established pattern, so one workaround spreads like weeds.[14]
+Liz Fong-Jones (Honeycomb) saw agents blindly copying a hard-to-read argument pattern from Honeycomb's codebase, one the team should have rooted out first; a linter that fails the build on it now has the agents enforce it themselves.[47]
 She bans easily misused APIs, because "anything that requires nuance to use well often leads to slop."[14]
 
 Discovery and brownfield work differ.
 Justin McCarthy (Diffusion) says "please stop building software factories" for uncertain new products; point factories at brownfield work, where customers have shown what matters and the job is the same but faster, cheaper or safer.[15]
 *Better*, he adds, may need judgement and taste, so it may belong in discovery.[15]
+In operations, Liz Fong-Jones (Honeycomb) sees a big opportunity for agents to automate toil where the team understands what needs to happen, including a workflow not yet scripted as long as it is described in plain English, and worries much more about handing them ambiguous problems where she doesn't know what the solution looks like.[48]
 Armin Ronacher (Earendil): "It's very easy to basically create the Simpson car of all the features in a software."[16]
 
 Keep these for people; agents can research and draft, you decide:
@@ -100,11 +105,15 @@ Steve Yegge: "everything you say gets written into this append-only record and n
 His over-fenced agents did nothing overnight: "they put all these rules in place to make sure nothing bad ever happened and so nothing ever happened."[23]
 Anthropic's guidance for Claude Fable 5.2 agrees: cautious instructions that build up in memory, notes and instruction files make it ask for needless approvals; the fixes include deleting stale notes, naming the steps that need no approval and writing exceptions into *never* rules (vendor guidance).[22]
 
+Share skills deliberately.
+Because teams kept building capabilities that stayed within one team, Booking.com built a central hub for skills, agents and profiles: an organisation-wide folder and a teams folder, validation in CI, and usage telemetry shared openly to build trust; it tracks how many people reference and install each skill, and deletes skills no longer usable.[49]
+
 Recommendations:
 - Put in commands, non-obvious conventions, gotchas, where to look and what *done* means.
 - Leave out overviews the code already shows, task state, emphasis in capitals, and anything a check enforces.
 - Name the exact command or path, not a virtue such as *write good tests*.
 - Test changes on a few real tasks with and without them (see [Evals playbook: how to build and run evals for an AI feature or agent](evals-playbook.md)); prune after model upgrades; treat stale files as bugs.
+- Share skills from one place, each with an owner: validate them in CI, track use and retire the ones no longer used. Use shows adoption, not that a skill helps, so keep the with-and-without test too.
 
 ## 5. During the work
 
@@ -113,6 +122,7 @@ Dmitry Buykin (Maersk) stays below the point where there is more change than any
 
 Plan, then execute.
 In Gutsch's *wise coding*, the agent writes the plan; he then reviews every step and challenges the plan, sometimes with a second agent.[6]
+Kief Morris (Thoughtworks) warns against [cognitive surrender](../1-understand/ai-glossary.md): getting the agent to write a plan, reading it without really understanding it, and telling it to go ahead anyway.[50]
 
 Isolate each agent.
 Justin Yoo (Microsoft) separates the permission to run from the permission to reach: "we should start from a cloned workspace rather than a real codebase."[25]
@@ -128,7 +138,7 @@ Hallie's hooks exit with code 2 on a failed check, which sends the agent back to
 
 Recommendations:
 - One task, one branch, one worktree or sandbox per agent, fresh session each time.
-- Beyond small fixes, ask for a plan and read it. Correct the plan, not the code.
+- Beyond small fixes, ask for a plan and read it. Correct the plan, not the code, and don't approve a plan you don't understand.
 - Ask for evidence up front: commands with full output and exit codes, screenshots for UI, logs for behaviour.
 - If the agent loops, stop and re-plan.
 - How far an agent may act alone: [How much should an agent be trusted to do on its own?](../2-decide/how-much-autonomy-for-an-agent.md).
@@ -180,15 +190,19 @@ A ladder for each correction (my recommendation):
 1. First time: fix it.
 2. Second time: a skill, or a context line naming the command or path.
 3. Keeps happening, or matters: a lint rule, analyser, type, test or API change that makes it impossible.
-4. Log corrections and bring them to the team's regular review.
+4. Log corrections, including ones found in the agents' own session logs, and bring them to the team's regular review.
 
 SEP calls that review *deliberate iteration*, time set aside each week to discuss the tools;[1][41] the policy's monthly session is the minimum.
+Justin Reock (DX) advises a feedback loop for the durable prompts (agent markdown, Cursor rules, Copilot system prompts): someone gathers engineers' reports of models misbehaving and folds them into those prompts.[51]
+He puts building the loop ahead of what the prompts say, and wants someone who owns it and keeps the prompts up to date (a vendor executive's advice).[51]
+Patrick Debois (Tessl) suggests mining the agents' logs as well: an agent that keeps asking the same question, or keeps arguing with developers, points to a missing piece of context (a vendor's suggestion).[52]
 
 ## 8. Parallel agents and cost
 
 More agents help only if you can keep up.
 Ronacher: "human attention is for me at least the limiting factor."[16]
 Clauson found parallel sessions top out at two or three while you are the feedback loop: "if you make yourself the feedback loop, you are now the bottleneck."[31]
+Jellyfish's data on interactive, Claude Code-style work points the same way: Nicholas Arcolano reports that 84% of people run one or two agents at a time, and a diminishing fraction get beyond that (vendor data).[53]
 Yegge runs about 50 agents and found "the more agents I deploy, the more humans I need."[23]
 
 Newer evidence tempers these many-agent setups.
@@ -281,3 +295,13 @@ As a talk: [Talk: working with coding agents](talk-working-with-coding-agents.md
 [41] https://www.youtube.com/watch?v=qAME7NlVkvE&t=961 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
 [42] https://www.youtube.com/watch?v=qAME7NlVkvE&t=418 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
 [43] https://www.youtube.com/watch?v=qAME7NlVkvE&t=481 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[44] https://www.youtube.com/watch?v=LQx3MOnk_-E&t=377 — Kouros Aliabadi (ClearRoute) & Alex Madden (Trading Technologies), The AI productivity paradox, PlatformCon 2026 London (recording)
+[45] https://www.youtube.com/watch?v=QctpbjIWfU4&t=477 — Justin Reock (DX), Leadership in AI-assisted engineering, PlatformCon 2026 New York (recording)
+[46] https://martinfowler.com/articles/sensors-for-coding-agents.html — Birgitta Böckeler, Maintainability sensors for coding agents (martinfowler.com)
+[47] https://www.youtube.com/watch?v=yG-NYIjwNRs&t=950 — Liz Fong-Jones (Honeycomb), Why we auto-approve some pull requests, PlatformCon 2026 (recording)
+[48] https://www.youtube.com/watch?v=QlVaAZQopcc&t=836 — Liz Fong-Jones (Honeycomb), Olga Mirensky (Ping Identity) & Sean Huntley (Broadcom), Who's watching the agents?, PlatformCon 2026 Sydney panel (recording)
+[49] https://www.youtube.com/watch?v=vIpYdL1HRXc&t=816 — Bruno Passos & Mansi Mittal (Booking.com), Building the GenAI platform behind 3000+ developers, PlatformCon 2026 London (recording)
+[50] https://www.youtube.com/watch?v=iUxIqfbOts4&t=282 — Kief Morris (Thoughtworks), Humans on the loop, not in it, PlatformCon 2026 London (recording)
+[51] https://www.youtube.com/watch?v=QctpbjIWfU4&t=748 — Justin Reock (DX), Leadership in AI-assisted engineering, PlatformCon 2026 New York (recording)
+[52] https://www.youtube.com/watch?v=OWQaYeJePrU&t=739 — Patrick Debois (Tessl), Context is the new code: the context development lifecycle, PlatformCon 2026 London (recording)
+[53] https://www.youtube.com/watch?v=SomeXO3-NLk&t=1010 — Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)

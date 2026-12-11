@@ -22,6 +22,7 @@ as_of: "November 2026"
 I no longer treat prompt engineering as its own discipline.
 Writing the text is one part of choosing everything the model sees, which is [context engineering](context-engineering.md).
 Anything that must hold belongs in deterministic checks in the code around the model, not in the prompt.
+Kief Morris (Thoughtworks) offers a rule of thumb: skills are useful, but scripts and tools the agent runs are more effective than markdown telling it what to do, because a script that fails is more useful and costs fewer tokens.[11]
 The skill still matters: someone has to write the system prompt, the tool descriptions and the worked examples well.
 This page covers that skill, where it came from and the principles that still hold.
 
@@ -154,3 +155,4 @@ That assembly is context engineering rather than prompt engineering, so the harn
 [8] https://simonwillison.net/2025/Jun/27/context-engineering — Simon Willison, Context engineering
 [9] https://simonwillison.net/2022/Sep/12/prompt-injection — Simon Willison, Prompt injection attacks against GPT-3
 [10] https://arxiv.org/abs/2503.18813 — Debenedetti et al., Defeating Prompt Injections by Design (arXiv 2503.18813)
+[11] https://www.youtube.com/watch?v=iUxIqfbOts4&t=1864 — Kief Morris (Thoughtworks), Humans on the loop, not in it, PlatformCon 2026 London (recording)

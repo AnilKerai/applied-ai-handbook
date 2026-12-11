@@ -63,6 +63,8 @@ Anthropic says context "must be treated as a finite resource with diminishing ma
 A Chroma report of July 2025 tested 18 models and found that performance "degrades as input length increases, often in surprising and non-uniform ways", even on deliberately simple tasks.[11]
 Anthropic cites such studies under the name "context rot", and its guiding rule is to find "the smallest possible set of high-signal tokens that maximize the likelihood of some desired outcome".[2]
 Ajay Prakash (LinkedIn) says that beyond 30 tools agents generally slow down and perform worse, so LinkedIn replaced its full tool list with three tools: search for a tool or playbook, get its schema, then execute it.[17]
+Booking.com's Mansi Mittal describes a similar move in front of more than 46 Model Context Protocol (MCP) servers: its dynamic MCP selection exposes only two tools, discover and call.[22]
+In her demo with six servers and over 100 tools, tool definitions fell from 23.1% of the context window to 0.9% (Booking.com's figures).[23]
 Ricardo Ferreira (Redis) names context distraction (too much information) and context confusion (irrelevant data) among the problems he ran into building an Alexa skill.[18]
 
 **Write, select, compress and isolate.**
@@ -86,6 +88,11 @@ OpenAI says "Cache reuse requires the entire rendered prefix to match", and Anth
 Anthropic advises placing "static content (tool definitions, system instructions, context, examples) at the beginning of your prompt" and analysing cache hit rates regularly.[20]
 Lance Martin (Anthropic) suggests ordering a prompt from the most stable part to the least: system instructions and tools, then project memory, then session state, then each turn's messages.[21]
 He says that for Claude Code, Anthropic tracks the prompt cache hit rate "very very religiously", because it matters to the economics of the application.[21]
+
+**Treat shared context like code.**
+Patrick Debois (Tessl) looks past what one agent sees in a run to context as an artifact shared across an organisation, such as AGENTS.md rules and skills, and applies the software lifecycle to it: generate it, evaluate whether it is good, distribute it to teams and agents, and observe whether it works (a vendor's framing).[24]
+He calls this the [context development lifecycle](../1-understand/ai-glossary.md), and argues for sharing context as versioned packages pulled from a registry, not pasted into Slack.[24]
+I recommend versioning shared context files, testing each change with and without them (see the [Evals playbook](../4-build/evals-playbook.md)), sharing them from one place with an owner, and watching how they perform; [Working with coding agents](../4-build/working-with-coding-agents.md), section 4, covers what to put in them and one organisation's shared skills hub.
 
 ## Where it shows up in this handbook
 
@@ -125,3 +132,6 @@ Its [decision record on compaction](https://github.com/AnilKerai/model-harness/b
 [19] https://developers.openai.com/api/docs/guides/prompt-caching — OpenAI, Prompt caching (API guide)
 [20] https://platform.claude.com/docs/en/build-with-claude/prompt-caching — Anthropic, Prompt caching (Claude API documentation)
 [21] https://www.youtube.com/watch?v=ys6YQ2yfBpM&t=340 — Lance Martin (Anthropic), Your Old Prompts Are Making Claude Worse, AI Engineer YouTube channel
+[22] https://www.youtube.com/watch?v=vIpYdL1HRXc&t=688 — Bruno Passos & Mansi Mittal (Booking.com), Building the GenAI platform behind 3000+ developers, PlatformCon 2026 London (recording)
+[23] https://www.youtube.com/watch?v=vIpYdL1HRXc&t=742 — Bruno Passos & Mansi Mittal (Booking.com), Building the GenAI platform behind 3000+ developers, PlatformCon 2026 London (recording)
+[24] https://www.infoq.com/presentations/context-as-code-devops-agents — Patrick Debois (Tessl), Context is the New Code, QCon London 2026

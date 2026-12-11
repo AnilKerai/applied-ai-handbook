@@ -348,6 +348,86 @@
           "added": "2026-11-27"
         }
       ]
+    },
+    {
+      "id": 22,
+      "url": "https://www.youtube.com/watch?v=vIpYdL1HRXc&t=688",
+      "title": "Bruno Passos & Mansi Mittal (Booking.com), Building the GenAI platform behind 3000+ developers, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "as I said, we had more than 46 MCPS.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "we soon realized the context overload problem which is why we introduced the concept of dynamic MCP selection.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "So we just exposed two tools uh call tool and discover tool.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Discover tool actually figures out what is the right tool for LLM to be able to do the task.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "url": "https://www.youtube.com/watch?v=vIpYdL1HRXc&t=742",
+      "title": "Bruno Passos & Mansi Mittal (Booking.com), Building the GenAI platform behind 3000+ developers, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "If you're not using dynamic MCP capabilities, here you can see on screen that, imagine I have six MCP selected, it had more than 100 of tools.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "you can see 23.1% of our context window was already taken over by these MCP tools.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "as soon as we started using dynamic MCPS, the context window improved to 0.9%.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "url": "https://www.infoq.com/presentations/context-as-code-devops-agents",
+      "title": "Patrick Debois (Tessl), Context is the New Code, QCon London 2026",
+      "accessed": "2026-11-23",
+      "quotes": [
+        {
+          "text": "The Software Development Life Cycle is the Context Development Life Cycle.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "It's not context engineering, but it's more the context as an artifact.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "People have been putting rules, instructions.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "We're generating context. We're evaluating whether that context is good. We're distributing that to team members, the organization to agents, and then we'll observe whether that actually is working, yes or no, and based on the feedback we get, we improve or generate and come back.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Most people, if they do share it, could be that they copy and paste it on Slack. I'm not talking about that. That's not sharing.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "In this case, we're just having registries of context that we pull. A simple install this context in this project, version blah.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "it's an artifact, so we version that",
+          "added": "2026-12-11"
+        }
+      ]
     }
   ]
 }

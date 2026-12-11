@@ -456,6 +456,70 @@
           "added": "2026-11-15"
         }
       ]
+    },
+    {
+      "id": 28,
+      "url": "https://www.youtube.com/watch?v=iUxIqfbOts4&t=1573",
+      "title": "Kief Morris (Thoughtworks), Humans on the loop, not in it, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "my kind of premise and what I've been experimenting with is using a pipeline as an operability harness.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "We now say also run the stages in the pipeline um to make sure it deploys um and that you know we can run the tests on the deployed software",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "I haven't done this, but we can, um, you know, point it at production, tell the agent, put it, you know, deploy it in into production, make it live, look at the logs, use that to judge if something needs to be changed and kind of, you know, loop on that. Um, again, this is aspirational.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "saying like I'm not saying do this, you know, today with with software that you necessarily care about.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "url": "https://www.youtube.com/watch?v=KQMxsCpBETg&t=715",
+      "title": "Florian Mair (Dynatrace), Observability as the safety net for AI-written code, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "we let the agent deploy the code. The agent is testing the code, observing it, and based on the observation, it's introducing new changes, making improvements,",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "So, this feedback pipeline, I define it as a skill in my code base.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "url": "https://www.youtube.com/watch?v=iUxIqfbOts4&t=1731",
+      "title": "Kief Morris (Thoughtworks), Humans on the loop, not in it, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "that gets expensive especially when you're using cloud because I'm building and tearing down and agents building and tearing down environments willy-nilly.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "it's very rare that they like write infrastructure code and then it works",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "we need to work on better local testing better local emulation um this is a you know a challenge we're not there yet",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "they they just loop on the failures right let me try this let me try this",
+          "added": "2026-12-11"
+        }
+      ]
     }
   ]
 }

@@ -73,10 +73,14 @@ In Böckeler's framing, guides are feedforward controls that "anticipate the age
 She also splits controls by how they run: her computational controls are "deterministic and fast, run by the CPU", such as "Tests, linters, type checkers, structural analysis".[6]
 Her inferential controls, such as AI code review and "LLM as judge", are "Slower and more expensive; results are more non-deterministic."[6]
 Böckeler's split resembles two of the grader types in Anthropic's account of agent evaluations, which "typically combine three types of graders: code-based, model-based, and human".[3][6]
+Kief Morris (Thoughtworks) has been experimenting with the delivery pipeline as an *operability harness*: before reporting back, the agent also runs the pipeline stages, deploys, and runs tests on the deployed software (his own experiments).[28]
+Florian Mair (Dynatrace) demonstrates a similar loop, written as a skill: the coding agent deploys its code, tests it, observes it at runtime and makes changes based on what it sees (a vendor engineer's demo).[29]
 
 **What can go wrong.**
 Böckeler argues that either half alone fails: "Separately, you get either an agent that keeps repeating the same mistakes (feedback-only) or an agent that encodes rules but never finds out whether they worked (feed-forward-only)."[6]
 Where a sensor is an LLM judge, Zheng et al.'s study of such judges names "position, verbosity, and self-enhancement biases, as well as limited reasoning ability".[10]
+Morris's deployment loop has its own problems: agents rarely write infrastructure code that works, loop on failures, and building and tearing down cloud environments got expensive; he says local testing and emulation are not there yet.[30]
+Pointing it at production he calls aspirational, something he hasn't done and doesn't advise for software you care about.[28]
 I recommend a computational sensor wherever one can answer the question, and an inferential one only where judgement is needed.
 I also recommend turning each repeated mistake into a guide or a computational check, using the ladder in [Working with coding agents](../4-build/working-with-coding-agents.md), section 7.
 
@@ -216,3 +220,6 @@ Four of the harness's decision records explain specific choices:
 [25] https://arxiv.org/html/2503.18813v2 — Debenedetti et al., Defeating Prompt Injections by Design, HTML of version 2 (arXiv 2503.18813v2)
 [26] https://arxiv.org/abs/2503.18813v2 — Debenedetti et al., Defeating Prompt Injections by Design, version 2 (arXiv 2503.18813v2)
 [27] https://platform.claude.com/docs/en/build-with-claude/context-editing — Anthropic, Context editing (Claude API docs)
+[28] https://www.youtube.com/watch?v=iUxIqfbOts4&t=1573 — Kief Morris (Thoughtworks), Humans on the loop, not in it, PlatformCon 2026 London (recording)
+[29] https://www.youtube.com/watch?v=KQMxsCpBETg&t=715 — Florian Mair (Dynatrace), Observability as the safety net for AI-written code, PlatformCon 2026 (recording)
+[30] https://www.youtube.com/watch?v=iUxIqfbOts4&t=1731 — Kief Morris (Thoughtworks), Humans on the loop, not in it, PlatformCon 2026 London (recording)
