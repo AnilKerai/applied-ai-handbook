@@ -344,6 +344,14 @@
         {
           "text": "Figure 1 is a visualization that shows our best estimates about the impact of adopting AI",
           "added": "2026-12-11"
+        },
+        {
+          "text": "We see that the effect on delivery throughput is small, but likely negative",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "The negative impact on delivery stability is larger",
+          "added": "2026-12-11"
         }
       ]
     },
