@@ -40,7 +40,7 @@ Tick every item before the first production run, and file the evidence with the 
 - **Put the trace ID on the business record.** Iyer saves it with the business records, returns it with every response and records an explicit final status.[1] Girish Konda (Microsoft) gives every run a named end state, and treats a timeout as unknown.[2]
 - **Use one telemetry standard.** Claude Code now emits OpenTelemetry GenAI attributes and records whether its auto-mode classifier or a permission rule decided each tool call.[3] Send AI spans to the same store as the rest of the telemetry.
 - **Track cost and tokens per outcome.** Cecil Phillip (Temporal) checkpoints each model and tool call so a crashed run resumes: "The last thing you want to do is to reissue that prompt and use those tokens again."[4] Microsoft's AI Gateway sets token and money budgets per client.[5] Report cost per successful business outcome, failed runs included.
-- **Log what the agent did and who decided.** Yvonne Carlson's principles include logging what agents actually access and do.[6] Juergen Gutsch logs every message.[7] Microsoft's SRE Agent shows the queries it ran: "it's good to look at those queries and second guess the agent".[5]
+- **Log what the agent did and who decided.** Yvonne Carlson's principles include logging what agents actually access and do.[6] Juergen Gutsch logs every message.[7] Microsoft's SRE Agent shows the queries it ran: "it's good to look at those queries and second guess the agent".[5] A panellist treats the model's reasoning summaries as a debugging aid, not an audit record, because they come out of the model and can't be trusted.[31]
 - **Keep sensitive data out of logs.**
   - Iyer keeps telemetry (where the time went) apart from the business audit (what was committed), protecting each for its purpose.[1]
   - Paul Yuknewicz's (Microsoft) sandboxed tool redacted social security numbers before the model saw them.[8] Gutsch: "the LLM should not know any credentials".[7]
@@ -56,13 +56,13 @@ Tick every item before the first production run, and file the evidence with the 
   - Porter's observability means "being able to recover and replay and catch drift before an incident"; one production-line system was monitored for 52 weeks.[10]
   - Stale data will "quietly give you the wrong answers".[10] Konda tags each fact with source version and time, and decisions use only facts within a freshness limit.[2]
   - Alert when input mix, refusals or tool errors shift, and when a source goes stale.
-- **Re-run evals on every model or prompt change.** Armin Ronacher tracks corrections, aborts and 90th-percentile run time across model upgrades.[11] The method, including when to re-run, is in [Evals playbook: how to build and run evals for an AI feature or agent](../4-build/evals-playbook.md) (sections 6 and 8).
+- **Re-run evals on every model or prompt change.** Armin Ronacher tracks corrections, aborts and 90th-percentile run time across model upgrades.[11] Another panellist argues that stored runs let a team see how a different model, harness or prompt would behave from the same start, and that without them it can't tell whether it is getting better or worse.[32] The method, including when to re-run, is in [Evals playbook: how to build and run evals for an AI feature or agent](../4-build/evals-playbook.md) (sections 6 and 8).
 
 ## 4. Control levers
 
 On-call should be able to pull each lever in minutes, without a deploy, and each should be rehearsed.
 
-- **Kill switch per capability.** Gutsch's agent has a kill switch.[7] Harvey's automations switch off after five consecutive failures and can carry a budget or expiry, "because when no one's watching, an agent can start thousands of tasks too."[12] Make it possible to turn off one capability, such as sending email, without taking the feature down.
+- **Kill switch per capability.** Gutsch's agent has a kill switch.[7] Liz Fong-Jones (Honeycomb) wants a lever to stop the factory: turning off the feature flag for whatever just rolled out, without waiting for a new release; if reliability targets start slipping, she says the team may need to pause and work out what contributed.[33] Harvey's automations switch off after five consecutive failures and can carry a budget or expiry, "because when no one's watching, an agent can start thousands of tasks too."[12] Make it possible to turn off one capability, such as sending email, without taking the feature down. A panellist's test for running agents includes whether one can be killed safely, so that things fail over, not just stopped.[34]
 - **Rate and cost caps.**
   - Joey Wang (Harvey) advises capping what an agent or a person can start.[12] One engineer's ~950 tasks stalled everyone within about three hours, which led to a fair launch queue.[12]
   - Gateway budgets change without redeploys: "I'll never redeploy my back ends or my front ends to do it."[5]
@@ -109,7 +109,7 @@ On-call should be able to pull each lever in minutes, without a deploy, and each
 
 - **Model upgrades and swaps are releases.**
   - Porter makes the model the easiest part to replace, then re-evaluates after a swap.[10] *Newer evidence:* HarnessDev found harness gains depend strongly on the model running them; one harness fell from 69.3 to 33.0 under a different model (the paper's numbers).[24] So the model is replaceable in the architecture, but prompts, skills and tools tuned to it may not transfer.
-  - Vendors retire modes at short notice: one fast mode was deprecated on 30 October 2026 for removal on 30 November 2026, with no fallback.[25]
+  - Vendors retire modes at short notice: one fast mode was deprecated on 30 October 2026 for removal on 30 November 2026, with no fallback.[25] Gene Kim recalls a model his long-running agents relied on being shut down on the day a ten-day sunset was announced; his lesson is not to depend on any one model provider.[35]
   - Pin model versions, track retirement dates, and test a new model on the eval set and shadow live traffic before switching.
 - **Prompts and skills are code.** They live in version control, take Risky-tier review under [Agent-written pull requests and agent autonomy](agent-pr-policy.md) and ship through the normal pipeline.
   - The Sahs warn that "an agent can become more capable while becoming less recoverable."[21] So a prompt, tool or skill change should also pass a recovery check.
@@ -187,3 +187,8 @@ Andrew Finch (Sonar) says the software factory "runs dim, not dark": people stay
 [28] https://ai.engineer/code/2026/talks/steve-yegge — Steve Yegge (independent), Software Factories: Escape from Trash Mountain, AI Engineer Code Summit 2026
 [29] https://www.anthropic.com/engineering/claude-code-auto-mode — Anthropic, Claude Code auto mode
 [30] https://www.infoq.com/presentations/claude-sre-incidents — Alex Palcuie (Anthropic), Can Claude Fix Itself? Using LLMs for Incident Response, QCon London 2026
+[31] https://www.youtube.com/watch?v=QlVaAZQopcc&t=1187 — Liz Fong-Jones (Honeycomb), Olga Mirensky (Ping Identity) & Sean Huntley (Broadcom), Who's watching the agents?, PlatformCon 2026 Sydney panel (recording)
+[32] https://www.youtube.com/watch?v=QlVaAZQopcc&t=1268 — Liz Fong-Jones (Honeycomb), Olga Mirensky (Ping Identity) & Sean Huntley (Broadcom), Who's watching the agents?, PlatformCon 2026 Sydney panel (recording)
+[33] https://www.youtube.com/watch?v=yG-NYIjwNRs&t=1466 — Liz Fong-Jones (Honeycomb), Why we auto-approve some pull requests, PlatformCon 2026 (recording)
+[34] https://www.youtube.com/watch?v=U54TrYaeeys&t=1084 — Jovana Dunisijevic (Atlassian), Sarndeep Nijjar (ClearRoute), Brad McCoy (Cuscal) and others, The future of platform engineering, PlatformCon 2026 Sydney panel (recording)
+[35] https://www.youtube.com/watch?v=ek8uHQOGodg&t=1897 — Gene Kim, Jackson Aimiuwu (AWS), Sam Barlien and others, AI didn't remove the bottleneck. It moved it (panel), Platform Engineering channel (recording)

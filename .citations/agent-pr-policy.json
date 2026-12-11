@@ -248,6 +248,218 @@
           "added": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": 39,
+      "url": "https://www.youtube.com/watch?v=Qjw0PSoVsJk&t=1269",
+      "title": "Eric Paulsen (Coder), AI governance for developers: deploying autonomous coding agents, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "define those approval gates, right? So, before any agent runs, who is signing off on this? Who is signing off on the plan as well as who is reviewing the code and pushing it uh, into production.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "url": "https://www.youtube.com/watch?v=iUxIqfbOts4&t=1855",
+      "title": "Kief Morris (Thoughtworks), Humans on the loop, not in it, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "skills are useful, but scripts scripts and tools for agents to run are more effective than markdown telling it what to do. you know, a script that actually fails, um, is is more useful and also it's cheaper in tokens.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "url": "https://www.youtube.com/watch?v=QlVaAZQopcc&t=566",
+      "title": "Liz Fong-Jones (Honeycomb), Olga Mirensky (Ping Identity) & Sean Huntley (Broadcom), Who's watching the agents?, PlatformCon 2026 Sydney panel (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "there's just simple things like a network request required to go through, for example, an agent gateway that is governing our platform, but the network path allows the agent to skip and not go through that gateway, right? So it's just configuration controls and little oopsies that we just need to get right.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "url": "https://www.youtube.com/watch?v=yG-NYIjwNRs&t=1041",
+      "title": "Liz Fong-Jones (Honeycomb), Why we auto-approve some pull requests, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "I made a mistake a couple of months ago. I told the principal engineer on my team like, hey, I spent 15 minutes on this with Claude. Here's the pull request. He interpreted it as Liz is disrespecting my time by sending me something that she's barely reviewed.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "What I meant instead was I am not super committed to this approach. I've prototyped it. Feel free to say no and to tell me to toss it and start over again,",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "So we need to be really clear about what are we asking of people? What's the level of review we're asking for? How much after it was put into the artifact to begin with and how much time are we asking of them?",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "url": "https://www.youtube.com/watch?v=KQMxsCpBETg&t=757",
+      "title": "Florian Mair (Dynatrace), Observability as the safety net for AI-written code, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "So, this feedback pipeline, I define it as a skill in my code base. And what it's doing, it's has several stages. It's running a deploy step. So, the deploy step is its own skill, and it has a script associated how to deploy all of my codes to AWS.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "You should deploy to a sandbox, and run it on a local container, whatever is suitable for your workload, doesn't really matter.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "So, we're executing some testing scripts, we're generating some load, generating requests, and so on. Of course, this cannot be production level load test, but we should already try to come close as possible. So, maybe fire a lot of parallel requests, some bad requests, whatever we can do.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "we're using Dynatrace DT CLI, which is basically the CLI tool to access observability in Dynatrace. So, we're not opening up a UI or the agent is not opening up a UI. We are getting the runtime truth via CLI commands.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "url": "https://www.youtube.com/watch?v=KQMxsCpBETg&t=982",
+      "title": "Florian Mair (Dynatrace), Observability as the safety net for AI-written code, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "So, for this demo, I set it up manually that I need to confirm any changes. But, what did it find? It's It found that, \"Hey, there is no next token pagination loop per user.\" So, it's we're actually truncating the output. And this was exactly the issue that I showed you before. And we are returning maximum of 50 orders. And we are not going ahead and fetching the next page.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "url": "https://www.youtube.com/watch?v=KQMxsCpBETg&t=671",
+      "title": "Florian Mair (Dynatrace), Observability as the safety net for AI-written code, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "We see every user returns maximum of 50 orders. And there was no test that caught it, no code review, no human would have seen it. And there was also no skill about it, simply because we didn't know.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "url": "https://www.youtube.com/watch?v=yG-NYIjwNRs&t=573",
+      "title": "Liz Fong-Jones (Honeycomb), Why we auto-approve some pull requests, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "a finite number of engineers, about a hundred in our organization,",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "we cannot review two to three times as much code with equal rigor as we did before.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "we've realized that some pull requests require very minimal or no review and other pull requests require very detailed review.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "url": "https://www.youtube.com/watch?v=KY7kUeDHOsY&t=2118",
+      "title": "Glenn Darkin (ClearRoute; name from captions), Evaluating the agentic platform (workshop), PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "When it comes to then code reviewing it, it it failed it. I took then the response in the code review, gave that back to Claude and said, \"Hey, look, this is what I said as a code review. This is failed. Can you please uh investigate it?\" Of course, like that's not a failure. This is hallucinated. And the reason why it was hallucinating was it only had the git diff. It didn't have the full source code. Okay. So this is an example of a false positive.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "it was PR71. It's been labeled. It was expected as a pass. Uh it's a false positive. Um the grading against it. Uh it's got the diff. So I can now rerun this test now that I've also updated it. uh the the agent to have the full source code. I've pulled in the source code for that particular one. I can now re-execute the agent against that test and see that it's improved over time, right? Because I've added more tool calls to it.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "url": "https://www.youtube.com/watch?v=yG-NYIjwNRs&t=597",
+      "title": "Liz Fong-Jones (Honeycomb), Why we auto-approve some pull requests, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "So by pulling out specific categories of uh reviews, for instance, uh dependency upgrades where, let's be honest, there's so many dependency updates that are from security these days that you can't keep up with it at all, right? Like that it was toil and that the bots would do a better job of more reliably evaluating whether a dependency was safe to merge, and of course we trusted in our CI as well.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Like those are all things that can be routinely and automatically approved.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "we're aiming to have 25% of our pull requests automatically approved. We're not there yet. We're probably at more like 5%, but we're slowly getting there.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "url": "https://www.youtube.com/watch?v=yG-NYIjwNRs&t=1149",
+      "title": "Liz Fong-Jones (Honeycomb), Why we auto-approve some pull requests, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "So one technique that we've done is we've encouraged either the submitter of the pull request or the reviewer to apply a tag that said this was toil. This was toil to review. I should not have been asked to to approve this. Or I think, as the author of this, this should not require manual review.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "So this requires, importantly, both people to agree, right? Because before you submit, if your peer reviewer added auto approve, you can take it off and say, actually, no, I valued having your review.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "So what we're going to do is we're going to take that information and use that to train and to learn which pull requests are safe to automatically merge.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "So it means that anything that actually lands in our repo with the auto approved tag is something that humans have vetted and decided this is something that the machine should automatically approve going forward.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "url": "https://www.youtube.com/watch?v=gqeg1AfDf8k&t=476",
+      "title": "Andrew Dawson (Depot), Your CI sucks: fixing the bottlenecks in the age of AI, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "conformance job failed, which we knew was going to happen. So, we get a nice error message right away on what failed. We know that the one job failed and it took 35 seconds.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "I have a nice summary of the exact line that the issue happened with. Gives you a nice summary of why the CI job failed. And now the great thing is it can pass that information back to my agent that's working on my local VS Code Cloud plugin. So, now this agent has the information and you can see it's using Depot CI status to inspect the failed run. Depot CI diagnose. And it's going to go and fix that and then run another test to validate.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "url": "https://www.youtube.com/watch?v=ZYGrm-M2hWU&t=375",
+      "title": "Brendan Hopper (Commonwealth Bank of Australia), What is swarm engineering?, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "the constraint has actually moved from writing code to reading code. And that's really tough because most engineers I talk to would prefer to write code than read code. And reading code actually has a much higher cognitive load.",
+          "added": "2026-12-11"
+        }
+      ]
     }
   ]
 }

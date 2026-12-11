@@ -36,6 +36,8 @@ Basis: Duolingo: "writing code isn't the hard part anymore, verifying it is."[16
 5. **The code wins over the description.** Gates judge the diff and tool output, not the agent's summary.
 6. **Humans own merges and outcomes.** A named person is accountable for every agent change.
 
+Basis: Eric Paulsen (Coder) advises settling, before any agent runs, who signs off the plan, who reviews the code and who pushes it to production (a vendor view).[39]
+
 ## 3. Context files and skills
 
 - Context files (AGENTS.md, CLAUDE.md, Copilot instructions, Cursor rules) MUST hold only what an agent cannot learn from the code. Rules SHOULD name the exact command or path.
@@ -48,6 +50,7 @@ Basis: Duolingo: "writing code isn't the hard part anymore, verifying it is."[16
 Basis:
 - Lydia Hallie (Anthropic) advises keeping CLAUDE.md to what the model cannot see in the code, without IMPORTANT-style rules.[7]
 - Lauren Tan, on correcting an agent: "think about how you can make that a deterministic check instead of adding another line to your rules".[2]
+- Kief Morris (Thoughtworks) finds scripts and tools the agent runs more effective than markdown telling it what to do: a failing script is more useful, and cheaper in tokens.[40]
 - Cam Soper (Pulumi) concluded that a rule in an agent's instructions is no more than a suggestion.[8]
 - Nikolay Petrov found larger frontier models already knew about 70% of skills' general ideas but only 22% of the details; Microsoft's .NET team scores each of its published skills with and without it, per model.[9][10]
 - Ayush Bhardwaj made a flag do nothing, yet agents passed it in 95 of 95 searches because a skill said to.[11]
@@ -72,6 +75,7 @@ Basis:
 - Justin Yoo (Microsoft) separates "the permission to run, which is approval side, and the permission to reach, which is the boundary side".[3]
 - Hallie layers deny rules, an OS sandbox and secret-free cloud sessions: "this machine is disposable, but the things that leave it aren't."[7]
 - Yvonne Carlson's principles include least privilege, time-bound credentials, default-deny boundaries, logging and sandboxes.[13]
+- A panellist gives a simple slip from pilot to production: requests meant to go through an agent gateway, where the network path lets the agent skip it.[41]
 - The NuGet team: "every package that you restore is code that you choose to trust."[14]
 
 **Current practice notes.**
@@ -90,7 +94,7 @@ The merge gate MUST check that each PR carries:
 - **Scope:** the diff stays within the paths allowed for the task, or the gate fails it.
 - **Requirements traceability:** each requirement in the ticket maps to the test or evidence covering it.
 - **Runtime proof** for UI or behaviour changes: screenshots, a recording, logs or a preview environment.
-- **Provenance:** tool, model and owner, and a description built from the run's records under a short human summary.
+- **Provenance:** tool, model and owner, and a description built from the run's records under a short human summary that says how much effort went in and what level of review is wanted (a prototype to reject, or a change to approve).
 
 Where description and code disagree, the code wins; reviewers MUST read the diff and tool output first.
 
@@ -100,6 +104,7 @@ Basis:
 - Stephen and Cassandra Chin say an agent writing a PR description from its own session "gets more and more inaccurate as it goes along".[15]
 - Duolingo closes test-writing agent PRs touching any file that "isn't a test, a mock, a fake, or a stub", because "agents sometimes take the shortest path to green CI."[16]
 - McKenna Barlow (Microsoft) warns that a misread requirement can "show up in both places", code and tests.[17]
+- Liz Fong-Jones (Honeycomb) told her principal engineer she had spent 15 minutes on a PR with Claude, meaning a prototype he could reject; he read it as disrespect for his time.[42] Her lesson is to be clear what level of review is asked for and how much effort went in.[42]
 
 **Current practice notes.**
 AWS's emulator agents build against fidelity tests verified on real AWS, and deterministic checks stop them touching code they shouldn't (vendor account).[24]
@@ -107,6 +112,7 @@ Google's /teamwork checks results with *falsifiers* such as unmodified test suit
 The tool agent-roast blocks commits that weaken tests, but a quarter to seven in eight of its blocks on untuned repositories were false alarms, varying by sample, and AI-signed commits weakened checks no more often than others (author's counts).[26]
 That tempers Duolingo's view, so such tools are reviewer signals; path allow-lists stay the gate.
 Simon Willison puts a short human-approved summary above the agent's write-up, labelled with the model.[36]
+In a Dynatrace demo, Florian Mair's coding agent deployed the code, generated load and read the telemetry through Dynatrace's command-line tool, then found a missing pagination loop, capping each user at 50 orders, that no test or code review had caught (one constructed vendor demo).[43][44][45]
 
 ## 6. Review by risk tier
 
@@ -125,6 +131,7 @@ Reviewers:
 
 Basis:
 - Hallie's team tiers review by risk: docs and copy need no person, ordinary changes perhaps one reviewer, and risky changes might need two.[7]
+- Liz Fong-Jones (Honeycomb): with about a hundred engineers and two to three times as much code, Honeycomb can't review everything with equal rigour, so some PRs get minimal or no review and others very detailed review.[46]
 - Robinhood reports about 60% of pipeline PRs merging without human review at about a 2% miss rate: "None found is not the same as none exist".[5]
 - ZoomInfo reports its LLM judge was right only 65% of the time; shown a claim and a failed tool call, "it went with the story."[19]
 - Factory's risk judge "reads its policy from our mainline branch so that the change can't rewrite the rules that it's being judged by."[20]
@@ -132,6 +139,11 @@ Basis:
 
 **Current practice notes.**
 A 2026 paper let reviewers overrule only with a mechanically valid violation and a compliant repair, sharply cutting wrongly replaced correct proposals; it used two locally run open-weight models on non-coding tasks, so the rule that a block cites the failing check or broken rule is a SHOULD, not a MUST.[33]
+In a demo app in a ClearRoute workshop, a code-review agent that had only the git diff failed a correct change, a false positive; the presenter gave it the full source code and more tool calls, and says the case can now be re-run against the updated reviewer.[47]
+So a fresh context needn't mean the diff alone: let the AI reviewer read the code around the change.
+Honeycomb goes the other way on dependencies: it pulls out categories of PR for automatic approval, dependency upgrades among them.[48] Liz Fong-Jones calls reviewing the many security bumps toil, says the bots would do a better job of judging whether a dependency is safe to merge, and adds that Honeycomb trusted its CI too.[48]
+It aims to auto-approve a quarter of its PRs and is at about 5% (its own counts; no outcome figures, and the PRs aren't said to be agent-written).[48]
+Without outcome data, dependencies stay Risky here, and the cooldown in section 4 still applies.
 
 ## 7. Autonomy levels
 
@@ -153,10 +165,13 @@ Promotion, per action and area, MUST meet all of these:
 
 Demotion is immediate, by at least one level, after a traced incident or revert, a month below the human regret-free baseline (a suggested window), or any attempt to get round a gate. A major model or tool change SHOULD trigger a review of levels.
 
+Author and reviewer MAY each mark a PR as one that didn't need human review; keep the mark only when both agree, and use the marked PRs as labelled examples for any later auto-approval rule, within the limits above.
+
 Basis:
 - Meta promotes its on-call agent from investigating (L1) to approved drafts (L2) to low-criticality work alone (L3), per action, asking how costly a mistake would be and how easy it would be to catch. Even at L3, its code fixes land only through normal review and CI.[4]
 - Factory sets levels per workstream: its L1 drafts specs and PRs but pauses for a human at the spec, the PR and the merge; its L4 auto-merges only once agent PRs break things less often than human ones, measured as "the regret-free merge rate, the share of changes that merge and never need a revert or a follow-up fix."[20]
   Factory's levels are its own scale: its L1 is close to L2 here, not this policy's read-only L1.
+- Honeycomb lets either a PR's author or its reviewer tag it as toil that shouldn't have needed manual review, and the tag lands only if both agree; Liz Fong-Jones says the tagged PRs will then be used to learn which PRs are safe to merge automatically, a plan rather than a result.[49]
 
 ## 8. After merge and recovery
 
@@ -171,6 +186,7 @@ Basis:
 - Duolingo: "We cap that whole loop at five attempts, past that we close the PR rather than trying to fix it forever." It closes PRs with a merge conflict, or open about three weeks, as stale.[16]
 - Uber reports AI-driven volume pushed P95 time to land from 30 minutes to three to four hours; with relaxed guarantees, "main can now be broken".[22]
 - Tanmay Sah: "A timeout tells us that the response didn't arrive, not that the operation failed."[23]
+- In a Depot demo of its own product, Andrew Dawson's Claude agent read a failed CI job's summary through Depot's command-line tool, then set about fixing the code and re-running the test.[50]
 
 ## 9. Metrics
 
@@ -196,6 +212,7 @@ Basis: the principles of SEP, a firm that builds software for clients, include "
 ## 11. Rationale and sources
 
 Several practitioners report that writing code with agents is no longer the hard part and checking it is the bottleneck.[1][16][38]
+Brendan Hopper (Commonwealth Bank of Australia) describes the constraint as having moved from writing code to reading it.[51]
 Instructions are suggestions, so the safeguards that held lived in the environment and the gates.[8][7]
 Checks worked best when grounded in the real system and out of the agent's reach.[24][25]
 Autonomy rose per action or workstream, on measured results.[4][20]
@@ -243,3 +260,16 @@ Most figures are practitioner or vendor claims without controlled baselines.
 [36] https://simonwillison.net/2026/Nov/9/details-summary — Simon Willison, Hide your slop PR descriptions behind details/summary
 [37] https://www.youtube.com/watch?v=qAME7NlVkvE&t=961 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
 [38] https://www.youtube.com/watch?v=qAME7NlVkvE&t=987 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[39] https://www.youtube.com/watch?v=Qjw0PSoVsJk&t=1269 — Eric Paulsen (Coder), AI governance for developers: deploying autonomous coding agents, PlatformCon 2026 London (recording)
+[40] https://www.youtube.com/watch?v=iUxIqfbOts4&t=1855 — Kief Morris (Thoughtworks), Humans on the loop, not in it, PlatformCon 2026 London (recording)
+[41] https://www.youtube.com/watch?v=QlVaAZQopcc&t=566 — Liz Fong-Jones (Honeycomb), Olga Mirensky (Ping Identity) & Sean Huntley (Broadcom), Who's watching the agents?, PlatformCon 2026 Sydney panel (recording)
+[42] https://www.youtube.com/watch?v=yG-NYIjwNRs&t=1041 — Liz Fong-Jones (Honeycomb), Why we auto-approve some pull requests, PlatformCon 2026 (recording)
+[43] https://www.youtube.com/watch?v=KQMxsCpBETg&t=757 — Florian Mair (Dynatrace), Observability as the safety net for AI-written code, PlatformCon 2026 (recording)
+[44] https://www.youtube.com/watch?v=KQMxsCpBETg&t=982 — Florian Mair (Dynatrace), Observability as the safety net for AI-written code, PlatformCon 2026 (recording)
+[45] https://www.youtube.com/watch?v=KQMxsCpBETg&t=671 — Florian Mair (Dynatrace), Observability as the safety net for AI-written code, PlatformCon 2026 (recording)
+[46] https://www.youtube.com/watch?v=yG-NYIjwNRs&t=573 — Liz Fong-Jones (Honeycomb), Why we auto-approve some pull requests, PlatformCon 2026 (recording)
+[47] https://www.youtube.com/watch?v=KY7kUeDHOsY&t=2118 — Glenn Darkin (ClearRoute; name from captions), Evaluating the agentic platform (workshop), PlatformCon 2026 (recording)
+[48] https://www.youtube.com/watch?v=yG-NYIjwNRs&t=597 — Liz Fong-Jones (Honeycomb), Why we auto-approve some pull requests, PlatformCon 2026 (recording)
+[49] https://www.youtube.com/watch?v=yG-NYIjwNRs&t=1149 — Liz Fong-Jones (Honeycomb), Why we auto-approve some pull requests, PlatformCon 2026 (recording)
+[50] https://www.youtube.com/watch?v=gqeg1AfDf8k&t=476 — Andrew Dawson (Depot), Your CI sucks: fixing the bottlenecks in the age of AI, PlatformCon 2026 (recording)
+[51] https://www.youtube.com/watch?v=ZYGrm-M2hWU&t=375 — Brendan Hopper (Commonwealth Bank of Australia), What is swarm engineering?, PlatformCon 2026 (recording)

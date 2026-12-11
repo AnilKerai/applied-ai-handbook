@@ -364,6 +364,122 @@
           "added": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": 17,
+      "url": "https://www.youtube.com/watch?v=QlVaAZQopcc&t=1497",
+      "title": "Liz Fong-Jones (Honeycomb), Olga Mirensky (Ping Identity) & Sean Huntley (Broadcom), Who's watching the agents?, PlatformCon 2026 Sydney panel (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "So I think that there are many different ways to arrive at the same outcome, right? So an agent might patch the servers in a different order if it were given a second go at it,",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "So you know it doesn't matter which one you pick as long as at the end of the day the validation test is if I send the the Mudra certificate, does it actually refuse it or not, right? So so as long as we have a deterministic definition of done, I I don't think it matters that it's non-deterministic.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "url": "https://www.youtube.com/watch?v=QlVaAZQopcc&t=719",
+      "title": "Liz Fong-Jones (Honeycomb), Olga Mirensky (Ping Identity) & Sean Huntley (Broadcom), Who's watching the agents?, PlatformCon 2026 Sydney panel (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "the guard rails should always live outside the model. You can't ask model to self-police it and uh please behave and don't make mistakes.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "url": "https://www.youtube.com/watch?v=ZYGrm-M2hWU&t=116",
+      "title": "Brendan Hopper (Commonwealth Bank of Australia), What is swarm engineering?, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "this is my personal research and I'm going philosophical.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "url": "https://www.youtube.com/watch?v=ZYGrm-M2hWU&t=1040",
+      "title": "Brendan Hopper (Commonwealth Bank of Australia), What is swarm engineering?, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "one of the agents decided to make a change to how the proxy system was working. And it didn't do it atomically. And so every time they make a mistake, they run a PIR and they make a new rule when there's like 51 rules in the colony now. They had to wait 10 hours because I was in bed. And a guard rail from one of the providers stopped them from restarting the proxy service after they'd applied the fix. It said go and wait for a human.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "I changed the DNS name of every system to the systems name dot agent playzone.swarmengineering.org and as soon as agent playzone was in the name they just decided that they could reboot everything and the guard rail stopped them from uh getting in the way.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "url": "https://www.youtube.com/watch?v=QlVaAZQopcc&t=321",
+      "title": "Liz Fong-Jones (Honeycomb), Olga Mirensky (Ping Identity) & Sean Huntley (Broadcom), Who's watching the agents?, PlatformCon 2026 Sydney panel (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "if it's a delegated authority to perform certain actions, we have to have a risk associated score with that and some things have too high a risk and therefore should require a human in the loop or a human decision to be made at that point. And that is effectively a guard rail and a dial that we can start to tune.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "they started with: you can have it all in manual mode, you're approving every request. But as people and systems and organizations start to trust these systems,",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "url": "https://www.youtube.com/watch?v=QlVaAZQopcc&t=365",
+      "title": "Liz Fong-Jones (Honeycomb), Olga Mirensky (Ping Identity) & Sean Huntley (Broadcom), Who's watching the agents?, PlatformCon 2026 Sydney panel (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "you would not want to give a junior developer broad access to do any action in your system. And I think the same thing is true for agents depending upon your level of trust.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "in general, read-only actions are pretty safe. You can grant broad read-only access to your agents. And in terms of what I think about, you know, should an agent be able to pause deploys? Yes. Should an agent be able to unilaterally deploy code on its own? Maybe not.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "url": "https://www.youtube.com/watch?v=4aid1uNBLGw&t=1482",
+      "title": "Caroline Wong (Axari), Security by design for agentic AI, PlatformCon 2026 New York (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Fourth, decide where human oversight belongs, not everywhere. Just where the consequences justify it. Focus on the actions that are high impact, high risk, or difficult to reverse.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "url": "https://www.youtube.com/watch?v=yG-NYIjwNRs&t=940",
+      "title": "Liz Fong-Jones (Honeycomb), Why we auto-approve some pull requests, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "An engineer on one of my teams is dyslexic. He finds that if you have a function call, a single argument and then a comma and then you spill to the next line with multiple other arguments, that that first argument just blurs together for him, right? That's a completely reasonable thing. And that is a thing where the agents were repeating this pattern because they'd seen it in our codebase and we really should have rooted it out from our codebase in the first place, but the agents were just blindly copy pasting this.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "So rather than, you know, repeatedly leave the same feedback on 10 different PRs all doing this, we worked together to add a linter that automatically reformats that, that actually fails the build if there is one of these dangling uh dangling arguments.",
+          "added": "2026-12-11"
+        }
+      ]
     }
   ]
 }

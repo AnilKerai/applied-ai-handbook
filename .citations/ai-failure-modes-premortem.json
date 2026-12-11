@@ -186,6 +186,34 @@
           "added": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": 24,
+      "url": "https://www.youtube.com/watch?v=FkINzbnGyyM&t=674",
+      "title": "Kelsey Hightower, Most platforms are terrible (interview), The Agentic Enterprise (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Before you automate everything anything, you look at the manual steps and you ask yourself, are these steps necessary? If they're necessary, then you take the effort to automate them.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "url": "https://www.youtube.com/watch?v=iUxIqfbOts4&t=1651",
+      "title": "Kief Morris (Thoughtworks), Humans on the loop, not in it, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "So, I tell it deploy um and then run tests, run some journey tests on the the software deployed in a in a development environment, in a test environment. Um and it would say, \"Oh, it didn't And so I it will then it then started running like say um the AWS command line tool to fix the you know make changes to that deployment environment rather than fixing the code",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "the solution to that is to not give it access into that uh production environment or that that that deployment environment um to say you can't make changes there you're going to have to fix it in the code and also giving it instructions um and telling it, you know, this is how to this is how to go about fixing it.",
+          "added": "2026-12-11"
+        }
+      ]
     }
   ]
 }

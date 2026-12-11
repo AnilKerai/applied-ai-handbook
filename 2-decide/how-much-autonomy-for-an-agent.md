@@ -62,6 +62,7 @@ flowchart TD
 If nothing can check its results automatically, build the checks first; until then, a person checks every result.
 Kevin Solorio (Focused) warns that without [evals](../1-understand/ai-glossary.md), repeatable tests on real cases, "you cannot confirm for sure that the agent is behaving as expected".[4]
 Lydia Hallie (Anthropic) has agents check their work at points along the way, using anything that passes or fails, such as tests, a build or a screenshot.[5]
+A panellist argues that an agent taking a different valid route each time doesn't matter, as long as a deterministic test decides whether it worked.[17]
 For SEP, a firm that builds software for clients, one principle is "verification before velocity".[4][15]
 
 ### 2. Is it a significant decision about a person?
@@ -78,6 +79,9 @@ For those decisions, either have a person genuinely review every one, or treat t
 
 Enforce each limit in the system around the agent, not its instructions: block forbidden actions, and keep secrets and the network closed by default.
 Heidi Porter (Moyer Group AI) warns that "a rule written in a prompt is not deterministically enforced".[4]
+Olga Mirensky (Ping Identity, which sells identity products) holds that guardrails always live outside the model, because a model can't be asked to police itself.[18]
+In personal research, Brendan Hopper (Commonwealth Bank of Australia) found that a model provider's guardrail, telling his agents to wait for a human, stopped them restarting a proxy and stalled them for ten hours; once he put *agent playzone* into every system's DNS name, they decided they could reboot everything.[19][20]
+Don't count a caution built into the model as one of these limits: words can talk it round.
 Justin Yoo (Microsoft) separates the permission to run, which is approval, from the permission to reach, which is the boundary, and starts agents in a copy of the workspace, where the real access tokens stay hidden from them.[6]
 Spotify runs each change from its migration agent, Honk, through the real CI system, using a verification service kept separate from the agent's runtime, and only a passing build becomes a pull request.[14]
 
@@ -85,6 +89,7 @@ Spotify runs each change from its migration agent, Honk, through the real CI sys
 
 This sets how high the action can climb.
 Heidi Porter's [execution dial](../1-understand/ai-glossary.md) has a person approve consequential, uncertain actions, gives a person a window to veto or undo time-sensitive work, and automates outright "only what is cheap to undo".[4]
+A panellist describes a similar dial (a vendor view): risk-scored actions, some needing a human decision, starting in manual mode and loosening as people and organisations come to trust the tools.[21] The ladder below asks instead for a track record on each action.
 Meta's on-call agent team asks: "How costly is a mistake and how easy is it to catch?"[7]
 
 ### The ladder
@@ -99,10 +104,12 @@ Climb one step at a time, per kind of action:
 Meta's on-call agent, which handles system alerts for engineers, climbs the first three steps.[7]
 Meta's rule: an action climbs only when "mistakes are cheap", they're caught by tests, automated build checks (CI) or review, and the agent "already has a track record on that exact action".[7]
 So the agent can close a noisy alert on its own "while a production mitigation still waits for a human".[7]
+Liz Fong-Jones (Honeycomb) draws the same line by action: broad read-only access is generally safe, and an agent may pause deploys, but should it deploy code on its own? "Maybe not."[22]
 
 ### At every step
 
 - **Review by risk,** matched to the cost of a mistake.
+  Caroline Wong (Axari, a vendor executive) advises human oversight not everywhere but where the consequences justify it: high-impact, high-risk or hard-to-reverse actions.[23]
   Personal review stops scaling: Don Barger (International Mission Board) could take over his chatbot's critical conversations at 5,000 users, but not at 2,500,000.[8]
 - **Cap what it can start,** and switch it off after repeated failures.
   Harvey's automations switch off after five failures in a row and can carry a budget or expiry date.[9]
@@ -117,6 +124,7 @@ So the agent can close a noisy alert on its own "while a production mitigation s
   Lydia Hallie's team (Anthropic) has Claude review every PR first, then tiers human review by risk: no person for docs, perhaps one reviewer for ordinary changes, maybe two for risky ones.[5]
   ZoomInfo found its AI judge accepting bad steps; the commonest claimed an action no tool call had taken, and the judge "went with the story" over the tool results ([Evals playbook](../4-build/evals-playbook.md#4-graders)).[13]
   Make corrections lint rules or tests, not AGENTS.md lines.[11]
+  Liz Fong-Jones's team at Honeycomb did this when agents kept copying an argument layout a dyslexic engineer found hard to read: rather than leave the same review comment on ten PRs, it added a linter that fails the build.[24]
 
 For how automated a whole software team should be, see the [software factory memo](../6-lead/should-we-build-a-software-factory.md).
 
@@ -147,3 +155,11 @@ For how automated a whole software team should be, see the [software factory mem
 [14] https://www.infoq.com/presentations/spotify-ai-codebase-migration-agent — Aleksandar Mitic & Jo Kelly-Fenton (Spotify), Rewriting All of Spotify's Code Base, All the Time, QCon London 2026
 [15] https://www.youtube.com/watch?v=qAME7NlVkvE&t=987 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
 [16] https://www.youtube.com/watch?v=qAME7NlVkvE&t=522 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[17] https://www.youtube.com/watch?v=QlVaAZQopcc&t=1497 — Liz Fong-Jones (Honeycomb), Olga Mirensky (Ping Identity) & Sean Huntley (Broadcom), Who's watching the agents?, PlatformCon 2026 Sydney panel (recording)
+[18] https://www.youtube.com/watch?v=QlVaAZQopcc&t=719 — Liz Fong-Jones (Honeycomb), Olga Mirensky (Ping Identity) & Sean Huntley (Broadcom), Who's watching the agents?, PlatformCon 2026 Sydney panel (recording)
+[19] https://www.youtube.com/watch?v=ZYGrm-M2hWU&t=116 — Brendan Hopper (Commonwealth Bank of Australia), What is swarm engineering?, PlatformCon 2026 (recording)
+[20] https://www.youtube.com/watch?v=ZYGrm-M2hWU&t=1040 — Brendan Hopper (Commonwealth Bank of Australia), What is swarm engineering?, PlatformCon 2026 (recording)
+[21] https://www.youtube.com/watch?v=QlVaAZQopcc&t=321 — Liz Fong-Jones (Honeycomb), Olga Mirensky (Ping Identity) & Sean Huntley (Broadcom), Who's watching the agents?, PlatformCon 2026 Sydney panel (recording)
+[22] https://www.youtube.com/watch?v=QlVaAZQopcc&t=365 — Liz Fong-Jones (Honeycomb), Olga Mirensky (Ping Identity) & Sean Huntley (Broadcom), Who's watching the agents?, PlatformCon 2026 Sydney panel (recording)
+[23] https://www.youtube.com/watch?v=4aid1uNBLGw&t=1482 — Caroline Wong (Axari), Security by design for agentic AI, PlatformCon 2026 New York (recording)
+[24] https://www.youtube.com/watch?v=yG-NYIjwNRs&t=940 — Liz Fong-Jones (Honeycomb), Why we auto-approve some pull requests, PlatformCon 2026 (recording)

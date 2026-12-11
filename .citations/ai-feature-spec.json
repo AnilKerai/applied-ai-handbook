@@ -204,6 +204,62 @@
           "added": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": 24,
+      "url": "https://www.youtube.com/watch?v=4aid1uNBLGw&t=1026",
+      "title": "Caroline Wong (Axari), Security by design for agentic AI, PlatformCon 2026 New York (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "One of the most common mistakes I see is agents that are running on shared credentials. Whether that's a shared service account, an API key that gets reused across multiple systems. Sometimes it's even running under a human user's credentials because that was the easiest way to get it going.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Each agent gets its own identity. It gets its own account. It gets its own permissions. It gets its own audit trail. If it takes an action, we should be able to see exactly which agent performed that action. And wherever it's possible, it should be using short-lived credentials and modern workload identity patterns instead of long-lived secrets.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "url": "https://www.youtube.com/watch?v=Qjw0PSoVsJk&t=1089",
+      "title": "Eric Paulsen (Coder), AI governance for developers: deploying autonomous coding agents, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "we need to make sure that uh the moment a developer authenticates, their identity is attributed to the agent that they're interacting with. You know, layer two is as well is making sure that the agent also has its own identity and logging that alongside the human.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "url": "https://www.youtube.com/watch?v=7ZtXRUkg7pA&t=2209",
+      "title": "Sriharsha Rayasa (ClearRoute), Who is that agent? Identity and authentication for agentic workloads, PlatformCon 2026 workshop (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "and then exchanges it with the uh OBO token and this is how your OBO token looks like. Okay. So as you can see uh one of the main difference between your other agents or sorry other uh tokens and OBO token is this one where you can see the actors uh acting subject right as you can see here it says orchestrator hyphen essay",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "the orchestrator is intelligent enough to understand okay for this prompt I need to invoke the downstream data read that's all so all I need is data read and when it goes to the OBO exchange it will say I need to invoke data uh agent which needs read access. So the lambda will just issue you the granular level of data read suppose if the user themselves doesn't have the scope then it will not be allotted as well. So it is more like a subset of user's scope and uh if the user doesn't have it then they will be straight away rejected",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "url": "https://www.youtube.com/watch?v=7ZtXRUkg7pA&t=1327",
+      "title": "Sriharsha Rayasa (ClearRoute), Who is that agent? Identity and authentication for agentic workloads, PlatformCon 2026 workshop (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Every time it invokes another one, it will go fetch another OBO token and you will see the whole chain added to the scope or the actor scope. So that when anything happens or if you want to trace it back, you will exactly know what are the different flows that happened in order for you to answer this question and you can trace it back to the user as well.",
+          "added": "2026-12-11"
+        }
+      ]
     }
   ]
 }

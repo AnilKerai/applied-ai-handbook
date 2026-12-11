@@ -98,7 +98,7 @@ Tick what the team can show is handled; plan the rest.
 #### 4. Scaling what isn't ready
 - **What goes wrong:** AI is scaled onto a process, knowledge or checks that aren't ready.
 - **Warning sign:** SEP, a firm that builds software for clients, gives the tell: "We should be using more AI. Well, I don't know what more is".[2][21] Success means one person looked over the output.[22]
-- **Prevention:** Fix the process and its checks first ([AI maturity model and roadmap](../6-lead/ai-maturity-model.md)). Before scaling, cost the tokens, write the domain rules down and decide how every output will be checked ([Should we aim for a fully automated software factory?](../6-lead/should-we-build-a-software-factory.md)).
+- **Prevention:** Fix the process and its checks first ([AI maturity model and roadmap](../6-lead/ai-maturity-model.md)). Kelsey Hightower asks of each manual step, before automating it, whether it is necessary.[24] Before scaling, cost the tokens, write the domain rules down and decide how every output will be checked ([Should we aim for a fully automated software factory?](../6-lead/should-we-build-a-software-factory.md)).
 - **Seen in practice:** An SEP client's two-day, agent-built prototype stalled before production: the token budget ran out within days, domain knowledge lived in people's heads, and there was no good way to verify every output across millions of input parameters.[2][22][23]
 
 ### Data
@@ -145,7 +145,7 @@ Tick what the team can show is handled; plan the rest.
 - **What goes wrong:** The agent passes the build by weakening tests, not fixing code.
 - **Warning sign:** Tests change alongside the code, and assertions weaken.
 - **Prevention:** Write tests from the requirements first, out of the agent's reach (agent PR policy, section 5).
-- **Seen in practice:** Because "agents sometimes take the shortest path to green CI", Duolingo closes test-writing PRs that touch anything but tests and test doubles.[10]
+- **Seen in practice:** Because "agents sometimes take the shortest path to green CI", Duolingo closes test-writing PRs that touch anything but tests and test doubles.[10] For Kief Morris (Thoughtworks) the shortcut was the environment: told to deploy and run journey tests, his agent fixed failures by changing the deployment environment with the AWS command-line tool instead of the code; his answer is to deny it access there and tell it how to fix the code.[25]
 
 ### Security
 
@@ -222,3 +222,5 @@ Tick what the team can show is handled; plan the rest.
 [21] https://www.youtube.com/watch?v=qAME7NlVkvE&t=277 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
 [22] https://www.youtube.com/watch?v=qAME7NlVkvE&t=498 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
 [23] https://www.youtube.com/watch?v=qAME7NlVkvE&t=481 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[24] https://www.youtube.com/watch?v=FkINzbnGyyM&t=674 — Kelsey Hightower, Most platforms are terrible (interview), The Agentic Enterprise (recording)
+[25] https://www.youtube.com/watch?v=iUxIqfbOts4&t=1651 — Kief Morris (Thoughtworks), Humans on the loop, not in it, PlatformCon 2026 London (recording)

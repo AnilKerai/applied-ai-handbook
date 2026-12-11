@@ -194,6 +194,86 @@
           "added": "2026-11-24"
         }
       ]
+    },
+    {
+      "id": 31,
+      "url": "https://www.youtube.com/watch?v=QlVaAZQopcc&t=1187",
+      "title": "Liz Fong-Jones (Honeycomb), Olga Mirensky (Ping Identity) & Sean Huntley (Broadcom), Who's watching the agents?, PlatformCon 2026 Sydney panel (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "So thinking summaries and thinking and reasoning summaries they're actually only as a helper tool rather than being any auditor auditor tool because they're coming out of the model so you can't trust them.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "I see it more as a debugging and and helping you understand what the agent is doing rather than a formal proof.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "url": "https://www.youtube.com/watch?v=QlVaAZQopcc&t=1268",
+      "title": "Liz Fong-Jones (Honeycomb), Olga Mirensky (Ping Identity) & Sean Huntley (Broadcom), Who's watching the agents?, PlatformCon 2026 Sydney panel (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "And I would argue also it's not just for security purposes, right? Like when you're recording this data, when you're recording at least you know for specific selected training scenarios you can then do evals, you can then see how a different model or a different harness or a different prompt would would behave given those same initial constraints, right? But if you don't have that data stored you have no idea how to know whether you're getting better or worse over time.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "url": "https://www.youtube.com/watch?v=yG-NYIjwNRs&t=1466",
+      "title": "Liz Fong-Jones (Honeycomb), Why we auto-approve some pull requests, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "it's really important to have a lever to stop the factory if there is a problem. So that means if there is something that goes wrong in production, we should be able to turn off the feature flag to disable whatever just rolled out without having to wait for a new release to roll.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "If we start violating our service level objectives or expectations of what should be uh the reliability level of our service, then again, we may need to take a pause to figure out what's contributed to recent reliability problems",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "url": "https://www.youtube.com/watch?v=U54TrYaeeys&t=1084",
+      "title": "Jovana Dunisijevic (Atlassian), Sarndeep Nijjar (ClearRoute), Brad McCoy (Cuscal) and others, The future of platform engineering, PlatformCon 2026 Sydney panel (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "Can you kill it safely? Not just you know kill minus zero nine. Can you you know kill it to a point where things fail over safely?",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "url": "https://www.youtube.com/watch?v=ek8uHQOGodg&t=1897",
+      "title": "Gene Kim, Jackson Aimiuwu (AWS), Sam Barlien and others, AI didn't remove the bottleneck. It moved it (panel), Platform Engineering channel (recording)",
+      "accessed": "2026-12-11",
+      "quotes": [
+        {
+          "text": "I knew that like I had these long-running agents that I knew that Opus was too stupid, you know, to like be, you know, run this these large ETL pipelines.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "I think it was June 12th when uh you know they announced that Fable was going to go away and then literally we're supposed to have like 10 days for Fable to you know be sunseted and prepare for it.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "And then I remember I was it was like 5:00 p.m. on I think it was June 12th. So I was grilling something for the family. And then I got I was on my phone. It says Fable is shut down.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "making sure that you're not depend on any one model provider uh because you know terrible things can happen you know, when that's taken away from you,",
+          "added": "2026-12-11"
+        }
+      ]
     }
   ]
 }
