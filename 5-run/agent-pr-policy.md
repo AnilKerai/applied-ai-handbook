@@ -191,11 +191,11 @@ Basis: Tan reports her team's revert share steady at about half a percent, in a 
 - **Rhythm:** a monthly session turning the month's agent corrections into checks.
 - **Review:** the owner reviews this standard quarterly against metrics and incidents. Changes to it are Risky-tier.
 
-Basis: the principles of SEP, a firm that builds software for clients, include "verification before velocity", deliberate iteration (scheduled time to discuss the tools) and chasing bottlenecks.[1]
+Basis: the principles of SEP, a firm that builds software for clients, include "verification before velocity", deliberate iteration (scheduled time to discuss the tools) and chasing bottlenecks.[1][37][38]
 
 ## 11. Rationale and sources
 
-Several practitioners report that writing code with agents is no longer the hard part and checking it is the bottleneck.[1][16]
+Several practitioners report that writing code with agents is no longer the hard part and checking it is the bottleneck.[1][16][38]
 Instructions are suggestions, so the safeguards that held lived in the environment and the gates.[8][7]
 Checks worked best when grounded in the real system and out of the agent's reach.[24][25]
 Autonomy rose per action or workstream, on measured results.[4][20]
@@ -241,4 +241,5 @@ Most figures are practitioner or vendor claims without controlled baselines.
 [34] https://www.anthropic.com/research/investigating-unintended-model-actions — Anthropic, Investigating unintended model actions in our evaluations and internal use
 [35] https://github.blog/changelog/2026-10-28-github-intelligence-puts-your-code-context-and-history-to-work — GitHub, GitHub intelligence puts your code, context, and history to work (changelog)
 [36] https://simonwillison.net/2026/Nov/9/details-summary — Simon Willison, Hide your slop PR descriptions behind details/summary
-
+[37] https://www.youtube.com/watch?v=qAME7NlVkvE&t=961 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[38] https://www.youtube.com/watch?v=qAME7NlVkvE&t=987 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)

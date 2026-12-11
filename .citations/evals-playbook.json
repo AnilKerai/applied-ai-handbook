@@ -286,6 +286,18 @@
           "added": "2026-11-24"
         }
       ]
+    },
+    {
+      "id": 40,
+      "url": "https://www.youtube.com/watch?v=qAME7NlVkvE&t=987",
+      "title": "Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-10",
+      "quotes": [
+        {
+          "text": "Next is making it safe, which is verification before velocity.",
+          "added": "2026-12-11"
+        }
+      ]
     }
   ]
 }

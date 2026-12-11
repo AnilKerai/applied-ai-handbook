@@ -192,6 +192,18 @@
           "added": "2026-11-27"
         }
       ]
+    },
+    {
+      "id": 23,
+      "url": "https://www.youtube.com/watch?v=qAME7NlVkvE&t=481",
+      "title": "Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-10",
+      "quotes": [
+        {
+          "text": "When we moved to our team, they had a budget that only allowed a couple days of work before the devs ran out of tokens. At a product level, There was too much domain knowledge in heads.",
+          "added": "2026-12-11"
+        }
+      ]
     }
   ]
 }

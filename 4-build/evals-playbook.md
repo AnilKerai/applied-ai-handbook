@@ -23,7 +23,7 @@ as_of: "November 2026"
 
 ## 1. Why evals gate production
 
-Kevin Solorio (Focused) puts it bluntly: "an agent without evals is a proof of concept", however it is deployed.[1] Heidi Porter (Moyer Group AI) says evals tell us whether a system works and "they gate everything towards more autonomy", and the matching principle at SEP, a firm that builds software for clients, is "verification before velocity".[1] So, in my view, a passing eval run is the ticket into production and onto each rung of [How much should an agent be trusted to do on its own?](../2-decide/how-much-autonomy-for-an-agent.md). As Duolingo puts it, "writing code isn't the hard part anymore, verifying it is."[3]
+Kevin Solorio (Focused) puts it bluntly: "an agent without evals is a proof of concept", however it is deployed.[1] Heidi Porter (Moyer Group AI) says evals tell us whether a system works and "they gate everything towards more autonomy", and the matching principle at SEP, a firm that builds software for clients, is "verification before velocity".[1][40] So, in my view, a passing eval run is the ticket into production and onto each rung of [How much should an agent be trusted to do on its own?](../2-decide/how-much-autonomy-for-an-agent.md). As Duolingo puts it, "writing code isn't the hard part anymore, verifying it is."[3]
 
 ## 2. Build the eval set
 
@@ -292,3 +292,4 @@ As a talk: [Talk: building AI features](talk-building-ai-features.md), slides an
 [37] https://www.infoq.com/presentations/elastic-ai-agent-evaluations — Susan Chang (Elastic), Building Reusable Evaluation Frameworks for Agentic AI Products, QCon AI Boston 2026
 [38] https://www.infoq.com/presentations/ai-agent-testing-evaluation — Zhou Yu (Arklex AI; Columbia University), From AI Agent Demo to Production: Automated Testing and Evaluation, QCon AI Boston 2026
 [39] https://www.infoq.com/presentations/context-as-code-devops-agents — Patrick Debois (Tessl), Context is the New Code, QCon London 2026
+[40] https://www.youtube.com/watch?v=qAME7NlVkvE&t=987 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)

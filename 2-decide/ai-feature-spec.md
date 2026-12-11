@@ -115,7 +115,8 @@ A written spec matters more when AI does the building or the deciding. Michael W
     The OAuth 2.0 Token Exchange standard describes delegation as the actor keeping "its own identity separate from" the person it acts for ([delegation](../1-understand/ai-glossary.md)).[22]
 11. **Observability:** Shweta Iyer (Microsoft) showed an agent call succeeding while the business write rolled back; her API returns a trace ID with each business request ID, she persists the trace ID in her database as a durable correlation value, and she says to "make any completions explicit".[11]
 12. **Failure and undo:** Tanmay Sah: "A timeout tells us that the response didn't arrive, not that the operation failed."[12]
-13. **Cost:** SEP, a firm that builds software for clients, saw a client's prototype stall partly because the token budget covered only a couple of days' work.[4] Harvey lets automations carry a budget or expiry date "because when no one's watching, an agent can start thousands of tasks too."[13] Willison argues pay-per-use services should ship with hard budget caps switched on.[14]
+13. **Cost:** SEP, a firm that builds software for clients, saw a client's prototype stall partly because the token budget covered only a couple of days' work.[4][23]
+    Harvey lets automations carry a budget or expiry date "because when no one's watching, an agent can start thousands of tasks too."[13] Willison argues pay-per-use services should ship with hard budget caps switched on.[14]
     Erik Peterson (CloudZero) says the companies CloudZero looked at had budget alerts that nobody paid attention to, and warns that there is no per-call or per-user limit on AI spend.[18]
 14. **Rollout:** Darren Taillie's data agent at AeroCore took off once it moved into Microsoft Teams: "No one likes an extra login."[5] Solorio says that people who helped build a tool can become its champions.[4]
 15. **Maintenance:** Lay asks "do they have the capacity to keep running what they deployed?"[5]
@@ -155,3 +156,4 @@ A written spec matters more when AI does the building or the deciding. Michael W
 [20] https://www.youtube.com/watch?v=YqJ4asgj1R8&t=136 — Kim Maida (Keycard) and Mason Egger (Temporal), Stop Giving Your AI Agents API Keys (workshop), AI Engineer YouTube channel
 [21] https://www.youtube.com/watch?v=YqJ4asgj1R8&t=1424 — Kim Maida (Keycard) and Mason Egger (Temporal), Stop Giving Your AI Agents API Keys (workshop), AI Engineer YouTube channel
 [22] https://www.rfc-editor.org/rfc/rfc8693 — IETF (M. Jones, A. Nadalin, B. Campbell, J. Bradley and C. Mortimore), RFC 8693: OAuth 2.0 Token Exchange
+[23] https://www.youtube.com/watch?v=qAME7NlVkvE&t=481 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)

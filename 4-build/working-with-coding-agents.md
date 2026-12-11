@@ -30,7 +30,7 @@ Juergen Gutsch: "Errors agents do are my errors".[6]
 Writing code is no longer the slow part. Checking it is.
 Duolingo: "writing code isn't the hard part anymore, verifying it is."[2]
 A Harvard study of 655 firms (revised November 2026; observational data to August 2026) found coding agents raised pull requests by 35.7% but resolved issues by only 13.7% (borderline significant), while time from review submission to approval rose 56.1%.[4]
-Chris Shinkle of SEP, a firm that builds software for clients, treats "the joy's all gone. All I do all day is review code." as a sign a team is working in the wrong mode; SEP's principles include "verification before velocity" and chasing review bottlenecks.[1]
+Chris Shinkle of SEP, a firm that builds software for clients, treats "the joy's all gone. All I do all day is review code." as a sign a team is working in the wrong mode; SEP's principles include "verification before velocity" and chasing review bottlenecks.[1][39][40]
 Dexter Horthy (Factory): "AI cannot replace human judgment. It can only amplify our judgment".[7]
 
 So speed up only the work you can check, and put your effort into defining *right* and proving it, not into typing.
@@ -182,7 +182,7 @@ A ladder for each correction (my recommendation):
 3. Keeps happening, or matters: a lint rule, analyser, type, test or API change that makes it impossible.
 4. Log corrections and bring them to the team's regular review.
 
-SEP calls that review *deliberate iteration*, time set aside each week to discuss the tools; the policy's monthly session is the minimum.[1]
+SEP calls that review *deliberate iteration*, time set aside each week to discuss the tools;[41] the policy's monthly session is the minimum.[1]
 
 ## 8. Parallel agents and cost
 
@@ -200,7 +200,7 @@ Watch tokens and cost per task.
 Philipp Schmid (Google DeepMind) found a single Bash tool roughly matched richer harnesses on accuracy with fewer tokens: "if your harness is more complex to use, the model will work around it, will find solutions around it, but needs more turns and more tokens".[35]
 He and Ronacher see *code mode*, where the model writes code that calls its tools, gaining ground, and Claude Code now offers it as an experimental opt-in.[35][16][36]
 The policy advises leaving such modes off until deny rules and logs cover each call.
-SEP asks how comfortable an organisation is "spending $10 a day for tokens?"; one client's budget covered only a couple of days' work.[1]
+SEP asks how comfortable an organisation is "spending $10 a day for tokens?"; one client's budget covered only a couple of days' work.[1][42][43]
 Simon Willison argues pay-per-use services should ship with hard spending caps on.[37]
 
 Recommendations:
@@ -276,3 +276,8 @@ As a talk: [Talk: working with coding agents](talk-working-with-coding-agents.md
 [36] https://github.com/anthropics/claude-code/releases/tag/v2.1.323 — Anthropic, Claude Code release v2.1.323 (Code Mode)
 [37] https://simonwillison.net/2026/Oct/3/default-hard-budget-caps — Simon Willison, Default hard budget caps
 [38] https://www.infoq.com/presentations/spotify-ai-codebase-migration-agent — Aleksandar Mitic & Jo Kelly-Fenton (Spotify), Rewriting All of Spotify's Code Base, All the Time, QCon London 2026
+[39] https://www.youtube.com/watch?v=qAME7NlVkvE&t=284 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[40] https://www.youtube.com/watch?v=qAME7NlVkvE&t=987 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[41] https://www.youtube.com/watch?v=qAME7NlVkvE&t=961 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[42] https://www.youtube.com/watch?v=qAME7NlVkvE&t=418 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[43] https://www.youtube.com/watch?v=qAME7NlVkvE&t=481 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)

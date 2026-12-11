@@ -97,9 +97,9 @@ Tick what the team can show is handled; plan the rest.
 
 #### 4. Scaling what isn't ready
 - **What goes wrong:** AI is scaled onto a process, knowledge or checks that aren't ready.
-- **Warning sign:** SEP, a firm that builds software for clients, gives the tell: "We should be using more AI. Well, I don't know what more is".[2] Success means one person looked over the output.
+- **Warning sign:** SEP, a firm that builds software for clients, gives the tell: "We should be using more AI. Well, I don't know what more is".[2][21] Success means one person looked over the output.[22]
 - **Prevention:** Fix the process and its checks first ([AI maturity model and roadmap](../6-lead/ai-maturity-model.md)). Before scaling, cost the tokens, write the domain rules down and decide how every output will be checked ([Should we aim for a fully automated software factory?](../6-lead/should-we-build-a-software-factory.md)).
-- **Seen in practice:** An SEP client's two-day, agent-built prototype stalled before production: the token budget ran out within days, domain knowledge lived in people's heads, and nobody could verify every output across millions of input parameters.[2]
+- **Seen in practice:** An SEP client's two-day, agent-built prototype stalled before production: the token budget ran out within days, domain knowledge lived in people's heads, and there was no good way to verify every output across millions of input parameters.[2][22][23]
 
 ### Data
 
@@ -219,3 +219,6 @@ Tick what the team can show is handled; plan the rest.
 [18] https://claude.dev/blog/solving-code-review-at-anthropic — Anthropic (Claude Code team), How the Claude Code team does code review
 [19] https://ai.engineer/code/2026/talks/online-uber-merging — Preetam Dwivedi & Manjari Akella (Uber), Green Pull Requests Can Still Break the Trunk, AI Engineer Code Summit 2026
 [20] https://www.infoq.com/presentations/ai-agent-harness — Vinoth Govindarajan (OpenAI), The Agent Harness: Control Planes, Invariants, and Approval Boundaries for Production AI Agents, QCon AI Boston 2026
+[21] https://www.youtube.com/watch?v=qAME7NlVkvE&t=277 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[22] https://www.youtube.com/watch?v=qAME7NlVkvE&t=498 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[23] https://www.youtube.com/watch?v=qAME7NlVkvE&t=481 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)

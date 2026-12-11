@@ -62,7 +62,7 @@ flowchart TD
 If nothing can check its results automatically, build the checks first; until then, a person checks every result.
 Kevin Solorio (Focused) warns that without [evals](../1-understand/ai-glossary.md), repeatable tests on real cases, "you cannot confirm for sure that the agent is behaving as expected".[4]
 Lydia Hallie (Anthropic) has agents check their work at points along the way, using anything that passes or fails, such as tests, a build or a screenshot.[5]
-For SEP, a firm that builds software for clients, the rule is "verification before velocity".[4]
+For SEP, a firm that builds software for clients, one principle is "verification before velocity".[4][15]
 
 ### 2. Is it a significant decision about a person?
 
@@ -106,7 +106,7 @@ So the agent can close a noisy alert on its own "while a production mitigation s
   Personal review stops scaling: Don Barger (International Mission Board) could take over his chatbot's critical conversations at 5,000 users, but not at 2,500,000.[8]
 - **Cap what it can start,** and switch it off after repeated failures.
   Harvey's automations switch off after five failures in a row and can carry a budget or expiry date.[9]
-  Where a team's token budget falls short, SEP advises raising it with the organisation.[4]
+  SEP found that naming a too-small token budget as a constraint got the organisation to weigh in.[4][16]
 - **Test the undo** before an action runs alone.
   Tanmay and Dolly Sah warn that a timeout doesn't mean an action failed, so a blind retry can repeat it.[10]
 - **Turn corrections into checks.** Lauren Tan advises making each correction "a deterministic check instead of adding another line to your rules".[11]
@@ -145,3 +145,5 @@ For how automated a whole software team should be, see the [software factory mem
 [12] https://ai.engineer/code/2026/talks/luke-alvoeiro — Luke Alvoeiro (Factory), Earning Autonomy: From Missions to Workstreams, AI Engineer Code Summit 2026
 [13] https://ai.engineer/code/2026/talks/brian-kennedy — Brian Kennedy (ZoomInfo), Your Judge Is Hallucinating Too, AI Engineer Code Summit 2026
 [14] https://www.infoq.com/presentations/spotify-ai-codebase-migration-agent — Aleksandar Mitic & Jo Kelly-Fenton (Spotify), Rewriting All of Spotify's Code Base, All the Time, QCon London 2026
+[15] https://www.youtube.com/watch?v=qAME7NlVkvE&t=987 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[16] https://www.youtube.com/watch?v=qAME7NlVkvE&t=522 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)

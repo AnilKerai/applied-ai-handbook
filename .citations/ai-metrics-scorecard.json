@@ -226,6 +226,30 @@
           "added": "2026-11-27"
         }
       ]
+    },
+    {
+      "id": 26,
+      "url": "https://www.youtube.com/watch?v=qAME7NlVkvE&t=1009",
+      "title": "Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-10",
+      "quotes": [
+        {
+          "text": "Review is going to be a sticking point. If review is a sticking point, you need to make it not a bottleneck. And once you do that, it's going to move somewhere else. You have to keep chasing them.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "url": "https://www.youtube.com/watch?v=qAME7NlVkvE&t=270",
+      "title": "Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-10",
+      "quotes": [
+        {
+          "text": "So you may hear something like this. Uh, we're we're shipping AI slop and uh nobody knows what right looks like. Or uh we should be using more AI. I don't know what more, you know, is but like we should be doing more.",
+          "added": "2026-12-11"
+        }
+      ]
     }
   ]
 }

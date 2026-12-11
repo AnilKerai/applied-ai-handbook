@@ -216,6 +216,38 @@
       "url": "https://simonwillison.net/2026/Nov/9/details-summary",
       "title": "Simon Willison, Hide your slop PR descriptions behind details/summary",
       "accessed": "2026-11-14"
+    },
+    {
+      "id": 37,
+      "url": "https://www.youtube.com/watch?v=qAME7NlVkvE&t=961",
+      "title": "Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-10",
+      "quotes": [
+        {
+          "text": "Next we have deliberate iteration.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Until you schedule a block of time in the week for that and talk about it, it's not going to improve.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "url": "https://www.youtube.com/watch?v=qAME7NlVkvE&t=987",
+      "title": "Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-10",
+      "quotes": [
+        {
+          "text": "Next is making it safe, which is verification before velocity.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Review is going to be a sticking point. If review is a sticking point, you need to make it not a bottleneck. And once you do that, it's going to move somewhere else. You have to keep chasing them.",
+          "added": "2026-12-11"
+        }
+      ]
     }
   ]
 }

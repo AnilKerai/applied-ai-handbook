@@ -57,7 +57,7 @@ This scorecard expands section 9 of [Agent-written pull requests and agent auton
 **5. Lead time for real outcomes**
 - *Tells you:* whether requested work finishes sooner, not whether more code moves.
 - *Formula:* median time from issue or alert to fix live in production; resolved issues per month.
-- *Watch out for:* issue-splitting; the bottleneck moving elsewhere, as SEP, a firm that builds software for clients, warns.[10]
+- *Watch out for:* issue-splitting; the bottleneck moving elsewhere, as SEP, a firm that builds software for clients, warns.[10][26]
 - *Evidence:* In the Harvard study, agents raised PRs by 35.7% but resolved issues by only 13.7%, a borderline-significant rise.[5] Meta says about three quarters of its new code is now written with AI, yet on-call did not speed up.[20]
 
 **6. Escaped defects**
@@ -135,7 +135,7 @@ This scorecard expands section 9 of [Agent-written pull requests and agent auton
 - **Tokens.** DORA calls token counts an easily gamed input metric; the biggest spenders often gain little throughput at ten times the cost.[6]
   Lizzie Matusov (Quotient) argues that using tokens as a proxy for AI's impact on productivity is a much more dangerous measure than lines of code.[23]
 - **Lines of code and PR counts.** In the Harvard study pull requests rose 35.7% against 13.7% for resolved issues, and lines of code rose 44.0%, though the paper puts that estimate just short of statistical significance.[5] DORA lists lines of code and commit counts among past vanity metrics.[6]
-- **Usage for its own sake.** Among the complaints SEP says teams may hear: "We should be using more AI. Well, I don't know what more is".[10]
+- **Usage for its own sake.** Among the complaints SEP says teams may hear: "We should be using more AI. Well, I don't know what more is".[10][27]
 - Show these as cost or context, never as targets.
 
 ## Leading and lagging indicators
@@ -201,3 +201,5 @@ Related: [Running AI in production](ai-in-production-runbook.md) · [AI maturity
 [23] https://www.infoq.com/presentations/ai-sdlc-maturity-framework-bottlenecks — Lizzie Matusov (Quotient), The Five Stages of AI Maturity in Engineering Organizations - Where and Why Teams Get Stuck, QCon AI Boston 2026
 [24] https://platform.claude.com/docs/en/build-with-claude/prompt-caching — Anthropic, Prompt caching (Claude API documentation)
 [25] https://www.youtube.com/watch?v=ys6YQ2yfBpM&t=340 — Lance Martin (Anthropic), Your Old Prompts Are Making Claude Worse, AI Engineer YouTube channel
+[26] https://www.youtube.com/watch?v=qAME7NlVkvE&t=1009 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[27] https://www.youtube.com/watch?v=qAME7NlVkvE&t=270 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)

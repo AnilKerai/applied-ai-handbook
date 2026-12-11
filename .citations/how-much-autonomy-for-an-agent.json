@@ -340,6 +340,30 @@
           "added": "2026-11-24"
         }
       ]
+    },
+    {
+      "id": 15,
+      "url": "https://www.youtube.com/watch?v=qAME7NlVkvE&t=987",
+      "title": "Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-10",
+      "quotes": [
+        {
+          "text": "Next is making it safe, which is verification before velocity.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "url": "https://www.youtube.com/watch?v=qAME7NlVkvE&t=522",
+      "title": "Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-10",
+      "quotes": [
+        {
+          "text": "You may not have a say over token budget, but pinpointing that constraint brings up conversations that happened for our team. Highlighting that these token budgets were an issue, highlighted to the organization that this is something that they need to weigh in on",
+          "added": "2026-12-11"
+        }
+      ]
     }
   ]
 }

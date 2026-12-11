@@ -242,6 +242,78 @@
           "added": "2026-11-24"
         }
       ]
+    },
+    {
+      "id": 39,
+      "url": "https://www.youtube.com/watch?v=qAME7NlVkvE&t=284",
+      "title": "Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-10",
+      "quotes": [
+        {
+          "text": "Or uh the joyy's all gone. All I do all day is review code.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "What does it look like um that you're operating in the wrong mode?",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "url": "https://www.youtube.com/watch?v=qAME7NlVkvE&t=987",
+      "title": "Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-10",
+      "quotes": [
+        {
+          "text": "Next is making it safe, which is verification before velocity.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Review is going to be a sticking point. If review is a sticking point, you need to make it not a bottleneck. And once you do that, it's going to move somewhere else. You have to keep chasing them.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "url": "https://www.youtube.com/watch?v=qAME7NlVkvE&t=961",
+      "title": "Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-10",
+      "quotes": [
+        {
+          "text": "Next we have deliberate iteration.",
+          "added": "2026-12-11"
+        },
+        {
+          "text": "Until you schedule a block of time in the week for that and talk about it, it's not going to improve.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "url": "https://www.youtube.com/watch?v=qAME7NlVkvE&t=418",
+      "title": "Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-10",
+      "quotes": [
+        {
+          "text": "Maybe an organization is all in on AI, but how comfortable are they spending $10 a day for tokens, a hundred, a thousand? 10,000. That changes the conversation for the team.",
+          "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "url": "https://www.youtube.com/watch?v=qAME7NlVkvE&t=481",
+      "title": "Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-10",
+      "quotes": [
+        {
+          "text": "When we moved to our team, they had a budget that only allowed a couple days of work before the devs ran out of tokens. At a product level, There was too much domain knowledge in heads.",
+          "added": "2026-12-11"
+        }
+      ]
     }
   ]
 }
