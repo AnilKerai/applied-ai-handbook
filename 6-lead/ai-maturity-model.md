@@ -33,7 +33,7 @@ This page gives two ladders, for AI in engineering (coding agents) and AI in the
 ## 2. Engineering track: coding agents
 
 The stages follow SEP's four modes, which run along a scale of agent autonomy from individual, human-in-the-loop work to a *dark factory*.[1][27]
-SEP names the individual, shared and orchestrated modes as well as the dark factory, and stresses that the goal is fit, not the last mode.[1][31][28] E3's name adapts SEP's *orchestrated* mode; the E2 name, the prerequisites and exit criteria, the autonomy levels, and the last stage's name are my additions. That stage is named after Andrew Finch's line that the factory "runs dim, not dark".[2]
+SEP names the individual, shared and orchestrated modes as well as the dark factory, and stresses that the goal is fit, not the last mode.[1][31][28] The E2 and E3 names adapt SEP's *shared* and *orchestrated* modes; the prerequisites and exit criteria, the autonomy levels, and the last stage's name are my additions. That stage is named after Andrew Finch's line that the factory "runs dim, not dark".[2]
 
 ### E1: Individual
 
