@@ -274,6 +274,82 @@
           "added": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": 36,
+      "url": "https://www.youtube.com/watch?v=8qaJcrhTraA&t=950",
+      "title": "Francisco Javier Arceo (Baseten), Keep the Harness, Own Your Inference, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "It used to be that Codex and Cloud Code would do compaction and state management client side, but increasingly that's moving to the server because the models can RL on them and they can do better than we can with our hard-coded approach",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "url": "https://www.youtube.com/watch?v=8qaJcrhTraA&t=687",
+      "title": "Francisco Javier Arceo (Baseten), Keep the Harness, Own Your Inference, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "And it was said earlier today um uh by one of my colleagues actually Philip uh during his talk. But you know compaction is RL'd, right? For a lot of of uh frontier you know closed models.",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/m-trends-2026",
+      "title": "Google Cloud / Mandiant, M-Trends 2026 (Google Cloud Threat Intelligence blog)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "M-Trends 2026 reveals that the mean time to exploit vulnerabilities dropped to an estimated -7 days, meaning exploitation is routinely occurring before a patch is even released.",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "url": "https://www.youtube.com/watch?v=UexsaUJzmjg&t=480",
+      "title": "Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "it pages a human as soon as it finds any like suspicious activity across all of them. And if it feels like it's not a very suspicious activity, but it's something worth looking, it adds it to the queue. So the next morning, it publishes the queue so that the human without waking up in the night can look at it in the morning",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "url": "https://www.youtube.com/watch?v=UexsaUJzmjg&t=554",
+      "title": "Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "deploy or any environment variable change or conflict changes, etc. So whenever such things happen, the agent storm gets triggered.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "monitors if there is any change in pattern of errors, any change in pattern of like exceptions that are coming in which can like which can be a leading indicator to any incident that is about to happen.",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "url": "https://www.youtube.com/watch?v=UexsaUJzmjg&t=615",
+      "title": "Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "I think there's some issue with this slide, but like 14 minutes after it deploy if the swarm uh suggest that there is a rollback in the thread itself in Slack, you get a message of the right owner",
+          "added": "2026-12-14"
+        }
+      ]
     }
   ]
 }

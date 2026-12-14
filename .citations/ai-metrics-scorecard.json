@@ -568,6 +568,22 @@
           "added": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": 51,
+      "url": "https://www.workday.com/en-us/perspectives/ai/ai-at-work-november.html",
+      "title": "Workday, AI at Work (November 2026 edition)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "In an October 2026 survey of 6,000 workers across the globe",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "AI “Rework Tax”% of AI users who say 50%+ of their time savings is eaten up fixing or reworking low-quality AI output | 33%",
+          "added": "2026-12-14"
+        }
+      ]
     }
   ]
 }

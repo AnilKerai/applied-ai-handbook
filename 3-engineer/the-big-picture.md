@@ -4,7 +4,7 @@ type: map
 created: 2026-11-15
 audience: "Engineers and architects"
 status: checked
-last_checked: 2026-11-15
+last_checked: 2026-12-14
 as_of: "November 2026"
 ---
 
@@ -70,6 +70,7 @@ Anthropic has gravitated towards a simple definition of an agent, "LLMs autonomo
 LangChain's Vivek Trivedy sums up an agent as model plus harness: "A harness is every piece of code, configuration, and execution logic that isn't the model itself."[1]
 My shorthand adds a third part: model + harness = an agent; model + harness + evals = an agent you can trust in production.
 Kevin Solorio (Focused) puts it more bluntly: "an agent without evals is a proof of concept".[10]
+Satya Nadella, Microsoft's chief executive, argues that firms using the same models in the same way risk reaching the same answers, so competitive advantage will come from the evals, context and feedback loops each builds around the models (a vendor CEO's argument about advantage, not about trust in production).[11]
 An analogy I use: the model is the brain, the harness is the body, and tools are the things we give the body to use when the brain decides to.
 Brain and body work together towards the goal.
 The body also chooses what the brain sees, and its reflexes, the checks in code, can stop it whatever the brain decides.
@@ -144,3 +145,4 @@ The harness itself owns the single run, and leaves offline evals and the outer l
 [8] https://www.anthropic.com/engineering/building-effective-agents — Anthropic, Building effective agents
 [9] https://dzone.com/articles/understanding-graph-engineering — DZone, Graph Engineering: The Layer After Loop Engineering
 [10] https://practicalai.show/378/transcript — Heidi Porter (Moyer Group AI), Rules, Machine Learning, or LLMs: Building Durable AI-Augmented Workflows; Kevin Solorio (Focused), Building AI With Workers, Not For Them; Midwest AI Summit 2026 (Practical AI E378 transcript)
+[11] https://snscratchpad.com/posts/two-frontiers-of-intelligence — Satya Nadella (Microsoft), The Two Frontiers of Intelligence (snscratchpad.com, 6 December 2026)

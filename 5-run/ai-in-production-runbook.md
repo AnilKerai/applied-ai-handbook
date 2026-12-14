@@ -4,7 +4,7 @@ type: runbook
 created: 2026-11-14
 audience: engineering and operations teams running AI features and agents in production
 status: checked
-last_checked: 2026-12-11
+last_checked: 2026-12-14
 as_of: "November 2026"
 ---
 
@@ -109,6 +109,7 @@ On-call should be able to pull each lever in minutes, without a deploy, and each
 
 - **Model upgrades and swaps are releases.**
   - Porter makes the model the easiest part to replace, then re-evaluates after a swap.[10] *Newer evidence:* HarnessDev found harness gains depend strongly on the model running them; one harness fell from 69.3 to 33.0 under a different model (the paper's numbers).[24] So the model is replaceable in the architecture, but prompts, skills and tools tuned to it may not transfer.
+  - Francisco Javier Arceo, a forward-deployed engineer at Baseten (an inference vendor), says compaction and state management are moving from coding harnesses such as Codex and Claude Code to providers' servers, because models can be trained on them and beat hard-coded approaches (a vendor's view; he makes the training claim just after referring to a colleague's talk, so it is second-hand).[36][37] Count server-side compaction and state among what may not transfer: after a swap, re-test long sessions that compact, not just single turns.
   - Vendors retire modes at short notice: one fast mode was deprecated on 30 October 2026 for removal on 30 November 2026, with no fallback.[25] Gene Kim recalls a model his long-running agents relied on being shut down on the day a ten-day sunset was announced; his lesson is not to depend on any one model provider.[35]
   - Pin model versions, track retirement dates, and test a new model on the eval set and shadow live traffic before switching.
 - **Prompts and skills are code.** They live in version control, take Risky-tier review under [Agent-written pull requests and agent autonomy](agent-pr-policy.md) and ship through the normal pipeline.
@@ -118,6 +119,7 @@ On-call should be able to pull each lever in minutes, without a deploy, and each
   - Jon Douglas (Microsoft, NuGet): "every package that you restore is code that you choose to trust."[26] He advises a cooldown on new versions, trusted publishing instead of long-lived keys, and checking packages that run install scripts.[26]
   - From .NET 11, NuGet packages can ship skills that agents load, so a package update can change agent behaviour.[26]
   - Roey Ben Chaim (Zenity): "Everything that comes into the context is under risk."[18] He treats skills as package dependencies, judged by what they do when run in containment.[18]
+  - Mandiant's M-Trends 2026 estimates that the mean time to exploit vulnerabilities has dropped to -7 days, meaning exploitation routinely comes before a patch is released.[38]
 
 ## 7. Ownership and on-call
 
@@ -132,6 +134,7 @@ On-call should be able to pull each lever in minutes, without a deploy, and each
   - Ronacher: "human attention is for me at least the limiting factor."[11] Steve Yegge finds that the more agents he deploys, the more people he needs.[28]
   - Porter warns of "rubber stamping fatigue".[10] *Newer evidence:* Anthropic reports users accept 93% of permission prompts (vendor figure).[29]
   - Harvey stopped alert storms by joining new alerts to the open investigation.[12]
+  - Karan Vaidya, Composio's co-founder and chief technology officer, says its security swarm pages a person as soon as something looks suspicious, and puts what is worth a look but not suspicious in a queue published the next morning, so a person can check it without being woken (Composio's own account; no counts of pages or misses).[39]
   - Cap review load per person and send digests, not pages, for routine items.
 
 ## 8. The four verification loops
@@ -139,7 +142,7 @@ On-call should be able to pull each lever in minutes, without a deploy, and each
 Andrew Finch (Sonar) says the software factory "runs dim, not dark": people stay in it, and safety comes from four loops.[22]
 
 1. **PR checks:** evidence recorded on each change, judged against criteria the team writes down.[22] A starting set is in [Agent-written pull requests and agent autonomy](agent-pr-policy.md).
-2. **Post-deploy verification:** AI reads logs, traces and metrics, and an automated rollout widens, rolls back or switches off a flag; Finch calls this loop early.[22] Sections 2 to 4 supply it.
+2. **Post-deploy verification:** AI reads logs, traces and metrics, and an automated rollout widens, rolls back or switches off a flag; Finch calls this loop early.[22] Sections 2 to 4 supply it. Composio's site-reliability swarms, started by deploys and configuration changes, watch for shifts in error and exception patterns as leading indicators of an incident; in Vaidya's slide example, which he says has an issue, the swarm suggests a rollback in a Slack thread and the right owner gets a message (Composio's account; no outcomes reported).[40][41]
 3. **Maintenance:** scheduled whole-codebase scans catch rules and vulnerabilities published after merge, and slow drift no single change shows.[22] Section 6 covers dependencies.
 4. **Knowledge:** docs, decisions and lessons from reviews and outages, curated and fed to the other loops.[22] Section 5's post-incident step feeds it.
 
@@ -192,3 +195,9 @@ Andrew Finch (Sonar) says the software factory "runs dim, not dark": people stay
 [33] https://www.youtube.com/watch?v=yG-NYIjwNRs&t=1466 — Liz Fong-Jones (Honeycomb), Why we auto-approve some pull requests, PlatformCon 2026 (recording)
 [34] https://www.youtube.com/watch?v=U54TrYaeeys&t=1084 — Jovana Dunisijevic (Atlassian), Sarndeep Nijjar (ClearRoute), Brad McCoy (Cuscal) and others, The future of platform engineering, PlatformCon 2026 Sydney panel (recording)
 [35] https://www.youtube.com/watch?v=ek8uHQOGodg&t=1897 — Gene Kim, Jackson Aimiuwu (AWS), Sam Barlien and others, AI didn't remove the bottleneck. It moved it (panel), Platform Engineering channel (recording)
+[36] https://www.youtube.com/watch?v=8qaJcrhTraA&t=950 — Francisco Javier Arceo (Baseten), Keep the Harness, Own Your Inference, AI Engineer Code Summit 2026 (workshop)
+[37] https://www.youtube.com/watch?v=8qaJcrhTraA&t=687 — Francisco Javier Arceo (Baseten), Keep the Harness, Own Your Inference, AI Engineer Code Summit 2026 (workshop)
+[38] https://cloud.google.com/blog/topics/threat-intelligence/m-trends-2026 — Google Cloud / Mandiant, M-Trends 2026 (Google Cloud Threat Intelligence blog)
+[39] https://www.youtube.com/watch?v=UexsaUJzmjg&t=480 — Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026
+[40] https://www.youtube.com/watch?v=UexsaUJzmjg&t=554 — Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026
+[41] https://www.youtube.com/watch?v=UexsaUJzmjg&t=615 — Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026

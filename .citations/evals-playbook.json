@@ -358,6 +358,22 @@
           "added": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": 45,
+      "url": "https://snscratchpad.com/posts/two-frontiers-of-intelligence",
+      "title": "Satya Nadella (Microsoft), The Two Frontiers of Intelligence (snscratchpad.com, 6 December 2026)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "Every AI system a firm deploys should deliver a real-world outcome that can be concretely verified. That is what its evals need to measure.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "when a new frontier model drops, you can immediately run it against your evals and potentially establish a new operating point on your cost-to-outcome frontier.",
+          "added": "2026-12-14"
+        }
+      ]
     }
   ]
 }

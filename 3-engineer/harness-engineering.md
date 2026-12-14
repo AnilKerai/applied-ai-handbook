@@ -4,7 +4,7 @@ type: concept
 created: 2026-11-15
 audience: "Engineers building agents"
 status: checked
-last_checked: 2026-12-11
+last_checked: 2026-12-14
 as_of: "November 2026"
 ---
 
@@ -31,6 +31,9 @@ OpenAI's Ryan Lopopolo describes a team, working with the Codex coding agent, wh
 
 Birgitta Böckeler, writing for users of coding agents, says that the agents "also provide us, their users, with many features to build an outer harness specifically for our use case and system".[6]
 Lulla et al., citing Böckeler, name the two parts of a coding agent's harness: the inner harness, built into the agent, and the outer harness, which developers configure on top; in their words, "only artifacts of the outer harness can appear in the repository of a project adopting loop engineering".[7]
+
+Francisco Javier Arceo, a forward-deployed engineer at Baseten (an inference vendor) and a maintainer of the open-source server layer he demonstrates, describes the agent's loop as spanning two runtimes: the harness on the client, and a loop on the provider's server that runs some tool calls itself and forwards others to the client; he says that server layer is opaque today.[31][32][33]
+My reasoning: by Trivedy's definition that server loop is harness too, so with a closed API part of the harness, such as provider-run tools and server-side compaction, sits where the team can neither control nor see it, and the client's gates can't cover it: they can't decide where the results of a server-side web search may flow.
 
 This page covers one reliable run; running an agent many times is [loop engineering](loop-engineering.md), and measuring runs is [eval engineering](eval-engineering.md).
 
@@ -112,11 +115,14 @@ Anthropic's context editing, launched in public beta on 29 September 2025 and st
 As of November 2026, Anthropic's API docs describe server-side compaction, which "replaces the older turns of a conversation with a summary that Claude writes on the server".[15]
 Anthropic's docs say that both of its modes, on demand and at a token threshold, "are in beta".[15]
 A preprint of 25 October 2026 (Busch et al.) studies an alternative to compacting at a token threshold, in which the model "decides when to compact, what to keep and what to write as the hand-off", given two tools.[16]
+In Arceo's recorded demo, the task survived a compaction while his server kept the full execution history, which he says is convenient for auditability and traceability (a design of his own project).[34]
 
 **What can go wrong.**
 Anthropic warns that "overly aggressive compaction can result in the loss of subtle but critical context whose importance only becomes apparent later".[1]
+Arceo asks what must survive a compaction: the task's constraints, unfinished work, retrieved source documents and the execution of calls, while log output superfluous to the goal can be compressed; he calls compaction an open research area that will always be domain-dependent, and says his project does it one way among many (a maintainer's checklist, not a measurement).[35]
 I recommend keeping the task's original goal and any output contract outside the part that gets summarised.
 I also recommend discarding a summary that was cut short (see [Stop reasons](#stop-reasons)), so that it never replaces history it did not cover.
+I also recommend keeping the full history outside the window, for audit and replay, so that compaction changes what the model sees, not what is kept.
 
 ## Structured output
 
@@ -223,3 +229,8 @@ Four of the harness's decision records explain specific choices:
 [28] https://www.youtube.com/watch?v=iUxIqfbOts4&t=1573 — Kief Morris (Thoughtworks), Humans on the loop, not in it, PlatformCon 2026 London (recording)
 [29] https://www.youtube.com/watch?v=KQMxsCpBETg&t=715 — Florian Mair (Dynatrace), Observability as the safety net for AI-written code, PlatformCon 2026 (recording)
 [30] https://www.youtube.com/watch?v=iUxIqfbOts4&t=1731 — Kief Morris (Thoughtworks), Humans on the loop, not in it, PlatformCon 2026 London (recording)
+[31] https://www.youtube.com/watch?v=8qaJcrhTraA&t=547 — Francisco Javier Arceo (Baseten), Keep the Harness, Own Your Inference, AI Engineer Code Summit 2026 (workshop)
+[32] https://www.youtube.com/watch?v=8qaJcrhTraA&t=212 — Francisco Javier Arceo (Baseten), Keep the Harness, Own Your Inference, AI Engineer Code Summit 2026 (workshop)
+[33] https://www.youtube.com/watch?v=8qaJcrhTraA&t=293 — Francisco Javier Arceo (Baseten), Keep the Harness, Own Your Inference, AI Engineer Code Summit 2026 (workshop)
+[34] https://www.youtube.com/watch?v=8qaJcrhTraA&t=1777 — Francisco Javier Arceo (Baseten), Keep the Harness, Own Your Inference, AI Engineer Code Summit 2026 (workshop)
+[35] https://www.youtube.com/watch?v=8qaJcrhTraA&t=1720 — Francisco Javier Arceo (Baseten), Keep the Harness, Own Your Inference, AI Engineer Code Summit 2026 (workshop)

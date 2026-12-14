@@ -156,6 +156,18 @@
           "added": "2026-11-22"
         }
       ]
+    },
+    {
+      "id": 11,
+      "url": "https://snscratchpad.com/posts/two-frontiers-of-intelligence",
+      "title": "Satya Nadella (Microsoft), The Two Frontiers of Intelligence (snscratchpad.com, 6 December 2026)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "If every company in an industry uses the same models in the same way, they risk arriving at the same answers. Competitive advantage will come from the intelligence each organization builds around those models: the evals, context, and feedback loops that no model provider can replicate.",
+          "added": "2026-12-14"
+        }
+      ]
     }
   ]
 }

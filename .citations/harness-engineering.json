@@ -520,6 +520,82 @@
           "added": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": 31,
+      "url": "https://www.youtube.com/watch?v=8qaJcrhTraA&t=547",
+      "title": "Francisco Javier Arceo (Baseten), Keep the Harness, Own Your Inference, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "the agent's loop spans two runtimes here, the harness runtime, what's happening locally on the client, and then the server, which is the the the agentic loop that's happening",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "url": "https://www.youtube.com/watch?v=8qaJcrhTraA&t=212",
+      "title": "Francisco Javier Arceo (Baseten), Keep the Harness, Own Your Inference, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "There's actually a server-side agent loop that happens when it's actually using not just the tool call that it's going to forward to the client, but also tool calls that it does on the server.",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "url": "https://www.youtube.com/watch?v=8qaJcrhTraA&t=293",
+      "title": "Francisco Javier Arceo (Baseten), Keep the Harness, Own Your Inference, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "that middle layer of the server is very opaque today.",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "url": "https://www.youtube.com/watch?v=8qaJcrhTraA&t=1777",
+      "title": "Francisco Javier Arceo (Baseten), Keep the Harness, Own Your Inference, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "the task survived compaction.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "the full history is retained, right? So on the server, we actually retain the full execution history, which is nice and convenient for auditability, for traceability",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "url": "https://www.youtube.com/watch?v=8qaJcrhTraA&t=1720",
+      "title": "Francisco Javier Arceo (Baseten), Keep the Harness, Own Your Inference, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "But again, that's an open research area. So we do it one way. There are a lot of other ways to do it.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "Obviously, that'll be always domain dependent.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "so what needs to to survive the next round in auto compaction event, right? That's a that's an important question. Um you able to preserve the task uh constraints, unfinished work, right? Uh retrieve source documents and execution of calls.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "want to be able to compress like log information that's really superfluous to actually your goal.",
+          "added": "2026-12-14"
+        }
+      ]
     }
   ]
 }

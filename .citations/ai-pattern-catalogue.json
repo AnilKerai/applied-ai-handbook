@@ -316,6 +316,82 @@
           "added": "2026-12-08"
         }
       ]
+    },
+    {
+      "id": 44,
+      "url": "https://www.youtube.com/watch?v=UexsaUJzmjg&t=1035",
+      "title": "Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "And these patterns are still using LLM to make decisions? >> Yeah yeah yeah. Because like a lot of these kind of like patterns are still non-deterministic. They're not deterministic. Whatever is deterministic is converted to code, but whatever is non like a lot of this is non-deterministic which you have to figure out on the fly.",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "url": "https://snscratchpad.com/posts/two-frontiers-of-intelligence",
+      "title": "Satya Nadella (Microsoft), The Two Frontiers of Intelligence (snscratchpad.com, 6 December 2026)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "the true sovereignty test is whether you can substitute any model and still hill climb on an outcome that matters to you. And the true economic test is whether you can swap models to achieve that outcome with higher quality or at lower cost.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "when a new frontier model drops, you can immediately run it against your evals and potentially establish a new operating point on your cost-to-outcome frontier.",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "url": "https://www.youtube.com/watch?v=UexsaUJzmjg&t=953",
+      "title": "Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "there may be uh individual services be fined, but aggregate would indicate an attack.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "So what we have done, I can give you that pattern and there might be even better patterns out there.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "we have like surface based agents as well as like pattern based agents. So if you find some pattern that has been used in a particular like like attack vector, we use that pattern and create an agent out of that so that like it looks at different surface areas but focuses on that pattern.",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "url": "https://www.youtube.com/watch?v=UexsaUJzmjg&t=254",
+      "title": "Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "Like ideally I kind of like advise one agent per surface area so there is no conflict of attention across these different surface areas.",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "url": "https://www.youtube.com/watch?v=UexsaUJzmjg&t=920",
+      "title": "Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "there are like parent agents, so whatever kind of like essentially they want to share with the child agent, they can do that, but the research is done by the child agent.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "different child agents want to combine the parent agent parent agent can take that call. That's how we have done",
+          "added": "2026-12-14"
+        }
+      ]
     }
   ]
 }

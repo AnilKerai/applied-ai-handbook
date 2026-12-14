@@ -4,7 +4,7 @@ type: playbook
 created: 2026-11-14
 audience: "Engineering teams and product owners building AI features"
 status: checked
-last_checked: 2026-12-11
+last_checked: 2026-12-14
 as_of: "November 2026"
 ---
 
@@ -67,6 +67,7 @@ Kevin Solorio (Focused) puts it bluntly: "an agent without evals is a proof of c
 **Per step and end to end.**
 - ZoomInfo's judge decides after every agent step whether to accept, redo or stop. The team is adding per-tool post-condition checks, such as whether the message was delivered or the record exists.[13]
 - Shweta Iyer (Microsoft) showed an agent call succeeding while saving its results failed and rolled back, so she stores the trace ID with the business record: "the final takeaway was to make any completions explicit".[14]
+- Satya Nadella, Microsoft's chief executive, argues that every AI system a firm deploys should deliver a real-world outcome that can be checked, and that this is what its evals should measure (a vendor CEO's view).[45]
 - I recommend scoring each step that can fail silently and the end-to-end outcome on the business record: one locates the fault, the other says whether the user got what they needed.
 
 **Agents that hold a conversation: simulated users.**
@@ -207,7 +208,7 @@ See also [Working with coding agents](working-with-coding-agents.md) and [Buildi
 
 Re-run the full set and compare against the last baseline whenever one of these changes:
 
-- **The model or platform.** Porter, on Syngenta's swappable models and knowledge bases: "you have to reevaluate afterwards".[1] In ByteDance Seed's HarnessDev study, one harness fell from 69.3 to 33.0 when a different model ran it (the paper's numbers).[30] Mark Lay (Noblis) saw a vendor's new version where "none of the old apps converted".[2]
+- **The model or platform.** Porter, on Syngenta's swappable models and knowledge bases: "you have to reevaluate afterwards".[1] In ByteDance Seed's HarnessDev study, one harness fell from 69.3 to 33.0 when a different model ran it (the paper's numbers).[30] Mark Lay (Noblis) saw a vendor's new version where "none of the old apps converted".[2] Nadella advises running each new frontier model against the evals as soon as it drops (a vendor CEO's advice).[45]
 - **A prompt, skill, context file or tool.** Warp replays a benchmark of its own tasks before switching model, harness or skill.[4] Petrov re-runs task evals after every trim, and Buykin replays frozen real tasks old against new.[17][31]
 - **The data.** Porter warns that stale data will "quietly give you the wrong answers", so a knowledge-base refresh is a trigger like a model swap.[1]
 - **The requirement.** When the spec changes, re-label the affected cases before comparing scores, or old cases will fail correct behaviour (my recommendation).
@@ -301,3 +302,4 @@ As a talk: [Talk: building AI features](talk-building-ai-features.md), slides an
 [42] https://www.youtube.com/watch?v=KY7kUeDHOsY&t=1377 — Glenn Darkin (ClearRoute) (name from captions), Evaluating the agentic platform (workshop), PlatformCon 2026 (recording)
 [43] https://martinfowler.com/articles/sensors-for-coding-agents.html — Birgitta Böckeler, Maintainability sensors for coding agents (martinfowler.com)
 [44] https://www.youtube.com/watch?v=KY7kUeDHOsY&t=1491 — Glenn Darkin (ClearRoute) (name from captions), Evaluating the agentic platform (workshop), PlatformCon 2026 (recording)
+[45] https://snscratchpad.com/posts/two-frontiers-of-intelligence — Satya Nadella (Microsoft), The Two Frontiers of Intelligence (snscratchpad.com, 6 December 2026)

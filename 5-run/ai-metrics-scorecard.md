@@ -4,7 +4,7 @@ type: scorecard
 created: 2026-11-14
 audience: "Engineering leads and senior leadership"
 status: checked
-last_checked: 2026-12-11
+last_checked: 2026-12-14
 as_of: "November 2026"
 ---
 
@@ -143,6 +143,7 @@ This scorecard expands section 9 of [Agent-written pull requests and agent auton
 - *Tells you:* whether the business is better off, on a measure agreed before building.
 - *Formula:* that measure (hours, errors, meetings, cycle time) before and after, over equal periods.
 - *Watch out for:* no controlled baseline, which an outside review notes AeroCore's results lack;[21] saved hours count only if reused.
+  Count time spent fixing AI output against the time saved: in Workday's October 2026 survey of 6,000 workers, 33% of AI users said half or more of their time savings went on fixing or reworking low-quality AI output (self-reported, so a signal rather than a measurement).[51]
 - *Evidence:* Mark Lay (Noblis): if AI gives neither a better nor a more efficient result, don't use it.[18] AeroCore cancelled that month's reconciliation meeting, usually five to six person-hours: "There were no incorrect work orders."[18]
 
 **8. Incident count**
@@ -252,3 +253,4 @@ Related: [Running AI in production](ai-in-production-runbook.md) · [AI maturity
 [48] https://www.youtube.com/watch?v=SomeXO3-NLk&t=1397 — Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)
 [49] https://www.youtube.com/watch?v=FkINzbnGyyM&t=290 — Kelsey Hightower, Most platforms are terrible (interview), The Agentic Enterprise (recording)
 [50] https://www.youtube.com/watch?v=vIpYdL1HRXc&t=1358 — Bruno Passos & Mansi Mittal (Booking.com), Building the GenAI platform behind 3000+ developers, PlatformCon 2026 London (recording)
+[51] https://www.workday.com/en-us/perspectives/ai/ai-at-work-november.html — Workday, AI at Work (November 2026 edition)
