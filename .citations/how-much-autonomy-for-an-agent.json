@@ -552,6 +552,18 @@
           "added": "2026-12-14"
         }
       ]
+    },
+    {
+      "id": 29,
+      "url": "https://www.youtube.com/watch?v=UexsaUJzmjg&t=669",
+      "title": "Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "You can't for example give write access to your production systems like because even like howsoever smart these swarms are uh they still are susceptible to prompt injections or they can still these are like probabilistic machines so they can still make errors",
+          "added": "2026-12-14"
+        }
+      ]
     }
   ]
 }

@@ -208,6 +208,26 @@
           "added": "2026-11-22"
         }
       ]
+    },
+    {
+      "id": 15,
+      "url": "https://www.youtube.com/watch?v=UexsaUJzmjg&t=953",
+      "title": "Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "there may be uh individual services be fined, but aggregate would indicate an attack.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "So what we have done, I can give you that pattern and there might be even better patterns out there.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "we have like surface based agents as well as like pattern based agents. So if you find some pattern that has been used in a particular like like attack vector, we use that pattern and create an agent out of that so that like it looks at different surface areas but focuses on that pattern.",
+          "added": "2026-12-14"
+        }
+      ]
     }
   ]
 }

@@ -4,7 +4,7 @@ type: concept
 created: 2026-11-15
 audience: "Engineers building agent systems"
 status: checked
-last_checked: 2026-11-22
+last_checked: 2026-12-14
 as_of: "November 2026"
 ---
 
@@ -74,6 +74,8 @@ Across several enterprise deployments, Anthropic's Applied AI team found that a 
 Anthropic reports that its multi-agent research setup, with Claude Opus 4 leading Claude Sonnet 4 subagents, beat a single Claude Opus 4 agent by 90.2% on its internal research eval (Anthropic's claim).[2]
 In the same post it cautioned that "most coding tasks involve fewer truly parallelizable tasks than research, and LLM agents are not yet great at coordinating and delegating to other agents in real time".[2]
 I recommend keeping a second agent only if a test shows the split beats one agent on the same cases.
+Monitoring split by data source is not fully parallel either: asked about attacks that look fine service by service but show in aggregate, Karan Vaidya (Composio) says Composio runs pattern agents across surfaces beside its per-surface agents (Composio's account).[15]
+In my reading, that is the same coordination cost in another form; see pattern 15 in the [pattern catalogue](../4-build/ai-pattern-catalogue.md).
 
 **Budget for the tokens.**
 Anthropic reports that agents typically use about 4× the tokens of a chat, and multi-agent systems about 15× (Anthropic's claim).[2]
@@ -118,3 +120,4 @@ The [model-harness primer](https://github.com/AnilKerai/model-harness/blob/7caff
 [12] https://www.marktechpost.com/2026/10/24/microsoft-agensh-multi-agent-harness-1024-agents — MarkTechPost, Microsoft Open-Sources Agensh: A Multi-Agent Harness for 1,024 Agents
 [13] https://developers.googleblog.com/en/google-cloud-donates-a2a-to-linux-foundation — Google, Google Cloud donates A2A to Linux Foundation (Google Developers Blog, 23 June 2025)
 [14] https://aaif.io/blog/a2a-joins-aaif — Agentic AI Foundation (Linux Foundation), A2A joins AAIF’s open agentic stack (17 August 2026)
+[15] https://www.youtube.com/watch?v=UexsaUJzmjg&t=953 — Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026

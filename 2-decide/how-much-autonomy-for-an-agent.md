@@ -110,6 +110,7 @@ Meta's on-call agent, which handles system alerts for engineers, climbs the firs
 Meta's rule: an action climbs only when "mistakes are cheap", they're caught by tests, automated build checks (CI) or review, and the agent "already has a track record on that exact action".[7]
 So the agent can close a noisy alert on its own "while a production mitigation still waits for a human".[7]
 Liz Fong-Jones (Honeycomb) also draws the line by action: broad read-only access is generally safe (subject to quota exhaustion), and an agent may pause deploys, but should it deploy code on its own? "Maybe not."[22]
+Karan Vaidya, Composio's chief technology officer, advises scoped access for agents but no write access to production systems, however smart they are, because they are still open to prompt injection and, as probabilistic machines, can still make errors (a vendor's advice; Composio sells access controls for agents).[29]
 
 ### At every step
 
@@ -172,3 +173,4 @@ For how automated a whole software team should be, see the [software factory mem
 [26] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=1691 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)
 [27] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=1993 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)
 [28] https://podcasters.spotify.com/pod/show/nlw/episodes/The-AI-Gap-Is-Becoming-a-Chasm-e3u5ant — Nathaniel Whittemore, The AI Gap Is Becoming a Chasm, The AI Daily Brief podcast (13 December 2026), from 19:57
+[29] https://www.youtube.com/watch?v=UexsaUJzmjg&t=669 — Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026
