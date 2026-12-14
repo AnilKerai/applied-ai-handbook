@@ -208,7 +208,7 @@ See also [Working with coding agents](working-with-coding-agents.md) and [Buildi
 
 Re-run the full set and compare against the last baseline whenever one of these changes:
 
-- **The model or platform.** Porter, on Syngenta's swappable models and knowledge bases: "you have to reevaluate afterwards".[1] In ByteDance Seed's HarnessDev study, one harness fell from 69.3 to 33.0 when a different model ran it (the paper's numbers).[30] Mark Lay (Noblis) saw a vendor's new version where "none of the old apps converted".[2] Nadella writes that a firm following his framework can run each new frontier model against its evals as soon as it drops (a vendor CEO's view).[45]
+- **The model or platform.** Porter, on Syngenta's swappable models and knowledge bases: "you have to reevaluate afterwards".[1] In ByteDance Seed's HarnessDev study, one harness fell from 69.3 to 33.0 when a different model ran it (the paper's numbers).[30] Mark Lay (Noblis) saw a vendor's new version where "none of the old apps converted".[2] Nadella writes that a firm following his framework can run each new frontier model against its evals as soon as it drops, which may set a new balance of cost and outcome (a vendor CEO's view).[45]
 - **A prompt, skill, context file or tool.** Warp replays a benchmark of its own tasks before switching model, harness or skill.[4] Petrov re-runs task evals after every trim, and Buykin replays frozen real tasks old against new.[17][31]
 - **The data.** Porter warns that stale data will "quietly give you the wrong answers", so a knowledge-base refresh is a trigger like a model swap.[1]
 - **The requirement.** When the spec changes, re-label the affected cases before comparing scores, or old cases will fail correct behaviour (my recommendation).
