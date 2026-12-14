@@ -29,7 +29,7 @@ Juergen Gutsch: "Errors agents do are my errors".[6]
 
 Writing code is no longer the slow part. Checking it is.
 Duolingo: "writing code isn't the hard part anymore, verifying it is."[2]
-From ClearRoute's clients, especially large, legacy and regulated enterprises, Kouros Aliabadi estimates that writing code probably takes only about 20% of the time, with testing cycles, compliance and release coordination taking most of the rest, especially where teams haven't invested in platform-engineering fundamentals (a consultancy's estimate).[44]
+Kouros Aliabadi estimates that at ClearRoute's clients, especially large, legacy and regulated enterprises, writing code probably takes only about 20% of the time, and testing cycles, compliance and release coordination most of the rest, especially without platform-engineering fundamentals (a consultancy's estimate).[44]
 Justin Reock (DX) argues that generating code was never the bottleneck in the first place.[45]
 A Harvard study of 655 firms (revised November 2026; observational data to August 2026) found coding agents raised pull requests by 35.7% but resolved issues by only 13.7% (borderline significant), while time from review submission to approval rose 56.1%.[4]
 Chris Shinkle of SEP, a firm that builds software for clients, treats "the joy's all gone. All I do all day is review code." as a sign a team is working in the wrong mode; SEP's principles include "verification before velocity" and chasing review bottlenecks.[1][39][40]
@@ -71,7 +71,7 @@ Foundations matter more with agents, not less.
 Lauren Tan calls the codebase a garden: agents copy the established pattern, so one workaround spreads like weeds.[14]
 She bans easily misused APIs, because "anything that requires nuance to use well often leads to slop."[14]
 Liz Fong-Jones (Honeycomb) saw agents blindly copying a hard-to-read argument pattern from Honeycomb's codebase, one the team should have rooted out first; a linter that fails the build on it now has the agents enforce it themselves.[47]
-Lucas Meijer, a developer describing his own, mostly solo, practice, hit a different failure: agents kept improvising UI elements that were off, such as tooltips on some and not others, so he designed, or had the agent design, a catalogue of every UI element his app uses and forced agents to use only those, though he doesn't say how that is enforced or whether it worked.[54][55]
+Lucas Meijer, a developer describing his own, mostly solo, practice, hit a different failure: agents kept improvising inconsistent UI elements, so he designed, or had the agent design, a catalogue of every UI element his app uses and forced agents to use only those, though he doesn't say how that is enforced or whether it worked.[54][55]
 
 Discovery and brownfield work differ.
 Justin McCarthy (Diffusion) says "please stop building software factories" for uncertain new products; point factories at brownfield work, where customers have shown what matters and the job is the same but faster, cheaper or safer.[15]
@@ -124,10 +124,9 @@ Dmitry Buykin (Maersk) stays below the point where there is more change than any
 
 Plan, then execute.
 In Gutsch's *wise coding*, the agent writes the plan; he then reviews every step and challenges the plan, sometimes with a second agent.[6]
-Kief Morris (Thoughtworks) warns against [cognitive surrender](../1-understand/ai-glossary.md): getting the agent to write a plan, reading it without really understanding it, and telling it to go ahead anyway.[50]
+Kief Morris (Thoughtworks) warns against [cognitive surrender](../1-understand/ai-glossary.md), such as approving an agent's plan without really understanding it.[50]
 Meijer found that when an agent interviewed him in rounds of questions, each with alternatives and a recommendation, he almost always took the recommendation, after spending energy reading alternatives he didn't want.[56]
-His version has the agent state each recommendation as a decision, big decisions first, with the rationale and labelled alternatives folded away.[56][57]
-Replying *3B* accepts the first two decisions, swaps in alternative B for the third and tells the agent he hasn't read the rest.[58]
+His version has the agent state each recommendation as a decision, big decisions first, with the rationale and labelled alternatives folded away; replying *3B* accepts decisions 1 and 2, takes alternative B for 3 and tells the agent he hasn't read the rest.[56][57][58]
 He admits that, when he expects the agent to do an okay job, he is sometimes too lazy to do the interview at all, with an untested hunch, "100% vibe-based" in his words, that running it unread still helps the agent.[59]
 I'd ask for the plan as ranked decisions with alternatives on request, so reading effort goes to the big calls. In my view, though, reading only until you disagree sits close to cognitive surrender, so *don't approve a plan you don't understand* still holds.
 
@@ -142,7 +141,7 @@ Gerald Versluis (Microsoft): "for every session, start from a running app, ask f
 Washington goes further, "All the test cases pass green. Personally, that's worthless to me.", and has his agent drive the running app.[12]
 Bhardwaj found a quarter of agent CLI calls piping output through filters such as `head` or `tail`; in one user-reported case, `tail` cut off the error and the agent reported success.[21]
 Hallie's hooks exit with code 2 on a failed check, which sends the agent back to fix it.[17]
-Meijer has the agent work out the most convenient way for him to judge its work, and set it up: in two demos, it opened a browser at the right point in the right lesson of his maths project and, for a change to the settings screen of the Pi coding agent (not his project), started the new build in a terminal and sent keystrokes to reach that screen.[60][61]
+Meijer has the agent work out the most convenient way for him to judge its work, and set it up: in two demos, it opened the changed app at the screen that showed the change, once by starting the new build in a terminal and sending it keystrokes.[60][61]
 
 Clean up before review.
 Meijer follows almost every implementation task with the same fixed prompt, something like: review your complete body of work, apply missed simplifications, reuse code worth sharing, remove dead code, and find leftovers from previous attempts and shortcuts you took.[62]
@@ -152,7 +151,7 @@ Recommendations:
 - One task, one branch, one worktree or sandbox per agent, fresh session each time.
 - Beyond small fixes, ask for a plan and read it. Correct the plan, not the code, and don't approve a plan you don't understand.
 - Ask for evidence up front: commands with full output and exit codes, screenshots for UI, logs for behaviour. For a UI or behaviour change, also ask the agent to leave the running app at the screen or state that shows it, for you to judge beside the tests, not instead of them.
-- After each task, send a fixed cleanup prompt before anyone reviews the work, and test it with and without on a few real tasks, as for context changes.
+- After each task, send a fixed cleanup prompt before anyone reviews the work, and test it with and without on a few real tasks.
 - If the agent loops, stop and re-plan.
 - How far an agent may act alone: [How much should an agent be trusted to do on its own?](../2-decide/how-much-autonomy-for-an-agent.md).
 
@@ -208,15 +207,14 @@ A ladder for each correction (my recommendation):
 4. Log corrections, including ones found in the agents' own session logs, and bring them to the team's regular review.
 
 SEP calls that review *deliberate iteration*, time set aside each week to discuss the tools;[1][41] the policy's monthly session is the minimum.
-Justin Reock (DX) advises a feedback loop for the durable prompts (agent markdown, Cursor rules, Copilot system prompts): someone gathers engineers' reports of models misbehaving and folds them into those prompts.[51]
-He puts building the loop ahead of what the prompts say, and wants someone who owns it and keeps the prompts up to date (a vendor executive's advice).[51]
+Justin Reock (DX) advises an owned feedback loop that folds engineers' reports of models misbehaving into the durable prompts (agent markdown, Cursor rules, Copilot system prompts), and puts building the loop ahead of what the prompts say (a vendor executive's advice).[51]
 Patrick Debois (Tessl) suggests mining the agents' logs as well: an agent that keeps asking the same question, or keeps arguing with developers, points to a missing piece of context (a vendor's suggestion).[52]
 
 ## 8. Parallel agents and cost
 
 More agents help only if you can keep up.
 Ronacher: "human attention is for me at least the limiting factor."[16]
-Meijer designs his workflow around his own mental bandwidth, what he calls "cognitive ergonomics" (a word he says he had learned the week before): he is tired from reading so much markdown, and feels productive and overwhelmed at once.[64][65]
+Meijer designs his workflow around his own mental bandwidth, what he calls "cognitive ergonomics": he is tired from reading so much markdown, and feels productive and overwhelmed at once.[64][65]
 In his view, the whole system should be optimised for the operator's convenience, whether they run 20 agents or two.[66]
 Clauson found parallel sessions top out at two or three while you are the feedback loop: "if you make yourself the feedback loop, you are now the bottleneck."[31]
 Jellyfish's data on interactive, Claude Code-style work points the same way: Nicholas Arcolano reports that 84% of people run one or two agents at a time, and a diminishing fraction get beyond that (vendor data).[53]

@@ -221,7 +221,7 @@ Re-run the full set and compare against the last baseline whenever one of these 
 
 - **Trusting the average.** It hides the bad result.[1]
 - **An unmeasured judge.** Kennedy likened ZoomInfo's judge, once measured (section 4), to a coin flip.[13]
-- **Evals that cannot fail.** Barlow breaks something on purpose before trusting a green suite.[26] [Mutation testing](../1-understand/ai-glossary.md) introduces small code mutations and checks whether the test suite catches them.[43] In my reading, that is the same check, automated. Sumner: "it's really easy to fool yourself that it's finding bugs when it's not finding bugs."[22]
+- **Evals that cannot fail.** Barlow breaks something on purpose before trusting a green suite.[26] [Mutation testing](../1-understand/ai-glossary.md) checks whether a test suite catches small code mutations;[43] see [Working with coding agents](working-with-coding-agents.md#2-before-you-start-decide-how-it-will-be-checked), section 2. Sumner: "it's really easy to fool yourself that it's finding bugs when it's not finding bugs."[22]
 - **Letting the agent edit its checks.** It may take the shortest path to green.[3]
 - **Cases written by a proxy.** Developers or product owners guessing on users' behalf can miss what workers know.[1]
 - **Vendor scores as a forecast.** One model scored 77.5% in Cline's harness against its release paper's claim of up to 85% or more.[11]
