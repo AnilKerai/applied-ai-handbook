@@ -78,8 +78,8 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
   - Stanford tested five LLMs and chose a cheaper one that performed competitively. Porter: "The model is again the replaceable part, not the center of the system."[1]
   - Mark Lay (Noblis) saw a vendor upgrade break every app built on the old version.[13]
   - The .NET AI stack fixes contracts and leaves implementations to the application.[2] Azure's AI Gateway adds model aliases with fallback.[14]
-  - Satya Nadella, Microsoft's chief executive, offers two tests (a vendor CEO's view): can we swap the model and still improve on an outcome that matters to us, and can we swap it for a better or cheaper one?[45]
-    He advises running each new frontier model against the evals as soon as it drops, which may set a new balance of cost and outcome.[45]
+  - Satya Nadella, Microsoft's chief executive, offers two tests (a vendor CEO's view): can we substitute any model and still improve on an outcome that matters to us, and can we swap models to reach that outcome at higher quality or lower cost?[45]
+    He writes that a firm following his framework can run each new frontier model against its evals as soon as it drops, which may set a new balance of cost and outcome.[45]
 
 ## B. Grounding and data
 
@@ -204,7 +204,7 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
 - **Seen at:**
   - Meta's ladder runs L1 investigate, L2 draft with approval, L3 low-criticality work alone. Its test is how costly a mistake would be and how easy it would be to catch.[31]
   - Microsoft's SRE Agent shows its queries: "it's good to look at those queries and second guess the agent".[14]
-  - Vaidya advises the opposite split, one agent per surface, such as a log source or an app, so that attention isn't divided.[47]
+  - Vaidya advises the opposite split, one agent per surface, such as a log source, so that attention isn't divided.[47]
     At Composio, parent agents combine what child agents find; asked about attacks that show only in aggregate, he says it also runs pattern agents, each watching one attack pattern across surfaces, and allows there may be better designs (Composio's account).[48][46]
     In my reading, Composio moves the glue into agents rather than the person on call, and neither account compares the two splits.
 

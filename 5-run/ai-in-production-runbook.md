@@ -134,7 +134,7 @@ On-call should be able to pull each lever in minutes, without a deploy, and each
   - Ronacher: "human attention is for me at least the limiting factor."[11] Steve Yegge finds that the more agents he deploys, the more people he needs.[28]
   - Porter warns of "rubber stamping fatigue".[10] *Newer evidence:* Anthropic reports users accept 93% of permission prompts (vendor figure).[29]
   - Harvey stopped alert storms by joining new alerts to the open investigation.[12]
-  - Karan Vaidya, Composio's co-founder and chief technology officer, says its security swarm pages a person as soon as something looks suspicious, and puts what is worth a look but not suspicious in a queue published the next morning, so a person can check it without being woken (Composio's own account; no counts of pages or misses).[39]
+  - Karan Vaidya, Composio's co-founder and chief technology officer, says its security swarm pages a person as soon as something looks suspicious, and puts what is worth a look but not very suspicious in a queue published the next morning, so a person can check it without being woken (Composio's own account; no counts of pages or misses).[39]
   - Cap review load per person and send digests, not pages, for routine items.
 
 ## 8. The four verification loops

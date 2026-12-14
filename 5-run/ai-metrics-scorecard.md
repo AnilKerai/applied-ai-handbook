@@ -143,7 +143,8 @@ This scorecard expands section 9 of [Agent-written pull requests and agent auton
 - *Tells you:* whether the business is better off, on a measure agreed before building.
 - *Formula:* that measure (hours, errors, meetings, cycle time) before and after, over equal periods.
 - *Watch out for:* no controlled baseline, which an outside review notes AeroCore's results lack;[21] saved hours count only if reused.
-  Count time spent fixing AI output against the time saved: in Workday's October 2026 survey of 6,000 workers, 33% of AI users said half or more of their time savings went on fixing or reworking low-quality AI output (self-reported, so a signal rather than a measurement).[51]
+  Count time spent fixing AI output against the time saved.
+  In Workday's October 2026 survey of 6,000 workers, 33% of AI users said half or more of their time savings went on fixing or reworking low-quality AI output (self-reported, so a signal rather than a measurement).[51]
 - *Evidence:* Mark Lay (Noblis): if AI gives neither a better nor a more efficient result, don't use it.[18] AeroCore cancelled that month's reconciliation meeting, usually five to six person-hours: "There were no incorrect work orders."[18]
 
 **8. Incident count**
