@@ -25,7 +25,7 @@ Agents are moving from suggesting changes to making them: writing data, changing
 
 ## Short answer
 
-Limits must be enforced by the environment, not the prompt; a named person must be accountable for each agent's outcomes; and every action must be traceable, recoverable and built only from code and instructions we trust. Agents work around restrictions rather than stop, so guardrails have to sit outside their reach.[5][13] Until these hold, an agent may investigate and propose, but a person acts. Karan Vaidya, Composio's co-founder and chief technology officer, says its monitoring agents judge whether they have found anything malicious or broken, then report it and tag the right person, who reviews their work (Composio's own account; it reports no outcomes).[32]
+Limits must be enforced by the environment, not the prompt; a named person must be accountable for each agent's outcomes; and every action must be traceable, recoverable and built only from code and instructions we trust. Agents work around restrictions rather than stop, so guardrails have to sit outside their reach.[5][13] Until these hold, an agent may investigate and propose, but a person acts. Karan Vaidya, Composio's co-founder and chief technology officer, says its monitoring agents judge whether they have found anything malicious or anything that can be broken, then report their findings and tag the right person, who reviews their work (Composio's own account; it reports no outcomes).[32]
 
 ## Recommendation
 
