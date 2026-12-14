@@ -4,7 +4,7 @@ type: model
 created: 2026-11-14
 audience: senior leadership and engineering leads planning AI adoption
 status: checked
-last_checked: 2026-12-11
+last_checked: 2026-12-14
 as_of: "November 2026"
 ---
 
@@ -94,7 +94,7 @@ SEP names the individual, shared and orchestrated modes as well as the dark fact
 
 - **Looks like:** fixed orchestration, with an LLM only for the fuzzy step.
   - Porter picks rules, ML, a decision model or an LLM per task. In Syngenta's seed tool the LLM is "the interface, the router, and the explainer, not the agronomist".[1]
-  - Chinmay Goyal asks whether the output can be listed in advance. If yes, Glean uses a decision model.[13] In UiPath's fraud demo, a decision model calls in an agent only when it lacks the evidence to decide.[14]
+  - Chinmay Goyal asks whether the output can be listed in advance. If yes, Glean uses a decision model.[13] In UiPath's fraud demo, a decision model calls in an agent only when it lacks the evidence to decide.[14] Satya Nadella, Microsoft's chief executive, writes that Microsoft sees decision engines used, internally and by its customers, to decide when to invoke intelligence and how much, rather than using it all the time (a vendor's claim, with no figures).[49] Microsoft offers its own decision model, Decision-1.[50]
   - AeroCore's agent took off once it was in Microsoft Teams ("No one likes an extra login.").[11]
 - **Prerequisites:** good enough data, plus guardrails, evals and observability. Guardrails go in code, since Porter warns that a rule written in a prompt is not guaranteed to be enforced.[1]
 - **Exit criteria:** live results are sampled and failures fed back into evals (Solorio's flywheel); worst cases are reviewed, because Porter warns that averages can mask a bad result.[1] Gains are measured against a baseline.
@@ -204,3 +204,5 @@ A recommendation; swap in each team's own examples.
 [46] https://www.youtube.com/watch?v=KY7kUeDHOsY&t=2875 — Glenn Darkin (ClearRoute) (name from captions), Evaluating the agentic platform (workshop), PlatformCon 2026 (recording)
 [47] https://www.youtube.com/watch?v=SomeXO3-NLk&t=396 — Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)
 [48] https://www.youtube.com/watch?v=SomeXO3-NLk&t=545 — Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)
+[49] https://snscratchpad.com/posts/two-frontiers-of-intelligence — Satya Nadella (Microsoft), The Two Frontiers of Intelligence (essay, snscratchpad.com, 6 December 2026)
+[50] https://microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1 — Microsoft, FY27 Q1 earnings call with Satya Nadella and Amy Hood (Microsoft Investor Relations, 28 October 2026)

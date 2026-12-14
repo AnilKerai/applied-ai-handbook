@@ -4,7 +4,7 @@ type: memo
 created: 2026-11-14
 audience: senior leadership and engineering leads
 status: checked
-last_checked: 2026-12-11
+last_checked: 2026-12-14
 as_of: "November 2026"
 ---
 
@@ -25,7 +25,7 @@ Agents are moving from suggesting changes to making them: writing data, changing
 
 ## Short answer
 
-Limits must be enforced by the environment, not the prompt; a named person must be accountable for each agent's outcomes; and every action must be traceable, recoverable and built only from code and instructions we trust. Agents work around restrictions rather than stop, so guardrails have to sit outside their reach.[5][13] Until these hold, an agent may investigate and propose, but a person acts.
+Limits must be enforced by the environment, not the prompt; a named person must be accountable for each agent's outcomes; and every action must be traceable, recoverable and built only from code and instructions we trust. Agents work around restrictions rather than stop, so guardrails have to sit outside their reach.[5][13] Until these hold, an agent may investigate and propose, but a person acts. Karan Vaidya, Composio's co-founder and chief technology officer, says its monitoring agents judge whether they have found anything malicious or broken, then report it and tag the right person, who reviews their work (Composio's own account; it reports no outcomes).[32]
 
 ## Recommendation
 
@@ -61,7 +61,7 @@ Limits must be enforced by the environment, not the prompt; a named person must 
 - **An approval in the agent's context is not proof of approval.** A preprint found that coding agents which flatten history into plain text before summarising it let any file the agent reads forge a user approval that survives as a real instruction: 87–100% success on five such tools, 0% on four that keep message roles.[15] In my view, approvals belong in the systems that enforce them.
 - **A claim to act for someone is not proof either.** In a vendor demo, Kim Maida (Keycard) asked an agent to file an expense on her behalf without signing in herself: the memo named her, but the system recorded the agent as the filer, and she noted the agent didn't necessarily have any way to verify her claim.[20] In my view, an agent's limits should follow the identity the system has checked, and its records should name both the agent and the person it acts for ([delegation](../1-understand/ai-glossary.md)).
 - **Where least privilege runs out.** Caroline Wong (Axari, a vendor executive) describes her own *twin*, an agent meant to help perform her whole role: removing access would make it a different worker, so she gives it its own identity and account, makes its actions attributable and logged, and approves its high-risk actions herself.[28] Without meaningful human oversight of high-risk or irreversible actions and strong controls on what it consumes and acts on, she says broadly privileged twins shouldn't be deployed (one person's set-up, at a firm that builds AI employees).[28]
-- **You can't govern agents you don't know about.** Wong also sees an early *shadow agent* problem, with new agents appearing faster than most organisations can track them, and recommends first building an inventory of the agents, automations, service accounts and non-human identities already in an environment.[21][29]
+- **You can't govern agents you don't know about.** Wong also sees an early *shadow agent* problem, with new agents appearing faster than most organisations can track them, and recommends first building an inventory of the agents, automations, service accounts and non-human identities already in an environment.[21][29] In my reading, an inventory should also cover agents that other agents create.
 - **Keep the record out of the agent's reach.** OWASP's logging guidance says logs must be protected from misuse such as tampering in transit, and from unauthorised access, modification and deletion once stored.[30] For agents, Olga Mirensky (Ping Identity, an identity vendor) advises capturing audit logs outside the agentic system, so that no one can tamper with them.[31]
 - **Too much caution has a cost too.** Anthropic's guide for Claude Fable 5.2 says cautious rules pile up in memory, notes and instruction files until agents ask for approvals they don't need, mostly in multi-agent setups. It calls telling the model to act more freely too vague, and advises listing the routine steps it may take alone.[16] I recommend putting the leash in infrastructure, with named exceptions, rather than adding more prompt warnings.
 - **At the helm, review the exceptions, not every step.** Paula Goldman of Salesforce describes "human at the helm" (a vendor executive's view): people "should be able to set parameters in advance", and "the system should escalate something when it requires judgment or goes outside those parameters".[17] She argues that with an agent doing complex work "It’s practically impossible for a human to look through all of it", and that people should look for "outliers or anomalies" rather than approve one data point after another.[17] I recommend this for agent actions that aren't decisions about people, once the safeguards in this memo are in place, with the agent's named owner answering for the outcomes. See [Can AI replace our people?](can-ai-replace-our-people.md).
@@ -108,3 +108,4 @@ Limits must be enforced by the environment, not the prompt; a named person must 
 [29] https://www.youtube.com/watch?v=4aid1uNBLGw&t=1460 — Caroline Wong (Axari), Security by design for agentic AI, PlatformCon 2026 New York (recording)
 [30] https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html — OWASP Cheat Sheet Series, Logging Cheat Sheet
 [31] https://www.youtube.com/watch?v=QlVaAZQopcc&t=1094 — Liz Fong-Jones (Honeycomb), Olga Mirensky (Ping Identity) & Sean Huntley (Broadcom), Who's watching the agents?, PlatformCon 2026 Sydney panel (recording)
+[32] https://www.youtube.com/watch?v=UexsaUJzmjg&t=285 — Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026

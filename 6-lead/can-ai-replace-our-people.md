@@ -4,7 +4,7 @@ type: memo
 created: 2026-11-21
 audience: senior leadership and engineering leads
 status: checked
-last_checked: 2026-12-11
+last_checked: 2026-12-14
 as_of: "November 2026"
 ---
 
@@ -63,6 +63,8 @@ A US study finds no evidence yet of economy-wide job displacement, though employ
   The AI group scored about two grade points lower (Cohen's d = 0.738, p = 0.01), with the widest gap on debugging questions in an exploratory breakdown, and was not significantly faster.[24][25]
   Groups who used AI only for conceptual questions, or asked for explanations with its code, averaged 65–86%, against 24–39% for groups who relied on it to write or debug their code.[25]
   The researchers identified those patterns afterwards, each in only two to seven people, and draw no causal link; it was also one short task, tested straight afterwards, on a small sample.[24][25]
+  Outside any trial, Lucas Meijer (AgentsInTheCloud.com), asked for advice for junior and mid-level engineers, says the ambitious can learn more than ever before, but "you can also use these tools and not learn a thing".[41]
+  His example is his own, not a junior's: an agent (Opus) wrote him a book with interactive examples on the techniques referenced in a paper by a robotics company he was visiting, and he says he learned in a day and a half what would have taken him weeks (his estimate).[42]
 - **Adding a person doesn't always help.**
   A Nature Human Behaviour meta-analysis pooling 106 experiments found human–AI combinations on average "performed significantly worse than the best of humans or AI alone", though better than humans alone.[6]
   Combinations lost out in decision tasks and where the AI was better, and gained where the human was.[6]
@@ -83,8 +85,11 @@ A US study finds no evidence yet of economy-wide job displacement, though employ
   He described piloting remote agents "in an Uber type of setup" to replace outsourced ones eventually; Bloomberg reported he expected attrition to cut staff from 3,000 to about 2,500 in a year.[19]
 - **Amazon's AI forecast.** Andy Jassy, its chief executive, told staff in June 2025 he expected fewer people in some jobs and more in others.[2]
   Though "It’s hard to know exactly where this nets out over time", he forecast a smaller corporate workforce within a few years.[2]
-- **A vendor executive's view.** Paula Goldman of Salesforce describes "human at the helm": people who "set parameters in advance" and a system that escalates what "requires judgment or goes outside those parameters".[20]
+- **One start-up's agents, in its CTO's words.** Karan Vaidya, Composio's co-founder and chief technology officer, says that for a resource-constrained start-up, hiring costs more than adding an agent swarm, which he gives as the way it might make its decisions: if a swarm can stand in for a hire, that is easier and better for it (his reasoning; no outcome data).[43]
+  Asked how Composio judges its agents' go-to-market and marketing work, he says a person is tagged whenever an action is about to be taken, and can quickly review it and reply with feedback, which is logged as things not to do and can be turned into skills (Composio's own account; he doesn't say the action waits for approval, and asked whether someone decides what feedback gets merged, he said yes, sort of).[44]
+- **Vendor executives' views.** Paula Goldman of Salesforce describes "human at the helm": people who "set parameters in advance" and a system that escalates what "requires judgment or goes outside those parameters".[20]
   She says "Even judgment is a little blurry", though human judgement matters more.[20]
+  Satya Nadella, Microsoft's chief executive, argues in an essay that people's knowledge and judgement become more valuable, not less, as a firm builds its own AI capability, because people set the goals and direction: "Without human direction, you have compute running in circles."[45]
 - **One bank's practice, in his words.** Gautham Pallapa of Scotiabank says he tells teams "we're not here to replace people".[21]
 - **A vendor executive on fear.** Justin Reock (DX) tells leaders to reduce the fear of AI by proactively telling engineers that it is there to streamline engineering workflows, not to replace engineers, which he says the technology isn't ready to do and may never be.[26]
 - **Practitioners' views.** Mark Lay of Noblis argues "accountability can't be delegated" to AI; Steve Yegge finds that the more agents he deploys, the more people he needs ([Should we aim for a fully automated software factory?](should-we-build-a-software-factory.md)).[22][23]
@@ -149,3 +154,8 @@ A US study finds no evidence yet of economy-wide job displacement, though employ
 [38] https://www.youtube.com/watch?v=OWQaYeJePrU&t=1407 — Patrick Debois (Tessl), Context is the new code: the context development lifecycle, PlatformCon 2026 London (recording)
 [39] https://reader.itrevolution.com/case-studies/morgan-stanley-risk-based-change-approvals-6d27f95275 — IT Revolution, Morgan Stanley: Risk-based change approvals (case study from Gene Kim & Steve Yegge's book Vibe Coding, chapter 16: The Outer Developer Loop)
 [40] https://www.youtube.com/watch?v=ek8uHQOGodg&t=2630 — Gene Kim, Jackson Aimiuwu (AWS), Sam Barlien and others, AI didn't remove the bottleneck. It moved it (panel), Platform Engineering channel (recording)
+[41] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=2859 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)
+[42] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=2920 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)
+[43] https://www.youtube.com/watch?v=UexsaUJzmjg&t=1221 — Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026
+[44] https://www.youtube.com/watch?v=UexsaUJzmjg&t=1103 — Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026
+[45] https://snscratchpad.com/posts/frontier-ecosystem — Satya Nadella (Microsoft), A frontier without an ecosystem is not stable (essay, snscratchpad.com, 14 June 2026)

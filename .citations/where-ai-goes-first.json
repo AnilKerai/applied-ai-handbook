@@ -60,6 +60,78 @@
       "url": "https://github.com/Parcha-ai/agentrun/blob/main/docs/case-studies/merchant-classification.md",
       "title": "AgentRun (Parcha), Opus learns the job, a cheap model runs it (merchant-classification case study)",
       "accessed": "2026-11-14"
+    },
+    {
+      "id": 11,
+      "url": "https://www.youtube.com/watch?v=UexsaUJzmjg&t=133",
+      "title": "Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "and they're almost autonomous. The reason for that was there was very good verifiability",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "So you had like a single repo where all the context could be found. You had test which allows your agent to verify the work it is doing.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "You had code review so that there's human in the loop.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "that work is spread across 100 plus apps.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "There is almost no verifiability and there is no undo option like a code where you can just revert a commit.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "So that's why it's like it's somewhat harder problem than just coding agents.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "We have like an SRE agent swarm. We have like a security agent swarm.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "Our go-to-market has different agents running all all the time in background",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "url": "https://snscratchpad.com/posts/two-frontiers-of-intelligence",
+      "title": "Satya Nadella (Microsoft), The Two Frontiers of Intelligence (essay, snscratchpad.com, 6 December 2026)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "one of the things we’re seeing both internally and with our customers is the use of decision engines to determine when to invoke intelligence and how much, rather than using it all the time.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "Start with an outcome, not an existing workflow.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "But improving the economics of an existing workflow is only the beginning.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "Many were designed around the limitations of human time, attention, and/or organizational capacity.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "we have an opportunity not just to automate these workflows, but to rethink them entirely.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "As the cost of intelligence comes down, we can start to question the very design of these legacy workflows.",
+          "added": "2026-12-14"
+        }
+      ]
     }
   ]
 }

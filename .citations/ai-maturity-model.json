@@ -542,6 +542,50 @@
           "added": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": 49,
+      "url": "https://snscratchpad.com/posts/two-frontiers-of-intelligence",
+      "title": "Satya Nadella (Microsoft), The Two Frontiers of Intelligence (essay, snscratchpad.com, 6 December 2026)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "one of the things we’re seeing both internally and with our customers is the use of decision engines to determine when to invoke intelligence and how much, rather than using it all the time.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "Start with an outcome, not an existing workflow.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "But improving the economics of an existing workflow is only the beginning.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "Many were designed around the limitations of human time, attention, and/or organizational capacity.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "we have an opportunity not just to automate these workflows, but to rethink them entirely.",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "url": "https://microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+      "title": "Microsoft, FY27 Q1 earnings call with Satya Nadella and Amy Hood (Microsoft Investor Relations, 28 October 2026)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "Microsoft Decision-1 is our new model for structured decision-making, outperforming both LLMs and other decision models in latency and quality.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "Over 4,000 customers, including Atos Group, Equinor, and Raiffeisen Bank International have already used it in the first month since release.",
+          "added": "2026-12-14"
+        }
+      ]
     }
   ]
 }

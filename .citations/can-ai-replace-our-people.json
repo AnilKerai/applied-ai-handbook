@@ -796,6 +796,110 @@
           "added": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": 41,
+      "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0&t=2859",
+      "title": "Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "If you are someone that's ambitious and eager to learn, you can learn more than you could ever learn before",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "you can also use these tools and not learn a thing.",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0&t=2920",
+      "title": "Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "that was doing some robotics stuff and ML stuff",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "I asked the agent to help me learn.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "And the Opus basically wrote an entire book with interactive examples that taught me about all the techniques",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "And I learned in a day and a half an amount of stuff that would have taken me would have taken me weeks before.",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "url": "https://www.youtube.com/watch?v=UexsaUJzmjg&t=1221",
+      "title": "Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "because we are a startup, very honestly,",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "hiring is more costly for me than like adding more agent swarm. So that's that's the way we might make our decisions.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "if I can add an agent swarm to like kind of like instead of hiring someone, that's like easier and better for us.",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "url": "https://www.youtube.com/watch?v=UexsaUJzmjg&t=1103",
+      "title": "Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "logged into okay these are the things that you shouldn't do. Like it can be converted to skills.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "those get regularly updated via human feedback.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "So whenever like some action is about to be done, a human is tagged. They can quickly review some of the patterns and like reply, okay, this is how you should change.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "Yes, sort of yeah.",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "url": "https://snscratchpad.com/posts/frontier-ecosystem",
+      "title": "Satya Nadella (Microsoft), A frontier without an ecosystem is not stable (essay, snscratchpad.com, 14 June 2026)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "Human capital comprises the knowledge, judgment, relationships, ingenuity, and pattern recognition of its people, while token capital is the firm’s AI capability it builds and owns.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "Importantly, human capital does not become less valuable as token capital grows. It only becomes more valuable!",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "Humans will set ambitious goals, connect dots across domains, build relationships, and recognize patterns that matter most. Without human direction, you have compute running in circles.",
+          "added": "2026-12-14"
+        }
+      ]
     }
   ]
 }

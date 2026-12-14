@@ -420,6 +420,22 @@
           "added": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": 32,
+      "url": "https://www.youtube.com/watch?v=UexsaUJzmjg&t=285",
+      "title": "Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "they judge if they find anything malicious, anything that can be broken",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "they report the findings to the caller. So it's like they're doing a lot of work, but at the end it's a human reviewing their work. So they will tag the right human",
+          "added": "2026-12-14"
+        }
+      ]
     }
   ]
 }

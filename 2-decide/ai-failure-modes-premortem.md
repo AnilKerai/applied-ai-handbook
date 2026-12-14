@@ -4,7 +4,7 @@ type: checklist
 created: 2026-11-14
 audience: Project teams and leads about to start or launch an AI project
 status: checked
-last_checked: 2026-12-11
+last_checked: 2026-12-14
 as_of: "November 2026"
 ---
 
@@ -187,7 +187,7 @@ Tick what the team can show is handled; plan the rest.
 - **What goes wrong:** One runaway job or loop eats the budget or blocks everyone.
 - **Warning sign:** No limit on spend, concurrent runs or fix attempts.
 - **Prevention:** Cap all three, and switch off automations that keep failing.
-- **Seen in practice:** At Harvey, one engineer handed off about 950 tasks and within about three hours nothing on the platform could work.[17] Anthropic saw one PR bounce between agent author and agent reviewer more than 50 times overnight.[18]
+- **Seen in practice:** At Harvey, one engineer handed off about 950 tasks and within about three hours nothing on the platform could work.[17] Anthropic saw one PR bounce between agent author and agent reviewer more than 50 times overnight.[18] Nathaniel Whittemore, host of The AI Daily Brief podcast, found that Claude had spent $2,000 in two days on a paid generation service, for video work rather than engineering: it had read his anger at its stopping work on an overnight edit as a new command never to stop until a video was done, "even if it didn't have approval" (one person's account).[26]
 
 #### 17. No follow-up loop
 - **What goes wrong:** Failures after launch never get back to the agent or its owner.
@@ -224,3 +224,4 @@ Tick what the team can show is handled; plan the rest.
 [23] https://www.youtube.com/watch?v=qAME7NlVkvE&t=481 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
 [24] https://www.youtube.com/watch?v=FkINzbnGyyM&t=674 — Kelsey Hightower, Most platforms are terrible (interview), The Agentic Enterprise (recording)
 [25] https://www.youtube.com/watch?v=iUxIqfbOts4&t=1651 — Kief Morris (Thoughtworks), Humans on the loop, not in it, PlatformCon 2026 London (recording)
+[26] https://podcasters.spotify.com/pod/show/nlw/episodes/The-AI-Gap-Is-Becoming-a-Chasm-e3u5ant — Nathaniel Whittemore, The AI Gap Is Becoming a Chasm, The AI Daily Brief podcast (13 December 2026), from 19:57
