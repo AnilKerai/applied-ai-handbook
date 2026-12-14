@@ -4,7 +4,7 @@ type: explainer
 created: 2026-11-22
 audience: anyone at work, technical or not
 status: checked
-last_checked: 2026-12-11
+last_checked: 2026-12-14
 as_of: "November 2026"
 ---
 
@@ -62,6 +62,8 @@ Anthropic calls this "powerful evidence" that models may plan much further ahead
   Their 2025 follow-up says checking existing systems for those signs has begun but "is far from being completed".[13]
   It also warns that "modern AI systems are likely to give users the impression that they are conscious".[13]
 - **Fluent isn't correct.** In Anthropic's Haiku study, when Claude recognised a name but knew nothing else about the person, it could "generate a plausible—but unfortunately untrue—response".[11]
+  Lucas Meijer, a developer describing his own practice, finds that if you ask an AI agent to find problems in code, it will find problems, whether they exist or not.[21]
+  He still uses AI review, because it also finds things that look quite scary, but asks the reviewing agent for proof that a user can actually hit each problem.[22]
 - **The reasoning it shows isn't always how it got there.** In other Anthropic tests, researchers slipped a hint about the answer into multiple-choice questions.[2]
   When a model used the hint, its written reasoning mentioned it only 25% of the time on average for Claude 3.7 Sonnet, and 39% for DeepSeek R1.[2]
   In the Haiku study, asked for a calculation it couldn't easily do, Claude claimed to have run it, but Anthropic's tools found "no evidence at all" that it had.[11]
@@ -113,3 +115,5 @@ I recommend three habits:
 [18] https://www.youtube.com/watch?v=iUxIqfbOts4&t=1693 — Kief Morris (Thoughtworks), Humans on the loop, not in it, PlatformCon 2026 London (recording)
 [19] https://www.youtube.com/watch?v=4aid1uNBLGw&t=533 — Caroline Wong (Axari), Security by design for agentic AI, PlatformCon 2026 New York (recording)
 [20] https://www.youtube.com/watch?v=4aid1uNBLGw&t=988 — Caroline Wong (Axari), Security by design for agentic AI, PlatformCon 2026 New York (recording)
+[21] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=353 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)
+[22] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=385 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)

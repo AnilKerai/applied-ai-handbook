@@ -4,7 +4,7 @@ type: faq
 created: 2026-11-14
 audience: colleagues, engineering leads, senior leadership
 status: checked
-last_checked: 2026-12-11
+last_checked: 2026-12-14
 as_of: "November 2026"
 ---
 
@@ -53,6 +53,7 @@ See also [Will AI replace our developers?](#q-will-ai-replace-our-developers) fo
 - Heidi Porter (Moyer Group AI) chooses a mechanism per task: rules, machine learning, a decision model (which picks from fixed answers) or an LLM (the AI behind chat assistants).[1]
   She says data quality sets the ceiling.[1]
 - Mark Lay (Noblis): if AI gives neither a better nor a more efficient result, don't use it. Don Barger's organisation wrote its AI charter "before we ever write one line of code".[2]
+  Lucas Meijer, a developer who works mostly alone, calls being at the frontier of AI a poor goal in itself, though he calls curiosity and continuous learning amazing: something from the frontier is great when it helps a company's goals, as a means to an end (his opinion).[121]
 - **For software teams:** Jarred Sumner (Anthropic) chose a project he could check against existing tests.[3]
   Newer evidence agrees: AWS's Swami Sivasubramanian reports an agent rebuilding a replication engine far faster once it had a spec and a test environment to check its results against (AWS's account; the details are in [Working with coding agents](../4-build/working-with-coding-agents.md#2-before-you-start-decide-how-it-will-be-checked)).[4]
 
@@ -69,6 +70,9 @@ See also [Will AI replace our developers?](#q-will-ai-replace-our-developers) fo
   Nik Albarran (Jellyfish), asked why results vary so much between Jellyfish's customers, also calls it a people and change-management problem: many would agree, he says, that the technology is good enough with the right guidance, context and infrastructure, and the hard part is changing how developers work (a vendor's reading, with no figures).[93]
 - DORA's report on generative AI in software development estimates, from its survey data, that giving developers dedicated time during work hours to explore and experiment with AI tools raises team adoption of AI by 131%, and that easing their anxieties goes with 125% more team adoption.[94]
   It recommends easing worries about job displacement by being open about how the organisation plans to use AI, and estimates that openly communicating those plans adds 11.4% to team adoption.[94]
+- Workday's monthly survey of 6,000 workers worldwide (October 2026, self-reported) found 42% of AI users saying they had deliberately hidden their AI use on a work task (Workday's own figures).[122]
+  Hiding was most common among those using AI for almost all their work (75%, against 34% for a small part) and those with effective AI training (66%, against 12% with none), and more common where AI use was informally expected (58%) or in performance goals (54%) than where it didn't affect evaluation (39%).[122]
+  In my reading, these are differences between groups, not causes, so they are no reason to train people less.
 - When Booking.com asked its developers why they weren't using it, fear of losing their jobs was a big barrier at first; it answered with training and by sharing what it was doing and what was coming next.[95]
   It also found that leaders who didn't understand how generative AI worked couldn't sponsor it, and without their sponsorship their staff wouldn't adopt it, so leaders up to the C-level spent two to two and a half hours building software on a superficial product problem.[96]
   It trains the champions it found, people already actively contributing, to train others, in what it calls Train the Trainer.[101]
@@ -84,6 +88,7 @@ See also [Will AI replace our developers?](#q-will-ai-replace-our-developers) fo
 
 **Why:**
 - Mark Lay saw one vendor upgrade break every app built on the old version.[2]
+- Satya Nadella, Microsoft's chief executive, argues in a December 2026 essay that firms using the same models in the same way risk arriving at the same answers, and that advantage will come from what each builds around the models: the evals, context and feedback loops no model provider can replicate (a vendor CEO's argument about competitive advantage).[123]
 - **For software teams:** Harvey runs off-the-shelf coding agents and invests in the harness around them: "We don't compete with it. We run them."[7]
   Liz Fong-Jones (Honeycomb) says Honeycomb built its own agent to turn tickets into pull requests, then deleted it once the effort to maintain it outgrew the benefit, calling it undifferentiated heavy lifting; it now uses a third-party agent, Amp, and builds its own automated review instead, because it understands its own standards best (Honeycomb's account).[102]
   Nick Kuhn (VMware Tanzu, which sells such a platform) called bespoke agent plumbing a platform problem that platform engineering already solved for ordinary apps,[8] and in his talk says his team sees an agent reaching production much as an application does.[87]
@@ -103,6 +108,7 @@ See also [Will AI replace our developers?](#q-will-ai-replace-our-developers) fo
 - Steve Yegge finds that the more agents he deploys, the more people he needs.[12] Brendan Hopper (Commonwealth Bank of Australia), who co-develops some of his work with Yegge, says that nobody he talks to, at any company, says they have too many engineers, only that they could do with more engineering capability (his impression from conversations, not data).[103] Against that, Cognition reports merged pull requests (accepted code changes) up 40-fold in a year while its headcount grew 2.7 times (Cognition's claim).[13]
 - Kief Morris (Thoughtworks) describes engineers working [on the loop](ai-glossary.md) rather than in it for every change: as reviewing what agents produce becomes the bottleneck, they work on the [harness](ai-glossary.md), the tests, scripts and other checks that steer the agent, more than on the code.[104][105]
   In his own experiments he goes further and aims, ideally, not to look at the code at all, which he calls a little bit extreme and dependent on what is being built and what the team can tolerate.[106]
+  Lucas Meijer, describing his own work, says in passing that he doesn't write that much code but does read a lot.[124]
 - **For software teams:** in the 655-firm study, pull requests opened rose far faster than resolved issues, and reviews took longer to approve ([Working with coding agents](../4-build/working-with-coding-agents.md#1-the-mindset-you-own-the-outcome) has the figures).[11]
 
 **How sure I am:** Fairly sure. One large independent study sees no effect on jobs yet, but projects long-run declines, and its data predate the newest models. Early-career jobs lag (a pattern, not proof), and practitioners disagree.
@@ -123,6 +129,8 @@ See also [Will AI replace our developers?](#q-will-ai-replace-our-developers) fo
   That is mainly because more developers who didn't want to work without AI stayed out of its follow-up study.[77]
   It adds that developers' own estimates of their speed-up "can be quite unreliable".[77]
 - Booking.com didn't believe the thousands of hours saved that its first AI coding assistant reported, and found that the figure came from surveying a couple of handfuls of developers; it switched to a measurement framework of use, impact and cost instead (Booking.com's account).[107]
+- In Workday's October 2026 survey (self-reported), 33% of AI users said half or more of their time savings is eaten up fixing or reworking low-quality AI output, which Workday calls its AI rework tax (Workday's own figures).[122]
+  I'd count time spent checking and fixing AI output as part of what a task costs, not as a deduction from a saving.
 - Kevin Solorio holds that, without evals, an agent is still only a proof of concept, and Heidi Porter warns that averages can mask a bad result ([Evals playbook](../4-build/evals-playbook.md)).[1]
 - The 655-firm study shows output rising far faster than completed work.[11]
 - **For software teams:** I'd track failure rates on real cases and cost per task, not lines of code, pull-request counts or tokens: those are not measures of success.
@@ -148,6 +156,7 @@ See also [Will AI replace our developers?](#q-will-ai-replace-our-developers) fo
   A second-hand write-up of one inference provider's data says falling from 97% to 92% cached means about 2.7 times the prompt-processing work, and notes that some providers price cached input at a twentieth of normal.[51]
   Lance Martin (Anthropic) says that when he and colleagues ran Anthropic's cache diagnostics on internal benchmarks with default harnesses, they found opportunities to cut costs by up to 72% with no meaningful change in performance, because some harnesses weren't using the cache properly (Anthropic's claim).[84]
   Newer evidence tempers the many-agent designs practitioners showed: Anthropic finds one agent loop often beats subagents on quality, cost and speed,[52] and Warp went from about $80 to $15-20 per pull request partly by using fewer subagents (Warp's claim).[9]
+  Karan Vaidya, Composio's chief technology officer, says one Composio swarm, in which a research agent keeps coming up with new ideas and updating the core agents, started with, say, 10 agents and was adding three to four a day; he expects that to plateau, but warns that swarms can get costly fast and advises optimising them from time to time, removing any near-duplicate agents (Composio's account, with no cost figures).[125]
 
 **How sure I am:** Fairly sure. The advice points the same way, but most savings figures are vendors' own.
 
@@ -170,14 +179,21 @@ See also [Will AI replace our developers?](#q-will-ai-replace-our-developers) fo
   That model's weights were not yet released for download; the best model whose weights had been released was 26 points behind the leader.[73]
   The gaps were widest on hard reasoning and knowledge questions and on science tasks carried out by AI agents.[73]
 - Nicky Pike (Coder) argues that models should be an implementation detail, frontier or open-weight, that a team can swap when export controls, regulation or a new finding make one unusable (a vendor's view).[111][112]
+- Satya Nadella, Microsoft's chief executive, asks how much intelligence a task is worth, and advises routing by difficulty: in production, difficult work and edge cases go to frontier models and routine work to smaller ones (a vendor CEO's framework; smaller doesn't mean open-weight).[123]
+  He says Microsoft is finding that for many well-defined enterprise tasks the marginal return on more model capability is already small, without saying which models, or whether any are open-weight.[123]
+  His framework runs the other way round from the default above: start with the most capable model available to understand the task, find gaps in the harness or context and collect high-value traces; write evals on business outcomes; then use the traces and evals to qualify or tune models fit for the purpose.[123]
+  In my reading, each order has its place: start on the most capable model to learn the task and set the bar, at the price of data leaving the organisation and higher early spend; start open-weight to keep data in from the first run, at the risk of a bar set with no reference point. Pattern 4 in the [AI pattern catalogue](../4-build/ai-pattern-catalogue.md#4-learn-then-hand-off), *Learn, then hand off*, takes the first order for repeated per-record jobs.
 - Running a model ourselves has its own costs.[74]
   In security guidance, Australia's cyber security centre says self-hosting (running the model on an organisation's own systems) may cut usage costs at scale.[74]
   But it says organisations should assess the total cost of running it securely, including monitoring, maintenance and skilled staff.[74]
   On the panel where Pike spoke, a panellist warns that open-weight models are no magic button: a team that runs one takes on what a frontier provider did for it, such as inference capacity and GPU scheduling, though the panellist calls that necessary in regulated work or to protect intellectual property.[113]
+  Nadella's July 2026 essay makes a related case: a firm pays for AI with the proprietary knowledge it must reveal as well as with money, so it should control its data, traces and evals and be able to tune its own models; it argues for control, not for open-weight models as such, and compares nothing.[126]
+  Francisco Javier Arceo, a forward-deployed engineer at Baseten, which sells inference, says what a provider does now goes beyond serving the model: OpenAI's API runs web search, file search and other tools, and compaction and state management, once done by coding tools such as Codex and Claude Code, are increasingly moving to the provider's server (his account, as a maintainer of an open-source server that does server-side tool calling with open-weight models).[127][128]
   On the hardware side, Hugging Face's documentation puts an 8-billion-parameter model at about 16 GB of memory for its weights at the usual 2 bytes per parameter, and about 4–5 GB once [quantised](ai-glossary.md#q) to 4 bits, with fewer bits costing some accuracy.[88]
 - **For software teams:** Microsoft's .NET team tests each of its agent skills per model, and Copilot can hand subtasks such as validation to cheaper models.[17]
   Liz Fong-Jones (Honeycomb) says Honeycomb banned one model after an internal evaluation found, anecdotally and from data, that it wrote about 50% more words than other models in pull-request descriptions and comments, wasting tokens; she doesn't name the models it was compared with (Honeycomb's account).[114]
   In a ClearRoute workshop, the presenter's demo agents run on Claude Haiku, and he asks how he would know his system still performs if he swapped in an open model; swapping models and seeing whether his regression evals fail is listed as a next step, so there is no result yet.[115][116]
+  Arceo's demo runs Claude Code and Codex through his server against an open-weight model served locally: a maintainer's demo, which shows that a team can keep its coding tool and run the model itself, not that it does as well.[128]
   In a study of agent teams, cheap planners recovered 47.5% of a strong team's gain for 13.9% of its extra cost, but cheap implementers hurt.[18]
   Newer evidence adds a caveat to practitioners' message that models are interchangeable: one study found that a harness one model built for itself scored sharply lower on a coding benchmark when another model ran it ([Evals playbook](../4-build/evals-playbook.md#8-when-to-re-run) has the figures).[20]
   One developer compared two coding set-ups over two four-week periods, without randomising (a preprint).[75]
@@ -354,7 +370,7 @@ These questions are for teams building AI features or working with coding agents
   Also open: which training and career paths work in practice.
   - **For software teams:** in an exploratory breakdown, the largest gap was on debugging questions, which the authors suggest could leave people less able to check and debug AI-written code.[82]
     Alasdair Allan argues that AI now does the junior work that used to train engineers, such as bugs, boilerplate and glue code, and suggests stopgaps such as rotating people through basic work, as in medical residencies, while saying he has no full answer.[83]
-- **Are local, open-weight models good enough?** Partly settled. On Epoch AI's combined index the best open-weight models trail frontier ones by about four months,[71] and specialised small models can match large ones on one narrow task, text classification.[72] But on one benchmarker's harder, mostly private tests, the gap is much wider.[73] I know of no study that measures open-weight against frontier models on business tasks, so for now our own evals have to decide.
+- **Are local, open-weight models good enough?** Partly settled. On Epoch AI's combined index the best open-weight models trail frontier ones by about four months,[71] and specialised small models can match large ones on one narrow task, text classification.[72] But on one benchmarker's harder, mostly private tests, the gap is much wider.[73] Satya Nadella, Microsoft's chief executive, describes one business-task case, Unilever's trade-claims system, built with Microsoft, where optimised open-weight models reached results comparable to a frontier model's at a fraction of the cost, but gives no figures, and on Microsoft's October 2026 earnings call said the end model of what appears to be the same system was a Microsoft MAI model (a vendor's account of its customer).[123][129] I know of no study that measures open-weight against frontier models on business tasks, so for now our own evals have to decide.
 
 **Read next:** [Should this task use AI, and which kind?](../2-decide/should-this-task-use-ai.md), or go back to the [handbook home](../README.md).
 
@@ -480,3 +496,12 @@ These questions are for teams building AI features or working with coding agents
 [118] https://www.youtube.com/watch?v=QctpbjIWfU4&t=91 — Justin Reock (DX), Leadership in AI-assisted engineering, PlatformCon 2026 New York (recording)
 [119] https://www.youtube.com/watch?v=aHc_m2BApMI&t=213 — Kush Shah (Fortescue), The platform where every deploy ends with a human, PlatformCon 2026 (recording)
 [120] https://www.youtube.com/watch?v=aHc_m2BApMI&t=581 — Kush Shah (Fortescue), The platform where every deploy ends with a human, PlatformCon 2026 (recording)
+[121] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=3062 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)
+[122] https://www.workday.com/en-us/perspectives/ai/ai-at-work-november.html — Workday, AI at Work (November 2026 edition: October 2026 survey of 6,000 workers)
+[123] https://snscratchpad.com/posts/two-frontiers-of-intelligence — Satya Nadella (Microsoft), The Two Frontiers of Intelligence (snscratchpad essay, 6 December 2026)
+[124] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=2407 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)
+[125] https://www.youtube.com/watch?v=UexsaUJzmjg&t=1259 — Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026
+[126] https://snscratchpad.com/posts/reverse-information-paradox — Satya Nadella (Microsoft), The Reverse Information Paradox (snscratchpad essay, 12 July 2026)
+[127] https://www.youtube.com/watch?v=8qaJcrhTraA&t=936 — Francisco Javier Arceo (Baseten), Keep the Harness, Own Your Inference, AI Engineer Code Summit 2026 (workshop)
+[128] https://www.youtube.com/watch?v=8qaJcrhTraA&t=354 — Francisco Javier Arceo (Baseten), Keep the Harness, Own Your Inference, AI Engineer Code Summit 2026 (workshop)
+[129] https://microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1 — Microsoft, FY27 First Quarter Earnings Call (28 October 2026): Satya Nadella's remarks and Q&A

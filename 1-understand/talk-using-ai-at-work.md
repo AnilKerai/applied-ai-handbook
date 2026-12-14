@@ -4,7 +4,7 @@ type: deck
 created: 2026-11-16
 audience: anyone new to using AI at work
 status: checked
-last_checked: 2026-11-21
+last_checked: 2026-12-14
 as_of: "November 2026"
 ---
 
@@ -162,6 +162,7 @@ The chatbot suggested a reduced bereavement fare could be claimed retroactively,
 Air Canada argued it could not be held liable for information from its agents or representatives, including a chatbot; the tribunal said this in effect suggested the chatbot was a separate legal entity responsible for its own actions, and called it "a remarkable submission".[8]
 It said Air Canada should know it is responsible for all the information on its website: "It makes no difference whether the information comes from a static page or a chatbot."[8]
 It found Air Canada had not taken reasonable care to ensure its chatbot was accurate, and ordered it to pay a total of $812.02 in damages, interest and fees.[8]
+Unchecked output also costs whoever receives it: in a self-reported survey of 1,150 US full-time employees by BetterUp Labs and the Stanford Social Media Lab (2025), 40% had received *workslop*, AI-generated work that looks good but lacks the substance to move a task forward, in the last month, and each instance took an average of one hour and 56 minutes to deal with.[11]
 
 ---
 
@@ -295,3 +296,4 @@ Should this task use AI? is a short decision tree to walk through for any task b
 [8] https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do — Civil Resolution Tribunal (British Columbia), Moffatt v. Air Canada, 2024 BCCRT 149 (14 February 2024)
 [9] https://www.microsoft.com/en-us/research/wp-content/uploads/2025/01/lee_2025_ai_critical_thinking_survey.pdf — Hao-Ping (Hank) Lee, Advait Sarkar, Lev Tankelevitch, Ian Drosos, Sean Rintel, Richard Banks & Nicholas Wilson (Carnegie Mellon University and Microsoft Research), The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers, CHI 2025 (authors' PDF)
 [10] https://www.ibm.com/think/news/why-ai-needs-human-at-helm-salesforce-paula-goldman — Sascha Brodsky (IBM Think), Salesforce's Paula Goldman on why AI needs a human at the helm (interview, November 2026)
+[11] https://hbr.org/2025/09/ai-generated-workslop-is-destroying-productivity — BetterUp Labs with Stanford Social Media Lab, AI-Generated "Workslop" Is Destroying Productivity, Harvard Business Review (September 2025)

@@ -1006,6 +1006,58 @@
           "added": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": 77,
+      "url": "https://hbr.org/2025/09/ai-generated-workslop-is-destroying-productivity",
+      "title": "BetterUp Labs with Stanford Social Media Lab, AI-Generated \"Workslop\" Is Destroying Productivity, Harvard Business Review (September 2025)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "In collaboration with Stanford Social Media Lab, our research team at BetterUp Labs",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "We define workslop as AI generated work content that masquerades as good work, but lacks the substance to meaningfully advance a given task.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "The insidious effect of workslop is that it shifts the burden of the work downstream, requiring the receiver to interpret, correct, or redo the work.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "According to our recent, ongoing survey",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "Of 1,150 U.S.-based full-time employees across industries, 40% report having received workslop in the last month.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "Employees reported spending an average of one hour and 56 minutes dealing with each instance of workslop.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "Based on participants’ estimates of time spent, as well as on their self-reported salary, we find that these workslop incidents carry an invisible tax of $186 per month.",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "url": "https://www.betterup.com/workslop",
+      "title": "BetterUp, Workslop (research page; survey with the Stanford Social Media Lab, September 2025)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "Insights are based on an online survey of 1,150 full-time U.S. desk workers conducted in September 2025 by BetterUp in partnership with the Stanford Social Media Lab.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "Monthly cost per employee caused by these incidents.",
+          "added": "2026-12-14"
+        }
+      ]
     }
   ]
 }

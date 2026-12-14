@@ -1542,6 +1542,222 @@
           "added": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": 121,
+      "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0&t=3062",
+      "title": "Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "being AI billed gets no points and sort of like being at like being at the frontier of AI developments also sort of that like I would say that is a poor goal.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "it could be that there is something at the frontier of AI development that would help you a lot in achieving your company's goals, and then that's a means to an end, and then it's great.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "amazing to be curious and continuously learning about what's going on in the world",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 122,
+      "url": "https://www.workday.com/en-us/perspectives/ai/ai-at-work-november.html",
+      "title": "Workday, AI at Work (November 2026 edition: October 2026 survey of 6,000 workers)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "In an October 2026 survey of 6,000 workers across the globe",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "% of AI users who say 50%+ of their time savings is eaten up fixing or reworking low-quality AI output",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "42% of AI users saying they deliberately concealed their use.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "% of AI users who deliberately hid their AI use on a work task",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "Among employees who use AI for almost all their work, 75% reported concealing it, compared with 34% among those using it for only a small part",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "66% reported hiding their AI use, compared with 12% who had received no training.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "Over half of employees facing informal AI expectations reported hiding their use (58%), as did those with explicit AI performance goals (54%). When it didn't impact their performance evaluation, just 39% of employees concealed their AI use.",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "url": "https://snscratchpad.com/posts/two-frontiers-of-intelligence",
+      "title": "Satya Nadella (Microsoft), The Two Frontiers of Intelligence (snscratchpad essay, 6 December 2026)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "If every company in an industry uses the same models in the same way, they risk arriving at the same answers. Competitive advantage will come from the intelligence each organization builds around those models: the evals, context, and feedback loops that no model provider can replicate.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "the question is not how much intelligence we can bring to a task, but how much intelligence the task is worth.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "Route by difficulty. Spend intelligence where outcomes vary and stakes are high, the same rule Stigler found for information search. In production, use decision engines to dynamically configure the optimal mix of intelligence, routing difficult work and edge cases to frontier models and routine work to smaller models.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "We’re also finding that for many well-defined enterprise tasks, the marginal return on additional model capability is already small.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "Start with an outcome, not an existing workflow. Bring the most capable model you have to understand the scenario, identify gaps in your harness or context, and collect high-value traces.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "Write evals based on business outcomes.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "Use your traces and evals to qualify or tune models that are fit for purpose.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "A good example of this is a trade claims processing system Unilever built with our team. They started with a frontier model, built a benchmark, and collected claims data and traces. They then optimized open-weight models, achieving results comparable to the frontier model on the same benchmark at a fraction of the cost, while retaining control of the underlying IP.",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 124,
+      "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0&t=2407",
+      "title": "Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "I'm not sure how many people here still write code. Um uh I don't actually write that much but I do read a lot.",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 125,
+      "url": "https://www.youtube.com/watch?v=UexsaUJzmjg&t=1259",
+      "title": "Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "a combination of research agent and that updating the core agent",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "we started with let's say 10 agents in the swarm and then like automatically because research agent was continuously researching and coming up with new ideas, it escalated like pretty like like sort of like I would say still like linearly, but like the linear was like every day we were adding like three to four new agents in that workflow",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "Like obviously it will kind of like plateau at some point where like there won't be that many new ideas, but like a lot of these agent swarms can get pretty costly pretty fast.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "So you have to from time and time go and optimize them. There might be duplicates that the agent introduced",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "url": "https://snscratchpad.com/posts/reverse-information-paradox",
+      "title": "Satya Nadella (Microsoft), The Reverse Information Paradox (snscratchpad essay, 12 July 2026)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "You essentially pay for intelligence twice, once with money, and again with something even more valuable: the proprietary knowledge you must reveal to make that intelligence useful.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "retain ownership of your organization’s memory, traces, feedbacks, decisions, and institutional context",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "Build your own proprietary learning environments within the tenant boundary to train or tune models",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 127,
+      "url": "https://www.youtube.com/watch?v=8qaJcrhTraA&t=936",
+      "title": "Francisco Javier Arceo (Baseten), Keep the Harness, Own Your Inference, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "Again, uh Response API has a bunch of tools.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "And so the API is becoming the runtime, right? We can execute web search, file search, uh a bunch of tools inside the API.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "It used to be that Codex and Cloud Code would do compaction and state management client side, but increasingly that's moving to the server",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 128,
+      "url": "https://www.youtube.com/watch?v=8qaJcrhTraA&t=354",
+      "title": "Francisco Javier Arceo (Baseten), Keep the Harness, Own Your Inference, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "agentic API, this VLM project that I've been maintaining and leading um that's going to essentially do server-side tool calling with an open-weight model.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "this project supports both Claude Code and Codex using the Codex CLI.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "this example will require some local inference. So in in this in this case, I use VLM.",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 129,
+      "url": "https://microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+      "title": "Microsoft, FY27 First Quarter Earnings Call (28 October 2026): Satya Nadella's remarks and Q&A",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "When Unilever deploys what is their automated auto taking and trade coupon dispute management stuff, all as a fully agentic, touchless system.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "the Unilever one, they just dropped an MAI model trained using our traces",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "It can be open weights, or in this case, it was MAI model.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "take the Unilever one, it’s their system.",
+          "added": "2026-12-14"
+        }
+      ]
     }
   ]
 }

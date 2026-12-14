@@ -428,6 +428,34 @@
           "added": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": 21,
+      "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0&t=353",
+      "title": "Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "if you ask an agent to find problems, it's going to find problems. And you know whether they exist or not.",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0&t=385",
+      "title": "Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "ask the review agents to not only come with the finding but have every finding come with a proof that a user can actually hit it.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "I'm not like I'm not quite there yet because the review does actually find a lot of things also that look quite scary",
+          "added": "2026-12-14"
+        }
+      ]
     }
   ]
 }

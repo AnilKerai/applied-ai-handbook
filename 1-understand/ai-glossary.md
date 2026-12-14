@@ -4,7 +4,7 @@ type: glossary
 created: 2026-11-14
 audience: anyone at work, technical or not
 status: checked
-last_checked: 2026-12-11
+last_checked: 2026-12-14
 as_of: "November 2026"
 ---
 
@@ -296,6 +296,10 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 - An identity given to a piece of software rather than a person, so that it can prove who it is to other systems. Microsoft's documentation, noting that the terminology is inconsistent across the industry, describes one as "an identity you assign to a software workload (such as an application, service, script, or container) to authenticate and access other services and resources".[75]
 - *Why it matters:* Sriharsha Rayasa (ClearRoute) argues for giving each agent a cryptographic identity when it starts, rather than a shared service account, a long-lived token or an API key, partly because with thousands of agents nobody wants to create and rotate thousands of service accounts (a consultancy's view).[76] I'd give each agent its own short-lived identity, so its actions can be told apart and its access withdrawn on its own. See **Delegation**, above.
 
+**Workslop**
+- BetterUp Labs and the Stanford Social Media Lab's term for "AI generated work content that masquerades as good work, but lacks the substance to meaningfully advance a given task".[77] In their ongoing, self-reported survey of 1,150 US full-time employees (September 2025; BetterUp's research), 40% reported having received workslop in the last month.[77][78] They spent an average of one hour and 56 minutes dealing with each instance, which the researchers, from respondents' own estimates of time and salary, put at $186 a month per employee.[77][78]
+- *Why it matters:* the researchers say it shifts the work downstream to whoever receives it, who has to interpret, correct or redo it.[77] I'd check AI output before passing it on: owning what you send includes not leaving the checking to a colleague (see *Own it* in [What modern AI is](what-modern-ai-is.md#three-habits)).
+
 **Worktree**
 - A separate working copy of a code project, so several AI agents or people can work on different changes at once. Visual Studio now fully supports them, and Mads Kristensen (Microsoft) said "we can have multiple agents work in the same code base without stepping on each other's toes".[32]
 - *Why it matters:* it keeps parallel AI work apart cheaply, but each run still needs its own sandbox.
@@ -384,3 +388,5 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 [74] https://martinfowler.com/articles/sensors-for-coding-agents.html — Birgitta Böckeler, Maintainability sensors for coding agents (martinfowler.com)
 [75] https://learn.microsoft.com/en-us/entra/workload-id/workload-identities-overview — Microsoft, Workload identities (Microsoft Entra Workload ID documentation)
 [76] https://www.youtube.com/watch?v=7ZtXRUkg7pA&t=2690 — Sriharsha Rayasa (ClearRoute), Who is that agent? Identity and authentication for agentic workloads, PlatformCon 2026 workshop (recording)
+[77] https://hbr.org/2025/09/ai-generated-workslop-is-destroying-productivity — BetterUp Labs with Stanford Social Media Lab, AI-Generated "Workslop" Is Destroying Productivity, Harvard Business Review (September 2025)
+[78] https://www.betterup.com/workslop — BetterUp, Workslop (research page; survey with the Stanford Social Media Lab, September 2025)
