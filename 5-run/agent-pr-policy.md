@@ -75,7 +75,7 @@ Basis:
 - Justin Yoo (Microsoft) separates "the permission to run, which is approval side, and the permission to reach, which is the boundary side".[3]
 - Hallie layers deny rules, an OS sandbox and secret-free cloud sessions: "this machine is disposable, but the things that leave it aren't."[7]
 - Yvonne Carlson's principles include least privilege, time-bound credentials, default-deny boundaries, logging and sandboxes.[13]
-- A panellist gives a simple slip from pilot to production: requests meant to go through an agent gateway, where the network path lets the agent skip it.[41]
+- One vendor panellist warns that a network path can let an agent skip its gateway ([What must be true before AI agents can act in production?](../6-lead/before-agents-act-in-production.md)).[41]
 - The NuGet team: "every package that you restore is code that you choose to trust."[14]
 
 **Current practice notes.**
@@ -104,7 +104,7 @@ Basis:
 - Stephen and Cassandra Chin say an agent writing a PR description from its own session "gets more and more inaccurate as it goes along".[15]
 - Duolingo closes test-writing agent PRs touching any file that "isn't a test, a mock, a fake, or a stub", because "agents sometimes take the shortest path to green CI."[16]
 - McKenna Barlow (Microsoft) warns that a misread requirement can "show up in both places", code and tests.[17]
-- Liz Fong-Jones (Honeycomb) told her principal engineer she had spent 15 minutes on a PR with Claude, meaning a prototype he could reject; he read it as disrespect for his time.[42] Her lesson is to be clear what level of review is asked for and how much effort went in.[42]
+- Liz Fong-Jones (Honeycomb) learnt to be clear about the level of review asked for and how much effort went in, after her principal engineer read a 15-minute Claude PR (meant as a prototype he could reject) as disrespect for his time.[42]
 
 **Current practice notes.**
 AWS's emulator agents build against fidelity tests verified on real AWS, and deterministic checks stop them touching code they shouldn't (vendor account).[24]
@@ -112,7 +112,7 @@ Google's /teamwork checks results with *falsifiers* such as unmodified test suit
 The tool agent-roast blocks commits that weaken tests, but a quarter to seven in eight of its blocks on untuned repositories were false alarms, varying by sample, and AI-signed commits weakened checks no more often than others (author's counts).[26]
 That tempers Duolingo's view, so such tools are reviewer signals; path allow-lists stay the gate.
 Simon Willison puts a short human-approved summary above the agent's write-up, labelled with the model.[36]
-In a Dynatrace demo, Florian Mair's coding agent deployed the code, generated load and read the telemetry through Dynatrace's command-line tool, then found a missing pagination loop, capping each user at 50 orders, that no test or code review had caught (one constructed vendor demo).[43][44][45]
+Florian Mair's (Dynatrace) coding agent deployed the code, generated load and read the telemetry through Dynatrace's command-line tool, then found a missing pagination loop, capping each user at 50 orders, that no test or code review had caught (one constructed vendor demo).[43][44][45]
 
 ## 6. Review by risk tier
 
@@ -141,11 +141,11 @@ Basis:
 **Current practice notes.**
 A 2026 paper let reviewers overrule only with a mechanically valid violation and a compliant repair, sharply cutting wrongly replaced correct proposals; it used two locally run open-weight models on non-coding tasks, so the rule that a block cites the failing check or broken rule is a SHOULD, not a MUST.[33]
 The common failure in Meijer's reviews, he says, is that an agent asked to find problems finds them whether or not they exist, often super niche ones, so he asks review agents to back every finding with proof that a user can actually hit it, such as an integration test or a Playwright script.[53]
-He finds it really helps stop the agent adding code for fictional edge cases, but it is very slow, takes a lot of tokens and time, and he hates it.[53]
+It really helps stop the agent adding code for fictional edge cases, he finds, but is very slow and costly in tokens, and he hates it.[53]
 That cost is a second reason the rule stays a SHOULD.
 In a demo app in a ClearRoute workshop, a code-review agent that had only the git diff failed a correct change, a false positive; the presenter gave it the full source code and more tool calls, and says the case can now be re-run against the updated reviewer.[47]
 So a fresh context needn't mean the diff alone: let the AI reviewer read the code around the change.
-Honeycomb goes the other way from the Risky tier on dependencies: it pulls out categories of PR for automatic approval, dependency upgrades among them.[48] Liz Fong-Jones calls reviewing the many security bumps toil, says the bots would do a better job of judging whether a dependency is safe to merge, and adds that Honeycomb trusted its CI too.[48]
+Honeycomb auto-approves some categories of PR, dependency upgrades among them.[48] Liz Fong-Jones calls reviewing the many security bumps toil, says the bots would do a better job of judging whether a dependency is safe to merge, and adds that Honeycomb trusted its CI too.[48]
 It aims to auto-approve a quarter of its PRs and is at about 5% (its own counts; no outcome figures, and the PRs aren't said to be agent-written).[48]
 Without outcome data, dependencies stay Risky here, and the cooldown in section 4 still applies.
 
@@ -216,7 +216,7 @@ Basis: the principles of SEP, a firm that builds software for clients, include "
 ## 11. Rationale and sources
 
 Several practitioners report that writing code with agents is no longer the hard part and checking it is the bottleneck.[1][16][38]
-Brendan Hopper (Commonwealth Bank of Australia) describes the constraint as having moved from writing code to reading it.[51]
+Brendan Hopper (Commonwealth Bank of Australia) says the constraint is now reading code.[51]
 Instructions are suggestions, so the safeguards that held lived in the environment and the gates.[8][7]
 Checks worked best when grounded in the real system and out of the agent's reach.[24][25]
 Autonomy rose per action or workstream, on measured results.[4][20]

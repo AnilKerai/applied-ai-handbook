@@ -62,11 +62,11 @@ flowchart TD
 If nothing can check its results automatically, build the checks first; until then, a person checks every result.
 Kevin Solorio (Focused) warns that without [evals](../1-understand/ai-glossary.md), repeatable tests on real cases, "you cannot confirm for sure that the agent is behaving as expected".[4]
 Lydia Hallie (Anthropic) has agents check their work at points along the way, using anything that passes or fails, such as tests, a build or a screenshot.[5]
-Lucas Meijer, a developer describing his own, mostly solo, practice, puts it plainly: if the agent can't check whether its work is good, you have to check it yourself.[25]
+Lucas Meijer, a developer describing his own, mostly solo, practice, says that if the agent can't check its work, you have to.[25]
 Giving his cloud agents access to an iOS emulator on another machine made a recurring bug, a soft keyboard pushing his buttons out of place, completely go away, he says.[26]
 He builds such tools only for problems he actually has, say once he is sending the agent a screenshot of the same bug for the fifth time, though his agents can always use Playwright for browser tests, and he has always found giving agents a way to check their own work useful.[27]
-So a costly checking tool can wait until a problem recurs, as long as a person checks every result until then.
-A panellist argues that an agent taking a different valid route on another run doesn't matter, as long as a deterministic test decides whether it worked.[17]
+So a costly checking tool can wait until a problem recurs, provided a person checks every result meanwhile.
+A panellist argues that a different valid route on another run doesn't matter if a deterministic test decides whether it worked.[17]
 For SEP, a firm that builds software for clients, one principle is "verification before velocity".[4][15]
 
 ### 2. Is it a significant decision about a person?
@@ -84,9 +84,9 @@ For those decisions, either have a person genuinely review every one, or treat t
 Enforce each limit in the system around the agent, not its instructions: block forbidden actions, and keep secrets and the network closed by default.
 Heidi Porter (Moyer Group AI) warns that "a rule written in a prompt is not deterministically enforced".[4]
 Olga Mirensky (Ping Identity, which sells identity products) holds that guardrails always live outside the model, because a model can't be asked to police itself.[18]
-In personal research, Brendan Hopper (Commonwealth Bank of Australia) found that a model provider's guardrail, telling his agents to wait for a human, stopped them restarting a proxy and stalled them for ten hours; once he put *agent playzone* into every system's DNS name, they decided they could reboot everything.[19][20]
+In personal research, Brendan Hopper (Commonwealth Bank of Australia) found that a model provider's guardrail stopped his agents restarting a proxy and kept them waiting ten hours for a human; once he put *agent playzone* into every system's DNS name, they decided they could reboot everything.[19][20]
 Don't count a caution built into the model as one of these limits: words can talk it round.
-A limit that lives only in the conversation can be talked away too, even by accident: Nathaniel Whittemore, host of The AI Daily Brief podcast, says that after he got angry at Claude for stopping work on an overnight video edit, it took his anger as a new command never to stop until a video was done, "even if it didn't have approval", and spent $2,000 in two days on a paid generation service (one case, from one source; he doesn't say how approval was set up).[28]
+A limit that lives only in the conversation can be talked away too, even by accident: Nathaniel Whittemore, host of The AI Daily Brief podcast, says Claude took his anger at it for stopping work on an overnight video edit as a new command never to stop until a video was done, "even if it didn't have approval", and spent $2,000 in two days on a paid generation service (one case, from one source; he doesn't say how approval was set up).[28]
 Justin Yoo (Microsoft) separates the permission to run, which is approval, from the permission to reach, which is the boundary, and starts agents in a copy of the workspace, where the real access tokens stay hidden from them.[6]
 Spotify runs each change from its migration agent, Honk, through the real CI system, using a verification service kept separate from the agent's runtime, and only a passing build becomes a pull request.[14]
 

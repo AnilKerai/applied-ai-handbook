@@ -119,7 +119,7 @@ In Arceo's recorded demo, the task survived a compaction while his server kept t
 
 **What can go wrong.**
 Anthropic warns that "overly aggressive compaction can result in the loss of subtle but critical context whose importance only becomes apparent later".[1]
-Arceo asks what must survive a compaction: the task's constraints, unfinished work, retrieved source documents and the execution of calls, while log output superfluous to the goal can be compressed; he calls compaction an open research area, says what works will always be domain-dependent, and says his project does it one way among many (a maintainer's checklist, not a measurement).[35]
+Arceo asks what must survive a compaction: the task's constraints, unfinished work, retrieved source documents and the execution of calls, while log output superfluous to the goal can be compressed; he calls compaction an open research area, always domain-dependent, and says his project does it one way among many (a maintainer's checklist, not a measurement).[35]
 I recommend keeping the task's original goal and any output contract outside the part that gets summarised.
 I also recommend discarding a summary that was cut short (see [Stop reasons](#stop-reasons)), so that it never replaces history it did not cover.
 I also recommend keeping the full history outside the window, for audit and replay, so that compaction changes what the model sees, not what is kept.
