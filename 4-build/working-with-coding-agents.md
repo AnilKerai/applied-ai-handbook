@@ -126,7 +126,7 @@ Plan, then execute.
 In Gutsch's *wise coding*, the agent writes the plan; he then reviews every step and challenges the plan, sometimes with a second agent.[6]
 Kief Morris (Thoughtworks) warns against [cognitive surrender](../1-understand/ai-glossary.md), such as approving an agent's plan without really understanding it.[50]
 Meijer found that when an agent interviewed him in rounds of questions, each with alternatives and a recommendation, he almost always took the recommendation, after spending energy reading alternatives he didn't want.[56]
-His version has the agent state each recommendation as a decision, big decisions first, with the rationale and labelled alternatives folded away; replying *3B* accepts decisions 1 and 2, takes alternative B for 3 and tells the agent he hasn't read the rest.[56][57][58]
+His version has the agent state each recommendation as a decision, big decisions first, with the rationale and labelled alternatives folded away;[56][57] replying *3B* accepts decisions 1 and 2, takes alternative B for 3 and tells the agent he hasn't read the rest.[58]
 He admits that, when he expects the agent to do an okay job, he is sometimes too lazy to do the interview at all, with an untested hunch, "100% vibe-based" in his words, that running it unread still helps the agent.[59]
 I'd ask for the plan as ranked decisions with alternatives on request, so reading effort goes to the big calls. In my view, though, reading only until you disagree sits close to cognitive surrender, so *don't approve a plan you don't understand* still holds.
 
