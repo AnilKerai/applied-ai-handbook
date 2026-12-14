@@ -162,7 +162,7 @@ The chatbot suggested a reduced bereavement fare could be claimed retroactively,
 Air Canada argued it could not be held liable for information from its agents or representatives, including a chatbot; the tribunal said this in effect suggested the chatbot was a separate legal entity responsible for its own actions, and called it "a remarkable submission".[8]
 It said Air Canada should know it is responsible for all the information on its website: "It makes no difference whether the information comes from a static page or a chatbot."[8]
 It found Air Canada had not taken reasonable care to ensure its chatbot was accurate, and ordered it to pay a total of $812.02 in damages, interest and fees.[8]
-Unchecked output also costs whoever receives it: in a self-reported survey of 1,150 US full-time employees by BetterUp Labs and the Stanford Social Media Lab (2025), 40% had received *workslop*, AI-generated work that looks good but lacks the substance to move a task forward, in the last month, and each instance took an average of one hour and 56 minutes to deal with.[11]
+Unchecked output also costs whoever receives it: in a self-reported survey of 1,150 US full-time employees by BetterUp Labs and the Stanford Social Media Lab (2025), 40% had received *workslop*, AI-generated work that looks good but lacks the substance to move a task forward, in the last month, and spent an average of one hour and 56 minutes dealing with each instance.[11]
 
 ---
 
