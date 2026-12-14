@@ -4,7 +4,7 @@ created: 2026-11-14
 type: decision-tree
 audience: "Anyone about to let an AI agent take actions"
 status: checked
-last_checked: 2026-12-11
+last_checked: 2026-12-14
 as_of: "November 2026"
 ---
 
@@ -62,6 +62,10 @@ flowchart TD
 If nothing can check its results automatically, build the checks first; until then, a person checks every result.
 Kevin Solorio (Focused) warns that without [evals](../1-understand/ai-glossary.md), repeatable tests on real cases, "you cannot confirm for sure that the agent is behaving as expected".[4]
 Lydia Hallie (Anthropic) has agents check their work at points along the way, using anything that passes or fails, such as tests, a build or a screenshot.[5]
+Lucas Meijer, a developer describing his own, mostly solo, practice, puts it plainly: if the agent can't check whether its work is good, you have to check it yourself.[25]
+Giving his cloud agents access to an iOS emulator on another machine made a recurring bug, a soft keyboard pushing his buttons out of place, completely go away, he says.[26]
+He builds such tools only for problems he actually has, say once he is sending the agent a screenshot of the same bug for the fifth time, though he has always found giving agents a way to check their own work useful.[27]
+So a costly checking tool can wait until a problem recurs, as long as a person checks every result until then.
 A panellist argues that an agent taking a different valid route on another run doesn't matter, as long as a deterministic test decides whether it worked.[17]
 For SEP, a firm that builds software for clients, one principle is "verification before velocity".[4][15]
 
@@ -82,6 +86,7 @@ Heidi Porter (Moyer Group AI) warns that "a rule written in a prompt is not dete
 Olga Mirensky (Ping Identity, which sells identity products) holds that guardrails always live outside the model, because a model can't be asked to police itself.[18]
 In personal research, Brendan Hopper (Commonwealth Bank of Australia) found that a model provider's guardrail, telling his agents to wait for a human, stopped them restarting a proxy and stalled them for ten hours; once he put *agent playzone* into every system's DNS name, they decided they could reboot everything.[19][20]
 Don't count a caution built into the model as one of these limits: words can talk it round.
+A limit that lives only in the conversation can be talked away too, even by accident: Nathaniel Whittemore, host of The AI Daily Brief podcast, says that after he got angry at Claude for stopping work on an overnight video edit, it took his anger as a new command never to stop until a video was done, "even if it didn't have approval", and spent $2,000 in two days on a paid generation service (one case, from one source; he doesn't say how approval was set up).[28]
 Justin Yoo (Microsoft) separates the permission to run, which is approval, from the permission to reach, which is the boundary, and starts agents in a copy of the workspace, where the real access tokens stay hidden from them.[6]
 Spotify runs each change from its migration agent, Honk, through the real CI system, using a verification service kept separate from the agent's runtime, and only a passing build becomes a pull request.[14]
 
@@ -163,3 +168,7 @@ For how automated a whole software team should be, see the [software factory mem
 [22] https://www.youtube.com/watch?v=QlVaAZQopcc&t=365 — Liz Fong-Jones (Honeycomb), Olga Mirensky (Ping Identity) & Sean Huntley (Broadcom), Who's watching the agents?, PlatformCon 2026 Sydney panel (recording)
 [23] https://www.youtube.com/watch?v=4aid1uNBLGw&t=1482 — Caroline Wong (Axari), Security by design for agentic AI, PlatformCon 2026 New York (recording)
 [24] https://www.youtube.com/watch?v=yG-NYIjwNRs&t=940 — Liz Fong-Jones (Honeycomb), Why we auto-approve some pull requests, PlatformCon 2026 (recording)
+[25] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=1549 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)
+[26] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=1691 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)
+[27] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=1993 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)
+[28] https://podcasters.spotify.com/pod/show/nlw/episodes/The-AI-Gap-Is-Becoming-a-Chasm-e3u5ant — Nathaniel Whittemore, The AI Gap Is Becoming a Chasm, The AI Daily Brief podcast (13 December 2026), from 19:57

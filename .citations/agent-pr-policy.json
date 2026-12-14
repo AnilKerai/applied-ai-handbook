@@ -460,6 +460,54 @@
           "added": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": 52,
+      "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0&t=330",
+      "title": "Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "I like to you do my review with the empty context",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "since these agents have sort of like this trajectory of that they like to say on stay on the same path",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "I like to start a new one with new context",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0&t=349",
+      "title": "Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "the common failure mode that I have in my reviews is that the review like if you ask an agent to find problems, it's going to find problems. And you know whether they exist or not.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "super niche stuff like that",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "ask the review agents to not only come with the finding but have every finding come with a proof that a user can actually hit it. So that proof can be an integration test or it can be like a playwright script.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "I do find that that really helps in sort of like the agent not endlessly adding tons of code to fix all sort of like fictional edge cases",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "It is very slow. It takes a lot of tokens. It takes a lot of time and I hate it.",
+          "added": "2026-12-14"
+        }
+      ]
     }
   ]
 }

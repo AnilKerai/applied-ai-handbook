@@ -4,7 +4,7 @@ type: guide
 created: 2026-11-14
 audience: Software engineers using coding agents day to day (Claude Code, GitHub Copilot, Codex, Cursor and similar); tool-agnostic
 status: checked
-last_checked: 2026-12-11
+last_checked: 2026-12-14
 as_of: "November 2026"
 ---
 
@@ -71,6 +71,7 @@ Foundations matter more with agents, not less.
 Lauren Tan calls the codebase a garden: agents copy the established pattern, so one workaround spreads like weeds.[14]
 She bans easily misused APIs, because "anything that requires nuance to use well often leads to slop."[14]
 Liz Fong-Jones (Honeycomb) saw agents blindly copying a hard-to-read argument pattern from Honeycomb's codebase, one the team should have rooted out first; a linter that fails the build on it now has the agents enforce it themselves.[47]
+Lucas Meijer, a developer describing his own, mostly solo, practice, hit a different failure: agents kept improvising UI elements that were off, such as tooltips on some and not others, so he had the agent design a catalogue of every UI element his app uses and forced agents to use only those, though he doesn't say how that is enforced or whether it worked.[54][55]
 
 Discovery and brownfield work differ.
 Justin McCarthy (Diffusion) says "please stop building software factories" for uncertain new products; point factories at brownfield work, where customers have shown what matters and the job is the same but faster, cheaper or safer.[15]
@@ -124,6 +125,11 @@ Dmitry Buykin (Maersk) stays below the point where there is more change than any
 Plan, then execute.
 In Gutsch's *wise coding*, the agent writes the plan; he then reviews every step and challenges the plan, sometimes with a second agent.[6]
 Kief Morris (Thoughtworks) warns against [cognitive surrender](../1-understand/ai-glossary.md): getting the agent to write a plan, reading it without really understanding it, and telling it to go ahead anyway.[50]
+Meijer found that when an agent interviewed him in rounds of questions, each with alternatives and a recommendation, he almost always took the recommendation, after spending energy reading alternatives he didn't want.[56]
+His version has the agent state each recommendation as a decision, big decisions first, with the rationale and labelled alternatives folded away.[56][57]
+Replying *3B* accepts the first two decisions, swaps in alternative B for the third and tells the agent he hasn't read the rest.[58]
+He admits he is sometimes too lazy to do the interview at all, with an untested hunch, "100% vibe-based" in his words, that running it unread still helps the agent.[59]
+I'd ask for the plan as ranked decisions with alternatives on request, so reading effort goes to the big calls. In my view, though, reading only until you disagree sits close to cognitive surrender, so *don't approve a plan you don't understand* still holds.
 
 Isolate each agent.
 Justin Yoo (Microsoft) separates the permission to run from the permission to reach: "we should start from a cloned workspace rather than a real codebase."[25]
@@ -136,11 +142,17 @@ Gerald Versluis (Microsoft): "for every session, start from a running app, ask f
 Washington goes further, "All the test cases pass green. Personally, that's worthless to me.", and has his agent drive the running app.[12]
 Bhardwaj found a quarter of agent CLI calls piping output through filters such as `head` or `tail`; in one user-reported case, `tail` cut off the error and the agent reported success.[21]
 Hallie's hooks exit with code 2 on a failed check, which sends the agent back to fix it.[17]
+Meijer has the agent work out the most convenient way for him to judge its work, and set it up: in two demos, it opened a browser at the right point in the right lesson of his maths project and, for an imagined change to the Pi coding agent's settings screen, started the new build in a terminal and sent keystrokes to reach that screen.[60][61]
+
+Clean up before review.
+Meijer follows almost every implementation task with the same fixed prompt, something like: review your complete body of work, apply missed simplifications, reuse code worth sharing, remove dead code, and find leftovers from previous attempts and shortcuts you took.[62]
+He finds it has a drastic effect in slowing a codebase's slide into a mess (his impression; he gives no measure).[62]
 
 Recommendations:
 - One task, one branch, one worktree or sandbox per agent, fresh session each time.
 - Beyond small fixes, ask for a plan and read it. Correct the plan, not the code, and don't approve a plan you don't understand.
-- Ask for evidence up front: commands with full output and exit codes, screenshots for UI, logs for behaviour.
+- Ask for evidence up front: commands with full output and exit codes, screenshots for UI, logs for behaviour. For a UI or behaviour change, also ask the agent to leave the running app at the screen or state that shows it, for you to judge beside the tests, not instead of them.
+- After each task, send a fixed cleanup prompt before anyone reviews the work, and test it with and without on a few real tasks, as for context changes.
 - If the agent loops, stop and re-plan.
 - How far an agent may act alone: [How much should an agent be trusted to do on its own?](../2-decide/how-much-autonomy-for-an-agent.md).
 
@@ -167,6 +179,7 @@ Tan found agents justifying a timer workaround in comments: "the worst part abou
 Push back on:
 - tests deleted, skipped, loosened or rewritten alongside the code;
 - changes outside the task's scope;
+- a diff far bigger than the task should need, especially in production code (count production and test lines separately);
 - comments explaining a workaround (timers, sleeps, retries, catch-all handlers);
 - new helpers or dependencies duplicating what exists;
 - claims it works with no run evidence;
@@ -184,6 +197,7 @@ Geoffrey Huntley says editing AGENTS.md still leaves a gap that drifts, whereas 
 
 Not everything can be a check.
 Gutsch's rule is *tell it twice, make it a skill*.[6]
+Meijer advises that once you find yourself re-explaining the same thing more than once or twice, you make sure you don't have to type it again, not necessarily as a skill: a code comment or an AGENTS.md change may do.[63]
 Douglas: "My recommendation is probably write a skill first.", and "once you have skills you can create eval."[29]
 The Claude Code team fixes repeated review findings at the source: a skill, a lint rule, CLAUDE.md or a per-area review file (Anthropic's account).[13]
 
@@ -202,6 +216,8 @@ Patrick Debois (Tessl) suggests mining the agents' logs as well: an agent that k
 
 More agents help only if you can keep up.
 Ronacher: "human attention is for me at least the limiting factor."[16]
+Meijer designs his workflow around his own mental bandwidth, what he calls "cognitive ergonomics" (a word he says he had learned the week before): he is tired from reading so much markdown, and feels productive and overwhelmed at once.[64][65]
+In his view, the whole system should be optimised for the operator's convenience, whether they run 20 agents or two.[66]
 Clauson found parallel sessions top out at two or three while you are the feedback loop: "if you make yourself the feedback loop, you are now the bottleneck."[31]
 Jellyfish's data on interactive, Claude Code-style work points the same way: Nicholas Arcolano reports that 84% of people run one or two agents at a time, and a diminishing fraction get beyond that (vendor data).[53]
 Yegge runs about 50 agents and found "the more agents I deploy, the more humans I need."[23]
@@ -306,3 +322,16 @@ As a talk: [Talk: working with coding agents](talk-working-with-coding-agents.md
 [51] https://www.youtube.com/watch?v=QctpbjIWfU4&t=748 — Justin Reock (DX), Leadership in AI-assisted engineering, PlatformCon 2026 New York (recording)
 [52] https://www.youtube.com/watch?v=OWQaYeJePrU&t=739 — Patrick Debois (Tessl), Context is the new code: the context development lifecycle, PlatformCon 2026 London (recording)
 [53] https://www.youtube.com/watch?v=SomeXO3-NLk&t=1010 — Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)
+[54] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=1424 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)
+[55] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=1518 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)
+[56] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=698 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)
+[57] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=786 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)
+[58] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=862 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)
+[59] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=1768 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)
+[60] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=1024 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)
+[61] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=1086 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)
+[62] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=111 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)
+[63] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=1196 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)
+[64] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=516 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)
+[65] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=2079 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)
+[66] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=1274 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)

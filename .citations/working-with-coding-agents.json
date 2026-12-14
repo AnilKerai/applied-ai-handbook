@@ -490,6 +490,238 @@
           "added": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": 54,
+      "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0&t=1424",
+      "title": "Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "the agents were constantly adding UI elements that were off. Like some of them had a tooltip, other ones didn't have a tooltip. The padding was a bit off on that one.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "I must admit it was way more than three",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "I designed or had the agent design all sorts of like buttons, pop-ups, sliders, all the different UX elements that I had in my app",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0&t=1518",
+      "title": "Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "I forced the agent to exclusively use UI elements from the design catalog or the design system and stop being able to do uh things sort of like off the cuff.",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0&t=698",
+      "title": "Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "You get a question and then with four answers and with the recommendation",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "But I found that almost always I would take the recommendation",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "I'd spend all this time and energy reading all these alternatives that I actually turned out to not want to do",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "it takes that recommended answer and it phrases it in the in the shape of a statement of like this is what I'm going to do",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0&t=786",
+      "title": "Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "the way it's prompted is that it puts the big decisions first",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "So the fold out has the rationale, the background, like why does the agent actually recommend this? And it also has a bunch of labeled alternatives.",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0&t=862",
+      "title": "Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "it allows me to for instance respond to this entire wall of text by just saying 3B",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "I implicitly accept one and two. I reject three because I want the alternative 3B.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "And it makes the skill or the agent assume that I have not read four, five and six.",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0&t=1768",
+      "title": "Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "I have found sometimes I'm too lazy to do an interview",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "I have this sort of 100% vibe-based feeling that if you do this sort of like Grill me or L plan style thing anyway and you don't even read it",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "I have a suspicion that the agent will actually do a better job than when you don't do it",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "I haven't done evals and checks on that.",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0&t=1024",
+      "title": "Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "the way I prompt the agent is to I make it do the legwork of my evaluation. So I force it to think what would be convenient way for me to evaluate it.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "it makes sure to not open the browser at the beginning of this math project, but it opens it in the correct lesson",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0&t=1086",
+      "title": "Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "imagine you were actually working on the Pi coding agent and you want to change how the settings look",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "And what it did is it opened a terminal. It started the newly built PyCoding agent.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "you can actually see that it went into the setting screen",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "It actually did like a tmux send keys",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0&t=111",
+      "title": "Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "stop trying to one shot your way to a solution",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "I basically just have this static prompt that's the same every time that I just fire as a follow-up prompt",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "It reads something like review your complete body of work, identify missed opportunities for simplicity and apply them, reuse code that makes sense to be shared, remove code that now's dead, find leftovers from previous attempts, and find shortcuts you took",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "one static follow-up prompt after every implementation task has a drastic effect",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0&t=1196",
+      "title": "Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "re-explaining the same thing",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "more than once or twice, that would be a good point to not necessarily make a skill, but to make sure that you don't have to type that again. Whether that is, you know, some comment in the code, an agents.md change, a skill",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0&t=516",
+      "title": "Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "what I like to call cognitive ergonomics. I just learned that word last week.",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0&t=2079",
+      "title": "Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "optimizing for my own mental bandwidth, for my cognitive ergonomics, making things as easy for me because I'm tired. I'm reading a lot of markdown. I'm also productive, but it's this weird new feeling of tired and productive and overwhelmed",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0&t=1274",
+      "title": "Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "you optimize the whole system for the convenience of the operator who is working with 20 of these or 10 or two",
+          "added": "2026-12-14"
+        }
+      ]
     }
   ]
 }

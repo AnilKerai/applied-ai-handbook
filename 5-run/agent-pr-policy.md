@@ -4,7 +4,7 @@ type: policy
 created: 2026-11-14
 audience: "Engineering leads, senior engineers and senior management"
 status: checked
-last_checked: 2026-12-11
+last_checked: 2026-12-14
 as_of: "November 2026"
 ---
 
@@ -136,9 +136,13 @@ Basis:
 - ZoomInfo reports its LLM judge was right only 65% of the time; shown a claim and a failed tool call, "it went with the story."[19]
 - Factory's risk judge "reads its policy from our mainline branch so that the change can't rewrite the rules that it's being judged by."[20]
 - Brian Douglas's agent-written Rust scored five out of five in AI review, then drew heavy pushback from human reviewers; when his colleague Matt pushes back, he "has knowledge that the agent does not."[21]
+- Lucas Meijer, a developer describing his own, mostly solo, practice, reviews in a new agent with an empty context rather than the one that did the work, because agents like to stay on the path they started on.[52]
 
 **Current practice notes.**
 A 2026 paper let reviewers overrule only with a mechanically valid violation and a compliant repair, sharply cutting wrongly replaced correct proposals; it used two locally run open-weight models on non-coding tasks, so the rule that a block cites the failing check or broken rule is a SHOULD, not a MUST.[33]
+The common failure in Meijer's reviews, he says, is that an agent asked to find problems finds them whether or not they exist, often super niche ones, so he asks review agents to back every finding with proof that a user can actually hit it, such as an integration test or a Playwright script.[53]
+He finds it really helps stop the agent adding code for fictional edge cases, but it is very slow, takes a lot of tokens and time, and he hates it.[53]
+That cost is a second reason the rule stays a SHOULD.
 In a demo app in a ClearRoute workshop, a code-review agent that had only the git diff failed a correct change, a false positive; the presenter gave it the full source code and more tool calls, and says the case can now be re-run against the updated reviewer.[47]
 So a fresh context needn't mean the diff alone: let the AI reviewer read the code around the change.
 Honeycomb goes the other way from the Risky tier on dependencies: it pulls out categories of PR for automatic approval, dependency upgrades among them.[48] Liz Fong-Jones calls reviewing the many security bumps toil, says the bots would do a better job of judging whether a dependency is safe to merge, and adds that Honeycomb trusted its CI too.[48]
@@ -273,3 +277,5 @@ Most figures are practitioner or vendor claims without controlled baselines.
 [49] https://www.youtube.com/watch?v=yG-NYIjwNRs&t=1149 — Liz Fong-Jones (Honeycomb), Why we auto-approve some pull requests, PlatformCon 2026 (recording)
 [50] https://www.youtube.com/watch?v=gqeg1AfDf8k&t=476 — Andrew Dawson (Depot), Your CI sucks: fixing the bottlenecks in the age of AI, PlatformCon 2026 (recording)
 [51] https://www.youtube.com/watch?v=ZYGrm-M2hWU&t=375 — Brendan Hopper (Commonwealth Bank of Australia), What is swarm engineering?, PlatformCon 2026 (recording)
+[52] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=330 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)
+[53] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=349 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)

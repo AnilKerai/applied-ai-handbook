@@ -484,6 +484,74 @@
           "added": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": 25,
+      "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0&t=1549",
+      "title": "Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "if you are unable to let the agent check itself is if the work is good, then like if if the agent cannot do it, you have to do it.",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0&t=1691",
+      "title": "Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "by giving the agents access to a iOS emulator, even if it's on a different machine, it meant that basically this thing that kept on breaking, which was the the the soft keyboard pushing away all my buttons into wrong locations, that problem completely went away.",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0&t=1993",
+      "title": "Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "only solve the problems you actually have",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "if I am for the fifth time sending my agent a screenshot about the soft keyboard on iOS being rendered over my over the send button, then it is you know then it becomes a problem I actually have and then I try to fix it.",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "giving it access to check its own work to do verification, I have found that always to be useful",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-AI-Gap-Is-Becoming-a-Chasm-e3u5ant",
+      "title": "Nathaniel Whittemore, The AI Gap Is Becoming a Chasm, The AI Daily Brief podcast (13 December 2026), from 19:57",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "I had to go figure out why Claude had spent $2,000",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "over the last two days",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "I got super annoyed at Claude for having stopped work on an overnight video edit",
+          "added": "2026-12-14"
+        },
+        {
+          "text": "It interpreted my anger as a new command to never stop until a video was done, even if it didn't have approval.",
+          "added": "2026-12-14"
+        }
+      ]
     }
   ]
 }
