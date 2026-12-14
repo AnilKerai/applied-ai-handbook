@@ -64,7 +64,7 @@ Kevin Solorio (Focused) warns that without [evals](../1-understand/ai-glossary.m
 Lydia Hallie (Anthropic) has agents check their work at points along the way, using anything that passes or fails, such as tests, a build or a screenshot.[5]
 Lucas Meijer, a developer describing his own, mostly solo, practice, puts it plainly: if the agent can't check whether its work is good, you have to check it yourself.[25]
 Giving his cloud agents access to an iOS emulator on another machine made a recurring bug, a soft keyboard pushing his buttons out of place, completely go away, he says.[26]
-He builds such tools only for problems he actually has, say once he is sending the agent a screenshot of the same bug for the fifth time, though he has always found giving agents a way to check their own work useful.[27]
+He builds such tools only for problems he actually has, say once he is sending the agent a screenshot of the same bug for the fifth time, though his agents can always use Playwright for browser tests, and he has always found giving agents a way to check their own work useful.[27]
 So a costly checking tool can wait until a problem recurs, as long as a person checks every result until then.
 A panellist argues that an agent taking a different valid route on another run doesn't matter, as long as a deterministic test decides whether it worked.[17]
 For SEP, a firm that builds software for clients, one principle is "verification before velocity".[4][15]

@@ -526,6 +526,10 @@
         {
           "text": "giving it access to check its own work to do verification, I have found that always to be useful",
           "added": "2026-12-14"
+        },
+        {
+          "text": "it always has can always use Playwright",
+          "added": "2026-12-14"
         }
       ]
     },

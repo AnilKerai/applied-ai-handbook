@@ -71,7 +71,7 @@ Foundations matter more with agents, not less.
 Lauren Tan calls the codebase a garden: agents copy the established pattern, so one workaround spreads like weeds.[14]
 She bans easily misused APIs, because "anything that requires nuance to use well often leads to slop."[14]
 Liz Fong-Jones (Honeycomb) saw agents blindly copying a hard-to-read argument pattern from Honeycomb's codebase, one the team should have rooted out first; a linter that fails the build on it now has the agents enforce it themselves.[47]
-Lucas Meijer, a developer describing his own, mostly solo, practice, hit a different failure: agents kept improvising UI elements that were off, such as tooltips on some and not others, so he had the agent design a catalogue of every UI element his app uses and forced agents to use only those, though he doesn't say how that is enforced or whether it worked.[54][55]
+Lucas Meijer, a developer describing his own, mostly solo, practice, hit a different failure: agents kept improvising UI elements that were off, such as tooltips on some and not others, so he designed, or had the agent design, a catalogue of every UI element his app uses and forced agents to use only those, though he doesn't say how that is enforced or whether it worked.[54][55]
 
 Discovery and brownfield work differ.
 Justin McCarthy (Diffusion) says "please stop building software factories" for uncertain new products; point factories at brownfield work, where customers have shown what matters and the job is the same but faster, cheaper or safer.[15]
@@ -128,7 +128,7 @@ Kief Morris (Thoughtworks) warns against [cognitive surrender](../1-understand/a
 Meijer found that when an agent interviewed him in rounds of questions, each with alternatives and a recommendation, he almost always took the recommendation, after spending energy reading alternatives he didn't want.[56]
 His version has the agent state each recommendation as a decision, big decisions first, with the rationale and labelled alternatives folded away.[56][57]
 Replying *3B* accepts the first two decisions, swaps in alternative B for the third and tells the agent he hasn't read the rest.[58]
-He admits he is sometimes too lazy to do the interview at all, with an untested hunch, "100% vibe-based" in his words, that running it unread still helps the agent.[59]
+He admits that, when he expects the agent to do an okay job, he is sometimes too lazy to do the interview at all, with an untested hunch, "100% vibe-based" in his words, that running it unread still helps the agent.[59]
 I'd ask for the plan as ranked decisions with alternatives on request, so reading effort goes to the big calls. In my view, though, reading only until you disagree sits close to cognitive surrender, so *don't approve a plan you don't understand* still holds.
 
 Isolate each agent.
@@ -142,7 +142,7 @@ Gerald Versluis (Microsoft): "for every session, start from a running app, ask f
 Washington goes further, "All the test cases pass green. Personally, that's worthless to me.", and has his agent drive the running app.[12]
 Bhardwaj found a quarter of agent CLI calls piping output through filters such as `head` or `tail`; in one user-reported case, `tail` cut off the error and the agent reported success.[21]
 Hallie's hooks exit with code 2 on a failed check, which sends the agent back to fix it.[17]
-Meijer has the agent work out the most convenient way for him to judge its work, and set it up: in two demos, it opened a browser at the right point in the right lesson of his maths project and, for an imagined change to the Pi coding agent's settings screen, started the new build in a terminal and sent keystrokes to reach that screen.[60][61]
+Meijer has the agent work out the most convenient way for him to judge its work, and set it up: in two demos, it opened a browser at the right point in the right lesson of his maths project and, for a change to the settings screen of the Pi coding agent (not his project), started the new build in a terminal and sent keystrokes to reach that screen.[60][61]
 
 Clean up before review.
 Meijer follows almost every implementation task with the same fixed prompt, something like: review your complete body of work, apply missed simplifications, reuse code worth sharing, remove dead code, and find leftovers from previous attempts and shortcuts you took.[62]

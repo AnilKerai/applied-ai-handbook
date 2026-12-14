@@ -604,6 +604,10 @@
         {
           "text": "I haven't done evals and checks on that.",
           "added": "2026-12-14"
+        },
+        {
+          "text": "if I think the agent will probably do an okay job",
+          "added": "2026-12-14"
         }
       ]
     },
