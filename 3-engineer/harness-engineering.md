@@ -17,7 +17,7 @@ as_of: "November 2026"
 > - Summarising old steps keeps a long run going but loses detail.
 > - Text from tools and documents can carry hostile instructions, so the harness, not the model, should decide where untrusted data may flow.
 
-*Reading time: about 10 minutes · Best for: engineers building agents*
+*Reading time: about 15 minutes · Best for: engineers building agents*
 
 ## What it is
 

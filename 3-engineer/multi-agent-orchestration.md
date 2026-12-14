@@ -16,7 +16,7 @@ as_of: "November 2026"
 > - Start with one agent, and add more only when a test shows the split does better.
 > - Agents that work together need the full picture, and helpers should hand back short summaries.
 
-*Reading time: about 4 minutes · Best for: engineers building agent systems*
+*Reading time: about 5 minutes · Best for: engineers building agent systems*
 
 ## What it is
 

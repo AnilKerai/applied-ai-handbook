@@ -17,7 +17,7 @@ as_of: "November 2026"
 > - In an incident, trust what your systems show happened, not the AI's own report, and contain it without the AI's help.
 > - Treat changes to the model, instructions or add-ons as releases: review them and re-run the tests before switching.
 
-*Reading time: about 10 minutes · Best for: engineering and operations*
+*Reading time: about 15 minutes · Best for: engineering and operations*
 
 *A starting runbook, to adapt to your team,* for operating an AI feature or agent after go-live. What must be true before go-live is in [What must be true before AI agents can act in production?](../6-lead/before-agents-act-in-production.md). Steps are recommendations; cited lines are the evidence. Company figures are the companies' own claims.
 

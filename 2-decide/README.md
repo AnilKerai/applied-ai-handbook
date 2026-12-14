@@ -9,6 +9,6 @@ Read in this order:
 3. **[Where should AI go in our product or operations first?](where-ai-goes-first.md)** (5 min): Leadership memo: where AI should go first in a product or in operations.
 4. **[AI feature spec template](ai-feature-spec.md)** (10 min): A fill-in template for proposing an AI feature, with why each section matters.
 5. **[AI failure modes: a pre-mortem checklist](ai-failure-modes-premortem.md)** (10 min): A 30-minute pre-mortem: a tick-list of the ways AI projects go wrong, each with a warning sign, a prevention and a real example.
-6. **[How much should an agent be trusted to do on its own?](how-much-autonomy-for-an-agent.md)** (5 min): Decision tree: what an AI agent may do without asking, and how that grows one kind of action at a time.
+6. **[How much should an agent be trusted to do on its own?](how-much-autonomy-for-an-agent.md)** (10 min): Decision tree: what an AI agent may do without asking, and how that grows one kind of action at a time.
 
 [Back to the handbook home](../README.md)
