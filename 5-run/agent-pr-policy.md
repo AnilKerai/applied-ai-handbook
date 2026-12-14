@@ -75,7 +75,7 @@ Basis:
 - Justin Yoo (Microsoft) separates "the permission to run, which is approval side, and the permission to reach, which is the boundary side".[3]
 - Hallie layers deny rules, an OS sandbox and secret-free cloud sessions: "this machine is disposable, but the things that leave it aren't."[7]
 - Yvonne Carlson's principles include least privilege, time-bound credentials, default-deny boundaries, logging and sandboxes.[13]
-- One vendor panellist warns that a network path can let an agent skip its gateway ([What must be true before AI agents can act in production?](../6-lead/before-agents-act-in-production.md)).[41]
+- One vendor panellist warns that a misconfigured network path can let an agent skip its gateway ([What must be true before AI agents can act in production?](../6-lead/before-agents-act-in-production.md)).[41]
 - The NuGet team: "every package that you restore is code that you choose to trust."[14]
 
 **Current practice notes.**
