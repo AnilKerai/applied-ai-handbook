@@ -11,8 +11,8 @@ leadership, many of them new to AI. Write for them.
 - `2-decide/`: is this a job for AI, and which kind? Decision trees, intake checklist, feature spec,
   pre-mortem, where AI goes first.
 - `3-engineer/`: the engineering disciplines (prompt, context, harness, loop and eval engineering,
-  orchestration), software factories, the big-picture map, the timeline, and first-person lessons from
-  the maintainer's own builds.
+  orchestration), software factories, domain knowledge for coding agents, the big-picture map, the
+  timeline, and first-person lessons from the maintainer's own builds.
 - `4-build/`: how to build it. Pattern catalogue, evals playbook, working with coding agents, .NET guide,
   and two talks for engineers (`talk-*`: outline, speaker notes and pptx).
 - `5-run/`: how to run it. Production runbook, agent PR policy, metrics scorecard.
@@ -94,7 +94,8 @@ leadership, many of them new to AI. Write for them.
 - **Re-fetch a study before reusing its figures.** Papers at the same URL get revised: the Harvard
   firm study changed its firm count and effect sizes between October and November 2026.
 - **Update `last_checked`** on any document you verify, and add a `CHANGELOG.md` entry for every
-  correction (what changed, and the evidence).
+  correction (what changed, and the evidence). Move `last_checked` whenever a commit corrects or
+  re-checks a cited claim on a page, even a single sentence; the CHANGELOG says what was checked.
 - **Run `python3 scripts/check.py`** before every commit. It must exit 0.
 
 ## Decks
