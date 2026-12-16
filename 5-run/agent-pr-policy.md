@@ -4,7 +4,7 @@ type: policy
 created: 2026-11-14
 audience: "Engineering leads, senior engineers and senior management"
 status: checked
-last_checked: 2026-12-14
+last_checked: 2026-12-16
 as_of: "November 2026"
 ---
 

@@ -31,7 +31,7 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 
 **Agentic search**
 - An AI coding agent finding what it needs by searching the code with tools as it works, such as glob and grep, which list and search files, rather than looking it up in an index built in advance; Anthropic describes Claude Code retrieving files this way "just-in-time".[7] Boris Cherny (Anthropic) said early versions of Claude Code used RAG with a local vector database, "but we found pretty quickly that agentic search generally works better" (the team's own experience).[83]
-- *Why it matters:* Anthropic says it bypasses "the issues of stale indexing",[7] so I'd point agents at the code rather than at summaries of it; Cursor reports its agent does best combining grep with semantic search (its own claim).[84] See [Domain knowledge for coding agents](../3-engineer/domain-knowledge-for-agents.md).
+- *Why it matters:* Anthropic says it is "effectively bypassing the issues of stale indexing",[7] so I'd point agents at the code rather than at summaries of it; Cursor reports its agent does best combining grep with semantic search (its own claim).[84] See [Domain knowledge for coding agents](../3-engineer/domain-knowledge-for-agents.md).
 
 **Agentic verification**
 - Giving an AI agent its own ways to check its work, such as running the tests or using the real product, and making it show the results, so most checking happens before a person looks.[3]
@@ -182,8 +182,8 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 - *Why it matters:* it suits questions about relationships, but for most structured records we should first check whether ordinary database queries are enough.
 
 **Knowledge loop**
-- The name this handbook uses for turning what a team learns from reviews and incidents into rules, checks, skills or knowledge entries that later agent runs pick up. The Claude Code team: "When the automated reviewer keeps flagging the same thing, we fix it at the source: in the skill, with a lint rule, or with updates to instructional files".[85] Nima Karimipour (Sonar) describes ranking each knowledge entry by whether developers act on it, and letting entries no agent finds useful decay (a vendor's own view).[86][87]
-- *Why it matters:* Karimipour points out that every agent run "starts fresh";[88] in my reading, a lesson nobody captures has to be learned again, so I'd turn what must always hold into a check and give the rest an owner and a date. See [Software factories](../3-engineer/software-factories.md#how-one-is-built) and [Domain knowledge for coding agents](../3-engineer/domain-knowledge-for-agents.md).
+- What Andrew Finch (Sonar) calls the knowledge loop, the fourth of the loops he describes for a software factory: one that collects and curates what a team has "learned from prior code reviews or incidents", among other knowledge, and serves it "to all these other loops" (a vendor's framing, from a sponsored talk).[89] The Claude Code team: "When the automated reviewer keeps flagging the same thing, we fix it at the source: in the skill, with a lint rule, or with updates to instructional files".[85] Nima Karimipour (Sonar) describes ranking each knowledge entry by whether developers act on it, and letting entries no agent finds useful decay (a vendor's own view, from a sponsored talk).[86][87]
+- *Why it matters:* Karimipour says that every agent run "starts fresh";[88] in my reading, a lesson nobody captures has to be learned again, so I'd turn what must always hold into a check and give the rest an owner and a date. See [Software factories](../3-engineer/software-factories.md#how-one-is-built) and [Domain knowledge for coding agents](../3-engineer/domain-knowledge-for-agents.md).
 
 ## L
 
@@ -222,7 +222,7 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 **Ontology**
 - A precise, agreed description of the kinds of thing in our business, how they relate and which rules follow, for example that a policy is sold by a sales agent, which lets software catch an AI query that links them the wrong way round.[21]
   Prasanna Vijayanathan and Renzo Sanchez-Silva (Netflix) describe the operational ontology they are building, a typed knowledge graph of Netflix's infrastructure and incidents, which their AI tool for site reliability, AutoSRE, draws on.[50]
-- *Why it matters:* we should write our business terms and rules down precisely before buying any product sold as an ontology. The ontology products I have looked at are built for enterprise data, not code; in my reading the same idea serves coding agents as a written record of what the code can't say, such as what business terms mean and why decisions were made. See [Domain knowledge for coding agents](../3-engineer/domain-knowledge-for-agents.md).
+- *Why it matters:* we should write our business terms and rules down precisely before buying any product sold as an ontology. In my reading the same idea serves coding agents as a written record of what the code can't say, such as what business terms mean and why decisions were made. See [Domain knowledge for coding agents](../3-engineer/domain-knowledge-for-agents.md).
 
 **Open-weight model**
 - An AI model whose "underlying parameters, or ‘weights’, are publicly released", so organisations can download, change and run it on their own infrastructure, as Australia's cyber security centre (ASD's ACSC) puts it.[45]
@@ -413,3 +413,4 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 [86] https://www.youtube.com/watch?v=n-oer5Cg184&t=1784s — Nima Karimipour (Sonar), Building a Safe Software Factory (sponsored session, November 2026 recording)
 [87] https://www.youtube.com/watch?v=n-oer5Cg184&t=1857s — Nima Karimipour (Sonar), Building a Safe Software Factory (sponsored session, November 2026 recording)
 [88] https://www.youtube.com/watch?v=n-oer5Cg184&t=981s — Nima Karimipour (Sonar), Building a Safe Software Factory (sponsored session, November 2026 recording)
+[89] https://www.youtube.com/watch?v=n-oer5Cg184&t=728s — Andrew Finch (Sonar), Building a Safe Software Factory (sponsored session, November 2026 recording)

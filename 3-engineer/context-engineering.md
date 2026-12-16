@@ -75,11 +75,8 @@ Lewis et al. published retrieval-augmented generation (RAG) models, which pair a
 Rather than loading everything up front, Anthropic describes agents that keep "lightweight identifiers (file paths, stored queries, web links, etc.)" and use them to load data at runtime.[2]
 
 **Point at code; don't paraphrase it.**
-Anthropic describes Claude Code loading CLAUDE.md files up front, while glob and grep "retrieve files just-in-time, effectively bypassing the issues of stale indexing and complex syntax trees".[2]
-Prose that restates code drifts from it: Christoph Treude and Sebastian Baltes found stale code references in the AI configuration files of 23.0% of a representative sample of 356 repositories, though only 1.0% to 1.4% of references were stale.[25][26]
-Agents follow such prose: in Mehtiyev et al.'s preprint, they followed stale guidance when it was relevant to their task, sometimes even when correct information was available elsewhere.[27]
-The authors of the AGENTS.md study advise that context files "should only contain specific additional instructions beyond what is already available in the codebase".[28]
-I recommend giving agents the path, command or symbol to look up rather than a summary of what the code does; [Domain knowledge for coding agents](domain-knowledge-for-agents.md) sorts what to write down and what to leave to the code.
+References into code go stale: Christoph Treude and Sebastian Baltes, reusing an existing documentation checker, found stale references to code elements in the AI configuration files of 23.0% of a representative sample of 356 repositories (a preprint's preliminary study).[25]
+I recommend giving agents the path, command or symbol to look up rather than a summary of what the code does, and checking or regenerating those pointers on each merge, because a stale pointer can be caught and a stale summary is harder to spot; [Domain knowledge for coding agents](domain-knowledge-for-agents.md#prose-about-code-goes-stale) has the evidence and my reasoning.
 
 **Compress with care.**
 Anthropic defines compaction as "taking a conversation nearing the context window limit, summarizing its contents, and reinitiating a new context window with the summary".[2]
@@ -144,6 +141,3 @@ Its [decision record on compaction](https://github.com/AnilKerai/model-harness/b
 [23] https://www.youtube.com/watch?v=vIpYdL1HRXc&t=742 — Bruno Passos & Mansi Mittal (Booking.com), Building the GenAI platform behind 3000+ developers, PlatformCon 2026 London (recording)
 [24] https://www.infoq.com/presentations/context-as-code-devops-agents — Patrick Debois (Tessl), Context is the New Code, QCon London 2026
 [25] https://arxiv.org/abs/2606.09090 — Christoph Treude & Sebastian Baltes, Context Rot in AI-Assisted Software Development: Repurposing Documentation Consistency for AI Configuration Artifacts (arXiv 2606.09090)
-[26] https://arxiv.org/html/2606.09090v1 — Christoph Treude & Sebastian Baltes, Context Rot in AI-Assisted Software Development (arXiv 2606.09090v1, full text)
-[27] https://arxiv.org/abs/2611.09802 — Mehtiyev et al., When Instruction Files Go Stale: Documentation Debt and Hidden Cost in Coding Agents (arXiv 2611.09802)
-[28] https://arxiv.org/html/2602.11988v3 — Gloaguen et al. (ETH Zurich and LogicStar.ai), Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents? (arXiv 2602.11988v3, full text, 29 September 2026)

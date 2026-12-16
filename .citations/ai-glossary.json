@@ -1182,6 +1182,26 @@
           "added": "2026-12-16"
         }
       ]
+    },
+    {
+      "id": 89,
+      "url": "https://www.youtube.com/watch?v=n-oer5Cg184&t=728s",
+      "title": "Andrew Finch (Sonar), Building a Safe Software Factory (sponsored session, November 2026 recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "And so loop four is the knowledge loop.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "learned from prior code reviews or incidents",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "a loop that basically collects all this knowledge and curates it and then can serve it to all these other loops",
+          "added": "2026-12-16"
+        }
+      ]
     }
   ]
 }

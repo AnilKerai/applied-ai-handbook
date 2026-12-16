@@ -12,8 +12,8 @@ as_of: "December 2026"
 
 > **In one minute**
 > - Let the code say what the system does, and write down for agents only what the code can't say: what business terms mean, why decisions were made, and facts that live outside the repository.
-> - Before writing a fact down, ask whether an agent could find it in a few tool calls. If it could, leave it out; if it must always hold, make it a check.
-> - Point agents at code rather than paraphrasing it, because prose about code goes stale and agents follow it anyway.
+> - Before writing a fact down, make it a check if it must always hold, and leave it out if an agent could find it in a few tool calls.
+> - Point agents at code rather than paraphrasing it, and check those pointers on each merge: prose about code goes stale, agents follow it anyway, and a pointer is easier to check than a summary.
 > - Give everything you do write an owner, a source and a date it was last checked, and retire it when the code it depends on changes.
 > - Keep the knowledge somewhere your team can export it, whichever tools read it.
 
@@ -21,15 +21,15 @@ as_of: "December 2026"
 
 ## What a domain-knowledge layer is
 
-On this page, a domain-knowledge layer is what a team writes down about its business so that software can use it: the things the business deals in, how they relate, which rules apply, and why.
+On this page I use "domain-knowledge layer" for what a team writes down about its business so that software can use it: the things the business deals in, how they relate, which rules apply, and why.
 The clearest descriptions I have found come from data-platform vendors, and they describe ontologies for enterprise data, not for code.
 
 Palantir's documentation describes its Ontology as containing "both the semantic elements (objects, properties, links) and kinetic elements (actions, functions, dynamic security)",[1] and says it is designed to represent an enterprise's decisions, "not simply the data" (vendor documentation).[2]
-Microsoft's documentation for Fabric IQ, whose ontology feature is in preview, says "An entity type represents business meaning independently of any single source table", and defines a rule as "a natural-language statement of business logic linked to ontology concepts".[3]
+Microsoft's documentation for Fabric IQ, whose ontology feature is in preview, says "An entity type represents business meaning independently of any single source table", and defines a rule as "a natural-language statement of business logic linked to ontology concepts" (vendor documentation).[3]
 DataHub's Lakshay Nasa draws the line between a glossary and an ontology: "A business glossary defines terms. An ontology defines terms, relationships, constraints, and inheritance hierarchies in a format machines can reason over." (a vendor blog).[4]
 
 The one measurement here is a vendor's own.
-Snowflake reports that on its own 22-question biomedical benchmark, which it says "is intended to show directional evidence", success rose from 50.0% with a standard semantic view to 78.2% with GraphRAG and hand-curated term mappings, with the agents tuned using Snowflake's own tool (vendor claims).[5]
+Snowflake reports that on its own 22-question biomedical benchmark, which it says "is intended to show directional evidence", agents' success at answering its questions rose from 50.0% with a standard semantic view to 78.2% with GraphRAG and hand-curated term mappings, with the agents tuned using Snowflake's own tool (vendor claims).[5]
 It credits roughly 80% of the gain to fixing the data layer, with no static mappings, and says the hand-curated layer "should stay thin".[5]
 
 Two writers on software design bring the idea closer to code.
@@ -50,40 +50,50 @@ For ontologies and semantic layers behind agents that query business data, see [
 
 ## What code should and shouldn't carry
 
-This section is my reading, not a finding; the evidence it rests on is in the sections either side of it.
+This section is my reading, not a finding; the evidence it rests on is in the other sections.
 
 **Code owns behaviour; the knowledge layer owns meaning.**
 I'd keep in the layer only what the code can't say: what terms mean, why a decision was made, facts about the running system, and anything outside the repository.
 It should point into the code by path or symbol, and never restate it.
 
 **Sort each candidate fact.**
-Before anyone writes a fact down for agents, I'd sort it:
-- **Found in a few tool calls:** don't write it.
-- **Derivable only at a cost**, such as across repositories or along a call graph: generate it on each merge, stamped with the commit it came from.
-- **Not derivable:** curate it, with its source and a last-checked date.
-- **Derivable but misleading:** write a one-line warning.
-- **Must always hold:** enforce it in a deterministic check, and point at the check.
+Before anyone writes a fact down for agents, I'd ask four questions about it, in this order, and stop at the first yes:
+- **Must it always hold?** Enforce it in a deterministic check, and point at the check.
+- **Is it derivable but misleading?** Write a one-line warning.
+- **Can an agent find it in a few tool calls?** Don't write it.
+- **Is it derivable only at a cost**, such as across repositories or along a call graph? Generate it on each merge, stamped with the commit it came from.
+- **If every answer is no**, it isn't derivable: curate it, with its source and a last-checked date.
 
-The diagram shows that sorting test, a small part of the context engineering layer of [the big picture](the-big-picture.md): one candidate fact, and the five places it can end up.
+The diagram shows that sorting test, a small part of the context engineering layer of [the big picture](the-big-picture.md): a candidate fact for agents goes down the four questions, and the first yes decides where it ends up.
 
 ```mermaid
 flowchart TD
-    F["A candidate fact<br/>for agents"]
-    A["Found in a few<br/>tool calls:<br/>don't write it"]
-    B["Derivable only<br/>at a cost:<br/>generate it on<br/>each merge"]
-    C["Not derivable:<br/>curate it, with<br/>its source and a<br/>last-checked date"]
-    D["Derivable but<br/>misleading:<br/>write a one-line<br/>warning"]
-    E["Must always<br/>hold: enforce<br/>it in a<br/>deterministic<br/>check"]
-    F --> A
-    F --> B
-    F --> C
-    F --> D
-    F --> E
+    F["A candidate<br/>fact for agents"]
+    Q1["Must it<br/>always hold?"]
+    E["Enforce it<br/>in a<br/>deterministic<br/>check"]
+    Q2["Is it<br/>derivable but<br/>misleading?"]
+    D["Write a<br/>one-line<br/>warning"]
+    Q3["Can an agent<br/>find it in a<br/>few tool calls?"]
+    A["Don't<br/>write it"]
+    Q4["Is it<br/>derivable only<br/>at a cost?"]
+    B["Generate it<br/>on each<br/>merge"]
+    C["Curate it,<br/>with its<br/>source and a<br/>last-checked<br/>date"]
+    F --> Q1
+    Q1 -->|"no"| Q2
+    Q2 -->|"no"| Q3
+    Q3 -->|"no"| Q4
+    Q4 -->|"no"| C
+    Q1 -->|"yes"| E
+    Q2 -->|"yes"| D
+    Q3 -->|"yes"| A
+    Q4 -->|"yes"| B
+    E ~~~ D ~~~ A ~~~ B
 ```
 
 **Keep two layers.**
 I'd keep a curated layer of concepts, relationships, decisions and invariants, which changes slowly, has owners and lives in git, beside a learned layer of lessons from reviews and incidents, which changes fast, is ranked by outcome, decays, and lives in a database with its usage history.
 The curated layer gives the learned one the words to scope its entries, and I'd promote a learned fact that proves itself into the curated layer or into a check.
+In either layer, I'd retire an entry when the code it depends on changes, rather than leave it describing code that is no longer there.
 
 **Admit by risk.**
 I'd let learned facts enter automatically at a low rank, and give definitions and security rules a named owner.
@@ -108,15 +118,17 @@ Aider's repo map "only includes the most important identifiers, the ones which a
 **Graphs of the code.**
 Chen et al.'s LocAgent parses a codebase into a graph of files, classes and functions, linked by their imports, invocations and inheritance.[15]
 Ouyang et al.'s RepoGraph (2024) reports an "average relative improvement of 32.8%" when its graph is plugged into existing methods on SWE-bench Lite.[16]
-In absolute terms the gains were 2.66 and 2.34 points of resolve rate, which is 99.63% relative to a RAG baseline and 8.56% relative to Agentless (the authors' figures).[16]
+For two of those methods, RAG and Agentless, the absolute gains were 2.66 and 2.34 points of resolve rate: 99.63% and 8.56% in relative terms (the authors' figures).[16]
 Vogel et al.'s Codebase-Memory preprint, a Tree-sitter knowledge graph served over MCP, reports 83% answer quality against 92% for an agent exploring the files, at ten times fewer tokens, across 31 repositories (the authors' claim).[17]
+
+**Across all three.**
 Yang et al.'s SWE-agent paper studied how the design of the agent-computer interface affects agents' behaviour and performance.[18]
 
 **Product features.**
 Claude Code's code intelligence plugins connect it to a language server through LSP, so that it "finds definitions and references by symbol instead of by text search".[19]
 Google says its Code Wiki, launched in public preview for public repositories, "regenerates the documentation after each change".[20]
 Devin's documentation says a `.devin/wiki.json` file steers DeepWiki's generated wiki, which matters most for large repositories.[21]
-These are product documentation: they show that each feature exists, not that it makes agents better.
+These are product documentation and announcements: they show that each feature exists, not that it makes agents better.
 
 Nothing in this section tests work that spans several repositories, which is where, in my reading, a domain-knowledge layer should matter most.
 My reading of the rest: search over the live code is the default to beat, and an index, map or graph earns its place where it saves tokens or finds structure that search misses.
@@ -124,7 +136,7 @@ My reading of the rest: search over the live code is the default to beat, and an
 ## Prose about code goes stale
 
 Christoph Treude and Sebastian Baltes ran an existing documentation-consistency checker over the AI configuration files of a representative sample of 356 repositories, and found stale references to code in 23.0% of the repositories.[22]
-Per reference, only 1.0% to 1.4% were stale, and the median affected repository had one (a vision paper with a preliminary study).[23]
+Per reference, only 1.0% to 1.4% were stale, and the median affected repository had one (a research-roadmap paper with a preliminary study).[23]
 
 Mehtiyev et al.'s preprint ran 22 maintenance tasks under three versions of each of three real stale instructions (left stale, corrected and removed), and analysed 732 trajectories from two models.[24]
 They found that agents "follow stale guidance when it is relevant to their tasks, sometimes even when correct information is available elsewhere", and that although the agents generally recovered from the immediate failures, "none repaired the underlying instruction file".[24]
@@ -133,27 +145,29 @@ The only cost they could measure was on the stale test command, about two extra 
 Codified Context names specification staleness as its primary failure mode: when a subsystem changes and its specification doesn't, "the AI will generate code based on stale information".[10]
 Duncan Davidson says decision records help coding agents "understand the intent behind the code rather than having to infer it".[25]
 But in his own work, "an agent preserved an outdated storage abstraction across a new feature because an ADR still described it as mandatory", adding a layer instead of flagging the mismatch (one practitioner's experience).[25]
-StrongDM says it often stores its end-to-end test scenarios outside the codebase, like a holdout set in model training, because a test stored in the codebase can be rewritten to match the code;[26] [Software factories](software-factories.md#how-one-is-built) has the details.
+StrongDM says it often stores its end-to-end test scenarios outside the codebase, like a holdout set in model training, because a test stored in the codebase can be rewritten to match the code;[26] [Software factories](software-factories.md#how-one-is-built) quotes StrongDM's own words.
 
-Since its second version (23 June 2026), the AGENTS.md study cited in [Working with coding agents](../4-build/working-with-coding-agents.md#4-context-agentsmd-and-skills), section 4, finds that developer-written context files give "a marginal performance gain" and LLM-generated ones "a marginal negative effect", "neither statistically significant".[27]
+The AGENTS.md study cited in [Working with coding agents](../4-build/working-with-coding-agents.md#4-context-agentsmd-and-skills), section 4, finds that developer-written context files give "a marginal performance gain" and LLM-generated ones "a marginal negative effect"; since its second version (23 June 2026) it adds that the two effects are "neither statistically significant".[27]
 Its authors advise that the files "should only contain specific additional instructions beyond what is already available in the codebase".[27]
 The [pre-mortem](../2-decide/ai-failure-modes-premortem.md)'s *Stale data, confident answers* has more on stale documents misleading models, and the [agent PR policy](../5-run/agent-pr-policy.md) treats stale context files as bugs.
 
-My reading: these studies show that agents follow stale prose more clearly than they show what it costs, since the stale shares and the measured costs are small.
-That is still reason enough to point at code instead of restating it, and to give whatever you do write an owner and a date.
+My reading: these studies show that references into code go stale and that agents follow stale instructions, more clearly than they show what either costs, since the stale shares and the measured costs are small.
+None of them compares pointing at code with summarising it, and what Treude and Baltes counted were stale pointers: references to code.
+My reasoning for pointing at code anyway is that a stale reference to code can be caught, as the checker they reused shows, while a stale summary of what the code does reads as true until someone compares it with the code.
+So I'd point at code, check or regenerate the pointers on each merge, and give whatever else you write an owner and a date.
 
 ## The knowledge loop
 
 [Software factories](software-factories.md#how-one-is-built) covers the knowledge loop, which turns review findings into rules, checks and skills, including Nima Karimipour's (Sonar) account of ranking each knowledge entry by whether developers act on it, and letting entries no agent finds useful decay (the vendor's own view, from a sponsored talk).[28][29]
-He adds two rules that page leaves out: when two instructions contradict each other and the evidence doesn't show which supersedes the other, the system should ask the owner of that knowledge;[30] and when a pull request renames code an entry depends on, the entry is retired and reprocessed.[31]
+His talk also gives two rules that page leaves out: when two instructions contradict each other and the evidence doesn't show which supersedes the other, the system should ask the owner of that knowledge;[30] and when a pull request renames code an entry depends on, the entry should be retired and reprocessed.[31]
 Sonar's own figures, unaudited: one learned convention applied to 504 pull requests, 35 of which violated it, and 24 of those were fixed.[32]
 Karimipour said the impact is "very hard to isolate".[33]
-The speakers also said the feature was only two or three months old, and that its entries are stored in Sonar's database and "not exportable right now".[34]
+The speakers also said the feature was only two or three months old, and, later in the questions, that its entries are stored in Sonar's database and "not exportable right now".[34]
 
 ## Where to keep the knowledge when agents run distributed
 
 When agents run in many places at once, on laptops, in cloud sandboxes and as review bots, I'd want them all reading one store.
-The options below come from product documentation and vendor blogs, so each shows that a feature exists, not that anyone has shown it works as a shared knowledge layer for coding agents:
+The options below come from product and project documentation, a design record, a protocol specification and vendor blogs: each shows that a feature exists, not that it works as a shared knowledge layer for coding agents.
 
 - **Files beside the code.** Backstage's software catalog keeps itself up to date from "little descriptor files" that developers keep in version control beside their code (a 2020 design record for a software catalogue, not for agents).[35]
 - **A database with branches.** DoltHub's Eric Richardson argues that agents need isolated environments: "A branch gives the agent a private workspace." (a vendor blog).[36]

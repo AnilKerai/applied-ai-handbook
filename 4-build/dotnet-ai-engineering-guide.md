@@ -4,7 +4,7 @@ type: guide
 created: 2026-11-14
 audience: '.NET teams (any IDE) building AI features and agents'
 status: checked
-last_checked: 2026-11-21
+last_checked: 2026-12-16
 as_of: "November 2026"
 ---
 

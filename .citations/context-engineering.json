@@ -54,10 +54,6 @@
         {
           "text": "a condensed, distilled summary of its work (often 1,000-2,000 tokens)",
           "added": "2026-11-15"
-        },
-        {
-          "text": "primitives like glob and grep allow it to navigate its environment and retrieve files just-in-time, effectively bypassing the issues of stale indexing and complex syntax trees.",
-          "added": "2026-12-16"
         }
       ]
     },
@@ -449,46 +445,6 @@
       "quotes": [
         {
           "text": "applying an existing README/wiki consistency checker to a statistically representative sample of 356 repositories identifies stale code element references in 23.0% of repositories",
-          "added": "2026-12-16"
-        }
-      ]
-    },
-    {
-      "id": 26,
-      "url": "https://arxiv.org/html/2606.09090v1",
-      "title": "Christoph Treude & Sebastian Baltes, Context Rot in AI-Assisted Software Development (arXiv 2606.09090v1, full text)",
-      "accessed": "2026-12-16",
-      "quotes": [
-        {
-          "text": "DOCER detects 230 stale code element references across 82 repositories, or 23.0% of those analyzed (95% CI 18.8–27.2%).",
-          "added": "2026-12-16"
-        },
-        {
-          "text": "Stale references appear across all major types, with per-reference stale rates between 1.0% and 1.4%",
-          "added": "2026-12-16"
-        }
-      ]
-    },
-    {
-      "id": 27,
-      "url": "https://arxiv.org/abs/2611.09802",
-      "title": "Mehtiyev et al., When Instruction Files Go Stale: Documentation Debt and Hidden Cost in Coding Agents (arXiv 2611.09802)",
-      "accessed": "2026-12-16",
-      "quotes": [
-        {
-          "text": "We find that agents follow stale guidance when it is relevant to their tasks, sometimes even when correct information is available elsewhere.",
-          "added": "2026-12-16"
-        }
-      ]
-    },
-    {
-      "id": 28,
-      "url": "https://arxiv.org/html/2602.11988v3",
-      "title": "Gloaguen et al. (ETH Zurich and LogicStar.ai), Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents? (arXiv 2602.11988v3, full text, 29 September 2026)",
-      "accessed": "2026-12-16",
-      "quotes": [
-        {
-          "text": "Overall, our results suggest that context files don’t improve coding agent performance, and should only contain specific additional instructions beyond what is already available in the codebase.",
           "added": "2026-12-16"
         }
       ]
