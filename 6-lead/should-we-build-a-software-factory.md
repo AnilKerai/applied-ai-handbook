@@ -4,7 +4,7 @@ type: memo
 created: 2026-11-14
 audience: senior leadership and engineering leads
 status: checked
-last_checked: 2026-12-11
+last_checked: 2026-12-16
 as_of: "November 2026"
 ---
 
@@ -22,6 +22,7 @@ as_of: "November 2026"
 ## Question
 
 Demos of *dark factories*, where agents write, review, test and ship code with nobody involved, raise an obvious question for leadership.[1][20] Should that be our goal, and how fast should we move towards it?
+What a factory is, and how one is built, is the [Engineer section's subject](../3-engineer/software-factories.md); this memo stays on the should-we.
 
 ## Short answer
 
@@ -59,7 +60,7 @@ Even Andrew Finch (Sonar), who argues for automating review, keeps people auditi
 - **Unattended automation multiplies slop.** Dexter Horthy describes a factory as the existing delivery pipeline with an agent doing the build, plus forward pressure (what starts work) and back pressure (agent review and testing, CI, linters) that improves quality without humans.[7] Lauren Tan: "if your inner coding loop produces slop, then automating that loop just produces more slop".[8] Jarred Sumner picked work he could check against test suites that predate it, and warns that once a project means rewriting its tests, you can no longer trust them.[9]
 - **Start with brownfield.** Justin McCarthy advises against pushing uncertain greenfield ideas through a factory. Point it at existing products instead, and write their *promises* (features, performance, cost, security) as loops that agents keep continuously.[10]
 - **One team rebuilt around its agent.** Cognition runs its lifecycle on its own agent by default, escalating to people for judgement, after rebuilding its infrastructure and team shape. It reports merged PRs up 40x in about a year while headcount grew 2.7x.[11]
-- **People remain the limit.** Steve Yegge, running about 50 agents, found "the more agents I deploy, the more humans I need", and that after he yelled at his factory, its agents piled on so many rules that "nothing ever happened".[12] Brendan Hopper, in an agent colony he runs as personal research,[35] saw agents stop the whole colony whenever one found an API key and reported a security incident; they added a rule making them state, for any reported incident, the risk of not acting as well as of acting, and he doesn't say whether it helped.[36] Armin Ronacher: "human attention is for me at least the limiting factor".[13]
+- **People remain the limit.** Steve Yegge, running about 50 agents, found the more agents he deployed, the more humans he needed, and that after he yelled at his factory, its agents piled on so many rules that "nothing ever happened"; the [Software factories](../3-engineer/software-factories.md) page quotes his line in full.[12] Brendan Hopper, in an agent colony he runs as personal research,[35] saw agents stop the whole colony whenever one found an API key and reported a security incident; they added a rule making them state, for any reported incident, the risk of not acting as well as of acting, and he doesn't say whether it helped.[36] Armin Ronacher: "human attention is for me at least the limiting factor".[13]
 
 ### Newer evidence
 

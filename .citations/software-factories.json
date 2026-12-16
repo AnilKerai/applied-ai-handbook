@@ -259,18 +259,6 @@
     },
     {
       "id": 17,
-      "url": "https://x.com/AndrewYNg/status/2071988145667928442",
-      "title": "Andrew Ng, post on X on loop engineering (30 June 2026)",
-      "accessed": "2026-12-16",
-      "quotes": [
-        {
-          "text": "“Loop engineering” is a hot buzzphrase after mentions of it by Boris Cherny (Claude Code’s creator) and Peter Steinberger (OpenClaw's creator) went viral on social media.",
-          "added": "2026-12-16"
-        }
-      ]
-    },
-    {
-      "id": 18,
       "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
       "title": "Gergely Orosz, What’s a ‘software factory’ anyway? (The Pragmatic Engineer, 8 December 2026)",
       "accessed": "2026-12-16",
@@ -286,11 +274,15 @@
         {
           "text": "From the middle of this year, the “dark factory concept” started gaining traction.",
           "added": "2026-12-16"
+        },
+        {
+          "text": "The idea of “AI agents building software by themselves” started with Ralph loops.",
+          "added": "2026-12-16"
         }
       ]
     },
     {
-      "id": 19,
+      "id": 18,
       "url": "https://factory.strongdm.ai/principles",
       "title": "StrongDM, The Principles (StrongDM Software Factory)",
       "accessed": "2026-12-16",
@@ -306,7 +298,7 @@
       ]
     },
     {
-      "id": 20,
+      "id": 19,
       "url": "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents",
       "title": "Stripe, Minions: Stripe’s one-shot, end-to-end coding agents",
       "accessed": "2026-12-16",
@@ -326,7 +318,7 @@
       ]
     },
     {
-      "id": 21,
+      "id": 20,
       "url": "https://openai.com/index/open-source-codex-orchestration-symphony",
       "title": "OpenAI, An open-source spec for Codex orchestration: Symphony",
       "accessed": "2026-12-16",
@@ -342,7 +334,7 @@
       ]
     },
     {
-      "id": 22,
+      "id": 21,
       "url": "https://cognition.com/blog/how-cognition-uses-devin-to-build-devin",
       "title": "Cognition, How Cognition uses Devin to build Devin",
       "accessed": "2026-12-16",
@@ -354,7 +346,7 @@
       ]
     },
     {
-      "id": 23,
+      "id": 22,
       "url": "https://builders.ramp.com/post/why-we-built-our-background-agent",
       "title": "Ramp, Why we built our own background agent (Inspect)",
       "accessed": "2026-12-16",
@@ -370,7 +362,7 @@
       ]
     },
     {
-      "id": 24,
+      "id": 23,
       "url": "https://engineering.atspotify.com/2025/12/feedback-loops-background-coding-agents-part-3",
       "title": "Spotify, Background coding agents: predictable results through strong feedback loops (Honk, part 3)",
       "accessed": "2026-12-16",
@@ -386,7 +378,7 @@
       ]
     },
     {
-      "id": 25,
+      "id": 24,
       "url": "https://claude.dev/blog/solving-code-review-at-anthropic",
       "title": "Anthropic (Claude Code team), How the Claude Code team does code review",
       "accessed": "2026-12-16",
@@ -426,7 +418,7 @@
       ]
     },
     {
-      "id": 26,
+      "id": 25,
       "url": "https://www.aboutamazon.com/news/aws/how-autonomous-ai-agents-built-aws-emulator",
       "title": "Matthew Goldberg (AWS), How autonomous AI agents built the AWS Emulator",
       "accessed": "2026-12-16",
@@ -442,7 +434,7 @@
       ]
     },
     {
-      "id": 27,
+      "id": 26,
       "url": "https://8090.ai/blog/what-is-software-factory-",
       "title": "8090, What Is a Software Factory?",
       "accessed": "2026-12-16",
@@ -458,7 +450,7 @@
       ]
     },
     {
-      "id": 28,
+      "id": 27,
       "url": "https://openai.com/index/harness-engineering",
       "title": "OpenAI, Harness engineering: leveraging Codex in an agent-first world",
       "accessed": "2026-12-16",
@@ -474,7 +466,7 @@
       ]
     },
     {
-      "id": 29,
+      "id": 28,
       "url": "https://www.youtube.com/watch?v=n-oer5Cg184&t=981s",
       "title": "Nima Karimipour (Sonar), Building a Safe Software Factory (sponsored session, November 2026 recording)",
       "accessed": "2026-12-16",
@@ -486,7 +478,7 @@
       ]
     },
     {
-      "id": 30,
+      "id": 29,
       "url": "https://www.youtube.com/watch?v=n-oer5Cg184&t=1784s",
       "title": "Nima Karimipour (Sonar), Building a Safe Software Factory (sponsored session, November 2026 recording)",
       "accessed": "2026-12-16",
@@ -498,7 +490,7 @@
       ]
     },
     {
-      "id": 31,
+      "id": 30,
       "url": "https://www.youtube.com/watch?v=n-oer5Cg184&t=1857s",
       "title": "Nima Karimipour (Sonar), Building a Safe Software Factory (sponsored session, November 2026 recording)",
       "accessed": "2026-12-16",
@@ -510,7 +502,7 @@
       ]
     },
     {
-      "id": 32,
+      "id": 31,
       "url": "https://fion.ac/jellyfish.pdf",
       "title": "Fiona Chen & James Stratton (Harvard), Artificial Intelligence in the Firm: Bottlenecks in Software Production (current version, 19 November 2026)",
       "accessed": "2026-12-16",
@@ -526,7 +518,7 @@
       ]
     },
     {
-      "id": 33,
+      "id": 32,
       "url": "https://arxiv.org/html/2607.01904v4",
       "title": "He et al., AI Writes Faster Than Humans Can Review: A Longitudinal Study of an Enterprise ‘2×’ Mandate (arXiv 2607.01904v4)",
       "accessed": "2026-12-16",
@@ -542,7 +534,7 @@
       ]
     },
     {
-      "id": 34,
+      "id": 33,
       "url": "https://web.archive.org/web/20261030194620/https://www.rdworldonline.com/jellyfish-claude-code-bills-hit-252-a-month-per-developer-as-software-factories-automate-code-production-among-early-adopters",
       "title": "R&D World, Software factories: AI agents write code, people ship it (reporting Jellyfish’s AI Engineering Trends data, October 2026)",
       "accessed": "2026-12-16",
@@ -558,7 +550,7 @@
       ]
     },
     {
-      "id": 35,
+      "id": 34,
       "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study",
       "title": "METR, Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity (10 July 2025)",
       "accessed": "2026-12-16",
@@ -570,7 +562,7 @@
       ]
     },
     {
-      "id": 36,
+      "id": 35,
       "url": "https://arxiv.org/html/2612.01448v1",
       "title": "Chumchal et al. (Technical University of Liberec), Measuring an Autonomous Issue-to-Merge Pipeline in Production: Cost, Autonomy, and What the Instrumentation Missed (arXiv 2612.01448v1)",
       "accessed": "2026-12-16",
@@ -586,7 +578,7 @@
       ]
     },
     {
-      "id": 37,
+      "id": 36,
       "url": "https://www.youtube.com/watch?v=ZZ19zhYnDKY&t=12186s",
       "title": "Andrew Finch (Sonar), Building a Safe Software Factory (AI Engineer Code Summit 2026, Day 1 recording)",
       "accessed": "2026-12-16",
@@ -598,7 +590,7 @@
       ]
     },
     {
-      "id": 38,
+      "id": 37,
       "url": "https://x.com/steve_yegge/status/2127977854944288923",
       "title": "Steve Yegge, post on X on software factories being temporary (2 December 2026 UTC; 1 December in US time zones)",
       "accessed": "2026-12-16",
@@ -610,7 +602,7 @@
       ]
     },
     {
-      "id": 39,
+      "id": 38,
       "url": "https://ai.engineer/code/2026/talks/justin-mccarthy",
       "title": "Justin McCarthy (Diffusion), Brownfield factories keep the promises you already made, AI Engineer Code Summit 2026",
       "accessed": "2026-12-16",
@@ -626,13 +618,25 @@
       ]
     },
     {
-      "id": 40,
+      "id": 39,
       "url": "https://overcut.ai/blog/gartner-innovation-insight-ai-software-factories",
       "title": "Overcut, Gartner’s Innovation Insight: AI Software Factories (summary by a vendor named in the report)",
       "accessed": "2026-12-16",
       "quotes": [
         {
           "text": "The objective of an AI software factory is maximum safe flow from intent to validated outcome, with human judgment applied only where it adds most value.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "url": "https://yegge.ai/gastown",
+      "title": "Steve Yegge, Gas Town project page (as of December 2026)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Gas Town was the toolkit I built to run my own coding-agent work, open-sourced on Jan 1st 2026. It was the first-ever software factory, a \"Dark Factory\" where agents work together autonomously in the background.",
           "added": "2026-12-16"
         }
       ]
