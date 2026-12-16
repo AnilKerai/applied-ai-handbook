@@ -65,7 +65,7 @@ GitHub's opt-in Copilot dreaming (public preview) now proposes edits to checked-
 ## 4. Environment controls
 
 - Each agent run MUST have its own sandbox, container, VM or git worktree, from a fresh clone.
-  - Where the agent runs code it wrote or downloaded, that boundary SHOULD be stronger than a plain container: gVisor, or a micro-VM such as Kata Containers.
+  - Where the agent runs code it wrote or downloaded, that boundary SHOULD be stronger than a plain container, for example gVisor or a micro-VM such as Kata Containers.
 - Long-lived credentials and production secrets MUST stay out of reach; agents SHOULD get short-lived tokens via a proxy.
 - Network access MUST be default-deny, opened per destination.
 - Irreversible actions (force-pushes, data deletion, production deploys, publishing) MUST be blocked by committed deny rules. The test: if the agent got it wrong once, could we take it back?
@@ -139,7 +139,7 @@ Basis:
 - Hallie's team tiers review by risk: docs and copy need no person, ordinary changes perhaps one reviewer, and risky changes might need two.[7]
 - Liz Fong-Jones (Honeycomb): with about a hundred engineers and two to three times as much code, Honeycomb can't review everything with equal rigour, so it has concluded that some PRs need minimal or no review and others very detailed review.[46]
 - In the framework Parthiban Rajasekaran (Capital One) describes for AI-assisted delivery, which covers all changes and not only agent PRs, the system sets the tier from a deliberately boring path map: migrations are always high, unknown paths fail upwards, and teams don't pick their own tier; payments and auth changes get an extended canary plus human approval.[63]
-- Dimitri Vlachos (Spacelift) recommends a fast but still governed path for AI-driven development into non-production environments, with a different policy for production, because people will work around governance that can't move quickly (a vendor's recommendation, with no outcome data).[64]
+- Dimitri Vlachos (Spacelift) recommends a fast but still governed path for AI-driven development, perhaps for pipelines into non-production environments, with a different policy for production, and warns that if infrastructure as code can't be governed quickly, people will work around the governance (a vendor's recommendation, with no outcome data).[64]
 - Robinhood reports about 60% of pipeline PRs merging without human review at about a 2% miss rate: "None found is not the same as none exist".[5]
 - ZoomInfo reports its LLM judge was right only 65% of the time; shown a claim and a failed tool call, "it went with the story."[19]
 - Factory's risk judge "reads its policy from our mainline branch so that the change can't rewrite the rules that it's being judged by."[20]
@@ -203,7 +203,7 @@ Basis:
 - Uber reports AI-driven volume pushed P95 time to land from 30 minutes to three to four hours; with relaxed guarantees, "main can now be broken".[22]
 - Tanmay Sah: "A timeout tells us that the response didn't arrive, not that the operation failed."[23]
 - In a Depot demo of its own product, Andrew Dawson's Claude agent read a failed CI job's summary through Depot's command-line tool, then set about fixing the code and re-running the test.[50]
-- Eli Schleifer (Trunk, which sells flaky-test tooling) warns against agents setting out to fix a failing test that has failed on and off for two months: the fix doesn't belong in their PR, and they may burn tokens in a loop hunting a cause they didn't create.[68]
+- Eli Schleifer (Trunk, which sells flaky-test tooling) warns against agents setting out to fix a failing test that has failed on and off for two months: the fix probably doesn't belong in their PR, and they may burn tokens in a loop hunting a cause they didn't create.[68]
   Trunk's product lets a team quarantine a known flaky test, which still runs but no longer blocks CI, and offers test results to agents over MCP (a vendor's own product).[69]
 
 ## 9. Metrics

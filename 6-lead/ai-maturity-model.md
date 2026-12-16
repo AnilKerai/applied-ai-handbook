@@ -77,7 +77,7 @@ SEP names the individual, shared and orchestrated modes as well as the dark fact
 
 - **Looks like:** chat tools, and department-built tools that central IT can't police, like Excel macros in Mark Lay's analogy; someone must own each one.[11]
   One firm's answer: Trading Technologies' CISO, Alex Madden, describes what he calls a walled garden for citizen developers, who can deploy what they build with a coding agent, using internal data, through slightly different pipelines (his account; he gives no details of the controls).[45]
-  A panellist, probably Joe Baguley of Broadcom, a vendor executive, says the CIOs and CISOs he talks to worry about shadow AI as they once did about shadow IT, and that non-developers without a decent guardrailed environment on their own data will find a way round it that does more damage (his view).[51]
+  A panellist, probably Joe Baguley of Broadcom, a vendor executive, says most of the CIOs and CISOs he talks to worry about shadow AI as they once did about shadow IT, and that non-developers without a decent guardrailed environment on their own data will find a way round it that does more damage (his view).[51]
 - **Prerequisites:** none, which is the problem.
 - **Exit criteria:** a charter with a yes list and a never list, a named owner for each use, and candidates screened on reward and risk.
   For apps non-developers build, a Coder presenter, probably Ben Potter, advises a central group setting graduation criteria by each app's risk profile and audience (which tests must pass, who approves), writing them into the agent's prompt and docs so it walks the builder through them, and keeping a review board (a vendor's advice; he doesn't say Coder runs it).[52]
