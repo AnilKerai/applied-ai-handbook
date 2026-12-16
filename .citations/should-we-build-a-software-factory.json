@@ -546,6 +546,90 @@
           "added": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": 42,
+      "url": "https://services.google.com/fh/files/misc/2025_state_of_ai_assisted_software_development.pdf",
+      "title": "DORA (Google Cloud), State of AI-assisted Software Development 2025 (report, v. 2025.2)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "AI adoption now improves software delivery throughput, a key shift from last year. However, it still increases delivery instability.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "AI’s relationship with software delivery throughput has turned from negative to positive",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "a global survey conducted between June 13 and July 21, 2025",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "This year, a total of 4,867 respondents answered our survey",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Last year, we spoke in terms of “effects”. This year, however, we will speak in terms of comparisons.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "url": "https://www.youtube.com/watch?v=eVid6YJtUPQ&t=1018",
+      "title": "Darshit Pandya (Serko), Agent-in-the-loop: How platform teams scale guardrail enforcement, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "We tested auto merge in the staging. A tech change triggered a Terraform plan that wanted to replace a DynamoDB table. In the staging, that is the lesson. In the production, that is the data loss.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "So, one line in your open policy agent Rego is default requires human approval is equal to true. No override,",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "The human decides always.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "url": "https://www.youtube.com/watch?v=f2iX9_ShVeM&t=446",
+      "title": "Derry Bradley (CircleCI), Your AI is writing code faster than you can ship it, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "What we can see here is Chunk also runs scheduled.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "It It can look at your test history, your failure logs,",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "the useful version that I think so far is basically its ability to detect and fix flaky tests.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "It can run pipelines to verify the fix multiple times, and then it's going to go and open a pull request",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "url": "https://www.youtube.com/watch?v=f2iX9_ShVeM&t=526",
+      "title": "Derry Bradley (CircleCI), Your AI is writing code faster than you can ship it, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "If it looks good, I can review, I can re-merge, done.",
+          "added": "2026-12-16"
+        }
+      ]
     }
   ]
 }

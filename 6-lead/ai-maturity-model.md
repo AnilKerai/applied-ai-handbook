@@ -4,7 +4,7 @@ type: model
 created: 2026-11-14
 audience: senior leadership and engineering leads planning AI adoption
 status: checked
-last_checked: 2026-12-14
+last_checked: 2026-12-16
 as_of: "November 2026"
 ---
 
@@ -77,8 +77,10 @@ SEP names the individual, shared and orchestrated modes as well as the dark fact
 
 - **Looks like:** chat tools, and department-built tools that central IT can't police, like Excel macros in Mark Lay's analogy; someone must own each one.[11]
   One firm's answer: Trading Technologies' CISO, Alex Madden, describes what he calls a walled garden for citizen developers, who can deploy what they build with a coding agent, using internal data, through slightly different pipelines (his account; he gives no details of the controls).[45]
+  A panellist, probably Joe Baguley of Broadcom, a vendor executive, says the CIOs and CISOs he talks to worry about shadow AI as they once did about shadow IT, and that non-developers without a decent guardrailed environment on their own data will find a way round it that does more damage (his view).[51]
 - **Prerequisites:** none, which is the problem.
 - **Exit criteria:** a charter with a yes list and a never list, a named owner for each use, and candidates screened on reward and risk.
+  For apps non-developers build, a Coder presenter, probably Ben Potter, advises a central group setting graduation criteria by each app's risk profile and audience (which tests must pass, who approves), writing them into the agent's prompt and docs so it walks the builder through them, and keeping a review board (a vendor's advice; he doesn't say Coder runs it).[52]
 - **Risks:** Jason Beutler argues the hardest part is getting people to buy into how AI changes their daily work.[12][22] Heidi Porter sees pilots stall when the LLM must hold the data, be the system of record, decide and check itself.[1]
 
 ### B2: Governed pilots
@@ -206,3 +208,5 @@ A recommendation; swap in each team's own examples.
 [48] https://www.youtube.com/watch?v=SomeXO3-NLk&t=545 — Nicholas Arcolano & Nik Albarran (Jellyfish), 20 million PRs later: the truth about AI productivity, PlatformCon 2026 (recording)
 [49] https://snscratchpad.com/posts/two-frontiers-of-intelligence — Satya Nadella (Microsoft), The Two Frontiers of Intelligence (essay, snscratchpad.com, 6 December 2026)
 [50] https://microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1 — Microsoft, FY27 Q1 earnings call with Satya Nadella and Amy Hood (Microsoft Investor Relations, 28 October 2026)
+[51] https://www.youtube.com/watch?v=yiQLU8RXhyw&t=1300 — Nigel Douglas (Cloudsmith), Liz Rice (Isovalent), Joe Baguley (Broadcom) and a moderator, Security panel: Can your platform survive AI?, PlatformCon 2026 London (recording)
+[52] https://www.youtube.com/watch?v=yCxi_OBJAms&t=2800 — Stephen Kirby & Ben Potter (Coder), The AI agent aha moment: A platform team's playbook, PlatformCon 2026 (recording)

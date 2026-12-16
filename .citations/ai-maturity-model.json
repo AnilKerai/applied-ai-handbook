@@ -586,6 +586,42 @@
           "added": "2026-12-14"
         }
       ]
+    },
+    {
+      "id": 51,
+      "url": "https://www.youtube.com/watch?v=yiQLU8RXhyw&t=1300",
+      "title": "Nigel Douglas (Cloudsmith), Liz Rice (Isovalent), Joe Baguley (Broadcom) and a moderator, Security panel: Can your platform survive AI?, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "when I talk to most of the the CIOs and CISOs I'm talking to are more concerned about shadow AI like shadow cloud was, you know, shadow IT years ago.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "unless I give them a a decent quality guardrail environment that's on their data set that enables them to be empowered, they're going to find some way around it that's going to be more damaging for the organization.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "url": "https://www.youtube.com/watch?v=yCxi_OBJAms&t=2800",
+      "title": "Stephen Kirby & Ben Potter (Coder), The AI agent aha moment: A platform team's playbook, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "a a centralized group needs to come up with policies of um what's the criteria for graduation? What test does have to pass? Who approves this?",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "you give your agent that criteria and the agent can help you uh or any user kind of pass it and then there has to be some form of review board.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "what's the risk profile of the application who's it going to be deployed to and then creating basically graduation criteria based on that.",
+          "added": "2026-12-16"
+        }
+      ]
     }
   ]
 }

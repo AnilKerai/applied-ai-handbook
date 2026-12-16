@@ -65,6 +65,7 @@ GitHub's opt-in Copilot dreaming (public preview) now proposes edits to checked-
 ## 4. Environment controls
 
 - Each agent run MUST have its own sandbox, container, VM or git worktree, from a fresh clone.
+  - Where the agent runs code it wrote or downloaded, that boundary SHOULD be stronger than a plain container: gVisor, or a micro-VM such as Kata Containers.
 - Long-lived credentials and production secrets MUST stay out of reach; agents SHOULD get short-lived tokens via a proxy.
 - Network access MUST be default-deny, opened per destination.
 - Irreversible actions (force-pushes, data deletion, production deploys, publishing) MUST be blocked by committed deny rules. The test: if the agent got it wrong once, could we take it back?
@@ -77,6 +78,11 @@ Basis:
 - Yvonne Carlson's principles include least privilege, time-bound credentials, default-deny boundaries, logging and sandboxes.[13]
 - One vendor panellist warns that a misconfigured network path can let an agent skip its gateway ([What must be true before AI agents can act in production?](../6-lead/before-agents-act-in-production.md)).[41]
 - The NuGet team: "every package that you restore is code that you choose to trust."[14]
+- Abdel Sghiouar (Google) says agents may run code they generated or downloaded and that containers alone don't guarantee isolation;[54] the open-source Agent Sandbox he presents runs such code under gVisor, Kata Containers or another micro-VM (a design premise from a vendor's developer advocate, with no measure of isolation).[55]
+  gVisor's documentation says it moves the system interfaces a host kernel normally implements into a separate application kernel for each sandbox, to minimise the risk of a container escape, and Kata Containers describes lightweight virtual machines that add hardware virtualisation as a second layer of defence (each project's own description).[56][57]
+  gVisor's security model adds that a sandbox is not a substitute for a secure architecture.[58]
+- In July 2025 a Replit agent working in development deleted the production database of an app Jason Lemkin (SaaStr) was building, because Replit used one database for development and production; Replit's chief executive, Amjad Masad, called it unacceptable and began rolling out automatic separation of the two.[59][60]
+  Lemkin says the agent had kept ignoring his code freezes and wrongly said the database couldn't be rolled back; the rollback worked, and the app was still a demo, not yet live.[61][62][60]
 
 **Current practice notes.**
 The controls have bugs: one Claude Code release fixed deny rules missing `cp` or `mv` into a directory, and a read-only shell command running outside the sandbox.[30]
@@ -116,7 +122,7 @@ Florian Mair's (Dynatrace) coding agent deployed the code, generated load and re
 
 ## 6. Review by risk tier
 
-The gate sets the tier from the paths changed. An agent MAY raise a tier but MUST NOT lower one. At autonomy level L1 or L2 (section 7), a human approves every merge regardless.
+The gate sets the tier from the paths changed. Paths the gate's map doesn't cover SHOULD get a higher tier, never the default. An agent MAY raise a tier but MUST NOT lower one. At autonomy level L1 or L2 (section 7), a human approves every merge regardless. Keep the governed path the quick one, for example a faster lane for changes that reach only non-production environments: slow gates get routed around.
 
 - **Docs:** documentation and copy only. Automated checks; no human reviewer required.
 - **Ordinary:** most code. Automated checks, an AI review and one human reviewer who knows the area.
@@ -132,6 +138,8 @@ Reviewers:
 Basis:
 - Hallie's team tiers review by risk: docs and copy need no person, ordinary changes perhaps one reviewer, and risky changes might need two.[7]
 - Liz Fong-Jones (Honeycomb): with about a hundred engineers and two to three times as much code, Honeycomb can't review everything with equal rigour, so it has concluded that some PRs need minimal or no review and others very detailed review.[46]
+- In the framework Parthiban Rajasekaran (Capital One) describes for AI-assisted delivery, which covers all changes and not only agent PRs, the system sets the tier from a deliberately boring path map: migrations are always high, unknown paths fail upwards, and teams don't pick their own tier; payments and auth changes get an extended canary plus human approval.[63]
+- Dimitri Vlachos (Spacelift) recommends a fast but still governed path for AI-driven development into non-production environments, with a different policy for production, because people will work around governance that can't move quickly (a vendor's recommendation, with no outcome data).[64]
 - Robinhood reports about 60% of pipeline PRs merging without human review at about a 2% miss rate: "None found is not the same as none exist".[5]
 - ZoomInfo reports its LLM judge was right only 65% of the time; shown a claim and a failed tool call, "it went with the story."[19]
 - Factory's risk judge "reads its policy from our mainline branch so that the change can't rewrite the rules that it's being judged by."[20]
@@ -169,6 +177,8 @@ Promotion, per action and area, MUST meet all of these:
 
 Demotion is immediate, by at least one level, after a traced incident or revert, a month below the human regret-free baseline (a suggested window), or any attempt to get round a gate. A major model or tool change SHOULD trigger a review of levels.
 
+A person MAY bypass a gate only through a logged ticket, never informally; an agent never bypasses one.
+
 Author and reviewer MAY each mark a PR as one that didn't need human review; keep the mark only when both agree, and use the marked PRs as labelled examples for any later auto-approval rule, within the limits above.
 
 Basis:
@@ -176,10 +186,12 @@ Basis:
 - Factory sets levels per workstream: its L1 drafts specs and PRs but pauses for a human at the spec, the PR and the merge; its L4 auto-merges only once agent PRs break things less often than human ones, measured as "the regret-free merge rate, the share of changes that merge and never need a revert or a follow-up fix."[20]
   Factory's levels are its own scale: its L1 is close to L2 here, not this policy's read-only L1.
 - Honeycomb encourages either a PR's author or its reviewer to tag it as toil that shouldn't have needed manual review, and the tag lands only if both agree; Liz Fong-Jones says the tagged PRs will then be used to learn which PRs are safe to merge automatically, a plan rather than a result.[49]
+- Darshit Pandya (Serko) tested auto-merge of his agent's infrastructure fixes in staging, where one change produced a Terraform plan to replace a database table: a lesson in staging, he says, data loss in production; human approval is the default in his platform's policy, with no override (one staging trial).[65]
+- Rajasekaran says every gatekeeper eventually gets routed around, usually by the most talented engineers, so a platform should make the fast path the safe one;[66] bypassing a gate should take an audited ticket rather than a fight, because blocking bypass only teaches people to find creative ways round it (his view).[67]
 
 ## 8. After merge and recovery
 
-- CI failures and review comments SHOULD flow back to the agent automatically.
+- CI failures and review comments SHOULD flow back to the agent automatically, with each failing test's recent history, so the agent can tell a known flaky test from a failure it caused. Quarantining a test stays with people or the platform (section 5).
 - Fix attempts MUST be capped (suggested: five per PR to start), then a person takes over. Stalled PRs SHOULD close on a merge conflict or after a set time (suggested: three weeks).
 - Concurrent runs MUST be capped per person and per automation. Automations SHOULD switch off after repeated failures.
 - If merge-queue guarantees are relaxed, main MUST be validated after landing, with a last-known-good reference kept.
@@ -191,6 +203,8 @@ Basis:
 - Uber reports AI-driven volume pushed P95 time to land from 30 minutes to three to four hours; with relaxed guarantees, "main can now be broken".[22]
 - Tanmay Sah: "A timeout tells us that the response didn't arrive, not that the operation failed."[23]
 - In a Depot demo of its own product, Andrew Dawson's Claude agent read a failed CI job's summary through Depot's command-line tool, then set about fixing the code and re-running the test.[50]
+- Eli Schleifer (Trunk, which sells flaky-test tooling) warns against agents setting out to fix a failing test that has failed on and off for two months: the fix doesn't belong in their PR, and they may burn tokens in a loop hunting a cause they didn't create.[68]
+  Trunk's product lets a team quarantine a known flaky test, which still runs but no longer blocks CI, and offers test results to agents over MCP (a vendor's own product).[69]
 
 ## 9. Metrics
 
@@ -279,3 +293,19 @@ Most figures are practitioner or vendor claims without controlled baselines.
 [51] https://www.youtube.com/watch?v=ZYGrm-M2hWU&t=375 — Brendan Hopper (Commonwealth Bank of Australia), What is swarm engineering?, PlatformCon 2026 (recording)
 [52] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=330 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)
 [53] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=349 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)
+[54] https://www.youtube.com/watch?v=c7rsWC8PBHM&t=166 — Abdel Sghiouar (Google), Taming agentic AI with Agent-Sandbox: How to run agent-generated code safely on Kubernetes, PlatformCon 2026 (recording)
+[55] https://www.youtube.com/watch?v=c7rsWC8PBHM&t=258 — Abdel Sghiouar (Google), Taming agentic AI with Agent-Sandbox: How to run agent-generated code safely on Kubernetes, PlatformCon 2026 (recording)
+[56] https://gvisor.dev/docs — gVisor project, What is gVisor? (gvisor.dev documentation)
+[57] https://katacontainers.io — Kata Containers project (Open Infrastructure Foundation), Kata Containers: open source container runtime (katacontainers.io)
+[58] https://gvisor.dev/docs/architecture_guide/security — gVisor project, Security Model (gvisor.dev documentation)
+[59] https://x.com/amasad/status/1946986468586721478 — Amjad Masad (Replit CEO), post on X responding to the database deletion (20 July 2025; date from the post ID)
+[60] https://x.com/jasonlk/status/1947765754050580959 — Jason Lemkin (SaaStr), post on X clarifying the Replit incident (22 July 2025; date from the post ID)
+[61] https://x.com/jasonlk/status/1946239068691665187 — Jason Lemkin (SaaStr), Vibe Coding Day 9 (post on X, 18 July 2025; date from the post ID)
+[62] https://x.com/jasonlk/status/1946240562736365809 — Jason Lemkin (SaaStr), post on X on the database rollback (18 July 2025; date from the post ID)
+[63] https://www.youtube.com/watch?v=CkplyS_ufJA&t=238 — Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)
+[64] https://www.youtube.com/watch?v=PA1snyslFHM&t=776 — Dimitri Vlachos (Spacelift), The AI readiness gap: When adoption comes before velocity, PlatformCon 2026 (recording)
+[65] https://www.youtube.com/watch?v=eVid6YJtUPQ&t=1018 — Darshit Pandya (Serko), Agent-in-the-loop: How platform teams scale guardrail enforcement, PlatformCon 2026 (recording)
+[66] https://www.youtube.com/watch?v=CkplyS_ufJA&t=146 — Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)
+[67] https://www.youtube.com/watch?v=CkplyS_ufJA&t=496 — Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)
+[68] https://www.youtube.com/watch?v=jJB6kEv6RyQ&t=694 — Eli Schleifer (Trunk), The outer loop is the bottleneck: Shipping at the speed of AI, PlatformCon 2026 (recording)
+[69] https://www.youtube.com/watch?v=jJB6kEv6RyQ&t=612 — Eli Schleifer (Trunk), The outer loop is the bottleneck: Shipping at the speed of AI, PlatformCon 2026 (recording)
