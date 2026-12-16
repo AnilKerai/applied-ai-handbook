@@ -148,6 +148,78 @@
           "added": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": 12,
+      "url": "https://www.youtube.com/watch?v=GKhRC9CmQUA&t=294",
+      "title": "Joe Karlsson (env zero and CloudQuery), Let the agents deploy: Why autonomous infrastructure only works if governance is airtight, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "First principle when you're building out governance for AI agents is policy as a deployment interface.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Encoded rules that run on every plan every time, whether it's a human submitting a PR or an agent submitting a Terraform plan from an IDE.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "The agent doesn't need to understand the policy. The policy just needs to run on the artifact.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "url": "https://www.youtube.com/watch?v=GKhRC9CmQUA&t=502",
+      "title": "Joe Karlsson (env zero and CloudQuery), Let the agents deploy: Why autonomous infrastructure only works if governance is airtight, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "I'm not going to be using an MCP server or an agent today",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "I'm going to be doing that using N0. And I'm set up a policy in place to block infrastructure from being deployed with public S3 buckets.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "url": "https://www.youtube.com/watch?v=nufx6_p8p8s&t=594",
+      "title": "Esteban Garcia (Cloudsmith), The challenges of building an MCP server, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Here I asked an agent to analyze logs for suspicious pattern in my cloud organization.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "then it goes again and again.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "the agent isn't broken. Uh, the descriptions, they just don't tell which tool actually does what it needs.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "url": "https://www.youtube.com/watch?v=nufx6_p8p8s&t=639",
+      "title": "Esteban Garcia (Cloudsmith), The challenges of building an MCP server, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Bad descriptions will hurt you twice.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "they open the door to injection attacks because the LLM treats text as authoritative.",
+          "added": "2026-12-16"
+        }
+      ]
     }
   ]
 }

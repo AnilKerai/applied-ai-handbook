@@ -812,6 +812,98 @@
           "added": "2026-12-16"
         }
       ]
+    },
+    {
+      "id": 72,
+      "url": "https://www.youtube.com/watch?v=o1mg5WQP_7I&t=400",
+      "title": "Lakshmi Priya Gopalsamy (Target), AI-accelerated delivery needs refactoring: The CATS guardrails framework, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Three teams are consuming pricing service. There is no contract, just shared understanding and a doc that nobody updates.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "One engineer uses AI to refactor the response shape. It looks clean, test pass, gets merged. Two days later, two of those three teams are getting paged",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "It's not a problem, it's a missing contract.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Once you have a contract, a version API spec, and even schema that says what each field actually means,",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "url": "https://www.youtube.com/watch?v=o1mg5WQP_7I&t=528",
+      "title": "Lakshmi Priya Gopalsamy (Target), AI-accelerated delivery needs refactoring: The CATS guardrails framework, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "If your contract has a schema, check it at merge time. Make it a gate.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "url": "https://www.youtube.com/watch?v=xT1mIxCUgkA&t=561",
+      "title": "Akash (MiQ), AI as a force multiplier: How we accelerated platform as a product with Cursor & custom agents, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "50% of the output was not readily acceptable.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Our solution to that was introducing rules, skills, and agent smart on files in all of the repos",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "getting responses which were accepted in the first response itself.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "url": "https://www.youtube.com/watch?v=xu_alFrqtLA&t=275",
+      "title": "Maebh Booth (mbooth.dev), Enterprise AI guardrails: Preventing silent interpretation errors at scale, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "My first attempt was asking the agent to write its own rules.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "and it continued anyway.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "My first attempt of this, ask before continuing, didn't work. It needed to be stopped and wait for explicit confirmation.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "url": "https://www.youtube.com/watch?v=xu_alFrqtLA&t=564",
+      "title": "Maebh Booth (mbooth.dev), Enterprise AI guardrails: Preventing silent interpretation errors at scale, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "By the time a code review is happening, the agent has already made the assumption, produced the output, and your reviewer is picking apart someone else's work to find the silent decision.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "The cheapest place to find a wrong assumption is in the moment that it's made.",
+          "added": "2026-12-16"
+        }
+      ]
     }
   ]
 }

@@ -460,6 +460,94 @@
           "added": "2026-12-16"
         }
       ]
+    },
+    {
+      "id": 27,
+      "url": "https://www.youtube.com/watch?v=2-DDjCAnAH0&t=9",
+      "title": "Henry Andrews (Mezmo), Stop duct-taping AI: Building a system of context for production, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "I'm Henry Andrews from Mezmo, where we build infrastructure for turning raw telemetry into operational context.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "url": "https://www.youtube.com/watch?v=2-DDjCAnAH0&t=184",
+      "title": "Henry Andrews (Mezmo), Stop duct-taping AI: Building a system of context for production, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Most teams throw raw data at a model and hope it figures out what's relevant.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "If you give an agent 10 million log lines, you haven't given it context, you've given it a haystack. Shape the signal before the model sees it.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "url": "https://www.youtube.com/watch?v=ZVSNDWKCZIc&t=648",
+      "title": "Nik Kale (Cisco), Agentic troubleshooting: One pattern for customer-facing AI, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "giving the system more context doesn't always help. irrelevant data will actually degrade accuracy the same way as it would degrade uh an investigation led by an actual human.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "url": "https://www.youtube.com/watch?v=xu_alFrqtLA&t=681",
+      "title": "Maebh Booth (mbooth.dev), Enterprise AI guardrails: Preventing silent interpretation errors at scale, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "One, a shared rule library owned by platform.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "engineers bump the version and pull the update.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "url": "https://www.youtube.com/watch?v=xu_alFrqtLA&t=719",
+      "title": "Maebh Booth (mbooth.dev), Enterprise AI guardrails: Preventing silent interpretation errors at scale, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Two, hooks distributed through the repo scaffolding.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Local rules layer on top of the shared ones.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "url": "https://www.youtube.com/watch?v=xu_alFrqtLA&t=773",
+      "title": "Maebh Booth (mbooth.dev), Enterprise AI guardrails: Preventing silent interpretation errors at scale, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "keep the rules in a tool-agnostic markdown source and generate the tool-specific files via a build step.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "the hook layer doesn't always have an equivalent.",
+          "added": "2026-12-16"
+        }
+      ]
     }
   ]
 }

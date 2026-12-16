@@ -62,10 +62,12 @@ Horthy's own account is that it "started to become a pretty popular term" about 
 Anthropic says context "must be treated as a finite resource with diminishing marginal returns", because models lose focus as it grows.[2]
 A Chroma report of July 2025 tested 18 models and found that performance "degrades as input length increases, often in surprising and non-uniform ways", even on deliberately simple tasks.[11]
 Anthropic cites such studies under the name "context rot", and its guiding rule is to find "the smallest possible set of high-signal tokens that maximize the likelihood of some desired outcome".[2]
+Henry Andrews, whose company Mezmo builds infrastructure for turning raw telemetry into operational context, gives a production example: ten million raw log lines give an agent a haystack, not context, so shape the signal before the model sees it (a vendor's view).[27][28]
 Ajay Prakash (LinkedIn) says that beyond 30 tools agents generally slow down and perform worse, so LinkedIn replaced its full tool list with three tools: search for a tool or playbook, get its schema, then execute it.[17]
 Booking.com's Mansi Mittal describes a similar move in front of more than 46 Model Context Protocol (MCP) servers: its dynamic MCP selection exposes only two tools, discover and call.[22]
 In her demo with six servers and over 100 tools, tool definitions fell from 23.1% of the context window to 0.9% (Booking.com's figures).[23]
 Ricardo Ferreira (Redis) names context distraction (too much information) and context confusion (irrelevant data) among the problems he ran into building an Alexa skill.[18]
+Nik Kale (Cisco) says, without data, that more context doesn't always help a troubleshooting agent: irrelevant data degrades its accuracy, as it would a human investigator's.[29]
 
 **Write, select, compress and isolate.**
 Lance Martin groups the techniques into four buckets, in a post LangChain also published: writing context (saving it outside the window for later), selecting it (pulling it in when a step needs it), compressing it (keeping only the tokens the task requires) and isolating it (splitting it up).[12][13]
@@ -96,6 +98,7 @@ He says that for Claude Code, Anthropic tracks the prompt cache hit rate "very v
 **Treat shared context like code.**
 Patrick Debois (Tessl) looks past what one agent sees in a run to context as an artifact shared across an organisation, such as AGENTS.md rules and skills, and applies the software lifecycle to it: generate it, evaluate whether it is good, distribute it to teams and agents, and observe whether it works (a vendor's framing).[24]
 He calls this the [context development lifecycle](../1-understand/ai-glossary.md), and argues for sharing context as versioned packages pulled from a registry, not pasted into Slack, though he warns that registries alone are not the solution, since shared skills often come untested.[24]
+Maebh Booth proposes something similar for coding-agent rules: a platform-owned, versioned rule library that engineers pull updates from and extend with local rules, with hook configuration shipped in repository scaffolding and each AI tool's rule files generated from one tool-agnostic source, though hooks may not port (a proposal, not a reported rollout).[30][31][32]
 I recommend versioning shared context files, testing each change with and without them (see the [Evals playbook](../4-build/evals-playbook.md)), sharing them from one place with an owner, and watching how they perform; [Working with coding agents](../4-build/working-with-coding-agents.md), section 4, covers what to put in them.
 
 ## Where it shows up in this handbook
@@ -142,3 +145,9 @@ Its [decision record on compaction](https://github.com/AnilKerai/model-harness/b
 [24] https://www.infoq.com/presentations/context-as-code-devops-agents — Patrick Debois (Tessl), Context is the New Code, QCon London 2026
 [25] https://arxiv.org/abs/2606.09090 — Christoph Treude & Sebastian Baltes, Context Rot in AI-Assisted Software Development: Repurposing Documentation Consistency for AI Configuration Artifacts (arXiv 2606.09090)
 [26] https://arxiv.org/html/2606.09090v1 — Christoph Treude & Sebastian Baltes, Context Rot in AI-Assisted Software Development (arXiv 2606.09090v1, full text)
+[27] https://www.youtube.com/watch?v=2-DDjCAnAH0&t=9 — Henry Andrews (Mezmo), Stop duct-taping AI: Building a system of context for production, PlatformCon 2026 (recording)
+[28] https://www.youtube.com/watch?v=2-DDjCAnAH0&t=184 — Henry Andrews (Mezmo), Stop duct-taping AI: Building a system of context for production, PlatformCon 2026 (recording)
+[29] https://www.youtube.com/watch?v=ZVSNDWKCZIc&t=648 — Nik Kale (Cisco), Agentic troubleshooting: One pattern for customer-facing AI, PlatformCon 2026 (recording)
+[30] https://www.youtube.com/watch?v=xu_alFrqtLA&t=681 — Maebh Booth (mbooth.dev), Enterprise AI guardrails: Preventing silent interpretation errors at scale, PlatformCon 2026 (recording)
+[31] https://www.youtube.com/watch?v=xu_alFrqtLA&t=719 — Maebh Booth (mbooth.dev), Enterprise AI guardrails: Preventing silent interpretation errors at scale, PlatformCon 2026 (recording)
+[32] https://www.youtube.com/watch?v=xu_alFrqtLA&t=773 — Maebh Booth (mbooth.dev), Enterprise AI guardrails: Preventing silent interpretation errors at scale, PlatformCon 2026 (recording)

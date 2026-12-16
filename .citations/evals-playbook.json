@@ -380,6 +380,42 @@
           "added": "2026-12-14"
         }
       ]
+    },
+    {
+      "id": 46,
+      "url": "https://www.youtube.com/watch?v=ZVSNDWKCZIc&t=762",
+      "title": "Nik Kale (Cisco), Agentic troubleshooting: One pattern for customer-facing AI, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "So these four questions right see do stop and evaluate these are the trust boundaries.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "If your platform team cannot answer these or or any of these four questions for any AI capability or feature that you're introducing don't introduce it.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "url": "https://www.youtube.com/watch?v=ZVSNDWKCZIc&t=738",
+      "title": "Nik Kale (Cisco), Agentic troubleshooting: One pattern for customer-facing AI, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "an agent can arrive at the right decision through flawed reasoning",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "can potentially get lucky you know once or twice but luck doesn't scale.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "You're not grading the answer. You're actually grading the entire path that the investigation took",
+          "added": "2026-12-16"
+        }
+      ]
     }
   ]
 }

@@ -23,7 +23,7 @@ as_of: "November 2026"
 
 ## 1. Why evals gate production
 
-Kevin Solorio (Focused) puts it bluntly: "an agent without evals is a proof of concept", however it is deployed.[1] Heidi Porter (Moyer Group AI) says evals tell us whether a system works and "they gate everything towards more autonomy", and the matching principle at SEP, a firm that builds software for clients, is "verification before velocity".[1][40] So, in my view, a passing eval run is the ticket into production and onto each rung of [How much should an agent be trusted to do on its own?](../2-decide/how-much-autonomy-for-an-agent.md). As Duolingo puts it, "writing code isn't the hard part anymore, verifying it is."[3]
+Kevin Solorio (Focused) puts it bluntly: "an agent without evals is a proof of concept", however it is deployed.[1] Heidi Porter (Moyer Group AI) says evals tell us whether a system works and "they gate everything towards more autonomy", and the matching principle at SEP, a firm that builds software for clients, is "verification before velocity".[1][40] Nik Kale (Cisco) says not to introduce any AI capability until the platform team can answer how it will be evaluated, as well as what it can see and do and when it stops; for his investigation agent, evaluating means grading the reasoning path it records (a design, with no results reported).[46][47] So, in my view, a passing eval run is the ticket into production and onto each rung of [How much should an agent be trusted to do on its own?](../2-decide/how-much-autonomy-for-an-agent.md). As Duolingo puts it, "writing code isn't the hard part anymore, verifying it is."[3]
 
 ## 2. Build the eval set
 
@@ -158,6 +158,8 @@ The practitioner sources in this playbook say little about statistics, so this s
 - Anthropic recommends a reference solution for each task, to prove it is solvable and the graders are set up correctly, and treats 0% across many trials as a likely sign of a broken task.[32]
 - An Anthropic researcher found rigid grading, ambiguous specs and irreproducible tasks that held Opus 4.5 at 42% on CORE-Bench; after fixes and a less constrained scaffold it scored 95% (Anthropic's account).[32]
 - Grade what the agent produced rather than one fixed sequence of steps, because agents find valid paths the designers didn't anticipate.[32]
+- Nik Kale (Cisco) adds that an investigating agent can reach the right decision through flawed reasoning and get lucky once or twice, so he advises grading the whole path its investigation records rather than the answer (advice; he shows no grader).[47]
+  In my reading this qualifies the point above rather than contradicting it, as he isn't asking for one fixed sequence: where an answer rests on evidence, such as a diagnosis, I recommend also checking that the evidence it cites supports it.
 - Start each trial from a clean environment: shared state causes correlated failures, and in one internal eval Claude read git history left by earlier trials.[32]
 - Read the transcripts. Anthropic does not take a score at face value until someone has.[32]
 - The mutation check in section 7 and the break-it-on-purpose pitfall in section 9 test the same thing from the other side: an eval that never goes red is not measuring anything.
@@ -303,3 +305,5 @@ As a talk: [Talk: building AI features](talk-building-ai-features.md), slides an
 [43] https://martinfowler.com/articles/sensors-for-coding-agents.html — Birgitta Böckeler, Maintainability sensors for coding agents (martinfowler.com)
 [44] https://www.youtube.com/watch?v=KY7kUeDHOsY&t=1491 — Glenn Darkin (ClearRoute) (name from captions), Evaluating the agentic platform (workshop), PlatformCon 2026 (recording)
 [45] https://snscratchpad.com/posts/two-frontiers-of-intelligence — Satya Nadella (Microsoft), The Two Frontiers of Intelligence (snscratchpad.com, 6 December 2026)
+[46] https://www.youtube.com/watch?v=ZVSNDWKCZIc&t=762 — Nik Kale (Cisco), Agentic troubleshooting: One pattern for customer-facing AI, PlatformCon 2026 (recording)
+[47] https://www.youtube.com/watch?v=ZVSNDWKCZIc&t=738 — Nik Kale (Cisco), Agentic troubleshooting: One pattern for customer-facing AI, PlatformCon 2026 (recording)

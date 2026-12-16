@@ -72,6 +72,7 @@ Lauren Tan calls the codebase a garden: agents copy the established pattern, so 
 She bans easily misused APIs, because "anything that requires nuance to use well often leads to slop."[14]
 Liz Fong-Jones (Honeycomb) saw agents blindly copying a hard-to-read argument pattern from Honeycomb's codebase, one the team should have rooted out first; a linter that fails the build on it now has the agents enforce it themselves.[47]
 Lucas Meijer, a developer describing his own, mostly solo, practice, hit a different failure: agents kept improvising inconsistent UI elements, so he designed, or had the agent design, a catalogue of every UI element his app uses and forced agents to use only those, though he doesn't say how that is enforced or whether it worked.[54][55]
+Lakshmi Priya Gopalsamy (Target) describes an anonymised case in which an engineer used AI to refactor a pricing service's response, the tests passed, and two days later two of the three teams consuming it were paged because fields they depended on had changed meaning or disappeared; she puts it down to a missing contract, and makes a schema check at merge time a gate in CI.[72][73]
 
 Discovery and brownfield work differ.
 Justin McCarthy (Diffusion) says "please stop building software factories" for uncertain new products; point factories at brownfield work, where customers have shown what matters and the job is the same but faster, cheaper or safer.[15]
@@ -83,7 +84,7 @@ Keep these for people; agents can research and draft, you decide:
 - architecture, module boundaries and pattern-setting code;
 - authentication, authorisation and the security model;
 - the data model, schemas and migrations;
-- public APIs and contracts with other teams;
+- public APIs and contracts with other teams, written down and checked at merge, so an agent working nearby hits a failing check rather than a convention it can't see;
 - whether to build it, and what to leave out;
 - anything nobody can check.
 
@@ -98,6 +99,8 @@ Lydia Hallie (Anthropic) keeps CLAUDE.md to what Claude cannot see from the code
 A study by researchers at ETH Zurich and LogicStar.ai found context files did not generally improve task success but raised inference cost by over 20%.[18]
 A study of 3,159 skill files refines that: added rules helped mainly when they named a command or path the skill had not mentioned, restating an existing rule added little, and deleting a rule cut compliance with it.[19]
 Nikolay Petrov found large models already knew about 70% of skills' general ideas but only 22% of the specific details.[20]
+Against the ETH Zurich result, Akash (MiQ) reports that in MiQ's repos with no documentation, clear boundaries or architecture decision records, about half the agent's output was not readily acceptable, and that once every repo had rules, skills and AGENTS.md files more responses were accepted first time (MiQ's account, with no figure for the after state).[74]
+In my view, only a with-and-without test on your own tasks (see the recommendations below) shows which holds for your repos.
 
 Agents follow what you write, literally.
 Ayush Bhardwaj made a flag do nothing, yet agents passed it in 95 of 95 searches because a skill said to: "So your skill.md, your help text, your error messages are the interface."[21]
@@ -129,6 +132,8 @@ Dmitry Buykin (Maersk) stays below the point where there is more change than any
 Plan, then execute.
 In Gutsch's *wise coding*, the agent writes the plan; he then reviews every step and challenges the plan, sometimes with a second agent.[6]
 Kief Morris (Thoughtworks) warns against [cognitive surrender](../1-understand/ai-glossary.md), such as approving an agent's plan without really understanding it.[50]
+On her own project, Maebh Booth found that an agent told to state its assumptions declared a wrong reading and carried on, and that telling it to ask before continuing didn't work either: it took a hard stop that waits for explicit confirmation.[75]
+She argues that the cheapest place to find a wrong assumption is the moment it is made, not at code review.[76]
 Meijer found that when an agent interviewed him in rounds of questions, each with alternatives and a recommendation, he almost always took the recommendation, after spending energy reading alternatives he didn't want.[56]
 His version has the agent state each recommendation as a decision, big decisions first, with the rationale and labelled alternatives folded away;[56][57] replying *3B* accepts decisions 1 and 2, takes alternative B for 3 and tells the agent he hasn't read the rest.[58]
 He admits that, when he expects the agent to do an okay job, he is sometimes too lazy to do the interview at all, with an untested hunch, "100% vibe-based" in his words, that running it unread still helps the agent.[59]
@@ -153,7 +158,7 @@ He finds it has a drastic effect in slowing a codebase's slide into a mess (his 
 
 Recommendations:
 - One task, one branch, one worktree or sandbox per agent, fresh session each time.
-- Beyond small fixes, ask for a plan and read it. Correct the plan, not the code, and don't approve a plan you don't understand.
+- Beyond small fixes, ask for a plan that states the agent's assumptions and scope, have the agent stop until you give an explicit go, and read the plan. Correct the plan, not the code, and don't approve a plan you don't understand.
 - Ask for evidence up front: commands with full output and exit codes, screenshots for UI, logs for behaviour. For a UI or behaviour change, also ask the agent to leave the running app at the screen or state that shows it, for you to judge beside the tests, not instead of them.
 - After each task, send a fixed cleanup prompt before anyone reviews the work, and test it with and without on a few real tasks.
 - If the agent loops, stop and re-plan.
@@ -347,3 +352,8 @@ As a talk: [Talk: working with coding agents](talk-working-with-coding-agents.md
 [69] https://www.youtube.com/watch?v=n-oer5Cg184&t=1147s — Nima Karimipour (Sonar), Building a Safe Software Factory (sponsored session, November 2026 recording)
 [70] https://squawkhq.com/docs/require-concurrent-index-creation — Squawk, a linter for Postgres migrations: require-concurrent-index-creation (as of December 2026)
 [71] https://github.com/ankane/strong_migrations — ankane/strong_migrations: Catch unsafe migrations in development (GitHub, as of December 2026)
+[72] https://www.youtube.com/watch?v=o1mg5WQP_7I&t=400 — Lakshmi Priya Gopalsamy (Target), AI-accelerated delivery needs refactoring: The CATS guardrails framework, PlatformCon 2026 (recording)
+[73] https://www.youtube.com/watch?v=o1mg5WQP_7I&t=528 — Lakshmi Priya Gopalsamy (Target), AI-accelerated delivery needs refactoring: The CATS guardrails framework, PlatformCon 2026 (recording)
+[74] https://www.youtube.com/watch?v=xT1mIxCUgkA&t=561 — Akash (MiQ), AI as a force multiplier: How we accelerated platform as a product with Cursor & custom agents, PlatformCon 2026 (recording)
+[75] https://www.youtube.com/watch?v=xu_alFrqtLA&t=275 — Maebh Booth (mbooth.dev), Enterprise AI guardrails: Preventing silent interpretation errors at scale, PlatformCon 2026 (recording)
+[76] https://www.youtube.com/watch?v=xu_alFrqtLA&t=564 — Maebh Booth (mbooth.dev), Enterprise AI guardrails: Preventing silent interpretation errors at scale, PlatformCon 2026 (recording)
