@@ -122,7 +122,7 @@ Florian Mair's (Dynatrace) coding agent deployed the code, generated load and re
 
 ## 6. Review by risk tier
 
-The gate sets the tier from the paths changed. Paths the gate's map doesn't cover SHOULD get a higher tier, never the default. An agent MAY raise a tier but MUST NOT lower one. At autonomy level L1 or L2 (section 7), a human approves every merge regardless. Keep the governed path the quick one, for example a faster lane for changes that reach only non-production environments: slow gates get routed around.
+The gate sets the tier from the paths changed. Paths the gate's map doesn't cover SHOULD get a higher tier, never the default. An agent MAY raise a tier but MUST NOT lower one. At autonomy level L1 or L2 (section 7), a human approves every merge regardless. Keep the governed path the quick one, for example a faster lane, within each tier, for changes that reach only non-production environments: slow gates get routed around.
 
 - **Docs:** documentation and copy only. Automated checks; no human reviewer required.
 - **Ordinary:** most code. Automated checks, an AI review and one human reviewer who knows the area.
