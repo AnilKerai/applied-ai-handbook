@@ -778,6 +778,10 @@
         {
           "text": "Your tests are also not going to be able to detect that because tests usually use a very tiny DB and and tiny tables",
           "added": "2026-12-16"
+        },
+        {
+          "text": "your static analysis are not capable enough to catch this class of bugs",
+          "added": "2026-12-16"
         }
       ]
     },

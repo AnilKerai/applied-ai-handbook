@@ -215,9 +215,9 @@ Justin Reock (DX) advises an owned feedback loop that folds engineers' reports o
 Patrick Debois (Tessl) suggests mining the agents' logs as well: an agent that keeps asking the same question, or keeps arguing with developers, points to a missing piece of context (a vendor's suggestion).[52]
 
 For a team, [Software factories](../3-engineer/software-factories.md#how-one-is-built) describes the same loop run as a system: the knowledge loop.
-Nima Karimipour (Sonar) gives, as an example of knowledge written down nowhere, an agent adding a non-concurrent index to a very large table and locking it, which tests miss because they usually run on a tiny database (a vendor's example, from a sponsored talk).[69]
+Nima Karimipour (Sonar) gives, as an example of knowledge written down nowhere, an agent adding a non-concurrent index to a very large table and locking it, which tests miss because they usually run on a tiny database and which, he says, static analysis is "not capable enough to catch" (a vendor's example, from a sponsored talk).[69]
 On Postgres, two migration linters flag such an index: Squawk, a linter for Postgres migrations, has a rule to "Ensure all index creations use the `CONCURRENTLY` option",[70] and the strong_migrations gem flags it because "In Postgres, adding an index non-concurrently blocks writes."[71]
-In my reading, a rule like these would catch his example on Postgres without needing to know how large the table is, so some of what a knowledge loop captures belongs in a check, and sometimes the check already exists.
+In my reading, a rule like these would catch his example on Postgres without needing to know how large the table is, so some of what a knowledge loop captures belongs in a check, and sometimes the check already exists, though not for every database or every class of bug he means.
 
 ## 8. Parallel agents and cost
 
