@@ -11,8 +11,8 @@ leadership, many of them new to AI. Write for them.
 - `2-decide/`: is this a job for AI, and which kind? Decision trees, intake checklist, feature spec,
   pre-mortem, where AI goes first.
 - `3-engineer/`: the engineering disciplines (prompt, context, harness, loop and eval engineering,
-  orchestration), the big-picture map, the timeline, and first-person lessons from the maintainer's own
-  builds.
+  orchestration), software factories, the big-picture map, the timeline, and first-person lessons from
+  the maintainer's own builds.
 - `4-build/`: how to build it. Pattern catalogue, evals playbook, working with coding agents, .NET guide,
   and two talks for engineers (`talk-*`: outline, speaker notes and pptx).
 - `5-run/`: how to run it. Production runbook, agent PR policy, metrics scorecard.
