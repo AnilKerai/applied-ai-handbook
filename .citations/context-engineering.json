@@ -448,6 +448,18 @@
           "added": "2026-12-16"
         }
       ]
+    },
+    {
+      "id": 26,
+      "url": "https://arxiv.org/html/2606.09090v1",
+      "title": "Christoph Treude & Sebastian Baltes, Context Rot in AI-Assisted Software Development (arXiv 2606.09090v1, full text)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Stale references appear across all major types, with per-reference stale rates between 1.0% and 1.4%",
+          "added": "2026-12-16"
+        }
+      ]
     }
   ]
 }

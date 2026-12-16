@@ -121,7 +121,7 @@ Ouyang et al.'s RepoGraph (2024) reports an "average relative improvement of 32.
 For two of those methods, RAG and Agentless, the absolute gains were 2.66 and 2.34 points of resolve rate: 99.63% and 8.56% in relative terms (the authors' figures).[16]
 Vogel et al.'s Codebase-Memory preprint, a Tree-sitter knowledge graph served over MCP, reports 83% answer quality against 92% for an agent exploring the files, at ten times fewer tokens, across 31 repositories (the authors' claim).[17]
 
-**Across all three.**
+**The interface itself.**
 Yang et al.'s SWE-agent paper studied how the design of the agent-computer interface affects agents' behaviour and performance.[18]
 
 **Product features.**
