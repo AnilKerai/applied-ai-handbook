@@ -568,6 +568,82 @@
           "added": "2026-12-14"
         }
       ]
+    },
+    {
+      "id": 30,
+      "url": "https://www.youtube.com/watch?v=ZVSNDWKCZIc&t=785",
+      "title": "Nik Kale (Cisco), Agentic troubleshooting: One pattern for customer-facing AI, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "You would graduate one level after other, right? Trust is earned in in phases and the cost of skipping a phase is a trust failure.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "phase one in this case is shadow mode. The system runs in parallel with whatever process you have today and only your evaluation team will see the output.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "You're checking whether the reasoning is sound, whether the conclusions match, whether your senior engineers, you know, would have said that.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "url": "https://www.youtube.com/watch?v=WnRgG33hb1w&t=697",
+      "title": "Sumit Kaul (Payjoy), LLM copilots for SRE: Accelerating incident response with production-safe guardrails, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "The key idea is to start in a shadow mode, right? Let it assist without influencing decisions until the trust is built.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "url": "https://www.youtube.com/watch?v=ZVSNDWKCZIc&t=863",
+      "title": "Nik Kale (Cisco), Agentic troubleshooting: One pattern for customer-facing AI, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "phase 4 is autonomous L1 which is for routine well-characterized issues that have run successfully in the previous phase for a long time right for a specific time period at least.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "the cardinal rule is to not rush from phase two to phase three. This is where I see a lot of organizations failing.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "url": "https://www.youtube.com/watch?v=ZVSNDWKCZIc&t=662",
+      "title": "Nik Kale (Cisco), Agentic troubleshooting: One pattern for customer-facing AI, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "always start read only, right? Always.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "But if you eventually want to automate certain actions, that's a per team dependency, a per team optin, right?",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "restarting a non-critical service, maybe you can do it.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "if it's modifying a firewall rule that impacts a lot of teams, human approval every single time",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "So, treat actions like blast radius decisions",
+          "added": "2026-12-16"
+        }
+      ]
     }
   ]
 }

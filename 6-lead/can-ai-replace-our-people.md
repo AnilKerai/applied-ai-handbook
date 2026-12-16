@@ -4,7 +4,7 @@ type: memo
 created: 2026-11-21
 audience: senior leadership and engineering leads
 status: checked
-last_checked: 2026-12-14
+last_checked: 2026-12-16
 as_of: "November 2026"
 ---
 
@@ -93,6 +93,7 @@ A US study finds no evidence yet of economy-wide job displacement, though employ
 - **One bank's practice, in his words.** Gautham Pallapa of Scotiabank says he tells teams "we're not here to replace people".[21]
 - **A vendor executive on fear.** Justin Reock (DX) tells leaders to reduce the fear of AI by proactively giving engineers the same message, and says the technology isn't ready to replace engineers and may never be.[26]
 - **Practitioners' views.** Mark Lay of Noblis argues "accountability can't be delegated" to AI; Steve Yegge finds that the more agents he deploys, the more people he needs ([Should we aim for a fully automated software factory?](should-we-build-a-software-factory.md)).[22][23]
+- **What one team's coach leaves to people.** Shuji Aoshima (Nulab) says his platform team's AI coach for reliability targets (SLOs) teaches best practice and checks proposals against live monitoring data, but won't tell a team what target to set or judge its choices, flagging only clear violations such as a target above what upstream services allow, because AI can't take responsibility: calling a feature freeze when a service's error budget runs out is a human decision (two pilot teams so far; he says it is too early to declare success).[46][47][48]
 - **Judgement moves to design.** Liz Fong-Jones (Honeycomb) says that, with Honeycomb's own review automation enforcing its standards, she spends more time on design review and the broader system and less on edge cases and off-by-one errors, which she says the robots find better than she does.[27] She says people must be empowered to push back on slop and enforce standards, or standards slip,[28] and that once code review for bugs stops being a thing, review should shift earlier, to building the right thing and specifying it correctly.[29]
 - **A required approval, made cheap.** Kush Shah (Fortescue) says a regulator requires a person in the loop on parts of its mine-site networks.[30] His rule: automate build, scan, sign, replicate and stage; keep promotion to production on site as a named person's decision, in a change window, with a rollback ready; and make that manual step cheap, one click to deploy and one to roll back, with an automated audit trail.[31] To teams trying to remove a human approval step, he says they might want to keep it and make it very cheap, and predicts that with agents those who get it right will automate the control, not the decision.[32] These are deploys to operational sites, not agent actions. In my reading, this answers the *Slow* objection to approving every output: where an approval must stay, make it cheap.
 - **Ownership, and a norm that may be shifting.** A Jellyfish presenter says that in practice a person is still responsible for the code that ships, whether they reviewed it or started the agent, and has seen AI-written code get more scrutiny than people's code, in his own organisation and others (a vendor's anecdote).[33] Jovana Dunisijevic, a platform engineer at Atlassian, still believes no one should merge your pull requests into production without your consent, but feels that is somewhat changing (her impression).[34]
@@ -159,3 +160,6 @@ A US study finds no evidence yet of economy-wide job displacement, though employ
 [43] https://www.youtube.com/watch?v=UexsaUJzmjg&t=1221 — Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026
 [44] https://www.youtube.com/watch?v=UexsaUJzmjg&t=1103 — Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026
 [45] https://snscratchpad.com/posts/frontier-ecosystem — Satya Nadella (Microsoft), A frontier without an ecosystem is not stable (essay, snscratchpad.com, 14 June 2026)
+[46] https://www.youtube.com/watch?v=6FHjGiOksS0&t=367 — Shuji Aoshima (Nulab), Tackling SLO cognitive load with AI - coach design, automate the rest, PlatformCon 2026 (recording)
+[47] https://www.youtube.com/watch?v=6FHjGiOksS0&t=429 — Shuji Aoshima (Nulab), Tackling SLO cognitive load with AI - coach design, automate the rest, PlatformCon 2026 (recording)
+[48] https://www.youtube.com/watch?v=6FHjGiOksS0&t=648 — Shuji Aoshima (Nulab), Tackling SLO cognitive load with AI - coach design, automate the rest, PlatformCon 2026 (recording)

@@ -4,7 +4,7 @@ created: 2026-11-14
 type: decision-tree
 audience: "Anyone about to let an AI agent take actions"
 status: checked
-last_checked: 2026-12-14
+last_checked: 2026-12-16
 as_of: "November 2026"
 ---
 
@@ -99,6 +99,8 @@ Meta's on-call agent team asks: "How costly is a mistake and how easy is it to c
 
 ### The ladder
 
+Before the first step, run a new agent in [shadow mode](../1-understand/ai-glossary.md): beside the current process, where only evaluators see its output and compare it with what experienced people concluded.
+Nik Kale (Cisco) and Sumit Kaul (Payjoy) each start their designs for troubleshooting and incident-response agents with a shadow phase: Kale's runs beside the existing process with only an evaluation team reading its output, checking whether senior engineers would have reached the same conclusions, and Kaul's assists without influencing decisions until trust is built; neither reports results.[30][31]
 Climb one step at a time, per kind of action:
 
 1. **Report only.** The agent investigates and reports; it changes nothing.
@@ -109,7 +111,9 @@ Climb one step at a time, per kind of action:
 Meta's on-call agent, which handles system alerts for engineers, climbs the first three steps.[7]
 Meta's rule: an action climbs only when "mistakes are cheap", they're caught by tests, automated build checks (CI) or review, and the agent "already has a track record on that exact action".[7]
 So the agent can close a noisy alert on its own "while a production mitigation still waits for a human".[7]
+Kale's rule is similar: graduate one phase at a time, and above all don't rush from read-only to limited action, where he sees many organisations fail; acting alone is only for routine issues that have run successfully in the previous phase for a set period (his design and observation, with no data).[30][32]
 Liz Fong-Jones (Honeycomb) also draws the line by action: broad read-only access is generally safe (subject to quota exhaustion), and an agent may pause deploys, but should it deploy code on its own? "Maybe not."[22]
+Kale advises deciding by action too: always start read-only, make any automated action a per-team opt-in (restarting a non-critical service, maybe), and require human approval every time for a change such as a firewall rule that affects many teams.[33]
 Karan Vaidya, Composio's chief technology officer, advises scoped access for agents but no write access to production systems, however smart they are, because they are still open to prompt injection and, as probabilistic machines, can still make errors (a vendor's advice; Composio sells access controls for agents).[29]
 
 ### At every step
@@ -174,3 +178,7 @@ For how automated a whole software team should be, see the [software factory mem
 [27] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=1993 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)
 [28] https://podcasters.spotify.com/pod/show/nlw/episodes/The-AI-Gap-Is-Becoming-a-Chasm-e3u5ant — Nathaniel Whittemore, The AI Gap Is Becoming a Chasm, The AI Daily Brief podcast (13 December 2026), from 19:57
 [29] https://www.youtube.com/watch?v=UexsaUJzmjg&t=669 — Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026
+[30] https://www.youtube.com/watch?v=ZVSNDWKCZIc&t=785 — Nik Kale (Cisco), Agentic troubleshooting: One pattern for customer-facing AI, PlatformCon 2026 (recording)
+[31] https://www.youtube.com/watch?v=WnRgG33hb1w&t=697 — Sumit Kaul (Payjoy), LLM copilots for SRE: Accelerating incident response with production-safe guardrails, PlatformCon 2026 (recording)
+[32] https://www.youtube.com/watch?v=ZVSNDWKCZIc&t=863 — Nik Kale (Cisco), Agentic troubleshooting: One pattern for customer-facing AI, PlatformCon 2026 (recording)
+[33] https://www.youtube.com/watch?v=ZVSNDWKCZIc&t=662 — Nik Kale (Cisco), Agentic troubleshooting: One pattern for customer-facing AI, PlatformCon 2026 (recording)

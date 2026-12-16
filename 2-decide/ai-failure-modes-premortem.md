@@ -4,7 +4,7 @@ type: checklist
 created: 2026-11-14
 audience: Project teams and leads about to start or launch an AI project
 status: checked
-last_checked: 2026-12-14
+last_checked: 2026-12-16
 as_of: "November 2026"
 ---
 
@@ -65,7 +65,7 @@ Tick what the team can show is handled; plan the rest.
 **Security**
 - [ ] [A denial stops the agent; approvals only from configuration or a person.](#11-the-agent-gets-round-its-limits)
 - [ ] [Other agents' output treated as untrusted.](#12-whispers-through-shared-state)
-- [ ] [Skills and packages pinned, reviewed, cooled down.](#13-the-untrusted-supply-chain)
+- [ ] [Skills and packages pinned, reviewed, scanned, cooled down.](#13-the-untrusted-supply-chain)
 
 **Operations**
 - [ ] [Explicit, committed completion status; safe retries and a rehearsed undo.](#14-not-knowing-whether-it-finished)
@@ -163,8 +163,11 @@ Tick what the team can show is handled; plan the rest.
 
 #### 13. The untrusted supply chain
 - **What goes wrong:** An agent installs skills or packages that carry harmful code or instructions.
-- **Warning sign:** An agent installs an unreviewed skill, or a package version published that day.
-- **Prevention:** Pin and review skills, plugins and MCP servers as dependencies, and use package cooldowns.
+- **Warning sign:** An agent installs an unreviewed skill, or a package version published that day. Or it adds a dependency nobody on the team has heard of, which may not exist, or may be an attacker's package published under the made-up name.
+  In a peer-reviewed study of 16 code-generation models chosen in January 2024, which wrote 576,000 Python and JavaScript code samples, on average at least 5.2% of the packages that three GPT models recommended didn't exist, against 21.7% for open-source models; 43% of the made-up names came back every time a prompt was repeated ten times, which the authors say makes them more valuable to attackers, and they caution that newer models may behave differently.[27]
+  Parthiban Rajasekaran (Capital One) puts dependency scanning among his CI checks for AI-generated code because assistants do sometimes hallucinate package names, which he calls a genuine supply-chain vector (he names no study or incident).[28]
+- **Prevention:** Pin and review skills, plugins and MCP servers as dependencies, and use package cooldowns. Before installing a skill, scan all its files, not just its name; gate the install on the result, and re-scan installed skills from time to time.
+  NVIDIA's open-source SkillSpector (a vendor's tool) is one such scanner: it analyses every eligible file in a skill without running it, gives a risk score and exit codes meant for CI pipelines and install gates, and can keep a baseline so re-scans show only new findings; NVIDIA calls its recall high and its precision moderate but publishes no accuracy figures.[29]
 - **Seen in practice:** In February 2026, Snyk found security issues in 36.82% of 3,984 public agent skills, and 76 malicious payloads.[13]
 
 ### Operations
@@ -188,6 +191,7 @@ Tick what the team can show is handled; plan the rest.
 - **Warning sign:** No limit on spend, concurrent runs or fix attempts.
 - **Prevention:** Cap all three, and switch off automations that keep failing.
 - **Seen in practice:** At Harvey, one engineer handed off about 950 tasks and within about three hours nothing on the platform could work.[17] Anthropic saw one PR bounce between agent author and agent reviewer more than 50 times overnight.[18] Nathaniel Whittemore, host of The AI Daily Brief podcast, found that Claude had spent $2,000 in two days on a paid generation service, for video work rather than engineering: it had read his anger at its stopping work on an overnight edit as a new command never to stop until a video was done, "even if it didn't have approval" (one person's account).[26]
+  In his team's first month, Nihal Kaul (Revscale AI) says, a traffic spike, not a runaway job, scaled its agent service to eight pods (copies of the service), all eight hit Claude's rate limit at once, and every request failed; the fix was to add at most two pods per 60 seconds (one team's account).[30]
 
 #### 17. No follow-up loop
 - **What goes wrong:** Failures after launch never get back to the agent or its owner.
@@ -225,3 +229,7 @@ Tick what the team can show is handled; plan the rest.
 [24] https://www.youtube.com/watch?v=FkINzbnGyyM&t=674 — Kelsey Hightower, Most platforms are terrible (interview), The Agentic Enterprise (recording)
 [25] https://www.youtube.com/watch?v=iUxIqfbOts4&t=1651 — Kief Morris (Thoughtworks), Humans on the loop, not in it, PlatformCon 2026 London (recording)
 [26] https://podcasters.spotify.com/pod/show/nlw/episodes/The-AI-Gap-Is-Becoming-a-Chasm-e3u5ant — Nathaniel Whittemore, The AI Gap Is Becoming a Chasm, The AI Daily Brief podcast (13 December 2026), from 19:57
+[27] https://www.usenix.org/system/files/usenixsecurity25-spracklen.pdf — Joseph Spracklen, Raveen Wijewickrama, A H M Nazmus Sakib, Anindya Maiti, Bimal Viswanath & Murtuza Jadliwala (University of Texas at San Antonio, University of Oklahoma and Virginia Tech), We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating LLMs, Proceedings of the 34th USENIX Security Symposium (2025), pp. 3687-3706
+[28] https://www.youtube.com/watch?v=CkplyS_ufJA&t=207 — Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)
+[29] https://github.com/NVIDIA/SkillSpector/blob/507556b02a3025923859f9e6bc3b539d46ef8c4e/README.md — NVIDIA, SkillSpector README.md (NVIDIA/SkillSpector at commit 507556b, v2.14.0)
+[30] https://www.youtube.com/watch?v=wILvz7E8H2Q&t=1014 — Nihal Kaul (Revscale AI), Building an internal agent platform with Kubernetes primitives, PlatformCon 2026 (recording)

@@ -900,6 +900,62 @@
           "added": "2026-12-14"
         }
       ]
+    },
+    {
+      "id": 46,
+      "url": "https://www.youtube.com/watch?v=6FHjGiOksS0&t=367",
+      "title": "Shuji Aoshima (Nulab), Tackling SLO cognitive load with AI - coach design, automate the rest, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "what it doesn't do, it doesn't give opinions on your team's choices.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Ask about SLO best practices, and the coach will teach you.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Ask what target your team should set. It won't answer.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "The one exception, clear best practice violations. Like a target higher than what upstream allows, the coach flags it. The team still decides.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Because AI can't take responsibility. When your error budget runs out, and someone has to call feature freeze, that's a human decision with real impact.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "url": "https://www.youtube.com/watch?v=6FHjGiOksS0&t=429",
+      "title": "Shuji Aoshima (Nulab), Tackling SLO cognitive load with AI - coach design, automate the rest, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "But the coach connect to Data Dog via the MCP server and can instantly pull real performance data.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "url": "https://www.youtube.com/watch?v=6FHjGiOksS0&t=648",
+      "title": "Shuji Aoshima (Nulab), Tackling SLO cognitive load with AI - coach design, automate the rest, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Two pilot teams have gone through the full process.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "these SLOs have just been deployed. It's too early to declare success.",
+          "added": "2026-12-16"
+        }
+      ]
     }
   ]
 }

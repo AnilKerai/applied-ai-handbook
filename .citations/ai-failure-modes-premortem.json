@@ -242,6 +242,118 @@
           "added": "2026-12-14"
         }
       ]
+    },
+    {
+      "id": 27,
+      "url": "https://www.usenix.org/system/files/usenixsecurity25-spracklen.pdf",
+      "title": "Joseph Spracklen, Raveen Wijewickrama, A H M Nazmus Sakib, Anindya Maiti, Bimal Viswanath & Murtuza Jadliwala (University of Texas at San Antonio, University of Oklahoma and Virginia Tech), We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating LLMs, Proceedings of the 34th USENIX Security Symposium (2025), pp. 3687-3706",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Using 16 popular LLMs for code generation and two unique prompt datasets, we generate 576,000 code samples in two programming languages that we analyze for package hallucinations.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Our findings reveal that that the average percentage of hallucinated packages is at least 5.2% for commercial models and 21.7% for open-source models",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "We also included the GPT series of models (GPT-3.5, GPT-4, and GPT-4 Turbo)",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "we chose the models that were the highest ranked on the EvalPlus leaderboard (as of January 20, 2024)",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "43% of hallucinated packages were repeated in all 10 queries, while 39% did not repeat at all across the 10 queries.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "a persistent hallucination is more valuable for malicious actors looking to exploit this vulnerability",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "The study also includes fewer commercial models due to funding constraints, meaning that the findings may not fully represent the performance and hallucination tendencies of the latest commercial LLMs.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "These newer models may offer improved performance and different hallucination tendencies and characteristics, which we may have been unable to capture in our study.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "url": "https://www.youtube.com/watch?v=CkplyS_ufJA&t=207",
+      "title": "Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Guardrails as code would be the first layer that sits within the CI.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "The three checks earned their keep with AI-generated code.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Dependency scanning because assistants do sometimes hallucinate package names, and that's a genuine supply chain vector now.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "url": "https://github.com/NVIDIA/SkillSpector/blob/507556b02a3025923859f9e6bc3b539d46ef8c4e/README.md",
+      "title": "NVIDIA, SkillSpector README.md (NVIDIA/SkillSpector at commit 507556b, v2.14.0)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "It never executes the scanned skill.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Scans all analyzer-eligible files in the skill",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "SkillSpector is built to be driven by other tools (CI pipelines, install gates, editor integrations). Its exit code and JSON output are a stable contract.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Accept known findings via a glob-rule or fingerprint baseline so re-scans surface only new issues",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "High recall (catches most issues)",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Moderate precision (some false positives)",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "url": "https://www.youtube.com/watch?v=wILvz7E8H2Q&t=1014",
+      "title": "Nihal Kaul (Revscale AI), Building an internal agent platform with Kubernetes primitives, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Now what did we learn after month one?",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "We scaled to eight pods during a spike. All eight hit Claude's rate limit at once and every request failed.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "The fix was capping scale up at two pods per 60 seconds.",
+          "added": "2026-12-16"
+        }
+      ]
     }
   ]
 }

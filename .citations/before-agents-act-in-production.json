@@ -436,6 +436,178 @@
           "added": "2026-12-14"
         }
       ]
+    },
+    {
+      "id": 33,
+      "url": "https://www.youtube.com/watch?v=GKhRC9CmQUA&t=412",
+      "title": "Joe Karlsson (env zero and CloudQuery), Let the agents deploy: Why autonomous infrastructure only works if governance is airtight, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "don't always follow the rules and if you ask them to do something and you put blockers in front of them, they will find a way to try to get around that to accomplish their task.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "url": "https://goteleport.com/api/files/teleport-survey-report-2026-state-of-ai-in-enterprise-infrastructure-survey.pdf",
+      "title": "Teleport (Gravitational, Inc.), The 2026 Infrastructure Identity Survey: State of AI Adoption (vendor report, February 2026; telephone survey of 205 infrastructure security leaders by Eleven Market Research, December 2025)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "we commissioned Eleven Market Research in December 2025 to conduct an in-depth study. The research was based on structured telephone interviews with 205 infrastructure security leaders, including CISOs, VPs of Security, Security Architects, and Platform Engineers.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "We asked organizations how the privileges they are granting AI systems compare to those that a human performing the same task(s) would receive",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Organizations with over-privileged AI have a 76% incident rate. Those with least privileged controls: 17%.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Incident rates by industry (had or suspected AI-related incident)",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "url": "https://www.youtube.com/watch?v=WnRgG33hb1w&t=534",
+      "title": "Sumit Kaul (Payjoy), LLM copilots for SRE: Accelerating incident response with production-safe guardrails, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "The second layer is strict access control. The Copilot operates in read-only mode.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Its identity is tightly scoped with our back. And tokens are short-lived and incident specific. There is no way for it to escalate privileges or execute actions on its own.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "url": "https://www.youtube.com/watch?v=jYSdEn5yUZM&t=559",
+      "title": "Nigel Sood (Sonrai Security), Live exploit: Hijacking AWS AI agents, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "we went from that to a complete takeover of the permissions of a role that an agent should be using in agent core using completely tangentially related infrastructure.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "it all comes down to the various pieces of agent core infrastructure leveraging the same service principle.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "it should be a little bit easier to see that it has the exact same service principle trust.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "url": "https://github.com/RhinoSecurityLabs/cloudgoat/blob/d300632f60d0b7a386eaf83a2a254a198308ad18/cloudgoat/scenarios/aws/agentcore_identity_confusion/README.md",
+      "title": "Rhino Security Labs, CloudGoat scenario agentcore_identity_confusion (README.md at commit d300632)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Starting as the IAM user Sandy, the attacker discovers that they have permissions to manage agentcore code interpreters and pass agentcore roles.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "The attacker realizes that agent runtime roles have the same service trust as code interpreter roles, and creates a code interpreter with the agent runtime role.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "url": "https://www.youtube.com/watch?v=jYSdEn5yUZM&t=627",
+      "title": "Nigel Sood (Sonrai Security), Live exploit: Hijacking AWS AI agents, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "And as it turns out, we can do this using service control policies.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "we're going to deny IAM pass role when any of our agent runtime roles are being passed to a resource and the associated resource is not an agent runtime.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "we're going to go ahead and do this live.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_iam-condition-keys.html",
+      "title": "Amazon Web Services, IAM User Guide: IAM and AWS STS condition context keys (iam:AssociatedResourceArn)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Specifies the ARN of the resource to which this role will be associated at the destination service.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "This condition key applies to only the PassRole action in a policy.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "url": "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html",
+      "title": "Amazon Web Services, AWS Organizations User Guide: Service control policies (SCPs)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "An SCP defines a permission guardrail, or sets limits, on the actions that the IAM users and IAM roles in your organization can perform.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "SCPs don't affect users or roles in the management account.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "url": "https://www.youtube.com/watch?v=2-DDjCAnAH0&t=38",
+      "title": "Henry Andrews (Mezmo), Stop duct-taping AI: Building a system of context for production, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Someone on your team shipped AI to prod last quarter.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "A Python script, an API key stuffed in an env var, a prompt template and a curl call to a model endpoint.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "What you're looking at is the anatomy of shadow AI.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "No trace, no run history, no audit trail. And there's no kill switch because there's no control plane.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "it works just well enough to stick around.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "And no owner is the most dangerous one.",
+          "added": "2026-12-16"
+        }
+      ]
     }
   ]
 }
