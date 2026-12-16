@@ -834,6 +834,10 @@
         {
           "text": "Once you have a contract, a version API spec, and even schema that says what each field actually means,",
           "added": "2026-12-16"
+        },
+        {
+          "text": "because fields they dependent on changing meaning are disappeared.",
+          "added": "2026-12-16"
         }
       ]
     },
@@ -866,6 +870,10 @@
         {
           "text": "getting responses which were accepted in the first response itself.",
           "added": "2026-12-16"
+        },
+        {
+          "text": "if we have a repository with no documentations, no tangible boundaries, no architecture design records",
+          "added": "2026-12-16"
         }
       ]
     },
@@ -885,6 +893,14 @@
         },
         {
           "text": "My first attempt of this, ask before continuing, didn't work. It needed to be stopped and wait for explicit confirmation.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "I wanted it to state what it had assumed",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "I watched it really well declare everything it had declared understood that was incorrect,",
           "added": "2026-12-16"
         }
       ]

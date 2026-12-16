@@ -62,7 +62,7 @@ Horthy's own account is that it "started to become a pretty popular term" about 
 Anthropic says context "must be treated as a finite resource with diminishing marginal returns", because models lose focus as it grows.[2]
 A Chroma report of July 2025 tested 18 models and found that performance "degrades as input length increases, often in surprising and non-uniform ways", even on deliberately simple tasks.[11]
 Anthropic cites such studies under the name "context rot", and its guiding rule is to find "the smallest possible set of high-signal tokens that maximize the likelihood of some desired outcome".[2]
-Henry Andrews, whose company Mezmo builds infrastructure for turning raw telemetry into operational context, gives a production example: ten million raw log lines give an agent a haystack, not context, so shape the signal before the model sees it (a vendor's view).[27][28]
+Henry Andrews, whose company Mezmo builds infrastructure for turning raw telemetry into operational context, says of telemetry that ten million raw log lines give an agent a haystack, not context, so shape the signal before the model sees it (a vendor's view).[27][28]
 Ajay Prakash (LinkedIn) says that beyond 30 tools agents generally slow down and perform worse, so LinkedIn replaced its full tool list with three tools: search for a tool or playbook, get its schema, then execute it.[17]
 Booking.com's Mansi Mittal describes a similar move in front of more than 46 Model Context Protocol (MCP) servers: its dynamic MCP selection exposes only two tools, discover and call.[22]
 In her demo with six servers and over 100 tools, tool definitions fell from 23.1% of the context window to 0.9% (Booking.com's figures).[23]

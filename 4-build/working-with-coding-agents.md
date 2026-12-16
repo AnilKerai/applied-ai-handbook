@@ -72,7 +72,7 @@ Lauren Tan calls the codebase a garden: agents copy the established pattern, so 
 She bans easily misused APIs, because "anything that requires nuance to use well often leads to slop."[14]
 Liz Fong-Jones (Honeycomb) saw agents blindly copying a hard-to-read argument pattern from Honeycomb's codebase, one the team should have rooted out first; a linter that fails the build on it now has the agents enforce it themselves.[47]
 Lucas Meijer, a developer describing his own, mostly solo, practice, hit a different failure: agents kept improvising inconsistent UI elements, so he designed, or had the agent design, a catalogue of every UI element his app uses and forced agents to use only those, though he doesn't say how that is enforced or whether it worked.[54][55]
-Lakshmi Priya Gopalsamy (Target) describes an anonymised case in which an engineer used AI to refactor a pricing service's response, the tests passed, and two days later two of the three teams consuming it were paged because fields they depended on had changed meaning or disappeared; she puts it down to a missing contract, and makes a schema check at merge time a gate in CI.[72][73]
+Lakshmi Priya Gopalsamy (Target) describes an anonymised case in which an engineer used AI to refactor a pricing service's response, the tests passed, and two days later two of the three teams consuming it were paged because fields they depended on had changed meaning or disappeared; she puts it down to a missing contract, and advises making a schema check at merge time a gate in CI.[72][73]
 
 Discovery and brownfield work differ.
 Justin McCarthy (Diffusion) says "please stop building software factories" for uncertain new products; point factories at brownfield work, where customers have shown what matters and the job is the same but faster, cheaper or safer.[15]
@@ -99,8 +99,8 @@ Lydia Hallie (Anthropic) keeps CLAUDE.md to what Claude cannot see from the code
 A study by researchers at ETH Zurich and LogicStar.ai found context files did not generally improve task success but raised inference cost by over 20%.[18]
 A study of 3,159 skill files refines that: added rules helped mainly when they named a command or path the skill had not mentioned, restating an existing rule added little, and deleting a rule cut compliance with it.[19]
 Nikolay Petrov found large models already knew about 70% of skills' general ideas but only 22% of the specific details.[20]
-Against the ETH Zurich result, Akash (MiQ) reports that in MiQ's repos with no documentation, clear boundaries or architecture decision records, about half the agent's output was not readily acceptable, and that once every repo had rules, skills and AGENTS.md files more responses were accepted first time (MiQ's account, with no figure for the after state).[74]
-In my view, only a with-and-without test on your own tasks (see the recommendations below) shows which holds for your repos.
+Akash (MiQ) reports that in MiQ's repos with no documentation, clear boundaries or architecture decision records, about half the agent's output was not readily acceptable, and that once every repo had rules, skills and AGENTS.md files more responses were accepted first time (MiQ's account, with no figure for the after state).[74]
+In my reading that points the other way from the ETH Zurich result, and only a with-and-without test on your own tasks (see the recommendations below) shows which holds for your repos.
 
 Agents follow what you write, literally.
 Ayush Bhardwaj made a flag do nothing, yet agents passed it in 95 of 95 searches because a skill said to: "So your skill.md, your help text, your error messages are the interface."[21]
