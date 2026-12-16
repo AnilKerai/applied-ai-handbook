@@ -78,8 +78,8 @@ Her inferential controls, such as AI code review and "LLM as judge", are "Slower
 Böckeler's split resembles two of the grader types in Anthropic's account of agent evaluations, which "typically combine three types of graders: code-based, model-based, and human".[3][6]
 Kief Morris (Thoughtworks) has been experimenting with the delivery pipeline as an *operability harness*: before reporting back, the agent also runs the pipeline stages, deploys, and runs tests on the deployed software (his own experiments).[28]
 Florian Mair (Dynatrace) demonstrates a similar loop, written as a skill: the coding agent deploys its code, tests it, observes it at runtime and makes changes based on what it sees (a vendor engineer's demo).[29]
-Diptamay Sanyal (CrowdStrike) describes a design in which a judge scores each execution of the plan and, below a tuned threshold, has the supervisor replan, generating a new task sequence for the current state rather than retrying (a composite of platforms he has built, with no results).[36][37]
-Henry Andrews of Mezmo, a vendor, shows the same control in Mezmo's open-source harness, where a quality threshold set in versioned config lets the system reject its own output and replan instead of shipping the first answer (a vendor's demo, with no results).[38][39]
+Diptamay Sanyal (CrowdStrike) describes a design in which a judge scores each execution of the plan and, below a tuned threshold, has the supervisor replan, generating a new task sequence for the current state rather than retrying (a composite of agent platforms he has built or worked on, with no results).[36][37]
+Henry Andrews of Mezmo, a vendor, shows a similar control in Mezmo's open-source harness, where a quality threshold set in versioned config lets the system reject its own output and replan instead of shipping the first answer (a vendor's demo, with no results).[38][39]
 
 **What can go wrong.**
 Böckeler argues that either half alone fails: "Separately, you get either an agent that keeps repeating the same mistakes (feedback-only) or an agent that encodes rules but never finds out whether they worked (feed-forward-only)."[6]

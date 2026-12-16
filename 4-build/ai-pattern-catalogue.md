@@ -57,7 +57,7 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
 - **Seen at:**
   - In UiPath's fraud demo, a decision model found too little evidence and handed off to an agent that called a bank API, before human review.[9]
   - In Porter's menu, an agent is "constrained and bounded by your cost or time".[1] In Shweta Iyer's (Microsoft) workflow it is "just the middle part".[10]
-  - Nik Kale (Cisco) says runbook automation, a fixed playbook for known scenarios, breaks on any failure mode nobody scripted, and uses a bounded loop over the system's live state for those (his design pattern).[50]
+  - Nik Kale (Cisco) says runbook automation, a fixed playbook for known scenarios, breaks on any failure mode nobody scripted, and proposes a bounded loop over the system's live state for those (his design pattern).[50]
 
 ### 4. Learn, then hand off
 
@@ -137,7 +137,7 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
     Nick Kuhn's (VMware Tanzu) abstract binds agents to tools through a governed MCP gateway.[21]
     In his talk he describes the gateway as handling authentication, logging and metrics in front of the tool servers, but his lab demo showed only a tool call routed through it, not a limit enforced.[42][43]
   - Newer evidence: Claude Code hooks can now fail closed.[22]
-  - Sanyal's design checks permissions on every call, live rather than cached: an agent may use a tool or skill only if its scope contains the skill's required scope, or the supervisor rejects the call, which he calls especially critical for partners' skills (a composite of platforms he has built).[53][52][54]
+  - Sanyal's design checks permissions on every skill call, live rather than cached: an agent may call a skill only if its scope contains the skill's required scope, or the supervisor rejects the call, which he calls especially critical for partners' skills (a composite of agent platforms he has built or worked on).[53][52][54]
 
 ### 10. The execution dial, with staged actions
 
@@ -174,7 +174,7 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
 - **Pitfalls:** clock reads or new GUIDs in the orchestrator;[29] assuming capable means recoverable: "an agent can become more capable while becoming less recoverable."[30]
 - **Seen at:**
   - Cecil Phillip (Temporal): "AI systems are really just distributed systems in disguise." His demo agent recovered after its ride service restarted.[29]
-  - Sanyal builds it another way: each agent run is one supervised actor, and after a transient failure the restarted actor reads its step state from a key-value store and resumes from the last successful step instead of replaying the run, with persistent failures sent to a dead-letter queue (a composite of platforms he has built).[58][54]
+  - Sanyal builds it another way: each agent run is one supervised actor, and after a transient failure the restarted actor reads its step state from a key-value store and resumes from the last successful step instead of replaying the run, with persistent failures sent to a dead-letter queue (a composite of agent platforms he has built or worked on).[58][54]
   - Tanmay Sah: "A timeout tells us that the response didn't arrive, not that the operation failed." In the UndoBench trials he ran with Dolly Sah, naive retries produced duplicate effects in 54% of the relevant trials.[30]
   - Govindarajan says every boundary, such as a tool call or a run, needs an ending (success, failure, timeout or max attempts), backed by a lease, a watchdog and an interrupt.[37]
 
