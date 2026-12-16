@@ -9,8 +9,8 @@ Read in this order:
 3. **[Prompt engineering](prompt-engineering.md)** (5 min): What prompt engineering is, why I now treat it as part of context engineering, and the principles that still hold.
 4. **[Context engineering](context-engineering.md)** (5 min): What context engineering is: deciding what the model sees at each step, and the principles for doing it well.
 5. **[Harness engineering](harness-engineering.md)** (15 min): The deep page: the code around a model that makes one run reliable, from budgets and stopping rules to structured output and prompt-injection defences.
-6. **[Loop engineering](loop-engineering.md)** (4 min): What loop engineering is: running an agent many times and improving it from one run to the next.
-7. **[Software factories](software-factories.md)** (10 min): What a software factory is in the 2026 sense — loop engineering run as a standing system across a team's whole flow of work — how one is built, and what the evidence says.
+6. **[Loop engineering](loop-engineering.md)** (5 min): What loop engineering is: running an agent many times and improving it from one run to the next.
+7. **[Software factories](software-factories.md)** (15 min): What a software factory is in the 2026 sense — loop engineering run as a standing system across a team's whole flow of work — how one is built, and what the evidence says.
 8. **[Domain knowledge for coding agents](domain-knowledge-for-agents.md)** (10 min): What coding agents should be told about a business domain and what to leave to the code, how agents come to understand a codebase, and why prose about code goes stale.
 9. **[Eval engineering](eval-engineering.md)** (4 min): What eval engineering is: measuring AI runs so changes can be judged, with a pointer to the evals playbook for the practice.
 10. **[Multi-agent orchestration](multi-agent-orchestration.md)** (5 min): How several agents are connected and coordinated, and the principles for when and how to do it.

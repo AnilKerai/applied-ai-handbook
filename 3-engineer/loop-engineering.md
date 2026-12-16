@@ -16,7 +16,7 @@ as_of: "November 2026"
 > - Every loop needs a stopping rule a machine can check, and a hard limit on turns or spend.
 > - The name is new and the claimed benefits are not yet backed by systematic evidence, so measure before scaling up.
 
-*Reading time: about 4 minutes · Best for: engineers running agents at scale*
+*Reading time: about 5 minutes · Best for: engineers running agents at scale*
 
 ## What it is
 

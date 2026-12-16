@@ -17,7 +17,7 @@ as_of: "November 2026"
 > - Put important rules where the agent can't change them, in code and automatic checks; written instructions are only suggestions.
 > - Set human approval per action by what a mistake costs and whether it can be undone; test each undo beforehand.
 
-*Reading time: about 15 minutes · Best for: engineers and architects*
+*Reading time: about 20 minutes · Best for: engineers and architects*
 
 One card per pattern seen in practice, in design-patterns style. *Seen at* entries are cited, and company figures are their own claims unless marked independent. Everything uncited is my advice.
 

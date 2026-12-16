@@ -17,7 +17,7 @@ as_of: "December 2026"
 > - The evidence so far shows more output without proportionally more finished work, and nobody credible runs one fully hands-off.
 > - Keep people auditing risky changes: the factory runs dim, not dark.
 
-*Reading time: about 10 minutes · Best for: engineers and leads running agents across a team's whole flow of work*
+*Reading time: about 15 minutes · Best for: engineers and leads running agents across a team's whole flow of work*
 
 ## What it is
 
