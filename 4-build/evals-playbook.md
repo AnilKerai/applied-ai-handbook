@@ -199,7 +199,7 @@ The practitioner sources in this playbook say little about statistics, so this s
 - Patrick Debois (Tessl) recommends testing context by running a skill's task without the context and with it, or with the old context and the new, repeating each test (say, five times) because results vary.[39]
   When a coding agent goes wrong during a working session, he suggests turning that into a test case and running it without and with the improved context.[39]
 - The browser vendors' Modern Web Guidance skill uses evals to prune content models already know.[29]
-- An ETH Zurich study found context files did not generally improve task success but raised inference cost by over 20%.[27] A study of skill revisions found added rules helped mainly when they named a command or path the skill had not mentioned.[28] In my reading, both support the practitioners above: keep only lines an eval shows help.
+- A study by researchers at ETH Zurich and LogicStar.ai found context files did not generally improve task success but raised inference cost by over 20%.[27] A study of skill revisions found added rules helped mainly when they named a command or path the skill had not mentioned.[28] In my reading, both support the practitioners above: keep only lines an eval shows help.
 - Dmitry Buykin (Maersk) mutated sentences in his prose instructions and almost no tests went red, so he now checks that evals notice.[31]
 
 See also [Working with coding agents](working-with-coding-agents.md) and [Building AI features in .NET](dotnet-ai-engineering-guide.md).
@@ -284,7 +284,7 @@ As a talk: [Talk: building AI features](talk-building-ai-features.md), slides an
 [24] https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature — Google Research, Advancing science & engineering with Antigravity's /teamwork
 [25] https://ai.engineer/code/2026/talks/luke-alvoeiro — Luke Alvoeiro (Factory), Earning Autonomy: From Missions to Workstreams, AIE CODE 2026
 [26] https://www.youtube.com/watch?v=fKnZotxlEec&t=6 — McKenna Barlow (Microsoft), Test Smarter: AI-Assisted Testing for Modern .NET, .NET Conf 2026
-[27] https://arxiv.org/abs/2602.11988 — ETH Zurich, Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents? (arXiv 2602.11988)
+[27] https://arxiv.org/abs/2602.11988v3 — Gloaguen et al. (ETH Zurich and LogicStar.ai), Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents? (arXiv 2602.11988v3, 29 September 2026)
 [28] https://arxiv.org/abs/2610.04832 — arXiv 2610.04832, Agent Skill Evolution: How Revisions Affect Coding Agents
 [29] https://github.com/GoogleChrome/modern-web-guidance — Google Chrome, Modern Web Guidance (coding-agent skill, GitHub)
 [30] https://arxiv.org/abs/2609.01437 — ByteDance Seed, HarnessDev (arXiv 2609.01437)

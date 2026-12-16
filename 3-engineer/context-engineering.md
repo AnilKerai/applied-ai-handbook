@@ -4,7 +4,7 @@ type: concept
 created: 2026-11-15
 audience: "Engineers building agents and AI features"
 status: checked
-last_checked: 2026-12-11
+last_checked: 2026-12-16
 as_of: "November 2026"
 ---
 
@@ -74,6 +74,13 @@ Lance Martin groups the techniques into four buckets, in a post LangChain also p
 Lewis et al. published retrieval-augmented generation (RAG) models, which pair a model with a searchable index of documents, in May 2020.[14]
 Rather than loading everything up front, Anthropic describes agents that keep "lightweight identifiers (file paths, stored queries, web links, etc.)" and use them to load data at runtime.[2]
 
+**Point at code; don't paraphrase it.**
+Anthropic describes Claude Code loading CLAUDE.md files up front, while glob and grep "retrieve files just-in-time, effectively bypassing the issues of stale indexing and complex syntax trees".[2]
+Prose that restates code drifts from it: Christoph Treude and Sebastian Baltes found stale code references in the AI configuration files of 23.0% of a representative sample of 356 repositories, though only 1.0% to 1.4% of references were stale.[25][26]
+Agents follow such prose: in Mehtiyev et al.'s preprint, they followed stale guidance when it was relevant to their task, sometimes even when correct information was available elsewhere.[27]
+The authors of the AGENTS.md study advise that context files "should only contain specific additional instructions beyond what is already available in the codebase".[28]
+I recommend giving agents the path, command or symbol to look up rather than a summary of what the code does; [Domain knowledge for coding agents](domain-knowledge-for-agents.md) sorts what to write down and what to leave to the code.
+
 **Compress with care.**
 Anthropic defines compaction as "taking a conversation nearing the context window limit, summarizing its contents, and reinitiating a new context window with the summary".[2]
 Anthropic warns that overly aggressive compaction can lose "subtle but critical context whose importance only becomes apparent later".[2]
@@ -101,6 +108,7 @@ I recommend versioning shared context files, testing each change with and withou
 - [AI questions answered](../1-understand/ai-questions-answered.md): the questions on RAG, the Model Context Protocol (MCP) and AGENTS.md files.
 - [AI glossary](../1-understand/ai-glossary.md): compaction, prompt caching, tokens and RAG in plain words.
 - [Multi-agent orchestration](multi-agent-orchestration.md): isolating work across several agents.
+- [Domain knowledge for coding agents](domain-knowledge-for-agents.md): what to write down for coding agents, what to leave to the code, and how prose about code goes stale.
 
 ## See it built
 
@@ -135,3 +143,7 @@ Its [decision record on compaction](https://github.com/AnilKerai/model-harness/b
 [22] https://www.youtube.com/watch?v=vIpYdL1HRXc&t=688 — Bruno Passos & Mansi Mittal (Booking.com), Building the GenAI platform behind 3000+ developers, PlatformCon 2026 London (recording)
 [23] https://www.youtube.com/watch?v=vIpYdL1HRXc&t=742 — Bruno Passos & Mansi Mittal (Booking.com), Building the GenAI platform behind 3000+ developers, PlatformCon 2026 London (recording)
 [24] https://www.infoq.com/presentations/context-as-code-devops-agents — Patrick Debois (Tessl), Context is the New Code, QCon London 2026
+[25] https://arxiv.org/abs/2606.09090 — Christoph Treude & Sebastian Baltes, Context Rot in AI-Assisted Software Development: Repurposing Documentation Consistency for AI Configuration Artifacts (arXiv 2606.09090)
+[26] https://arxiv.org/html/2606.09090v1 — Christoph Treude & Sebastian Baltes, Context Rot in AI-Assisted Software Development (arXiv 2606.09090v1, full text)
+[27] https://arxiv.org/abs/2611.09802 — Mehtiyev et al., When Instruction Files Go Stale: Documentation Debt and Hidden Cost in Coding Agents (arXiv 2611.09802)
+[28] https://arxiv.org/html/2602.11988v3 — Gloaguen et al. (ETH Zurich and LogicStar.ai), Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents? (arXiv 2602.11988v3, full text, 29 September 2026)

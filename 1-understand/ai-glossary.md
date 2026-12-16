@@ -15,7 +15,7 @@ as_of: "November 2026"
 > - Look up terms as you meet them; each entry explains the term, then says why it matters to us.
 > - New to AI? Start with *Agent*, *Harness*, *Eval* and *Human at the helm*: most of the handbook builds on them.
 
-*Reading time: about 25 minutes · Best for: everyone*
+*Reading time: about 30 minutes · Best for: everyone*
 
 Each term comes with a practitioner or industry source that uses it. *Why it matters* lines are my advice unless they cite a source; company figures are the company's own claims. See also the [AI intake checklist](../2-decide/ai-intake-checklist.md) and the [AI feature spec template](../2-decide/ai-feature-spec.md).
 
@@ -28,6 +28,10 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 **Agent worm**
 - Hidden instructions that take over one AI agent and then copy themselves to other agents through things they share, such as documents, email, chat or a shared package cache.[2]
 - *Why it matters:* isolating each agent is not enough; we should also control what agents pick up from shared places.
+
+**Agentic search**
+- An AI coding agent finding what it needs by searching the code with tools as it works, such as glob and grep, which list and search files, rather than looking it up in an index built in advance; Anthropic describes Claude Code retrieving files this way "just-in-time".[7] Boris Cherny (Anthropic) said early versions of Claude Code used RAG with a local vector database, "but we found pretty quickly that agentic search generally works better" (the team's own experience).[83]
+- *Why it matters:* Anthropic says it bypasses "the issues of stale indexing",[7] so I'd point agents at the code rather than at summaries of it; Cursor reports its agent does best combining grep with semantic search (its own claim).[84] See [Domain knowledge for coding agents](../3-engineer/domain-knowledge-for-agents.md).
 
 **Agentic verification**
 - Giving an AI agent its own ways to check its work, such as running the tests or using the real product, and making it show the results, so most checking happens before a person looks.[3]
@@ -177,6 +181,10 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 - A store of business facts held as things and the links between them, such as customers, contracts and who signed them. In a factory case Heidi Porter described, the system drew evidence from a knowledge graph, alongside procedures and maintenance history, before the AI drafted a diagnosis.[8]
 - *Why it matters:* it suits questions about relationships, but for most structured records we should first check whether ordinary database queries are enough.
 
+**Knowledge loop**
+- The name this handbook uses for turning what a team learns from reviews and incidents into rules, checks, skills or knowledge entries that later agent runs pick up. The Claude Code team: "When the automated reviewer keeps flagging the same thing, we fix it at the source: in the skill, with a lint rule, or with updates to instructional files".[85] Nima Karimipour (Sonar) describes ranking each knowledge entry by whether developers act on it, and letting entries no agent finds useful decay (a vendor's own view).[86][87]
+- *Why it matters:* Karimipour points out that every agent run "starts fresh";[88] in my reading, a lesson nobody captures has to be learned again, so I'd turn what must always hold into a check and give the rest an owner and a date. See [Software factories](../3-engineer/software-factories.md#how-one-is-built) and [Domain knowledge for coding agents](../3-engineer/domain-knowledge-for-agents.md).
+
 ## L
 
 **Learn-then-hand-off**
@@ -214,7 +222,7 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 **Ontology**
 - A precise, agreed description of the kinds of thing in our business, how they relate and which rules follow, for example that a policy is sold by a sales agent, which lets software catch an AI query that links them the wrong way round.[21]
   Prasanna Vijayanathan and Renzo Sanchez-Silva (Netflix) describe the operational ontology they are building, a typed knowledge graph of Netflix's infrastructure and incidents, which their AI tool for site reliability, AutoSRE, draws on.[50]
-- *Why it matters:* we should write our business terms and rules down precisely before buying any product sold as an ontology.
+- *Why it matters:* we should write our business terms and rules down precisely before buying any product sold as an ontology. The ontology products I have looked at are built for enterprise data, not code; in my reading the same idea serves coding agents as a written record of what the code can't say, such as what business terms mean and why decisions were made. See [Domain knowledge for coding agents](../3-engineer/domain-knowledge-for-agents.md).
 
 **Open-weight model**
 - An AI model whose "underlying parameters, or ‘weights’, are publicly released", so organisations can download, change and run it on their own infrastructure, as Australia's cyber security centre (ASD's ACSC) puts it.[45]
@@ -399,3 +407,9 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 [80] http://homepages.cs.ncl.ac.uk/brian.randell/NATO/nato1968.PDF — R. W. Bemer, Machine-controlled production environment (working paper, NATO Software Engineering Conference report, 1968)
 [81] https://learn.microsoft.com/en-us/previous-versions/aa480032%28v=msdn.10%29 — Jack Greenfield (Microsoft), The Case for Software Factories (July 2004)
 [82] https://web.archive.org/web/20260206014452/https://dodcio.defense.gov/Portals/0/Documents/DoD%20Enterprise%20DevSecOps%20Reference%20Design%20v1.0_Public%20Release.pdf — US Department of Defense, DoD Enterprise DevSecOps Reference Design v1.0 (12 August 2019)
+[83] https://x.com/bcherny/status/2017824286489383315 — Boris Cherny (Anthropic), post on X on agentic search in Claude Code (1 February 2026 UTC; 31 January in US time zones)
+[84] https://cursor.com/blog/semsearch — Cursor, Improving agent with semantic search (6 November 2025)
+[85] https://claude.dev/blog/solving-code-review-at-anthropic — Anthropic (Claude Code team), How the Claude Code team does code review
+[86] https://www.youtube.com/watch?v=n-oer5Cg184&t=1784s — Nima Karimipour (Sonar), Building a Safe Software Factory (sponsored session, November 2026 recording)
+[87] https://www.youtube.com/watch?v=n-oer5Cg184&t=1857s — Nima Karimipour (Sonar), Building a Safe Software Factory (sponsored session, November 2026 recording)
+[88] https://www.youtube.com/watch?v=n-oer5Cg184&t=981s — Nima Karimipour (Sonar), Building a Safe Software Factory (sponsored session, November 2026 recording)

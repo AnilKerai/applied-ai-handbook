@@ -243,9 +243,15 @@
     },
     {
       "id": 41,
-      "url": "https://arxiv.org/abs/2602.11988",
-      "title": "ETH Zurich, Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents? (arXiv 2602.11988)",
-      "accessed": "2026-11-14"
+      "url": "https://arxiv.org/abs/2602.11988v3",
+      "title": "Gloaguen et al. (ETH Zurich and LogicStar.ai), Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents? (arXiv 2602.11988v3, 29 September 2026)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Surprisingly, we find that providing context files does not generally improve task success rates, while increasing inference cost by over 20% on average.",
+          "added": "2026-12-16"
+        }
+      ]
     },
     {
       "id": 42,

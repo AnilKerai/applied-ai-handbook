@@ -187,9 +187,9 @@
     },
     {
       "id": 11,
-      "url": "https://arxiv.org/abs/2602.11988",
+      "url": "https://arxiv.org/abs/2602.11988v3",
       "title": "Thibaud Gloaguen, Niels Mündler-Sasahara, Mark Niklas Müller, Veselin Raychev & Martin Vechev (ETH Zurich and LogicStar.ai), Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents? (arXiv 2602.11988, v3 of 29 September 2026)",
-      "accessed": "2026-11-16",
+      "accessed": "2026-12-16",
       "quotes": [
         {
           "text": "Surprisingly, we find that providing context files does not generally improve task success rates, while increasing inference cost by over 20% on average.",

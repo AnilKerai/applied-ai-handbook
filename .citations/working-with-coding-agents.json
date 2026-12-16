@@ -105,9 +105,15 @@
     },
     {
       "id": 18,
-      "url": "https://arxiv.org/abs/2602.11988",
-      "title": "ETH Zurich, Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents? (arXiv 2602.11988)",
-      "accessed": "2026-11-14"
+      "url": "https://arxiv.org/abs/2602.11988v3",
+      "title": "Gloaguen et al. (ETH Zurich and LogicStar.ai), Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents? (arXiv 2602.11988v3, 29 September 2026)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Surprisingly, we find that providing context files does not generally improve task success rates, while increasing inference cost by over 20% on average.",
+          "added": "2026-12-16"
+        }
+      ]
     },
     {
       "id": 19,
@@ -724,6 +730,82 @@
         {
           "text": "you optimize the whole system for the convenience of the operator who is working with 20 of these or 10 or two",
           "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "url": "https://arxiv.org/abs/2611.09802",
+      "title": "Mehtiyev et al., When Instruction Files Go Stale: Documentation Debt and Hidden Cost in Coding Agents (arXiv 2611.09802)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "We find that agents follow stale guidance when it is relevant to their tasks, sometimes even when correct information is available elsewhere.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Although agents generally recovered from the immediate failures, none repaired the underlying instruction file.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Agents fix 22 maintenance tasks under three versions of each instruction (left stale, corrected to the current path, and removed), with the code and the task held fixed, and we analyze 732 trajectories of two models",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "url": "https://www.oreilly.com/radar/coding-agents-love-decision-records",
+      "title": "Duncan Davidson, Coding Agents Love Decision Records (O'Reilly Radar, 2 October 2026)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "an agent preserved an outdated storage abstraction across a new feature because an ADR still described it as mandatory. Instead of flagging the mismatch, it added another layer to keep the new requirement technically compatible with the old ruling.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "url": "https://www.youtube.com/watch?v=n-oer5Cg184&t=1147s",
+      "title": "Nima Karimipour (Sonar), Building a Safe Software Factory (sponsored session, November 2026 recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "a coding agent adds an index on an extremely large table",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Your tests are also not going to be able to detect that because tests usually use a very tiny DB and and tiny tables",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "url": "https://squawkhq.com/docs/require-concurrent-index-creation",
+      "title": "Squawk, a linter for Postgres migrations: require-concurrent-index-creation (as of December 2026)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "During a normal index creation, table updates are blocked, but reads are still allowed.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Ensure all index creations use the `CONCURRENTLY` option.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "url": "https://github.com/ankane/strong_migrations",
+      "title": "ankane/strong_migrations: Catch unsafe migrations in development (GitHub, as of December 2026)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "In Postgres, adding an index non-concurrently blocks writes.",
+          "added": "2026-12-16"
         }
       ]
     }

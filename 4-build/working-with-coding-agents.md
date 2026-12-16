@@ -4,7 +4,7 @@ type: guide
 created: 2026-11-14
 audience: Software engineers using coding agents day to day (Claude Code, GitHub Copilot, Codex, Cursor and similar); tool-agnostic
 status: checked
-last_checked: 2026-12-14
+last_checked: 2026-12-16
 as_of: "November 2026"
 ---
 
@@ -17,7 +17,7 @@ as_of: "November 2026"
 > - Keep tasks small, give each agent its own separate workspace, review its plan first, and ask for proof it works.
 > - Judge the code and evidence over the agent's summary; turn each correction into a reusable instruction and, better still, an automatic check.
 
-*Reading time: about 15 minutes · Best for: software engineers*
+*Reading time: about 20 minutes · Best for: software engineers*
 
 The day-to-day companion to the [agent PR policy](../5-run/agent-pr-policy.md): the policy says what must hold before agent work merges; this says how to work so that it does. It applies to any coding agent. Advice is mine and uncited; cited lines are the evidence. Company figures are their own claims.
 
@@ -95,12 +95,16 @@ Context files (AGENTS.md, CLAUDE.md, Copilot instructions, Cursor rules) load on
 
 Write only what the model can't infer.
 Lydia Hallie (Anthropic) keeps CLAUDE.md to what Claude cannot see from the code, without IMPORTANT-style rules.[17]
-An ETH Zurich study found context files did not generally improve task success but raised inference cost by over 20%.[18]
+A study by researchers at ETH Zurich and LogicStar.ai found context files did not generally improve task success but raised inference cost by over 20%.[18]
 A study of 3,159 skill files refines that: added rules helped mainly when they named a command or path the skill had not mentioned, restating an existing rule added little, and deleting a rule cut compliance with it.[19]
 Nikolay Petrov found large models already knew about 70% of skills' general ideas but only 22% of the specific details.[20]
 
 Agents follow what you write, literally.
 Ayush Bhardwaj made a flag do nothing, yet agents passed it in 95 of 95 searches because a skill said to: "So your skill.md, your help text, your error messages are the interface."[21]
+That includes stale lines.
+In Mehtiyev et al.'s preprint (22 maintenance tasks, three real stale instructions, two models), agents followed stale guidance when it was relevant to their task, sometimes even when correct information was available elsewhere, and though they generally recovered from the immediate failures, none repaired the instruction file.[67]
+Decision records go stale too: Duncan Davidson reports an agent preserving an outdated storage abstraction across a new feature because a decision record still described it as mandatory (one practitioner's experience).[68]
+[Domain knowledge for coding agents](../3-engineer/domain-knowledge-for-agents.md) covers what to write down and what to leave to the code.
 
 Watch rules pile up.
 Steve Yegge: "everything you say gets written into this append-only record and nobody ever cleans it up."[23]
@@ -210,6 +214,11 @@ SEP calls that review *deliberate iteration*, time set aside each week to discus
 Justin Reock (DX) advises an owned feedback loop that folds engineers' reports of models misbehaving into the durable prompts (agent markdown, Cursor rules, Copilot system prompts), and puts building the loop ahead of what the prompts say (a vendor executive's advice).[51]
 Patrick Debois (Tessl) suggests mining the agents' logs as well: an agent that keeps asking the same question, or keeps arguing with developers, points to a missing piece of context (a vendor's suggestion).[52]
 
+For a team, [Software factories](../3-engineer/software-factories.md#how-one-is-built) describes the same loop run as a system: the knowledge loop.
+In my reading, some of what it captures is a check waiting to be written.
+Nima Karimipour (Sonar) gives, as an example of knowledge written down nowhere, an agent adding a non-concurrent index to a very large table and locking it, which tests miss because they use a tiny database (a vendor's example, from a sponsored talk).[69]
+Deterministic tools already catch that one: Squawk, a linter for Postgres migrations, has a rule to "Ensure all index creations use the `CONCURRENTLY` option",[70] and the strong_migrations gem flags it because "In Postgres, adding an index non-concurrently blocks writes."[71]
+
 ## 8. Parallel agents and cost
 
 More agents help only if you can keep up.
@@ -284,7 +293,7 @@ As a talk: [Talk: working with coding agents](talk-working-with-coding-agents.md
 [15] https://ai.engineer/code/2026/talks/justin-mccarthy — Justin McCarthy (Diffusion), Brownfield factories keep the promises you already made, AIE CODE 2026
 [16] https://ai.engineer/code/2026/talks/armin-ronacher — Armin Ronacher (Earendil), The Software Atelier, AIE CODE 2026
 [17] https://ai.engineer/code/2026/talks/lydia-hallie — Lydia Hallie (Anthropic), Rethinking Claude Code Best Practices, AIE CODE 2026
-[18] https://arxiv.org/abs/2602.11988 — ETH Zurich, Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents? (arXiv 2602.11988)
+[18] https://arxiv.org/abs/2602.11988v3 — Gloaguen et al. (ETH Zurich and LogicStar.ai), Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents? (arXiv 2602.11988v3, 29 September 2026)
 [19] https://arxiv.org/abs/2610.04832 — Wang et al. (arXiv 2610.04832), Agent Skill Evolution: How Revisions Affect Coding Agents
 [20] https://ai.engineer/code/2026/talks/online-skills-knowledge — Nikolay Petrov, Your SKILL.md is 70% of Things the Model Already Knows, AIE CODE 2026
 [21] https://ai.engineer/code/2026/talks/online-ayush-cli — Ayush Bhardwaj, Your agent hates your CLI, AIE CODE 2026
@@ -333,3 +342,8 @@ As a talk: [Talk: working with coding agents](talk-working-with-coding-agents.md
 [64] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=516 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)
 [65] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=2079 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)
 [66] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=1274 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)
+[67] https://arxiv.org/abs/2611.09802 — Mehtiyev et al., When Instruction Files Go Stale: Documentation Debt and Hidden Cost in Coding Agents (arXiv 2611.09802)
+[68] https://www.oreilly.com/radar/coding-agents-love-decision-records — Duncan Davidson, Coding Agents Love Decision Records (O'Reilly Radar, 2 October 2026)
+[69] https://www.youtube.com/watch?v=n-oer5Cg184&t=1147s — Nima Karimipour (Sonar), Building a Safe Software Factory (sponsored session, November 2026 recording)
+[70] https://squawkhq.com/docs/require-concurrent-index-creation — Squawk, a linter for Postgres migrations: require-concurrent-index-creation (as of December 2026)
+[71] https://github.com/ankane/strong_migrations — ankane/strong_migrations: Catch unsafe migrations in development (GitHub, as of December 2026)

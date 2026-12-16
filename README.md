@@ -10,7 +10,7 @@ Practical, evidence-backed guidance for bringing AI into a business or an engine
 
 ## Start here: pick a route
 
-**New to AI** (about 80 minutes)
+**New to AI** (about 85 minutes)
 
 1. [What modern AI is, in plain English](1-understand/what-modern-ai-is.md)
 2. [AI glossary](1-understand/ai-glossary.md)
@@ -20,7 +20,7 @@ Practical, evidence-backed guidance for bringing AI into a business or an engine
 
 Skim the glossary and keep it open. In the questions, start with the ones for everyone, then strategy and risk. If you're proposing an AI project, add [The big picture](3-engineer/the-big-picture.md), the [intake checklist](2-decide/ai-intake-checklist.md) and the [pre-mortem](2-decide/ai-failure-modes-premortem.md).
 
-**Engineer building AI features or using coding agents** (about 105 minutes)
+**Engineer building AI features or using coding agents** (about 110 minutes)
 
 1. [The big picture](3-engineer/the-big-picture.md)
 2. [Harness engineering](3-engineer/harness-engineering.md)
@@ -47,7 +47,7 @@ Add the .NET guide if you work in .NET, and the rest of the Engineer section for
 
 - **[1. Understand](1-understand/README.md)**: Start here if AI is new to you: what modern AI is and isn't, the words you will hear, and the questions people keep asking.
 - **[2. Decide](2-decide/README.md)**: Before anything gets built: is this a job for AI, which kind, how could it fail, and how much should it be trusted to do alone?
-- **[3. Engineer](3-engineer/README.md)**: The disciplines under every AI system: context engineering (prompts included), harness, loop and eval engineering, software factories, and multi-agent orchestration; how they fit together, when they arrived, and first-hand lessons from building them.
+- **[3. Engineer](3-engineer/README.md)**: The disciplines under every AI system: context engineering (prompts included), harness, loop and eval engineering, software factories, domain knowledge for coding agents, and multi-agent orchestration; how they fit together, when they arrived, and first-hand lessons from building them.
 - **[4. Build](4-build/README.md)**: How to build AI features well: patterns seen in practice, how to test them, and how developers should work with coding agents.
 - **[5. Run](5-run/README.md)**: Once it's live: operating AI safely, governing agent-written code, and measuring whether it's working.
 - **[6. Lead](6-lead/README.md)**: For leaders: the big decisions about agents, automation and people, and a maturity model for planning adoption.

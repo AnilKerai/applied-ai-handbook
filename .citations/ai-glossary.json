@@ -92,6 +92,10 @@
         {
           "text": "specialized sub-agents can handle focused tasks with clean context windows.",
           "added": "2026-11-22"
+        },
+        {
+          "text": "primitives like glob and grep allow it to navigate its environment and retrieve files just-in-time, effectively bypassing the issues of stale indexing and complex syntax trees.",
+          "added": "2026-12-16"
         }
       ]
     },
@@ -1103,6 +1107,78 @@
       "quotes": [
         {
           "text": "A software assembly plant that contains multiple pipelines, which are equipped with a set of tools, process workflows, scripts, and environments, to produce a set of software deployable artifacts with minimal human intervention.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "url": "https://x.com/bcherny/status/2017824286489383315",
+      "title": "Boris Cherny (Anthropic), post on X on agentic search in Claude Code (1 February 2026 UTC; 31 January in US time zones)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Early versions of Claude Code used RAG + a local vector db, but we found pretty quickly that agentic search generally works better. It is also simpler and doesn’t have the same issues around security, privacy, staleness, and reliability.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "url": "https://cursor.com/blog/semsearch",
+      "title": "Cursor, Improving agent with semantic search (6 November 2025)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Our agent makes heavy use of grep as well as semantic search, and the combination of these two leads to the best outcomes.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "url": "https://claude.dev/blog/solving-code-review-at-anthropic",
+      "title": "Anthropic (Claude Code team), How the Claude Code team does code review",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "When the automated reviewer keeps flagging the same thing, we fix it at the source: in the skill, with a lint rule, or with updates to instructional files",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "url": "https://www.youtube.com/watch?v=n-oer5Cg184&t=1784s",
+      "title": "Nima Karimipour (Sonar), Building a Safe Software Factory (sponsored session, November 2026 recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "attempts to resolve that finding and commit a fix on top of that that resolves the finding, this is the strongest signal that we can get from the system that this information is still relevant.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "url": "https://www.youtube.com/watch?v=n-oer5Cg184&t=1857s",
+      "title": "Nima Karimipour (Sonar), Building a Safe Software Factory (sponsored session, November 2026 recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "no agent ever found it useful. So that means that that knowledge item is now stale and it should over time decay from the system.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "url": "https://www.youtube.com/watch?v=n-oer5Cg184&t=981s",
+      "title": "Nima Karimipour (Sonar), Building a Safe Software Factory (sponsored session, November 2026 recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "every agent run starts fresh. They have no uh memory and they can't remember what were the previous feedbacks that they received from the from the from the developers in the organization.",
           "added": "2026-12-16"
         }
       ]

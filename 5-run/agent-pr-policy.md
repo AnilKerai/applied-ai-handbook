@@ -57,7 +57,7 @@ Basis:
 - Zenity treats skills as dependencies: "Everything that comes into the context is under risk."[12]
 
 **Current practice notes.**
-An ETH Zurich study found context files did not generally improve task success but raised inference cost by over 20%.[31]
+A study by researchers at ETH Zurich and LogicStar.ai found context files did not generally improve task success but raised inference cost by over 20%.[31]
 A separate study of skill revisions found added rules helped mainly when they named a command or path, refining the advice to trim.[32]
 Anthropic warns that cautious rules piling up in memory and instruction files can make its Claude Fable 5.2 model seek needless approvals; it advises replacing absolute never rules with scoped ones (vendor guidance).[27]
 GitHub's opt-in Copilot dreaming (public preview) now proposes edits to checked-in skills and instruction files as pull requests.[35]
@@ -256,7 +256,7 @@ Most figures are practitioner or vendor claims without controlled baselines.
 [28] https://arxiv.org/abs/2610.29869 — Pixee, Compaction Laundering: Provenance Destruction in Context-Compacting Coding Agents (arXiv 2610.29869)
 [29] https://github.com/anthropics/claude-code/releases/tag/v2.1.323 — Anthropic, Claude Code release v2.1.323 (Code Mode)
 [30] https://github.com/anthropics/claude-code/releases/tag/v2.1.321 — Anthropic, Claude Code release v2.1.321 (deny-rule and sandbox fixes)
-[31] https://arxiv.org/abs/2602.11988 — ETH Zurich, Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents? (arXiv 2602.11988)
+[31] https://arxiv.org/abs/2602.11988v3 — Gloaguen et al. (ETH Zurich and LogicStar.ai), Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents? (arXiv 2602.11988v3, 29 September 2026)
 [32] https://arxiv.org/abs/2610.04832 — arXiv 2610.04832, Agent Skill Evolution: How Revisions Affect Coding Agents
 [33] https://arxiv.org/abs/2611.05390 — arXiv 2611.05390, Who May Overrule the Agent? Evidence-Gated Authority in LLM Review Institutions
 [34] https://www.anthropic.com/research/investigating-unintended-model-actions — Anthropic, Investigating unintended model actions in our evaluations and internal use

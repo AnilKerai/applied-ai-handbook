@@ -114,7 +114,7 @@ See [Running AI in production](../5-run/ai-in-production-runbook.md) for operati
   - Gutsch moved to Claude Code,[4] and Sam Basu said Claude and Copilot read each other's skills and agent files.[39]
 - **Several agents per machine.** Roslyn's LSP daemon mode cuts memory by about 50% with several agents running (Microsoft's claim),[31] and .NET 11's opt-in multithreaded MSBuild speeds the build loop that agents repeat.[33]
 - **AGENTS.md for .NET repos.** Basu wants short instruction files with how-tos in skills, and Gutsch makes anything said twice a skill.[39][4] Mika Dumont said the upgrade agent respects custom skills placed in the repo.[40]
-  - *Industry:* an ETH Zurich study found context files did not generally improve success but raised cost by over 20%.[41] Added skill rules helped mainly when they named a command or path.[42]
+  - *Industry:* a study by researchers at ETH Zurich and LogicStar.ai found context files did not generally improve success but raised cost by over 20%.[41] Added skill rules helped mainly when they named a command or path.[42]
   - *I recommend* a short AGENTS.md: exact `dotnet build`, `dotnet test` and `dotnet format` commands, solution layout, non-default conventions and where things live. Never-rules go into tests and gates. See [Working with coding agents](working-with-coding-agents.md).
 - **Per-model skill evals.** The dotnet/skills dashboard compares each skill with and without it, per model, and says whether it is worth installing; a C# benchmark of about 170 scenarios runs nightly, rotating through the top five models.[31] Nikolay Petrov found larger frontier models knew about 70% of skills' general ideas but 22% of the details.[45]
 
@@ -194,7 +194,7 @@ Exit criteria: evals pass an agreed bar, every request traces from business reco
 [38] https://www.youtube.com/watch?v=2UpjQ01cBGE&t=552 — Mads Kristensen (Microsoft), Visual Studio keynote (day 2), .NET Conf 2026
 [39] https://www.youtube.com/watch?v=TF6qzdKwl84&t=20440 — Sam Basu (Uno Platform), Developer Workflows in AI Age - Local or Cloud, .NET Conf 2026
 [40] https://www.youtube.com/watch?v=2UpjQ01cBGE&t=18728 — Mika Dumont (organisation not stated), GitHub Copilot modernization, .NET Conf 2026
-[41] https://arxiv.org/abs/2602.11988 — ETH Zurich, Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents? (arXiv 2602.11988)
+[41] https://arxiv.org/abs/2602.11988v3 — Gloaguen et al. (ETH Zurich and LogicStar.ai), Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents? (arXiv 2602.11988v3, 29 September 2026)
 [42] https://arxiv.org/abs/2610.04832 — Wang et al. (arXiv 2610.04832), Agent Skill Evolution: How Revisions Affect Coding Agents
 [43] https://www.youtube.com/watch?v=2UpjQ01cBGE&t=2341 — Rachel Kang and Barbara (Microsoft), The State of AI in Visual Studio, .NET Conf 2026
 [44] https://www.youtube.com/watch?v=FYGBT08-N48&t=5 — Gerald Versluis (Microsoft), Less Chat, More Action: AI-Powered .NET MAUI Apps, .NET Conf 2026
