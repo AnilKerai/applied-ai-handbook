@@ -42,7 +42,7 @@ Tick every item before the first production run, and file the evidence with the 
 - **Track cost and tokens per outcome.** Cecil Phillip (Temporal) checkpoints each model and tool call so a crashed run resumes: "The last thing you want to do is to reissue that prompt and use those tokens again."[4] Microsoft's AI Gateway sets token and money budgets per client.[5] Report cost per successful business outcome, failed runs included.
 - **Log what the agent did and who decided.** Yvonne Carlson's principles include logging what agents actually access and do.[6] Juergen Gutsch logs every message.[7] Microsoft's SRE Agent shows the queries it ran: "it's good to look at those queries and second guess the agent".[5] A panellist treats the model's reasoning summaries as a debugging aid, not an audit record, because they come out of the model and can't be trusted.[31]
   Anuj Tyagi (RingCentral) notes that calls to an MCP server can all go through one endpoint, where monitoring may see only success codes and one latency figure for many tools.[43]
-  His minimum for every tool call is the tool's name, the client ID and whether it succeeded, which begins an audit trail, then execution time, errors and timeouts, and the sequence of calls per session.[44]
+  His recommended minimum for every tool call is the tool's name, the client ID and whether it succeeded, which begins an audit trail, then execution time, errors and timeouts, and the sequence of calls per session.[44]
   Where the team runs its own MCP servers, label their metrics by tool and session, not only by endpoint.
 - **Keep sensitive data out of logs.**
   - Iyer keeps telemetry (where the time went) apart from the business audit (what was committed), protecting each for its purpose.[1]
@@ -117,13 +117,13 @@ On-call should be able to pull each lever in minutes, without a deploy, and each
 ## 6. Change management
 
 - **Model upgrades and swaps are releases.**
-  - Porter makes the model the easiest part to replace, then re-evaluates after a swap.[10] *Newer evidence:* HarnessDev found harness gains depend strongly on the model running them; one harness fell from 69.3 to 33.0 under a different model (the paper's numbers).[24] Tyler Jang (Trunk) finds models differ in how readily they call tools, Claude eager to call every tool it is given and Gemini more reserved, so a prompt built for one locks a team into that vendor (his impression; nothing measured).[52] So the model is replaceable in the architecture, but prompts, skills and tools tuned to it may not transfer.
+  - Porter makes the model the easiest part to replace, then re-evaluates after a swap.[10] *Newer evidence:* HarnessDev found harness gains depend strongly on the model running them; one harness fell from 69.3 to 33.0 under a different model (the paper's numbers).[24] Tyler Jang (Trunk) says models differ in how readily they call tools, Claude eager and often calling every tool it is given, Gemini usually more reserved, so a prompt built for one locks a team into that vendor (his impression; nothing measured).[52] So the model is replaceable in the architecture, but prompts, skills and tools tuned to it may not transfer.
   - Francisco Javier Arceo, a forward-deployed engineer at Baseten (an inference vendor), says compaction and state management are moving from coding harnesses such as Codex and Claude Code to providers' servers, because models can be trained on them and beat hard-coded approaches (a vendor's view; the training claim is second-hand).[36][37] Count server-side compaction and state among what may not transfer: after a swap, re-test long sessions that compact, not just single turns.
   - Vendors retire modes at short notice: one fast mode was deprecated on 30 October 2026 for removal on 30 November 2026, with no fallback.[25] Gene Kim recalls a model his long-running agents relied on being shut down on the day a ten-day sunset was announced; his lesson is not to depend on any one model provider.[35]
   - Pin model versions, track retirement dates, and test a new model on the eval set and shadow live traffic before switching.
-    Jang says that, at least with vendors' models, a version can't be pinned, so an agent can behave differently from last week with no code change (a practitioner's claim, with no example).[53]
+    Jang says that an agent from last week won't always behave the same today, even with no code change, and that, at least with vendors' models, a version can't be pinned (a practitioner's claim, with no example).[53]
   - Mannapur recounts a summarisation feature, from a team he worked with, that passed every test and two clean code reviews, yet the invoice came in at nine times the forecast; no single change was a red flag: a slightly larger context window, a model upgrade from 7 billion to 70 billion parameters and a looser prompt template (one anecdote).[54]
-    His blueprint starts with a comment on the PR showing the projected monthly cost change, and projects agent fan-out, one apparent call becoming 30, from staging traces (a blueprint; no results from a gate).[55][56]
+    His blueprint advises starting with a comment on the PR showing the projected monthly cost change, and projects agent fan-out, one apparent call becoming 30, from staging traces (a blueprint; no results from a gate).[55][56]
     Treat a change to the model, context window, output limit or prompt as a cost change too: estimate its monthly cost, including fan-out from traced test runs, and show it in the PR before merging.
 - **Prompts and skills are code.** They live in version control, take Risky-tier review under [Agent-written pull requests and agent autonomy](agent-pr-policy.md) and ship through the normal pipeline.
   - Henry Andrews says Mezmo's harness keeps agent behaviour, such as tool scopes and a quality threshold, in declarative config, so changes go through PRs and bad behaviour is rolled back with a git revert and a helm upgrade, like any infrastructure change (a vendor on its own harness).[57]
@@ -135,9 +135,9 @@ On-call should be able to pull each lever in minutes, without a deploy, and each
   - From .NET 11, NuGet packages can ship skills that agents load, so a package update can change agent behaviour.[26]
   - Roey Ben Chaim (Zenity): "Everything that comes into the context is under risk."[18] He treats skills as package dependencies, judged by what they do when run in containment.[18]
   - Mandiant's M-Trends 2026 estimates that the mean time to exploit vulnerabilities has dropped to -7 days, meaning exploitation routinely comes before a patch is released.[38]
-  - A panellist, probably Joe Baguley of Broadcom, a vendor executive, says models chain low-severity vulnerabilities very effectively, turning three scores of 2 and a 3 from four vendors into the equivalent of an 8 or 9 (no data shown).[63]
-  - Another panellist, probably John Willis (AICIO), recalls finding critical vulnerabilities in banks' customer-facing services left open for over a year yet never exploited, because exploiting them took a complicated chain that models can now reason through (his past reviews; no data shown).[64]
-  - Don't let a low severity score, or an old judgement that a vulnerability is too hard to exploit, justify leaving a known one unpatched: models chain them.
+  - A panellist, probably Joe Baguley of Broadcom, a vendor executive, says models chain low-severity vulnerabilities very effectively, turning a 2 from each of three vendors and a 3 from someone else into the equivalent of an 8 or 9 (no data shown).[63]
+  - A panellist on a separate panel, probably John Willis (AICIO), recalls finding critical vulnerabilities in banks' customer-facing services left open for over a year yet never exploited, because exploiting them took a complicated chain that models can now reason through (his past reviews; no data shown).[64]
+  - Don't let a low severity score, or an old judgement that a vulnerability is too hard to exploit, justify leaving a known one unpatched: models may chain them.
 
 ## 7. Ownership and on-call
 
@@ -147,7 +147,7 @@ On-call should be able to pull each lever in minutes, without a deploy, and each
   - L1 investigates and reports; L2 drafts the fix with root cause and test plan, shipping only with approval; L3 clears low-criticality work alone.[15]
   - It retries stuck runs, pages a person only when it can't fix them, and writes hand-over summaries.[15]
   - Alex Palcuie (Anthropic) calls LLMs superhuman at gathering signal during an incident but liable to confuse correlation with causation; in his account, incident response today has people and AI responding together.[30]
-  - In Kaul's copilot design, the LLM correlates traces, logs and metrics faster than a person can scan dashboards, while the engineer keeps the decisions and actions (a design; no measure of the speed-up).[58]
+  - In Kaul's copilot design, the LLM correlates traces, logs and metrics faster than a person can scan dashboards, provided it is grounded in real observability data, while the engineer keeps the decisions and actions (a design; no measure of the speed-up).[58]
   - Start any on-call agent at L1 and promote it per action.
 - **Human attention limits.**
   - Ronacher: "human attention is for me at least the limiting factor."[11] Steve Yegge finds that the more agents he deploys, the more people he needs.[28]
