@@ -75,6 +75,7 @@ I recommend measuring each new loop against a baseline before scaling it up, and
 ## Where it shows up in this handbook
 
 - [Running AI in production](../5-run/ai-in-production-runbook.md), section 8: four verification loops around a live system.
+- [Software factories](software-factories.md): the same loops run as a standing system across a team's whole flow of work.
 - [How much should an agent be trusted to do on its own?](../2-decide/how-much-autonomy-for-an-agent.md): how much a loop may do without a person.
 - [Working with coding agents](../4-build/working-with-coding-agents.md), section 7: turning corrections into checks.
 - [Multi-agent orchestration](multi-agent-orchestration.md): connecting several agents, and the debate over loops and graphs.
@@ -83,7 +84,7 @@ I recommend measuring each new loop against a baseline before scaling it up, and
 
 The [model-harness primer](https://github.com/AnilKerai/model-harness/blob/7caff829f26912ff058b6205dc1c6d3053f0fcae/docs/PRIMER.md#loop-engineering) maps the four loops onto one example implementation, [my open-source .NET agent harness](https://github.com/AnilKerai/model-harness): the harness owns the agent loop and in-run checks, and leaves the outer loops to the system around it.
 
-**Read next:** [Eval engineering](eval-engineering.md), or go back to the [handbook home](../README.md).
+**Read next:** [Software factories](software-factories.md), or go back to the [handbook home](../README.md).
 
 ## Sources
 

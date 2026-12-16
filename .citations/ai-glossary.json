@@ -1058,6 +1058,54 @@
           "added": "2026-12-14"
         }
       ]
+    },
+    {
+      "id": 79,
+      "url": "https://lukepm.com/blog/the-software-factory",
+      "title": "Luke PM, The Software Factory (24 December 2024)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "a futuristic development environment where AI agents work together in teams to produce complex software solutions",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "url": "http://homepages.cs.ncl.ac.uk/brian.randell/NATO/nato1968.PDF",
+      "title": "R. W. Bemer, Machine-controlled production environment (working paper, NATO Software Engineering Conference report, 1968)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "By utilizing the machine-controlled production environment, or software factory. Program construction, checkout and usage are done entirely within this environment using the tools it contains.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "url": "https://learn.microsoft.com/en-us/previous-versions/aa480032%28v=msdn.10%29",
+      "title": "Jack Greenfield (Microsoft), The Case for Software Factories (July 2004)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "A Software Factory is a development environment configured to support the rapid development of a specific type of application.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "url": "https://web.archive.org/web/20260206014452/https://dodcio.defense.gov/Portals/0/Documents/DoD%20Enterprise%20DevSecOps%20Reference%20Design%20v1.0_Public%20Release.pdf",
+      "title": "US Department of Defense, DoD Enterprise DevSecOps Reference Design v1.0 (12 August 2019)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "A software assembly plant that contains multiple pipelines, which are equipped with a set of tools, process workflows, scripts, and environments, to produce a set of software deployable artifacts with minimal human intervention.",
+          "added": "2026-12-16"
+        }
+      ]
     }
   ]
 }

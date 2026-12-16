@@ -440,6 +440,66 @@
           "added": "2026-11-15"
         }
       ]
+    },
+    {
+      "id": 36,
+      "url": "https://lukepm.com/blog/the-software-factory",
+      "title": "Luke PM, The Software Factory (24 December 2024)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "a futuristic development environment where AI agents work together in teams to produce complex software solutions",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "url": "https://web.archive.org/web/20261207162841/https://steve-yegge.medium.com/welcome-to-gas-town-4f25ee16dd04",
+      "title": "Steve Yegge, Welcome to Gas Town (Medium, 1 January 2026)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Gas Town is an industrialized coding factory manned by superintelligent robot chimps",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "url": "https://ghuntley.com/loop",
+      "title": "Geoffrey Huntley, Everything is a Ralph loop (Loom, 17 January 2026)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Evolutionary software - also known as a software factory.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "url": "https://www.danshapiro.com/blog/2026/01/the-five-levels-from-spicy-autocomplete-to-the-software-factory",
+      "title": "Dan Shapiro, The Five Levels: from Spicy Autocomplete to the Software Factory (23 January 2026)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "a place where humans are neither needed nor welcome",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "url": "https://factory.strongdm.ai",
+      "title": "StrongDM AI team, Software Factories and the Agentic Moment",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Code must not be written by humans",
+          "added": "2026-12-16"
+        }
+      ]
     }
   ]
 }

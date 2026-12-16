@@ -4,7 +4,7 @@ type: timeline
 created: 2026-11-15
 audience: "Anyone wanting the history"
 status: checked
-last_checked: 2026-11-15
+last_checked: 2026-12-16
 as_of: "November 2026"
 ---
 
@@ -51,6 +51,7 @@ timeline
                    : MCP released (Nov)
                    : Eval engineering first seen (Dec)
                    : Building effective agents published (Dec)
+                   : Software factory first seen (Dec)
     section 2025
         Feb to Sep : Vibe coding coined (Feb)
                    : Claude Code released (Feb)
@@ -63,7 +64,11 @@ timeline
                    : My path - started vibes-asb-manager (Sep)
     section 2026
         Jan to Nov : Anthropic evals guide published (Jan)
+                   : Gas Town released (Jan)
+                   : Loom a software factory (Jan)
+                   : Dark factory coined (Jan)
                    : Harness engineering first seen (Feb)
+                   : StrongDM factory rules published (Feb)
                    : OpenAI harness engineering post published (Feb)
                    : Guides and sensors published (Apr)
                    : My path - started an evals framework (May)
@@ -84,6 +89,7 @@ More on each discipline, and on how they fit together:
 - [Context engineering](context-engineering.md)
 - [Harness engineering](harness-engineering.md)
 - [Loop engineering](loop-engineering.md)
+- [Software factories](software-factories.md)
 - [Eval engineering](eval-engineering.md)
 - [Multi-agent orchestration](multi-agent-orchestration.md)
 - [The big picture](the-big-picture.md)
@@ -117,6 +123,7 @@ More on each discipline, and on how they fit together:
 - **MCP, released November 2024.** Anthropic open-sourced the Model Context Protocol, "a new standard for connecting AI assistants to the systems where data lives".[13]
 - **"Eval engineering", first seen December 2024.** The ell library's docs called refining an eval as you learn "what we call eval engineering".[14] No source found coins the term.
 - **Building effective agents, published December 2024.** Anthropic separated fixed workflows from agents that "dynamically direct their own processes and tool usage".[15]
+- **"Software factory" (the AI sense), first seen December 2024.** Luke PM's post "The Software Factory" imagined "a futuristic development environment where AI agents work together in teams to produce complex software solutions"; it is the earliest use of the term for AI agents found.[36]
 
 ### 2025
 
@@ -132,7 +139,11 @@ More on each discipline, and on how they fit together:
 ### 2026
 
 - **Anthropic's evals guide, published January 2026.** It defines an eval as "a test for an AI system".[27]
+- **Gas Town, released 1 January 2026.** Steve Yegge launched Gas Town, which he called "an industrialized coding factory" that could run "20–30 at once, productively, on a sustained basis".[37]
+- **Loom, published 17 January 2026.** Geoffrey Huntley described his Loom project as infrastructure for evolutionary software, "also known as a software factory".[38]
+- **"Dark factory", coined 23 January 2026.** Dan Shapiro named the top level of his five-level ladder of AI coding "dark" after the Fanuc dark factory, "a place where humans are neither needed nor welcome".[39]
 - **"Harness engineering", first seen February 2026.** On 5 February Mitchell Hashimoto had "grown to calling" his practice harness engineering, while unsure there was an accepted term.[28]
+- **StrongDM's factory rules, published February 2026.** StrongDM's AI team published the rules of its own factory: code "must not be written by humans" and "must not be reviewed by humans" (its own account).[40]
 - **OpenAI's harness engineering post, published February 2026.** Six days later, OpenAI's Ryan Lopopolo described engineers who "design environments, specify intent, and build feedback loops" for agents (OpenAI's account).[29]
 - **Guides and sensors, published April 2026.** Birgitta Böckeler's article introduced, in her words, "guides, sensors, computational and inferential elements, and harness templates".[30] She didn't coin the term harness engineering: in February she called it "only 2 weeks old".[31]
 - **"Loop engineering", first seen June 2026.** Addy Osmani's post of 7 June is the earliest dated use found.[32] Lulla et al. say the term "was coined in early June 2026".[26]
@@ -194,3 +205,8 @@ More on each discipline, and on how they fit together:
 [33] https://www.langchain.com/blog/the-art-of-loop-engineering — Sydney Runkle (LangChain), The Art of Loop Engineering
 [34] https://x.com/AndrewYNg/status/2071988145667928442 — Andrew Ng, post on X on loop engineering (30 June 2026)
 [35] https://x.com/HamelHusain/article/2078346425621237935 — Hamel Husain, Loop Engineering Is Dead. Enter Graph Engineering (article on X)
+[36] https://lukepm.com/blog/the-software-factory — Luke PM, The Software Factory (24 December 2024)
+[37] https://web.archive.org/web/20261207162841/https://steve-yegge.medium.com/welcome-to-gas-town-4f25ee16dd04 — Steve Yegge, Welcome to Gas Town (Medium, 1 January 2026)
+[38] https://ghuntley.com/loop — Geoffrey Huntley, Everything is a Ralph loop (Loom, 17 January 2026)
+[39] https://www.danshapiro.com/blog/2026/01/the-five-levels-from-spicy-autocomplete-to-the-software-factory — Dan Shapiro, The Five Levels: from Spicy Autocomplete to the Software Factory (23 January 2026)
+[40] https://factory.strongdm.ai — StrongDM AI team, Software Factories and the Agentic Moment

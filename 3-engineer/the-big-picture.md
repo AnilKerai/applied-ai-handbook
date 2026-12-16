@@ -55,7 +55,7 @@ The pages for each part of the map:
 - **Model:** the [AI glossary](../1-understand/ai-glossary.md), for the basic terms.
 - **Context engineering:** [Context engineering](context-engineering.md#what-it-is), with [Prompt engineering](prompt-engineering.md#what-it-is) inside it.
 - **Harness engineering:** [Harness engineering](harness-engineering.md#what-it-is), starting with [guides and sensors](harness-engineering.md#guides-and-sensors).
-- **Loop engineering:** [Loop engineering](loop-engineering.md#what-it-is).
+- **Loop engineering:** [Loop engineering](loop-engineering.md#what-it-is); a team's loops stood up as a standing system across its whole flow of work are, in my reading, a [software factory](software-factories.md).
 - **Eval engineering:** [Eval engineering](eval-engineering.md#what-it-is), and the [Evals playbook](../4-build/evals-playbook.md) for the practice.
 - **Orchestration:** [Multi-agent orchestration](multi-agent-orchestration.md#what-it-is).
 - **Organisation and governance:** the [Decide](../2-decide/README.md), [Run](../5-run/README.md) and [Lead](../6-lead/README.md) sections.

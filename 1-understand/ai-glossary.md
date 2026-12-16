@@ -4,7 +4,7 @@ type: glossary
 created: 2026-11-14
 audience: anyone at work, technical or not
 status: checked
-last_checked: 2026-12-14
+last_checked: 2026-12-16
 as_of: "November 2026"
 ---
 
@@ -71,7 +71,7 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 
 **Dark factory**
 - A way of building software in which AI agents write, review, test and ship the code with no person involved, so the lights could be off.[8][59]
-- *Why it matters:* SEP, a firm that builds software for clients (Chris Shinkle and Andrew Dunlap), argues that not every team needs one; the right level depends on constraints such as budget, domain knowledge and how easily output can be checked.[8][60][61] See [Should we aim for a fully automated software factory?](../6-lead/should-we-build-a-software-factory.md).
+- *Why it matters:* SEP, a firm that builds software for clients (Chris Shinkle and Andrew Dunlap), argues that not every team needs one; the right level depends on constraints such as budget, domain knowledge and how easily output can be checked.[8][60][61] See [Should we aim for a fully automated software factory?](../6-lead/should-we-build-a-software-factory.md) for whether to build one, and [Software factories](../3-engineer/software-factories.md) for what a factory is and how one is built.
 
 **Data flywheel**
 - A loop that keeps an AI feature improving: a sample of real use is scored, people review the failures, and those cases join the test set that the next version is measured against.[8]
@@ -272,6 +272,11 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 - A packaged set of written instructions, sometimes with scripts, that an AI agent loads only when a task needs it. Sam Basu (Uno Platform): "Skills are like recipe cards."[26]
 - *Why it matters:* skills from outside can hide harmful instructions, so Zenity treats them like any software package we install.[27]
 
+**Software factory**
+- In the 2026 sense, a standing system in which coding agents take work from a ticket, alert or spec, build the change, check it and merge it, while people design the line and own its checks instead of writing or reviewing every change. The earliest use of the term for AI agents found is Luke PM's post "The Software Factory" (24 December 2024): "a futuristic development environment where AI agents work together in teams to produce complex software solutions".[79]
+- The name is far older, and has meant other things: R. W. Bemer's 1968 "machine-controlled production environment, or software factory",[80] Microsoft's 2004 Software Factories, a development environment for one type of application rather than a team,[81] and, in US defence, a pipeline platform for continuously delivering software.[82]
+- *Why it matters:* in my reading the 2026 sense is loop engineering's loops run as a standing system across a team's whole flow of work, and the measured evidence on it is still early; see [Software factories](../3-engineer/software-factories.md), and [Should we aim for a fully automated software factory?](../6-lead/should-we-build-a-software-factory.md) for whether to build one at all.
+
 **Spec-driven development**
 - Writing down what a feature must do and how it should be designed before AI writes any code, then having AI build to that written spec.[28]
 - *Why it matters:* people make the key decisions on purpose; Michael Washington (Microsoft MVP) warns "if you don't decide, the AI will."[28]
@@ -390,3 +395,7 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 [76] https://www.youtube.com/watch?v=7ZtXRUkg7pA&t=2690 — Sriharsha Rayasa (ClearRoute), Who is that agent? Identity and authentication for agentic workloads, PlatformCon 2026 workshop (recording)
 [77] https://hbr.org/2025/09/ai-generated-workslop-is-destroying-productivity — BetterUp Labs with Stanford Social Media Lab, AI-Generated "Workslop" Is Destroying Productivity, Harvard Business Review (September 2025)
 [78] https://www.betterup.com/workslop — BetterUp, Workslop (research page; survey with the Stanford Social Media Lab, September 2025)
+[79] https://lukepm.com/blog/the-software-factory — Luke PM, The Software Factory (24 December 2024)
+[80] http://homepages.cs.ncl.ac.uk/brian.randell/NATO/nato1968.PDF — R. W. Bemer, Machine-controlled production environment (working paper, NATO Software Engineering Conference report, 1968)
+[81] https://learn.microsoft.com/en-us/previous-versions/aa480032%28v=msdn.10%29 — Jack Greenfield (Microsoft), The Case for Software Factories (July 2004)
+[82] https://web.archive.org/web/20260206014452/https://dodcio.defense.gov/Portals/0/Documents/DoD%20Enterprise%20DevSecOps%20Reference%20Design%20v1.0_Public%20Release.pdf — US Department of Defense, DoD Enterprise DevSecOps Reference Design v1.0 (12 August 2019)
