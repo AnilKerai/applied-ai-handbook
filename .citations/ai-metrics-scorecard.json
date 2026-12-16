@@ -584,6 +584,74 @@
           "added": "2026-12-14"
         }
       ]
+    },
+    {
+      "id": 52,
+      "url": "https://www.youtube.com/watch?v=x-Nyd-XplfU&t=255",
+      "title": "Krishna Kannan (Jellyfish), Beyond the hype: Bridging the \"AI productivity paradox\" with platform engineering, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "we also see that the high users of AI, or really any users of AI, are seeing a higher revert rate on their PRs relative to those that are not. It's not a huge difference, so it may not outstrip the benefits in speed and productivity, but it is present",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "url": "https://www.youtube.com/watch?v=tSPlue36KU4&t=381",
+      "title": "Justin Reock (DX), Building the foundation for AI-native engineering with DX, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Some of these companies we're seeing that change failure rate go down, but others we're seeing go up as much as 2%.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "the industry benchmark is actually around 4% for change failure rate. So this could indicate shipping is as many as 50% more defects than were being shipped uh before.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "url": "https://www.youtube.com/watch?v=ecsbsnHc-V8&t=369",
+      "title": "Sandeep Bharadwaj Mannapur (ServiceNow), Pre-deployment cost gates: A blueprint for AI-native FinOps 2.0, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "The gate is on the unit economics and not on the absolute dollars. A $5,000 per month increase is fine if it serves a $50,000 per month revenue line. The same $5,000 is catastrophic if it serves a free tier feature.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "url": "https://www.youtube.com/watch?v=ecsbsnHc-V8&t=660",
+      "title": "Sandeep Bharadwaj Mannapur (ServiceNow), Pre-deployment cost gates: A blueprint for AI-native FinOps 2.0, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "These numbers are illustrative, but the structure is what matters. Thresholds scale with each team's budget envelope.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "url": "https://www.youtube.com/watch?v=CkplyS_ufJA&t=685",
+      "title": "Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "For leaders watching, four numbers, two buckets, and keep them separate when you report upwards.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Failure rate on the time to restore on Dora metrics, benchmark them externally. Rollback frequency and detection time belong to the gate. A rollback spike means your threshold are strangling people. Silence is worse. Silence means they found a way around you.",
+          "added": "2026-12-16"
+        }
+      ]
     }
   ]
 }

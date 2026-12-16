@@ -125,7 +125,13 @@
       "id": 21,
       "url": "https://ai.engineer/code/2026/talks/online-undo-button",
       "title": "Tanmay Sah & Dolly Sah (organisation not stated), An Agent's Change Is Not Safe Until Its Recovery Has Been Tested, AI Engineer Code Summit 2026",
-      "accessed": "2026-11-14"
+      "accessed": "2026-11-14",
+      "quotes": [
+        {
+          "text": "Reverting the Git commit sounds like an obvious response, but the repository is only one part of the system the agent changed.",
+          "added": "2026-12-16"
+        }
+      ]
     },
     {
       "id": 22,
@@ -348,6 +354,438 @@
         {
           "text": "I think there's some issue with this slide, but like 14 minutes after it deploy if the swarm uh suggest that there is a rollback in the thread itself in Slack, you get a message of the right owner",
           "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "url": "https://www.youtube.com/watch?v=ecsbsnHc-V8&t=547",
+      "title": "Sandeep Bharadwaj Mannapur (ServiceNow), Pre-deployment cost gates: A blueprint for AI-native FinOps 2.0, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Use OpenTelemetry's GenAI semantic conventions,",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Use the same traces trace formats that the SRE team already runs.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "url": "https://www.youtube.com/watch?v=AqT_7rw6aFI&t=231",
+      "title": "Anuj Tyagi (RingCentral), Observability for AI agents: Monitoring MCP servers, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "what does your monitoring see? Maybe it always see HP 200 for the request, right?",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "slash MCV endpoint has a high latency then then what what to do with that? Like because there are many tools behind it and we need to track them, too.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "url": "https://www.youtube.com/watch?v=AqT_7rw6aFI&t=477",
+      "title": "Anuj Tyagi (RingCentral), Observability for AI agents: Monitoring MCP servers, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "logging on on every single tool call. Think of it as a minimum baseline",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "First one will be like a tool name, uh getting client ID and uh know whether it succeeded or not, right? And that will begin your audit trail.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Second is execution time.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "And the timeout and validation error and all those also we need as usual.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "and then the sequence of call per session",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "url": "https://www.youtube.com/watch?v=WnRgG33hb1w&t=452",
+      "title": "Sumit Kaul (Payjoy), LLM copilots for SRE: Accelerating incident response with production-safe guardrails, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Logs often contains sensitive information like user ID, tokens, payload data, and I think now even like in some cases the the Anthropic API keys",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "So, before any data reaches LLM, it goes through a pre-processing pipeline. Sensitive fields are redacted and replaced with placeholder.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "url": "https://www.youtube.com/watch?v=WnRgG33hb1w&t=760",
+      "title": "Sumit Kaul (Payjoy), LLM copilots for SRE: Accelerating incident response with production-safe guardrails, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "When running this in production, there are a few things to monitor.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "The accuracy of the redaction pipeline,",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "url": "https://www.youtube.com/watch?v=AqT_7rw6aFI&t=680",
+      "title": "Anuj Tyagi (RingCentral), Observability for AI agents: Monitoring MCP servers, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "most of the session make a handful of call",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "those are your runaway agents.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "url": "https://www.youtube.com/watch?v=AqT_7rw6aFI&t=911",
+      "title": "Anuj Tyagi (RingCentral), Observability for AI agents: Monitoring MCP servers, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "in case of workflow usually takes like 10 20 but it's going from over maybe like 80 or 100. Then it is a problem as well",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "url": "https://www.youtube.com/watch?v=CkplyS_ufJA&t=571",
+      "title": "Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "I've watched an innocent deployment get rolled back for a crime the flag committed, and an hour of incident time vanished down the wrong rabbit hole.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "The open feature auto hook stamps every span with the flag key and the result variant.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Now, errors group by both dimensions and the verdict reads itself.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "we kill the flag first and it takes seconds.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "The deployment stays.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "url": "https://www.youtube.com/watch?v=ecsbsnHc-V8&t=480",
+      "title": "Sandeep Bharadwaj Mannapur (ServiceNow), Pre-deployment cost gates: A blueprint for AI-native FinOps 2.0, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Layer four is runtime gateway. Token budgets and request budgets enforced at the AI gateway itself. This is your last line of defense even if every PR time check passes, a runaway agent in the production can still try to bankrupt you.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "url": "https://www.youtube.com/watch?v=ecsbsnHc-V8&t=681",
+      "title": "Sandeep Bharadwaj Mannapur (ServiceNow), Pre-deployment cost gates: A blueprint for AI-native FinOps 2.0, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Now, the override door.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "you give your your developers proceed with justification flag. That triggers extra logging, a targeted review, and the tighter runtime budget.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "If your override rate is 50%, then your thresholds are wrong and not your developers.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "url": "https://www.youtube.com/watch?v=Pa7x-LdaBdU&t=164",
+      "title": "Tyler Jang (Trunk), AI agents are just microservices with worse tooling, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Switching models is quickly off the table. Each model has its own personality, its own willingness to call tools. Claude, for instance, is super eager and will call every tool that you give it often.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Whereas Gemini will usually be much more lean and reserved in its tool calls.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "But because your prompt is built a certain way, you're suddenly locked into a certain vendor.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "url": "https://www.youtube.com/watch?v=Pa7x-LdaBdU&t=265",
+      "title": "Tyler Jang (Trunk), AI agents are just microservices with worse tooling, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "An agent from last week won't always behave the same way today, especially even with no code changes.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "At least for vendor solutions, you can't pin an LM version, so you have to design for non-determinism, even with a temperature of zero.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "url": "https://www.youtube.com/watch?v=ecsbsnHc-V8&t=46",
+      "title": "Sandeep Bharadwaj Mannapur (ServiceNow), Pre-deployment cost gates: A blueprint for AI-native FinOps 2.0, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "A team I worked with shipped a summarization feature recently.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "passed every test. There were two code reviews, and all the code reviews were clean, no flags.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "But when the cloud invoice landed, it was nine times the forecast.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Every individual change in the PR was reasonable. A slightly larger context window, a model upgrade from 7 billion to 70 billion, a small loosening of the prompt template to handle a new document type. None of these changes were red flags in isolation.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "url": "https://www.youtube.com/watch?v=ecsbsnHc-V8&t=436",
+      "title": "Sandeep Bharadwaj Mannapur (ServiceNow), Pre-deployment cost gates: A blueprint for AI-native FinOps 2.0, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Layer two, the pull request. A bot comment that shows the projected monthly delta from this PR's changes.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "You don't need all four to start with. Start with layer two,",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "url": "https://www.youtube.com/watch?v=ecsbsnHc-V8&t=794",
+      "title": "Sandeep Bharadwaj Mannapur (ServiceNow), Pre-deployment cost gates: A blueprint for AI-native FinOps 2.0, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "The PR looks like one API call, but under the hood it fans out into 30 calls with growing context.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Get the fan out at PR time using staging traces.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "url": "https://www.youtube.com/watch?v=2-DDjCAnAH0&t=462",
+      "title": "Henry Andrews (Mezmo), Stop duct-taping AI: Building a system of context for production, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "the config behind everything you just saw. Toml, the same kind of declarative config you'd use for any infrastructure.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "The quality threshold, 0.80 means the system can reject its own output",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "each worker gets a scoped tool surface.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Config changes go through PRs, diff and review before anything changes in production. Bad agent behavior gets a git revert and a helm upgrade. The exact same rollback path as any other infra change.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "url": "https://www.youtube.com/watch?v=WnRgG33hb1w&t=174",
+      "title": "Sumit Kaul (Payjoy), LLM copilots for SRE: Accelerating incident response with production-safe guardrails, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "they don't replace the engineer. The engineer remains in control, especially for decisions and actions.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "They can connect a spike in latency from traces with anomaly in logs. At the same time, a saturation signal in metrics, much faster than a human can scan many, many, many, many dashboards",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "But this only works if the model is grounded in a real observability data.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "url": "https://www.youtube.com/watch?v=CkplyS_ufJA&t=339",
+      "title": "Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "So, the gate compares canary against a stable release directly.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "error signal is the ratio.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Traffic wakes up in stages. 10, 25, 50, 100 with a bake at each step. A sustained breach at any stage sends traffic back to the stable build with no human in loop.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "url": "https://www.youtube.com/watch?v=GKhRC9CmQUA&t=373",
+      "title": "Joe Karlsson (env zero; CloudQuery), Let the agents deploy: Why autonomous infrastructure only works if governance is airtight, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "And principle number three, runtime detection that closes the loop.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "because something is always going to get through a console click, an agent with a slightly broader permissions than maybe it was intended, a resource that was there before you set up governance pipeline, continuous evaluation of all of your infrastructure regardless of where it comes from is going to be crucial.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "governance at deploy time is only half the picture.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "url": "https://www.youtube.com/watch?v=eVid6YJtUPQ&t=387",
+      "title": "Darshit Pandya (Serko), Agent-in-the-loop: How platform teams scale guardrail enforcement, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "CI linting catches violation before merge, but drift happens after merge. Config changes, manual edits, dependency updates that bypass CI",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "url": "https://www.youtube.com/watch?v=eVid6YJtUPQ&t=483",
+      "title": "Darshit Pandya (Serko), Agent-in-the-loop: How platform teams scale guardrail enforcement, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Machine readable, version controlled.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Scan deploy state via AWS APIs.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Surface or remediation PR via GitHub API.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "The PR appears into the service repository. The developer reviews and merges.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "url": "https://www.youtube.com/watch?v=yiQLU8RXhyw&t=656",
+      "title": "Nigel Douglas (Cloudsmith), Liz Rice (Isovalent), Joe Baguley (Broadcom) and a moderator, Security panel: Can your platform survive AI?, PlatformCon 2026 London (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "There is no low level low level of exploitation vulnerability cuz one of the big things we found in playing with these models is they do chaining in an incredibly effective way.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Now you've got models that will take a 2 from Broadcom, a 2 from Cisco, a 2 from HPE, a 3 from someone else, put that together to something that's equivalent to an 8 or 9 in terms of gaining root",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "url": "https://www.youtube.com/watch?v=G2mafwjeUU8&t=755",
+      "title": "Drew Gutstein (GS.works), Ian Amit (Gomboc.ai), John Willis (AICIO), Mandi Walls (PagerDuty) and a moderator, The vulnerability apocalypse: AI broke the security playbook, PlatformCon 2026 New York (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "I worked I for about 10 years I did qualitative analysis of some of the largest financial institutions in the world.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "I want to see a list of vulnerabilities been sever criticals and highs that have been open for over a year.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "that would have critical vulnerabilities in what they call tier one services.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "They never got exploited because the reasoning it takes to get that exploit is a very complicated chain of not just CVS, it's misparameters, it's all and that's the power of these models.",
+          "added": "2026-12-16"
         }
       ]
     }

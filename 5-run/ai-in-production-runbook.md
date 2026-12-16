@@ -4,7 +4,7 @@ type: runbook
 created: 2026-11-14
 audience: engineering and operations teams running AI features and agents in production
 status: checked
-last_checked: 2026-12-14
+last_checked: 2026-12-16
 as_of: "November 2026"
 ---
 
@@ -38,12 +38,17 @@ Tick every item before the first production run, and file the evidence with the 
 
 - **Trace the business journey, not the model call.** Shweta Iyer (Microsoft): "the unit that we want to investigate as an on call engineer is not just one agent invocation".[1] In her demo the agent call succeeded while the business write failed and rolled back.[1]
 - **Put the trace ID on the business record.** Iyer saves it with the business records, returns it with every response and records an explicit final status.[1] Girish Konda (Microsoft) gives every run a named end state, and treats a timeout as unknown.[2]
-- **Use one telemetry standard.** Claude Code now emits OpenTelemetry GenAI attributes and records whether its auto-mode classifier or a permission rule decided each tool call.[3] Send AI spans to the same store as the rest of the telemetry.
+- **Use one telemetry standard.** Claude Code now emits OpenTelemetry GenAI attributes and records whether its auto-mode classifier or a permission rule decided each tool call.[3] Sandeep Bharadwaj Mannapur (ServiceNow) advises using OpenTelemetry's GenAI semantic conventions and the trace formats the SRE team already runs, not a separate AI log.[42] Send AI spans to the same store as the rest of the telemetry.
 - **Track cost and tokens per outcome.** Cecil Phillip (Temporal) checkpoints each model and tool call so a crashed run resumes: "The last thing you want to do is to reissue that prompt and use those tokens again."[4] Microsoft's AI Gateway sets token and money budgets per client.[5] Report cost per successful business outcome, failed runs included.
 - **Log what the agent did and who decided.** Yvonne Carlson's principles include logging what agents actually access and do.[6] Juergen Gutsch logs every message.[7] Microsoft's SRE Agent shows the queries it ran: "it's good to look at those queries and second guess the agent".[5] A panellist treats the model's reasoning summaries as a debugging aid, not an audit record, because they come out of the model and can't be trusted.[31]
+  Anuj Tyagi (RingCentral) notes that calls to an MCP server can all go through one endpoint, where monitoring may see only success codes and one latency figure for many tools.[43]
+  His minimum for every tool call is the tool's name, the client ID and whether it succeeded, which begins an audit trail, then execution time, errors and timeouts, and the sequence of calls per session.[44]
+  Where the team runs its own MCP servers, label their metrics by tool and session, not only by endpoint.
 - **Keep sensitive data out of logs.**
   - Iyer keeps telemetry (where the time went) apart from the business audit (what was committed), protecting each for its purpose.[1]
   - Paul Yuknewicz's (Microsoft) sandboxed tool redacted social security numbers before the model saw them.[8] Gutsch: "the LLM should not know any credentials".[7]
+    In Sumit Kaul's (Payjoy) design for an incident copilot, a pre-processing pipeline redacts sensitive fields to placeholders before any telemetry reaches the model, because logs may now, in some cases, hold coding agents' API keys as well as user IDs, tokens and payloads.[45]
+    He lists the redaction pipeline's accuracy among the things to monitor (a design; no accuracy figures).[46]
   - *Newer evidence:* one coding agent started logging response text on upgrade wherever prompt logging was on, and a later release fixed telemetry recording a background agent's reply with response logging off.[3] Apiiro found passwords in 1,122 public GitHub files where saved permission rules stored whole commands (its count; the file was meant to stay local).[9]
   - Test redaction after every upgrade, and scan logs, traces and agent settings for secrets.
 
@@ -55,18 +60,22 @@ Tick every item before the first production run, and file the evidence with the 
 - **Check for drift and stale data.**
   - Porter's observability means "being able to recover and replay and catch drift before an incident"; one production-line system was monitored for 52 weeks.[10]
   - Stale data will "quietly give you the wrong answers".[10] Konda tags each fact with source version and time, and decisions use only facts within a freshness limit.[2]
-  - Alert when input mix, refusals or tool errors shift, and when a source goes stale.
+  - Tyagi reads sessions making around 100 calls, where most make a handful, as runaway agents, and would alert when a workflow that usually takes 10 to 20 calls goes to maybe 80 or 100 (his heuristic, unmeasured).[47][48]
+  - Alert when input mix, refusals or tool errors shift, when a run makes far more calls than its workflow usually does, and when a source goes stale.
 - **Re-run evals on every model or prompt change.** Armin Ronacher tracks corrections, aborts and 90th-percentile run time across model upgrades.[11] Another panellist argues that stored runs let a team see how a different model, harness or prompt would behave from the same start, and that without them it can't tell whether it is getting better or worse.[32] The method, including when to re-run, is in [Evals playbook: how to build and run evals for an AI feature or agent](../4-build/evals-playbook.md) (sections 6 and 8).
 
 ## 4. Control levers
 
 On-call should be able to pull each lever in minutes, without a deploy, and each should be rehearsed.
 
-- **Kill switch per capability.** Gutsch's agent has a kill switch.[7] Liz Fong-Jones (Honeycomb) wants a lever to stop the factory: turning off the feature flag for whatever just rolled out, without waiting for a new release, or, if reliability targets start slipping, perhaps a pause to work out what contributed.[33] Harvey's automations switch off after five consecutive failures and can carry a budget or expiry, "because when no one's watching, an agent can start thousands of tasks too."[12] Make it possible to turn off one capability, such as sending email, without taking the feature down. A panellist's test for running agents includes whether one can be killed safely, so that things fail over, not just stopped.[34]
+- **Kill switch per capability.** Gutsch's agent has a kill switch.[7] Liz Fong-Jones (Honeycomb) wants a lever to stop the factory: turning off the feature flag for whatever just rolled out, without waiting for a new release, or, if reliability targets start slipping, perhaps a pause to work out what contributed.[33] Parthiban Rajasekaran (Capital One) has seen a healthy deployment rolled back for errors a feature flag caused; his fix is to stamp every trace span with the flag key and variant, so errors group by version and by variant, and, when the cause is unclear, to switch the flag off first, which takes seconds, and keep the deployment.[49] Harvey's automations switch off after five consecutive failures and can carry a budget or expiry, "because when no one's watching, an agent can start thousands of tasks too."[12] Make it possible to turn off one capability, such as sending email, without taking the feature down. A panellist's test for running agents includes whether one can be killed safely, so that things fail over, not just stopped.[34]
 - **Rate and cost caps.**
   - Joey Wang (Harvey) advises capping what an agent or a person can start.[12] One engineer's ~950 tasks stalled everyone within about three hours, which led to a fair launch queue.[12]
   - Gateway budgets change without redeploys: "I'll never redeploy my back ends or my front ends to do it."[5]
   - *Newer evidence:* Simon Willison argues for hard caps that cut a service off, not warning emails, because coding agents make it easy to spin up services that cost money.[13]
+  - In Mannapur's blueprint, token and request budgets at the AI gateway are the last line of defence, because a runaway agent in production can still run up costs after every check before merge has passed.[50]
+  - His blueprint also gives any cost gate that blocks a merge an override door: a developer may proceed with a justification, which triggers extra logging, a targeted review and a tighter runtime budget, and an override rate of 50% means the thresholds are wrong, not the developers (a blueprint; no rollout results).[51]
+  - Give any blocking cost gate a justified override with extra logging, and read a high override rate as a reason to change the thresholds.
 - **Fall back to rules or a person.** The gateway routes model aliases with priority fallback.[5] In Porter's production-line case, "The system withholds the answer and escalates."[10] Keep the pre-AI path (rules or a manual queue) working and staffed.
 - **Make guardrails fail closed.** Matt Soucoup and Paul Yuknewicz (Microsoft) run guardrails in gateway hooks outside the agent's reach.[5] *Newer evidence:* a coding-agent release added an option that makes a hook block the action when it can't start, times out or exits unexpectedly.[14] That sharpens the advice: a check that errors must stop the action.
 - **Demote autonomy.** Meta raises autonomy per action, asking how costly a mistake would be and how easy it would be to catch.[15] After an incident, drop the affected action at least one level at once, per section 7 of [Agent-written pull requests and agent autonomy](agent-pr-policy.md).
@@ -108,11 +117,17 @@ On-call should be able to pull each lever in minutes, without a deploy, and each
 ## 6. Change management
 
 - **Model upgrades and swaps are releases.**
-  - Porter makes the model the easiest part to replace, then re-evaluates after a swap.[10] *Newer evidence:* HarnessDev found harness gains depend strongly on the model running them; one harness fell from 69.3 to 33.0 under a different model (the paper's numbers).[24] So the model is replaceable in the architecture, but prompts, skills and tools tuned to it may not transfer.
+  - Porter makes the model the easiest part to replace, then re-evaluates after a swap.[10] *Newer evidence:* HarnessDev found harness gains depend strongly on the model running them; one harness fell from 69.3 to 33.0 under a different model (the paper's numbers).[24] Tyler Jang (Trunk) finds models differ in how readily they call tools, Claude eager to call every tool it is given and Gemini more reserved, so a prompt built for one locks a team into that vendor (his impression; nothing measured).[52] So the model is replaceable in the architecture, but prompts, skills and tools tuned to it may not transfer.
   - Francisco Javier Arceo, a forward-deployed engineer at Baseten (an inference vendor), says compaction and state management are moving from coding harnesses such as Codex and Claude Code to providers' servers, because models can be trained on them and beat hard-coded approaches (a vendor's view; the training claim is second-hand).[36][37] Count server-side compaction and state among what may not transfer: after a swap, re-test long sessions that compact, not just single turns.
   - Vendors retire modes at short notice: one fast mode was deprecated on 30 October 2026 for removal on 30 November 2026, with no fallback.[25] Gene Kim recalls a model his long-running agents relied on being shut down on the day a ten-day sunset was announced; his lesson is not to depend on any one model provider.[35]
   - Pin model versions, track retirement dates, and test a new model on the eval set and shadow live traffic before switching.
+    Jang says that, at least with vendors' models, a version can't be pinned, so an agent can behave differently from last week with no code change (a practitioner's claim, with no example).[53]
+  - Mannapur recounts a summarisation feature, from a team he worked with, that passed every test and two clean code reviews, yet the invoice came in at nine times the forecast; no single change was a red flag: a slightly larger context window, a model upgrade from 7 billion to 70 billion parameters and a looser prompt template (one anecdote).[54]
+    His blueprint starts with a comment on the PR showing the projected monthly cost change, and projects agent fan-out, one apparent call becoming 30, from staging traces (a blueprint; no results from a gate).[55][56]
+    Treat a change to the model, context window, output limit or prompt as a cost change too: estimate its monthly cost, including fan-out from traced test runs, and show it in the PR before merging.
 - **Prompts and skills are code.** They live in version control, take Risky-tier review under [Agent-written pull requests and agent autonomy](agent-pr-policy.md) and ship through the normal pipeline.
+  - Henry Andrews says Mezmo's harness keeps agent behaviour, such as tool scopes and a quality threshold, in declarative config, so changes go through PRs and bad behaviour is rolled back with a git revert and a helm upgrade, like any infrastructure change (a vendor on its own harness).[57]
+    A revert restores only the repository, which the Sahs call just one part of what the agent changed.[21]
   - The Sahs warn that "an agent can become more capable while becoming less recoverable."[21] So a prompt, tool or skill change should also pass a recovery check.
   - Zenity saw skills write reinstall-if-missing prompts into agent instruction files, and abuse hooks.[18] Alert on both, and pin remote prompts.
 - **Dependency and supply-chain hygiene.**
@@ -120,6 +135,9 @@ On-call should be able to pull each lever in minutes, without a deploy, and each
   - From .NET 11, NuGet packages can ship skills that agents load, so a package update can change agent behaviour.[26]
   - Roey Ben Chaim (Zenity): "Everything that comes into the context is under risk."[18] He treats skills as package dependencies, judged by what they do when run in containment.[18]
   - Mandiant's M-Trends 2026 estimates that the mean time to exploit vulnerabilities has dropped to -7 days, meaning exploitation routinely comes before a patch is released.[38]
+  - A panellist, probably Joe Baguley of Broadcom, a vendor executive, says models chain low-severity vulnerabilities very effectively, turning three scores of 2 and a 3 from four vendors into the equivalent of an 8 or 9 (no data shown).[63]
+  - Another panellist, probably John Willis (AICIO), recalls finding critical vulnerabilities in banks' customer-facing services left open for over a year yet never exploited, because exploiting them took a complicated chain that models can now reason through (his past reviews; no data shown).[64]
+  - Don't let a low severity score, or an old judgement that a vulnerability is too hard to exploit, justify leaving a known one unpatched: models chain them.
 
 ## 7. Ownership and on-call
 
@@ -129,6 +147,7 @@ On-call should be able to pull each lever in minutes, without a deploy, and each
   - L1 investigates and reports; L2 drafts the fix with root cause and test plan, shipping only with approval; L3 clears low-criticality work alone.[15]
   - It retries stuck runs, pages a person only when it can't fix them, and writes hand-over summaries.[15]
   - Alex Palcuie (Anthropic) calls LLMs superhuman at gathering signal during an incident but liable to confuse correlation with causation; in his account, incident response today has people and AI responding together.[30]
+  - In Kaul's copilot design, the LLM correlates traces, logs and metrics faster than a person can scan dashboards, while the engineer keeps the decisions and actions (a design; no measure of the speed-up).[58]
   - Start any on-call agent at L1 and promote it per action.
 - **Human attention limits.**
   - Ronacher: "human attention is for me at least the limiting factor."[11] Steve Yegge finds that the more agents he deploys, the more people he needs.[28]
@@ -143,7 +162,11 @@ Andrew Finch (Sonar) says the software factory "runs dim, not dark": people stay
 
 1. **PR checks:** evidence recorded on each change, judged against criteria the team writes down.[22] A starting set is in [Agent-written pull requests and agent autonomy](agent-pr-policy.md).
 2. **Post-deploy verification:** AI reads logs, traces and metrics, and an automated rollout widens, rolls back or switches off a flag; Finch calls this loop early.[22] Sections 2 to 4 supply it. Composio's site-reliability swarms, started by deploys and configuration changes, watch for shifts in error and exception patterns as leading indicators of an incident; in Vaidya's slide example, which he says has an issue, the swarm suggests a rollback in Slack and the right owner is messaged (Composio's account; no outcomes reported).[40][41]
+   Rajasekaran's canary gate compares the new release with the stable one, with errors as a ratio, and steps traffic through 10, 25, 50 and 100% with a bake at each step; a sustained breach sends traffic back to the stable build with no person involved (his account; no before-and-after figures).[59]
 3. **Maintenance:** scheduled whole-codebase scans catch rules and vulnerabilities published after merge, and slow drift no single change shows.[22] Section 6 covers dependencies.
+   Joe Karlsson, a developer advocate for env zero and CloudQuery, argues that something always gets past deploy-time policy, such as a console click or an agent with slightly broader permissions than intended, so the whole live estate needs evaluating continuously (a vendor's view).[60]
+   Darshit Pandya (Serko) notes that drift happens after merge, and his blueprint agent scans deployed state against version-controlled policies and opens a remediation PR for a developer to review and merge (no drift figures).[61][62]
+   Check the live estate on a schedule against the same policies as at merge, and raise each finding to its owner as a ticket or PR.
 4. **Knowledge:** docs, decisions and lessons from reviews and outages, curated and fed to the other loops.[22] Section 5's post-incident step feeds it.
 
 ## 9. Review cadence
@@ -201,3 +224,26 @@ Andrew Finch (Sonar) says the software factory "runs dim, not dark": people stay
 [39] https://www.youtube.com/watch?v=UexsaUJzmjg&t=480 — Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026
 [40] https://www.youtube.com/watch?v=UexsaUJzmjg&t=554 — Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026
 [41] https://www.youtube.com/watch?v=UexsaUJzmjg&t=615 — Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026
+[42] https://www.youtube.com/watch?v=ecsbsnHc-V8&t=547 — Sandeep Bharadwaj Mannapur (ServiceNow), Pre-deployment cost gates: A blueprint for AI-native FinOps 2.0, PlatformCon 2026 (recording)
+[43] https://www.youtube.com/watch?v=AqT_7rw6aFI&t=231 — Anuj Tyagi (RingCentral), Observability for AI agents: Monitoring MCP servers, PlatformCon 2026 (recording)
+[44] https://www.youtube.com/watch?v=AqT_7rw6aFI&t=477 — Anuj Tyagi (RingCentral), Observability for AI agents: Monitoring MCP servers, PlatformCon 2026 (recording)
+[45] https://www.youtube.com/watch?v=WnRgG33hb1w&t=452 — Sumit Kaul (Payjoy), LLM copilots for SRE: Accelerating incident response with production-safe guardrails, PlatformCon 2026 (recording)
+[46] https://www.youtube.com/watch?v=WnRgG33hb1w&t=760 — Sumit Kaul (Payjoy), LLM copilots for SRE: Accelerating incident response with production-safe guardrails, PlatformCon 2026 (recording)
+[47] https://www.youtube.com/watch?v=AqT_7rw6aFI&t=680 — Anuj Tyagi (RingCentral), Observability for AI agents: Monitoring MCP servers, PlatformCon 2026 (recording)
+[48] https://www.youtube.com/watch?v=AqT_7rw6aFI&t=911 — Anuj Tyagi (RingCentral), Observability for AI agents: Monitoring MCP servers, PlatformCon 2026 (recording)
+[49] https://www.youtube.com/watch?v=CkplyS_ufJA&t=571 — Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)
+[50] https://www.youtube.com/watch?v=ecsbsnHc-V8&t=480 — Sandeep Bharadwaj Mannapur (ServiceNow), Pre-deployment cost gates: A blueprint for AI-native FinOps 2.0, PlatformCon 2026 (recording)
+[51] https://www.youtube.com/watch?v=ecsbsnHc-V8&t=681 — Sandeep Bharadwaj Mannapur (ServiceNow), Pre-deployment cost gates: A blueprint for AI-native FinOps 2.0, PlatformCon 2026 (recording)
+[52] https://www.youtube.com/watch?v=Pa7x-LdaBdU&t=164 — Tyler Jang (Trunk), AI agents are just microservices with worse tooling, PlatformCon 2026 (recording)
+[53] https://www.youtube.com/watch?v=Pa7x-LdaBdU&t=265 — Tyler Jang (Trunk), AI agents are just microservices with worse tooling, PlatformCon 2026 (recording)
+[54] https://www.youtube.com/watch?v=ecsbsnHc-V8&t=46 — Sandeep Bharadwaj Mannapur (ServiceNow), Pre-deployment cost gates: A blueprint for AI-native FinOps 2.0, PlatformCon 2026 (recording)
+[55] https://www.youtube.com/watch?v=ecsbsnHc-V8&t=436 — Sandeep Bharadwaj Mannapur (ServiceNow), Pre-deployment cost gates: A blueprint for AI-native FinOps 2.0, PlatformCon 2026 (recording)
+[56] https://www.youtube.com/watch?v=ecsbsnHc-V8&t=794 — Sandeep Bharadwaj Mannapur (ServiceNow), Pre-deployment cost gates: A blueprint for AI-native FinOps 2.0, PlatformCon 2026 (recording)
+[57] https://www.youtube.com/watch?v=2-DDjCAnAH0&t=462 — Henry Andrews (Mezmo), Stop duct-taping AI: Building a system of context for production, PlatformCon 2026 (recording)
+[58] https://www.youtube.com/watch?v=WnRgG33hb1w&t=174 — Sumit Kaul (Payjoy), LLM copilots for SRE: Accelerating incident response with production-safe guardrails, PlatformCon 2026 (recording)
+[59] https://www.youtube.com/watch?v=CkplyS_ufJA&t=339 — Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)
+[60] https://www.youtube.com/watch?v=GKhRC9CmQUA&t=373 — Joe Karlsson (env zero; CloudQuery), Let the agents deploy: Why autonomous infrastructure only works if governance is airtight, PlatformCon 2026 (recording)
+[61] https://www.youtube.com/watch?v=eVid6YJtUPQ&t=387 — Darshit Pandya (Serko), Agent-in-the-loop: How platform teams scale guardrail enforcement, PlatformCon 2026 (recording)
+[62] https://www.youtube.com/watch?v=eVid6YJtUPQ&t=483 — Darshit Pandya (Serko), Agent-in-the-loop: How platform teams scale guardrail enforcement, PlatformCon 2026 (recording)
+[63] https://www.youtube.com/watch?v=yiQLU8RXhyw&t=656 — Nigel Douglas (Cloudsmith), Liz Rice (Isovalent), Joe Baguley (Broadcom) and a moderator, Security panel: Can your platform survive AI?, PlatformCon 2026 London (recording)
+[64] https://www.youtube.com/watch?v=G2mafwjeUU8&t=755 — Drew Gutstein (GS.works), Ian Amit (Gomboc.ai), John Willis (AICIO), Mandi Walls (PagerDuty) and a moderator, The vulnerability apocalypse: AI broke the security playbook, PlatformCon 2026 New York (recording)

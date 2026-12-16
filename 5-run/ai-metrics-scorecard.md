@@ -4,7 +4,7 @@ type: scorecard
 created: 2026-11-14
 audience: "Engineering leads and senior leadership"
 status: checked
-last_checked: 2026-12-14
+last_checked: 2026-12-16
 as_of: "November 2026"
 ---
 
@@ -42,7 +42,7 @@ This scorecard expands section 9 of [Agent-written pull requests and agent auton
 - *Tells you:* whether agent changes hold up as well as human ones; the policy's auto-merge bar.
 - *Formula:* merged agent PRs with no revert or follow-up fix within 30 days ÷ merged agent PRs, beside the human figure.
 - *Watch out for:* untraced follow-up fixes; an easy work mix flatters it.
-  Jellyfish, which sees no dramatic quality problems in its customers' data, suggests that one reason is that AI is pointed at safer work, such as bug backlogs and prototypes, until people are comfortable (its own explanation).[35]
+  Jellyfish, which sees no dramatic quality problems in its customers' data, only a small but present rise in revert rate among AI users compared with non-users (no figures),[52] suggests that one reason is that AI is pointed at safer work, such as bug backlogs and prototypes, until people are comfortable (its own explanation).[35]
 - *Evidence:* Factory auto-merges only once agent PRs beat human ones on this measure, tracing reverts and errors to their PRs.[1] Duolingo warns "agents sometimes take the shortest path to green CI."[3]
 
 **2. Revert and rework rate**
@@ -81,8 +81,9 @@ This scorecard expands section 9 of [Agent-written pull requests and agent auton
 - *Formula:* incidents and bugs traced to agent PRs ÷ merged agent PRs, by severity, beside the human figure; DORA's [change fail rate](../1-understand/ai-glossary.md) (deployments needing immediate intervention ÷ deployments),[43] agent vs human.
 - *Watch out for:* without provenance on each PR, the agent column reads zero.
 - *Evidence:* Andrew Finch (Sonar) describes post-deploy checks (still early) and scheduled scans that catch slow drift, quoting Sonar's CEO: "code is abundant, confidence is not."[11] Robinhood reports about a 2% miss rate for its review agent, mostly rule gaps (its claim).[12]
-  Justin Reock (DX) reports some organisations' change failure rate rising by 2% or more against an industry benchmark of about 4%, potentially 50% more defects; he says this can't purely be laid at AI's feet, though he sees slop starting to show in quality metrics (a vendor's observation; no sample given).[44]
+  Justin Reock (DX) reports some organisations' change failure rate rising by as much as 2% in one account[53] and by 2% or even more in another a few days later, against an industry benchmark of about 4%, potentially 50% more defects; he says this can't purely be laid at AI's feet, though he sees slop starting to show in quality metrics (a vendor's observation; no sample given).[44]
   Jellyfish, by contrast, finds no dramatic difference in its customers' revert rates across levels of AI adoption, and no strong signal that quality in the wild is affected (its own data).[45]
+  Comparing AI users with non-users instead, Krishna Kannan (Jellyfish) reports a small but present rise in revert rate among users, not a huge difference (its own data; no figures).[52]
 
 **7. Human override and pushback rate**
 - *Tells you:* where people know more than the agent, and whether they still check.
@@ -136,6 +137,7 @@ This scorecard expands section 9 of [Agent-written pull requests and agent auton
 - *Watch out for:* cost reported apart from success rate; a falling prompt-cache hit rate, which raises cost when the work hasn't changed.
 - *Evidence:* Philipp Schmid (Google DeepMind) measures efficiency, not just scores: harnesses scoring about the same differed almost twofold in cost.[19]
   Erik Peterson (CloudZero) puts unit economics, what it costs to do the thing you do, ahead of cost per token as the primary measure.[22]
+  Sandeep Bharadwaj Mannapur (ServiceNow) would gate cost on unit economics rather than absolute dollars, with thresholds scaled to each team's budget: $5,000 a month more is fine for a feature serving a $50,000-a-month revenue line and catastrophic for a free-tier one (his blueprint).[54][55]
   Anthropic advises analysing cache hit rates regularly, and Lance Martin (Anthropic) says Anthropic tracks Claude Code's hit rate closely because it matters to the economics of the application.[24][25]
 
 **7. Outcome metrics**
@@ -168,6 +170,8 @@ This scorecard expands section 9 of [Agent-written pull requests and agent auton
 
 - **Leading** (weekly): eval pass^k, judge agreement with hand labels (kappa), review load, pushback, override and escalation rates, cost per task, active use.
 - **Lagging** (monthly or quarterly): regret-free merge rate, escaped defects, change fail rate, incidents, lead time, outcome metrics.
+- **Gate health** (monthly): the release gate's rollback frequency and detection time, reported apart from change fail rate. Read both a spike in rollbacks and none at all as warning signs.
+  Parthiban Rajasekaran (Capital One) advises leaders to report four numbers in two buckets and keep them apart: DORA's change failure rate and time to restore, benchmarked externally, and the gate's own rollback frequency and detection time; a rollback spike, he says, means the thresholds are too tight for people, and silence is worse, because it means people have found a way around the gate (advice; no figures).[56]
 - Steer on leading indicators and promote autonomy only on lagging ones, as the policy does.
 
 ## Monthly scorecard template
@@ -253,3 +257,8 @@ Related: [Running AI in production](ai-in-production-runbook.md) · [AI maturity
 [49] https://www.youtube.com/watch?v=FkINzbnGyyM&t=290 — Kelsey Hightower, Most platforms are terrible (interview), The Agentic Enterprise (recording)
 [50] https://www.youtube.com/watch?v=vIpYdL1HRXc&t=1358 — Bruno Passos & Mansi Mittal (Booking.com), Building the GenAI platform behind 3000+ developers, PlatformCon 2026 London (recording)
 [51] https://www.workday.com/en-us/perspectives/ai/ai-at-work-november.html — Workday, AI at Work (November 2026 edition)
+[52] https://www.youtube.com/watch?v=x-Nyd-XplfU&t=255 — Krishna Kannan (Jellyfish), Beyond the hype: Bridging the "AI productivity paradox" with platform engineering, PlatformCon 2026 (recording)
+[53] https://www.youtube.com/watch?v=tSPlue36KU4&t=381 — Justin Reock (DX), Building the foundation for AI-native engineering with DX, PlatformCon 2026 (recording)
+[54] https://www.youtube.com/watch?v=ecsbsnHc-V8&t=369 — Sandeep Bharadwaj Mannapur (ServiceNow), Pre-deployment cost gates: A blueprint for AI-native FinOps 2.0, PlatformCon 2026 (recording)
+[55] https://www.youtube.com/watch?v=ecsbsnHc-V8&t=660 — Sandeep Bharadwaj Mannapur (ServiceNow), Pre-deployment cost gates: A blueprint for AI-native FinOps 2.0, PlatformCon 2026 (recording)
+[56] https://www.youtube.com/watch?v=CkplyS_ufJA&t=685 — Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)
