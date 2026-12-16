@@ -280,6 +280,10 @@
         {
           "text": "These newer models may offer improved performance and different hallucination tendencies and characteristics, which we may have been unable to capture in our study.",
           "added": "2026-12-16"
+        },
+        {
+          "text": "We randomly sampled 500 prompts that generated package hallucinations during our initial testing and then repeated those queries 10 times per prompt.",
+          "added": "2026-12-16"
         }
       ]
     },
@@ -331,6 +335,14 @@
         },
         {
           "text": "Moderate precision (some false positives)",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "SkillSpector uses a two-stage detection pipeline:",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Stage 1: Static Analysis",
           "added": "2026-12-16"
         }
       ]

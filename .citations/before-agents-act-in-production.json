@@ -608,6 +608,22 @@
           "added": "2026-12-16"
         }
       ]
+    },
+    {
+      "id": 42,
+      "url": "https://www.youtube.com/watch?v=jYSdEn5yUZM&t=780",
+      "title": "Nigel Sood (Sonrai Security), Live exploit: Hijacking AWS AI agents, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "if you'd like to work through this scenario I just demoed yourself",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "has open-sourced this demo by including it in CloudGoat, which is Rhino Security Labs' vulnerable-by-design cloud deployment tool.",
+          "added": "2026-12-16"
+        }
+      ]
     }
   ]
 }
