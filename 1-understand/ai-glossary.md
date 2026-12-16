@@ -47,6 +47,10 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 
 ## C
 
+**Canary release**
+- Releasing a new version of software to a small subset of users first, and rolling it out to everyone only as confidence in it grows, to reduce the risk of introducing it in production; Danilo Sato describes the technique on Martin Fowler's site.[90]
+- *Why it matters:* Parthiban Rajasekaran (Capital One) says AI made his teams quicker before their delivery systems were ready for what that did.[91] His canary gate moves traffic through 10, 25, 50 and 100% with a bake at each step, and a sustained breach at any stage sends it back to the stable build with no person involved (his account, with no before-and-after figures).[92] Its first version aborted a healthy release in the middle of the night, because a stable release with no errors made the error ratio infinite; he fixed it by flooring the baseline at half a percent.[93] Where agents raise the number of changes, I'd add a canary with automatic rollback between merge and full release. See [Software factories](../3-engineer/software-factories.md#how-one-is-built).
+
 **Change fail rate (change failure rate)**
 - DORA's measure of how often deployments go wrong: "The ratio of deployments that require immediate intervention following a deployment", typically a rollback or a hotfix.[63] It is one of DORA's two measures of instability, which it sets beside its measures of throughput.[63]
 - *Why it matters:* DORA finds that speed and stability are not trade-offs: for most teams its measures are correlated.[63] I'd track it for agent-written changes beside human ones, so that faster delivery can't hide more failures. See the [AI metrics scorecard](../5-run/ai-metrics-scorecard.md).
@@ -58,6 +62,10 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 **Compaction**
 - When an AI conversation grows too long for the model to keep track of, the tool replaces the earlier part with a summary and carries on from that.[6]
 - *Why it matters:* a summary can lose where an instruction came from; in one study, a fake user approval planted in content the agent read survived compaction as a genuine instruction 87–100% of the time on five open-source coding tools, but never on four that keep each message labelled by role.[6]
+
+**Configuration drift**
+- When the infrastructure actually running no longer matches the configuration defined for it, because changes were made outside the usual process; HashiCorp's example is a teammate changing a storage bucket's settings directly in the cloud provider's console.[94]
+- *Why it matters:* Darshit Pandya (Serko) says CI linting catches violations before merge, but drift happens after it, through config changes, manual edits and dependency updates that bypass CI.[95] In his blueprint an agent scans the deployed state through AWS's APIs, evaluates it against version-controlled Open Policy Agent policies, and opens a pull request for a developer to review and merge (a blueprint, with no drift figures).[96] Joe Karlsson (env zero and CloudQuery) counts an agent with slightly broader permissions than intended among the things that always get past deploy-time checks (a vendor's view).[97] I'd check the live estate against the same rules as the code, on a schedule, since an agent with access to cloud settings can change them without a pull request. See loop 3 in [Running AI in production](../5-run/ai-in-production-runbook.md#8-the-four-verification-loops).
 
 **Context development lifecycle**
 - Patrick Debois's (Tessl) term for treating the context given to AI agents like code, with its own loop: generating it, evaluating whether it is good, distributing it to people and agents, and observing whether it works (a vendor's framing).[67][68]
@@ -121,6 +129,10 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 
 ## F
 
+**Feature flag**
+- A switch that turns a feature on or off while the software is running, for everyone or only for some users, without deploying new code. OpenFeature, an open standard for feature flagging that works across vendors' tools, likens the basic case to an if/else statement controlled at runtime.[98]
+- *Why it matters:* Parthiban Rajasekaran (Capital One) warns that with a canary on 10% of traffic and a flag on for 10% of users, an error spike could come from either; he has seen a healthy deployment rolled back for a fault the flag caused, and an hour of incident time lost.[99] His fix has an OpenFeature hook stamp every trace span with the flag's key and variant, so errors group by both, and when the cause is unclear he switches the flag off first, which takes seconds (his own practice).[99] I'd put agent-built features behind flags, so they can be switched off without a new release, and record which variant each request saw. See the kill switch in section 4 of [Running AI in production](../5-run/ai-in-production-runbook.md#4-control-levers).
+
 **Fine-tuning**
 - Training an existing AI model further on our own examples so that it gets better at one narrow job.[13]
 - *Why it matters:* cheaper options usually come first; on training a specialist reviewer model, Brian Douglas says "My recommendation is probably write a skill first."[13]
@@ -167,7 +179,8 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 
 **Human on the loop**
 - A way of working in which people oversee the loop an AI agent works in, rather than taking part in every step: Kief Morris (Thoughtworks) uses the phrase for people who are not "in the loop for every kind of change as it's happening in every line of code".[72]
-- *Why it matters:* the person's work moves to the checks around the agent; Morris describes engineers working on the harness more than on the code.[73] In my view it keeps people at the helm only while they still understand what is being built (see **Cognitive surrender** and **Human at the helm**, above).
+  Mallory Haigh (platformengineering.org) uses the phrase for the second of four levels in her organisation's framework for agentic development, in which the person is the validator: agents open pull requests in parallel, and people verify the behaviour instead of reading diffs, validating the outcome rather than the code (a framework, with no data).[100][101]
+- *Why it matters:* the person's work moves to the checks around the agent; Morris describes engineers working on the harness more than on the code.[73] Haigh's level 2 goes further than the [agent PR policy](../5-run/agent-pr-policy.md#5-evidence-on-every-agent-pr), whose reviewers read the diff and tool output first. In my view it keeps people at the helm only while they still understand what is being built (see **Cognitive surrender** and **Human at the helm**, above).
 
 ## J
 
@@ -234,6 +247,14 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 
 ## P
 
+**Package hallucination**
+- When an AI model writes code that recommends or uses a software package that doesn't exist. In a peer-reviewed 2025 study, Joseph Spracklen and colleagues generated 576,000 code samples in Python and JavaScript with 16 code-writing models of 2023–24: on average at least 5.2% of the packages from three commercial GPT models (GPT-3.5 Turbo, GPT-4 and GPT-4 Turbo) did not exist, and 21.7% of those from the open-source models.[102] Many recur: when the same request was repeated ten times, 43% of the invented names came back every time, so an attacker could publish a harmful package under a name models keep inventing.[102] The authors note that they tested few commercial models, so the rates may not represent the latest ones.[102]
+- *Why it matters:* Parthiban Rajasekaran (Capital One) runs dependency scanning on AI-assisted code because, he says, assistants do sometimes hallucinate package names, which he calls a genuine route into the supply chain.[103] I'd treat a dependency nobody on the team recognises as a warning sign, and check that it exists and is the one intended before it is installed. See **Supply-chain risk**, below, and mode 13 of the [pre-mortem](../2-decide/ai-failure-modes-premortem.md#13-the-untrusted-supply-chain).
+
+**Policy as code**
+- Writing an organisation's rules, such as which roles may reach a resource or which registries container images may come from, in a language that software checks automatically, instead of in documents people must remember. Open Policy Agent, an open-source policy engine, lets teams specify policy as code and enforce it in places such as Kubernetes, CI/CD pipelines and API gateways.[104]
+- *Why it matters:* Joe Karlsson (env zero and CloudQuery) calls policy a deployment interface: encoded rules run on every plan, whether a person's pull request or an agent's Terraform plan, and, in his words, "The agent doesn't need to understand the policy. The policy just needs to run on the artifact" (a vendor's view).[105] Darshit Pandya (Serko) keeps the policy engine and the model apart: in his blueprint, Open Policy Agent decides whether each deployed resource complies, pass or fail, and a model handles the reasoning, such as why it drifted.[106] In my view it is the checks-over-prompts rule applied to infrastructure: what must always hold goes into a check that runs on every change, whoever or whatever made it. See **Deterministic check** and **Guardrail**, above, and **Configuration drift**.
+
 **Prompt caching**
 - A provider reusing the work it has already done on the start of a prompt when the next request begins with exactly the same text, so that part costs less and comes back faster. OpenAI describes it as reusing work "when requests share the same prompt prefix".[55] At Anthropic, cache hits cost between a fortieth and a tenth of the normal input price, depending on the model.[56]
 - *Why it matters:* agents resend much of the same context on every step, and a change near the start, even of a single byte, stops the rest from being reused.[57][56] We should keep the parts that don't change first and track how often the cache is hit. See [Context engineering](../3-engineer/context-engineering.md#core-principles).
@@ -266,6 +287,7 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 
 **Sandbox**
 - A sealed-off space, such as a cloned copy of the code, where an AI agent can work without reaching our real systems, files or passwords, so that its mistakes stay contained; outbound network access has to be limited separately.[24]
+  For code an agent wrote or downloaded, a plain container is a weaker seal than gVisor, which moves the system interfaces normally provided by the host's kernel into a separate application kernel for each sandbox,[107] or Kata Containers, which runs containers in lightweight virtual machines, using hardware virtualisation as a second layer of defence,[108] though gVisor's documentation adds that a sandbox is not a substitute for a secure architecture.[109]
 - *Why it matters:* approving what an agent may run does not limit what it can reach; Justin Yoo (Microsoft) treats these as separate permissions, one an approval and the other a boundary.[24] See pattern 11 in the [AI pattern catalogue](../4-build/ai-pattern-catalogue.md#11-sandbox-with-default-deny-network-and-proxied-credentials).
 
 **Semantic layer**
@@ -414,3 +436,23 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 [87] https://www.youtube.com/watch?v=n-oer5Cg184&t=1857s — Nima Karimipour (Sonar), Building a Safe Software Factory (sponsored session, November 2026 recording)
 [88] https://www.youtube.com/watch?v=n-oer5Cg184&t=981s — Nima Karimipour (Sonar), Building a Safe Software Factory (sponsored session, November 2026 recording)
 [89] https://www.youtube.com/watch?v=n-oer5Cg184&t=728s — Andrew Finch (Sonar), Building a Safe Software Factory (sponsored session, November 2026 recording)
+[90] https://martinfowler.com/bliki/CanaryRelease.html — Danilo Sato, Canary Release (bliki, martinfowler.com, 25 June 2014)
+[91] https://www.youtube.com/watch?v=CkplyS_ufJA&t=17 — Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)
+[92] https://www.youtube.com/watch?v=CkplyS_ufJA&t=384 — Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)
+[93] https://www.youtube.com/watch?v=CkplyS_ufJA&t=427 — Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)
+[94] https://developer.hashicorp.com/terraform/cloud-docs/workspaces/health — HashiCorp, Health assessments in HCP Terraform: drift detection (Terraform documentation)
+[95] https://www.youtube.com/watch?v=eVid6YJtUPQ&t=387 — Darshit Pandya (Serko), Agent-in-the-loop: How platform teams scale guardrail enforcement, PlatformCon 2026 (recording)
+[96] https://www.youtube.com/watch?v=eVid6YJtUPQ&t=479 — Darshit Pandya (Serko), Agent-in-the-loop: How platform teams scale guardrail enforcement, PlatformCon 2026 (recording)
+[97] https://www.youtube.com/watch?v=GKhRC9CmQUA&t=373 — Joe Karlsson (env zero and CloudQuery), Let the agents deploy: Why autonomous infrastructure only works if governance is airtight, PlatformCon 2026 (recording)
+[98] https://openfeature.dev/docs/reference/intro — OpenFeature, Introduction (OpenFeature documentation)
+[99] https://www.youtube.com/watch?v=CkplyS_ufJA&t=571 — Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)
+[100] https://www.youtube.com/watch?v=BHKPYncP8xE&t=370 — Mallory Haigh (platformengineering.org), The four levels of agentic development, PlatformCon 2026 (recording)
+[101] https://www.youtube.com/watch?v=BHKPYncP8xE&t=451 — Mallory Haigh (platformengineering.org), The four levels of agentic development, PlatformCon 2026 (recording)
+[102] https://www.usenix.org/system/files/usenixsecurity25-spracklen.pdf — Joseph Spracklen, Raveen Wijewickrama, A H M Nazmus Sakib, Anindya Maiti, Bimal Viswanath & Murtuza Jadliwala, We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating LLMs (34th USENIX Security Symposium, 2025, PDF)
+[103] https://www.youtube.com/watch?v=CkplyS_ufJA&t=223 — Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)
+[104] https://www.openpolicyagent.org/docs — Open Policy Agent, Open Policy Agent (OPA) documentation: introduction
+[105] https://www.youtube.com/watch?v=GKhRC9CmQUA&t=294 — Joe Karlsson (env zero and CloudQuery), Let the agents deploy: Why autonomous infrastructure only works if governance is airtight, PlatformCon 2026 (recording)
+[106] https://www.youtube.com/watch?v=eVid6YJtUPQ&t=679 — Darshit Pandya (Serko), Agent-in-the-loop: How platform teams scale guardrail enforcement, PlatformCon 2026 (recording)
+[107] https://gvisor.dev/docs — gVisor, What is gVisor? (gVisor documentation)
+[108] https://katacontainers.io — Kata Containers, About Kata Containers (katacontainers.io)
+[109] https://gvisor.dev/docs/architecture_guide/security — gVisor, Security Model (gVisor documentation)

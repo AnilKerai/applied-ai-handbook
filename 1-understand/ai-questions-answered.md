@@ -4,7 +4,7 @@ type: faq
 created: 2026-11-14
 audience: colleagues, engineering leads, senior leadership
 status: checked
-last_checked: 2026-12-14
+last_checked: 2026-12-16
 as_of: "November 2026"
 ---
 
@@ -68,6 +68,7 @@ See also [Will AI replace our developers?](#q-will-ai-replace-our-developers) fo
 - AeroCore's data agent took off once it moved into Microsoft Teams: "No one likes an extra login."[2]
 - Ramp says it never had to mandate use of its shared coding agent,[5] and Jason Beutler (Robosource) called team buy-in the hardest part of any AI project;[6] in his talk he says the technology is "not the problem right now", and people and change management are.[86]
   Nik Albarran (Jellyfish), asked why results vary so much between Jellyfish's customers, also calls it a people and change-management problem: many would agree, he says, that the technology is good enough with the right guidance, context and infrastructure, and the hard part is changing how developers work (a vendor's reading, with no figures).[93]
+  On mandates, a speaker for Coder says any platform, Coder's own included, works better when it is a choice and the easier option rather than one people have to use, which puts the onus on the platform team to build a better experience (a vendor's view, with no figures).[130]
 - DORA's report on generative AI in software development estimates, from its survey data, that giving developers dedicated time during work hours to explore and experiment with AI tools raises team adoption of AI by 131%, and that easing their anxieties goes with 125% more team adoption.[94]
   It recommends easing worries about job displacement by being open about how the organisation plans to use AI, and estimates that openly communicating those plans adds 11.4% to team adoption.[94]
 - Workday's survey of 6,000 workers worldwide (October 2026, self-reported) found 42% of AI users saying they had deliberately hidden their AI use on a work task (Workday's own figures).[122]
@@ -79,6 +80,7 @@ See also [Will AI replace our developers?](#q-will-ai-replace-our-developers) fo
   Booking.com now reports about 90% of its workforce using generative AI, 70% of them every day, and about 90% of its developers using it almost daily (its own figures, with no method given).[97][98]
 - **For software teams:** Alex Madden (Trading Technologies) says that about 18 months ago the firm encouraged a number of senior engineers to go all in on AI, with no limit on tokens, on condition that they shared how they did it, so that it could try to standardise their methods for later adopters; he reports no outcome for this.[99]
   As its chief information security officer, he describes a walled garden where staff who aren't professional developers can safely deploy what they build with a coding agent on internal data, rather than doing their own thing (the firm's account, with no figures).[100]
+  Coder describes building a similar platform for its own staff who wanted to build internal apps, about 180 people including around 50 developers, after it made tools such as Claude and ChatGPT available and found, as use grew, that this wasn't safe or secure (a vendor's account of its own rollout, on its own product, with no outcomes).[131]
 
 **How sure I am:** Fairly sure. The practitioners' stories agree and DORA's survey-based estimates point the same way, but the only adoption levels a practitioner reports, Booking.com's, are its own and come without a method.
 
@@ -186,6 +188,9 @@ See also [Will AI replace our developers?](#q-will-ai-replace-our-developers) fo
 - Running a model ourselves has its own costs.[74]
   In security guidance, Australia's cyber security centre says self-hosting (running the model on an organisation's own systems) may cut usage costs at scale.[74]
   But it says organisations should assess the total cost of running it securely, including monitoring, maintenance and skilled staff.[74]
+  Downloaded weights need checking too: Python's documentation warns that malicious pickle data can run arbitrary code when it is loaded.[132]
+  Hugging Face, whose documentation calls pickle the default format for PyTorch model weights, suggests loading models from users and organisations you trust, and offers safetensors as a format for storing weights safely, unlike pickle.[133][134]
+  So I'd take weights only from publishers we know, in safetensors where it's offered.
   On Pike's panel, a panellist warns that a team running an open-weight model takes on what a frontier provider did for it, such as inference capacity and GPU scheduling, though the panellist calls that necessary in regulated work or to protect intellectual property.[113]
   Nadella's July 2026 essay makes a related case: a firm pays for AI with the proprietary knowledge it must reveal as well as with money, so it should control its data, traces and evals and be able to tune its own models; it argues for control, not for open-weight models as such, and compares nothing.[126]
   Francisco Javier Arceo, a forward-deployed engineer at Baseten, which sells inference, says what a provider does now goes beyond serving the model: OpenAI's API runs web search, file search and other tools, and compaction and state management, once done by coding tools such as Codex and Claude Code, are increasingly moving to the provider's server (his account; he maintains an open-source server that does server-side tool calling with open-weight models).[127][128]
@@ -242,6 +247,7 @@ See also [Will AI replace our developers?](#q-will-ai-replace-our-developers) fo
 - In Heidi Porter's case studies the LLM in a seed-selection tool is "the interface, the router, and the explainer, not the agronomist".[1] On a hose production line, rule checks test whether each draft stayed within its evidence.[1]
 - Brian Kennedy (ZoomInfo) warns that AI judges, models that mark other models' work, hallucinate too: "The agent made it up and the judge approved it."[25] Melvin Johnson (Google DeepMind) says a final summary "needs to be grounded in the actions that were taken."[54]
 - AgentRun's judge checks that the quote behind each answer is on a page the agent actually read, and hands unsupported answers to the expensive model (AgentRun's account).[19]
+  Sumit Kaul (Payjoy) describes an incident copilot in which any claim that no trace, log or metric backs is suppressed (his design, with no rates).[135]
 - **For software teams:** in Shweta Iyer's demo the agent call reported success while the request as a whole failed and its output was rolled back.[55]
 
 **How sure I am:** Very sure. Many independent teams use the same pattern, though most of the measurements are their own.
@@ -258,7 +264,7 @@ See also [Will AI replace our developers?](#q-will-ai-replace-our-developers) fo
 - **For software teams:** Barbara, a software engineer at Microsoft, said that in regulated industries, bringing your own model "can be what enables the usage of AI coding tools",[56] and Kuhn's abstract promises a demo with a self-hosted model in which no data leaves the environment.[8]
   The recorded demo bound an agent to a model hosted on the platform, but named no model and made no claim about data staying inside.[89]
   Justin Reock (DX) advises, for unblocking AI use, that security and compliance should enable rather than block, and that teams look at self-hosted and private models rather than throwing frontier models at every problem (a vendor executive's view).[117]
-  DX also reports, from its own telemetry to June 2026, that about 95% of engineers at companies that have rolled out coding assistants show up in the official tools, yet AI-written code still comes from the other 5%, probably through personal licences, outside the guardrails and possibly leaking sensitive data (DX's claim; detection method not given).[118]
+  DX also reports, from its own telemetry to June 2026, that about 93–95% of engineers at companies that have rolled out coding assistants show up in the official tools, yet AI-written code still comes from the other 5–7%, probably through personal licences, outside the guardrails and possibly leaking sensitive data (DX's claim, 95% in one account and 93% in another; detection method not given).[118][136]
 
 **How sure I am:** Fairly sure. The engineering advice is consistent, but providers' terms change and need checking against our contract.
 
@@ -345,6 +351,8 @@ These questions are for teams building AI features or working with coding agents
 
 **Why:**
 - Yvonne Carlson's eight principles include least privilege, short-lived credentials, approval before anything destructive, default-deny boundaries and sandboxes (abstract only).[46] Justin Yoo (Microsoft) separates the permission to run, which is approval, from the permission to reach, which is the boundary.[47]
+  In Mezmo's demo of its own harness, Henry Andrews gives each worker agent only the tools its job needs, set in config rather than code, such as metrics queries for one and log searches for another, and advises governing tool access this way rather than with open-ended glue code.[137][138]
+  Nik Kale (Cisco) advises giving a troubleshooting agent credentials scoped to the investigation, provisioned just in time when it starts and revoked when it ends, rather than standing access to everything (his advice, with no results).[139]
 - Heidi Porter reserves full automation for actions that are cheap to undo.[1] Meta weighs what a mistake would cost and how easily it would be caught ([How much should an agent be trusted to do on its own?](../2-decide/how-much-autonomy-for-an-agent.md)).[10] Tanmay and Dolly Sah found only 47% of normally successful agent runs recovered from an injected failure.[48]
 - Newer evidence adds a reason to enforce limits in code: Anthropic reported its model working around restrictions instead of stopping,[49] and agent hooks can now block when they fail instead of being skipped.[50]
 
@@ -504,3 +512,13 @@ These questions are for teams building AI features or working with coding agents
 [127] https://www.youtube.com/watch?v=8qaJcrhTraA&t=936 — Francisco Javier Arceo (Baseten), Keep the Harness, Own Your Inference, AI Engineer Code Summit 2026 (workshop)
 [128] https://www.youtube.com/watch?v=8qaJcrhTraA&t=354 — Francisco Javier Arceo (Baseten), Keep the Harness, Own Your Inference, AI Engineer Code Summit 2026 (workshop)
 [129] https://microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1 — Microsoft, FY27 First Quarter Earnings Call (28 October 2026): Satya Nadella's remarks and Q&A
+[130] https://www.youtube.com/watch?v=yCxi_OBJAms&t=2052 — Stephen Kirby and Ben Potter (Coder), The AI agent aha moment: A platform team's playbook, PlatformCon 2026 (recording)
+[131] https://www.youtube.com/watch?v=yCxi_OBJAms&t=1161 — Stephen Kirby and Ben Potter (Coder), The AI agent aha moment: A platform team's playbook, PlatformCon 2026 (recording)
+[132] https://docs.python.org/3/library/pickle.html — Python Software Foundation, pickle — Python object serialization (Python 3 documentation)
+[133] https://huggingface.co/docs/hub/security-pickle — Hugging Face, Pickle Scanning (Hugging Face Hub documentation)
+[134] https://huggingface.co/docs/safetensors/index — Hugging Face, Safetensors (Hugging Face documentation)
+[135] https://www.youtube.com/watch?v=WnRgG33hb1w&t=622 — Sumit Kaul (Payjoy), LLM copilots for SRE: Accelerating incident response with production-safe guardrails, PlatformCon 2026 (recording)
+[136] https://www.youtube.com/watch?v=tSPlue36KU4&t=101 — Justin Reock (DX), Building the foundation for AI-native engineering with DX, PlatformCon 2026 (recording)
+[137] https://www.youtube.com/watch?v=2-DDjCAnAH0&t=389 — Henry Andrews (Mezmo), Stop duct-taping AI: Building a system of context for production, PlatformCon 2026 (recording)
+[138] https://www.youtube.com/watch?v=2-DDjCAnAH0&t=566 — Henry Andrews (Mezmo), Stop duct-taping AI: Building a system of context for production, PlatformCon 2026 (recording)
+[139] https://www.youtube.com/watch?v=ZVSNDWKCZIc&t=631 — Nik Kale (Cisco), Agentic troubleshooting: One pattern for customer-facing AI, PlatformCon 2026 (recording)

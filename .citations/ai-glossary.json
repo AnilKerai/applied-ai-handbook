@@ -1202,6 +1202,338 @@
           "added": "2026-12-16"
         }
       ]
+    },
+    {
+      "id": 90,
+      "url": "https://martinfowler.com/bliki/CanaryRelease.html",
+      "title": "Danilo Sato, Canary Release (bliki, martinfowler.com, 25 June 2014)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Canary release is a technique to reduce the risk of introducing a new software version in production by slowly rolling out the change to a small subset of users before rolling it out to the entire infrastructure and making it available to everybody.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "url": "https://www.youtube.com/watch?v=CkplyS_ufJA&t=17",
+      "title": "Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "AI made my teams quicker, and our delivery systems were not ready for what that did to us.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "url": "https://www.youtube.com/watch?v=CkplyS_ufJA&t=384",
+      "title": "Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Traffic wakes up in stages. 10, 25, 50, 100 with a bake at each step. A sustained breach at any stage sends traffic back to the stable build with no human in loop.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "url": "https://www.youtube.com/watch?v=CkplyS_ufJA&t=427",
+      "title": "Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "The first version of this gate aborted a perfectly healthy release in the middle of the night.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Zero in the denominator turns the ratio into infinity and infinity is not less than two.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "The clamp men flows the baseline at half a percent",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "url": "https://developer.hashicorp.com/terraform/cloud-docs/workspaces/health",
+      "title": "HashiCorp, Health assessments in HCP Terraform: drift detection (Terraform documentation)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Drift detection helps you identify situations where your actual infrastructure no longer matches the configuration defined in Terraform. This deviation is known as configuration drift.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "For example, a teammate could create configuration drift by directly updating a storage bucket's settings with conflicting configuration settings using the cloud provider's console.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "url": "https://www.youtube.com/watch?v=eVid6YJtUPQ&t=387",
+      "title": "Darshit Pandya (Serko), Agent-in-the-loop: How platform teams scale guardrail enforcement, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "CI linting catches violation before merge, but drift happens after merge. Config changes, manual edits, dependency updates that bypass CI",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "url": "https://www.youtube.com/watch?v=eVid6YJtUPQ&t=479",
+      "title": "Darshit Pandya (Serko), Agent-in-the-loop: How platform teams scale guardrail enforcement, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Open Policy Agent policies in a region. Machine readable, version controlled.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Scan deploy state via AWS APIs. Evaluate against Open Policy Agent.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "The PR appears into the service repository. The developer reviews and merges.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "url": "https://www.youtube.com/watch?v=GKhRC9CmQUA&t=373",
+      "title": "Joe Karlsson (env zero and CloudQuery), Let the agents deploy: Why autonomous infrastructure only works if governance is airtight, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "And principle number three, runtime detection that closes the loop.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "because something is always going to get through a console click, an agent with a slightly broader permissions than maybe it was intended, a resource that was there before you set up governance pipeline",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "url": "https://openfeature.dev/docs/reference/intro",
+      "title": "OpenFeature, Introduction (OpenFeature documentation)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "OpenFeature is an open specification that provides a vendor-agnostic, community-driven API for feature flagging that works with your favorite feature flag management tool.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "In the most basic case, you can think of a feature flag as an if/else statement that can be controlled at runtime. Feature flags allow application behavior to be altered without the deployment of new code.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "url": "https://www.youtube.com/watch?v=CkplyS_ufJA&t=571",
+      "title": "Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "I've watched an innocent deployment get rolled back for a crime the flag committed, and an hour of incident time vanished down the wrong rabbit hole.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "The open feature auto hook stamps every span with the flag key and the result variant.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "errors group by both dimensions and the verdict reads itself.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "we kill the flag first and it takes seconds.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "url": "https://www.youtube.com/watch?v=BHKPYncP8xE&t=370",
+      "title": "Mallory Haigh (platformengineering.org), The four levels of agentic development, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "So we have in the loop where the human is the executor. We have on the loop where the human is the validator,",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "url": "https://www.youtube.com/watch?v=BHKPYncP8xE&t=451",
+      "title": "Mallory Haigh (platformengineering.org), The four levels of agentic development, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "agents are going to generate things like PRs in parallel. Humans here will verify behavior instead of looking at diffs. So, you're not validating the code, you're validating the outcome.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "So, now validation becomes a loop. It's not actually a gate.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "url": "https://www.usenix.org/system/files/usenixsecurity25-spracklen.pdf",
+      "title": "Joseph Spracklen, Raveen Wijewickrama, A H M Nazmus Sakib, Anindya Maiti, Bimal Viswanath & Murtuza Jadliwala, We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating LLMs (34th USENIX Security Symposium, 2025, PDF)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Package hallucination occurs when an LLM generates code that recommends or contains a reference to a package that does not actually exist.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Using 16 popular LLMs for code generation and two unique prompt datasets, we generate 576,000 code samples in two programming languages that we analyze for package hallucinations.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Our findings reveal that that the average percentage of hallucinated packages is at least 5.2% for commercial models and 21.7% for open-source models",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "GPT models are widely considered as SOTA in terms of code generation models at the time of writing and add value to our experiments as representative commercial models.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "43% of hallucinated packages were repeated in all 10 queries, while 39% did not repeat at all across the 10 queries.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "especially if they are repeated, by publishing a package to an open-source repository with the same name as the hallucinated or fictitious package and containing some malicious code/functionality.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "The study also includes fewer commercial models due to funding constraints, meaning that the findings may not fully represent the performance and hallucination tendencies of the latest commercial LLMs.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "url": "https://www.youtube.com/watch?v=CkplyS_ufJA&t=223",
+      "title": "Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Dependency scanning because assistants do sometimes hallucinate package names, and that's a genuine supply chain vector now.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "url": "https://www.openpolicyagent.org/docs",
+      "title": "Open Policy Agent, Open Policy Agent (OPA) documentation: introduction",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "OPA provides a high-level declarative language that lets you specify policy as code and simple APIs to offload policy decision-making from your software.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "You can use OPA to enforce policies in microservices, Kubernetes, CI/CD pipelines, API gateways, and more.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "What roles must a user have to access a particular resource",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Allowed registries to source container images",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "url": "https://www.youtube.com/watch?v=GKhRC9CmQUA&t=294",
+      "title": "Joe Karlsson (env zero and CloudQuery), Let the agents deploy: Why autonomous infrastructure only works if governance is airtight, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "First principle when you're building out governance for AI agents is policy as a deployment interface.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Encoded rules that run on every plan every time, whether it's a human submitting a PR or an agent submitting a Terraform plan from an IDE.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "The agent doesn't need to understand the policy. The policy just needs to run on the artifact.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "url": "https://www.youtube.com/watch?v=eVid6YJtUPQ&t=679",
+      "title": "Darshit Pandya (Serko), Agent-in-the-loop: How platform teams scale guardrail enforcement, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Open Policy Agent handles the deterministic question, is this resource compliant? Pass or fail. No AI, no hallucination risk. Bedrock handles the reasoning question. Why did this drift?",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "url": "https://gvisor.dev/docs",
+      "title": "gVisor, What is gVisor? (gVisor documentation)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "The system interfaces normally implemented by the host kernel are moved into a distinct, per-sandbox application kernel in order to minimize the risk of a container escape exploit.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "It is important to note that the Sentry does not pass system calls through to the host kernel.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "url": "https://katacontainers.io",
+      "title": "Kata Containers, About Kata Containers (katacontainers.io)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "provide stronger workload isolation using hardware virtualization technology as a second layer of defense.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "url": "https://gvisor.dev/docs/architecture_guide/security",
+      "title": "gVisor, Security Model (gVisor documentation)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "A sandbox is not a substitute for a secure architecture",
+          "added": "2026-12-16"
+        }
+      ]
     }
   ]
 }

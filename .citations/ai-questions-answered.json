@@ -1758,6 +1758,150 @@
           "added": "2026-12-14"
         }
       ]
+    },
+    {
+      "id": 130,
+      "url": "https://www.youtube.com/watch?v=yCxi_OBJAms&t=2052",
+      "title": "Stephen Kirby and Ben Potter (Coder), The AI agent aha moment: A platform team's playbook, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "any platform in general works better when it's a choice and it's the easier option rather than it's the option that you have to use",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "So um it kind of puts it on the platform engineering team to build a good UX",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 131,
+      "url": "https://www.youtube.com/watch?v=yCxi_OBJAms&t=1161",
+      "title": "Stephen Kirby and Ben Potter (Coder), The AI agent aha moment: A platform team's playbook, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "coder itself only has roughly 180 employees and maybe 50 or so software developers.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "a lot of employees want to essentially vibe code internal applications",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "So, we we have claude, we have uh chatgpt and we started making them available and um realized as we as we were scaling that um this this isn't safe, it's not secure",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 132,
+      "url": "https://docs.python.org/3/library/pickle.html",
+      "title": "Python Software Foundation, pickle — Python object serialization (Python 3 documentation)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "It is possible to construct malicious pickle data which will execute arbitrary code during unpickling.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 133,
+      "url": "https://huggingface.co/docs/hub/security-pickle",
+      "title": "Hugging Face, Pickle Scanning (Hugging Face Hub documentation)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Pickle is a widely used serialization format in ML. Most notably, it is the default format for PyTorch model weights.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "We suggest loading models from users and organizations you trust",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 134,
+      "url": "https://huggingface.co/docs/safetensors/index",
+      "title": "Hugging Face, Safetensors (Hugging Face documentation)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Safetensors is a new simple format for storing tensors safely (as opposed to pickle) and that is still fast (zero-copy).",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 135,
+      "url": "https://www.youtube.com/watch?v=WnRgG33hb1w&t=622",
+      "title": "Sumit Kaul (Payjoy), LLM copilots for SRE: Accelerating incident response with production-safe guardrails, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "So, every claim made by the model must be grounded in the real evidence, whether it was trace we talked about or log or a metric. If something isn't backed by data, it's suppressed.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 136,
+      "url": "https://www.youtube.com/watch?v=tSPlue36KU4&t=101",
+      "title": "Justin Reock (DX), Building the foundation for AI-native engineering with DX, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "So we're seeing company per company about 93% of engineers actually showing up in that API telemetry at some frequency.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "within this 7.3% cohort that's not actually showing up in API telemetry. We are seeing AI generated code being contributed by those users.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 137,
+      "url": "https://www.youtube.com/watch?v=2-DDjCAnAH0&t=389",
+      "title": "Henry Andrews (Mezmo), Stop duct-taping AI: Building a system of context for production, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Worker agents execute in parallel, each with scoped MCP access. The Prometheus worker can only query metrics. The logs worker can only search logs. That scoping comes from config, not code.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 138,
+      "url": "https://www.youtube.com/watch?v=2-DDjCAnAH0&t=566",
+      "title": "Henry Andrews (Mezmo), Stop duct-taping AI: Building a system of context for production, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Govern tool access, use scoped MCP surfaces instead of open-ended glue code.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Boundaries are part of the capability, not a tax on it.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 139,
+      "url": "https://www.youtube.com/watch?v=ZVSNDWKCZIc&t=631",
+      "title": "Nik Kale (Cisco), Agentic troubleshooting: One pattern for customer-facing AI, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "You want evidence and you want investigation to have scoped credentials, not just standing access to everything. It needs to be provisioned just in time when the investigation starts and revoke when it ends.",
+          "added": "2026-12-16"
+        }
+      ]
     }
   ]
 }
