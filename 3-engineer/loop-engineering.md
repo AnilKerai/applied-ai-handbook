@@ -4,7 +4,7 @@ type: concept
 created: 2026-11-15
 audience: "Engineers running agents at scale"
 status: checked
-last_checked: 2026-11-22
+last_checked: 2026-12-16
 as_of: "November 2026"
 ---
 
@@ -52,6 +52,7 @@ IBM's explainer of 17 July 2026 describes loops that guide agents to goals "with
 LangChain's first loop is the agent itself: "a model calling tools in a loop until a task is complete".[4]
 Anthropic notes that it is "common to include stopping conditions (such as a maximum number of iterations) to maintain control".[8]
 Its Agent SDK docs add that "Setting a budget is a good default for production agents".[1]
+Nik Kale (Cisco) designs his troubleshooting loop to stop when no hypotheses are left to refine, at an iteration cap, or when its confidence drops below a threshold, and then to hand its investigation record to a person, so that it never gives up silently (a practitioner's design pattern).[11]
 
 **Wrap it in a verification loop.**
 LangChain's second loop "checks the output and sends feedback back to the model when it falls short".[4]
@@ -59,6 +60,8 @@ I recommend making that check deterministic, such as tests, wherever the task al
 
 **Start runs from events, not by hand.**
 In the third, event-driven loop, "An event fires — a new document lands, a schedule triggers, a webhook arrives — and the agent runs."[4]
+Kaspar von Grünberg and Ajay Chankramath's reference design for reviewing pull requests is one such run: a webhook fires when a pull request opens, the run gets an identity that may read the repository and post comments but not write code, and the review itself is the only step where the model reasons, with every step before and after deterministic (a design, with no deployment or results).[12][13]
+Darshit Pandya (Serko) shows a scheduled one: because drift happens after merge, through config changes, manual edits and dependency updates that bypass CI, his agent checks every deployed resource every six hours against version-controlled Open Policy Agent policies and opens a remediation pull request for a developer to review and merge (his blueprint, with no drift figures).[14][15][16]
 
 **Keep progress outside the context window.**
 In Lulla et al.'s description, the Ralph technique "works around the finite context window by restarting the agent with a fresh context in every iteration while persisting progress to the file system", the context window being the text a model can see at once.[3]
@@ -98,3 +101,9 @@ The [model-harness primer](https://github.com/AnilKerai/model-harness/blob/7caff
 [8] https://www.anthropic.com/engineering/building-effective-agents — Anthropic, Building effective agents
 [9] https://mitchellh.com/writing/my-ai-adoption-journey — Mitchell Hashimoto, My AI Adoption Journey
 [10] https://arxiv.org/abs/2610.18813 — Wei et al., Self-Evolving Agent Harness (arXiv 2610.18813)
+[11] https://www.youtube.com/watch?v=ZVSNDWKCZIc&t=699 — Nik Kale (Cisco), Agentic troubleshooting: One pattern for customer-facing AI, PlatformCon 2026 (recording)
+[12] https://www.youtube.com/watch?v=NbvXWNwI2wc&t=1434 — Kaspar von Grünberg (Weave Intelligence) and Ajay Chankramath (Platform Engineering Consulting), Architecting Agentic Development Platforms, PlatformCon 2026 (recording)
+[13] https://www.youtube.com/watch?v=NbvXWNwI2wc&t=1536 — Kaspar von Grünberg (Weave Intelligence) and Ajay Chankramath (Platform Engineering Consulting), Architecting Agentic Development Platforms, PlatformCon 2026 (recording)
+[14] https://www.youtube.com/watch?v=eVid6YJtUPQ&t=387 — Darshit Pandya (Serko), Agent-in-the-loop: How platform teams scale guardrail enforcement, PlatformCon 2026 (recording)
+[15] https://www.youtube.com/watch?v=eVid6YJtUPQ&t=479 — Darshit Pandya (Serko), Agent-in-the-loop: How platform teams scale guardrail enforcement, PlatformCon 2026 (recording)
+[16] https://www.youtube.com/watch?v=eVid6YJtUPQ&t=887 — Darshit Pandya (Serko), Agent-in-the-loop: How platform teams scale guardrail enforcement, PlatformCon 2026 (recording)

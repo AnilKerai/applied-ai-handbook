@@ -148,6 +148,94 @@
           "added": "2026-11-15"
         }
       ]
+    },
+    {
+      "id": 11,
+      "url": "https://www.youtube.com/watch?v=ZVSNDWKCZIc&t=699",
+      "title": "Nik Kale (Cisco), Agentic troubleshooting: One pattern for customer-facing AI, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "when there are no more hypothesis to refine, when it hits the iteration cap or when the confidence drops below a certain threshold and when it stops you hand it off to the investigation graph.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "the human will pick up where the system left off and there's no scenario where the system silently gives up",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "url": "https://www.youtube.com/watch?v=NbvXWNwI2wc&t=1434",
+      "title": "Kaspar von Grünberg (Weave Intelligence) and Ajay Chankramath (Platform Engineering Consulting), Architecting Agentic Development Platforms, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Maybe a webhook could fire um in a when a PR gets opened, right? I mean, so the PR is opened and the webhook is fired.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Do I have the permission to read the repo? Can I actually post comments? Uh and can I make sure that I don't have uh ability to write the code",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "url": "https://www.youtube.com/watch?v=NbvXWNwI2wc&t=1536",
+      "title": "Kaspar von Grünberg (Weave Intelligence) and Ajay Chankramath (Platform Engineering Consulting), Architecting Agentic Development Platforms, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "this is the only one where the model reasoning happens, right? Everything else before and after is deterministic",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "url": "https://www.youtube.com/watch?v=eVid6YJtUPQ&t=387",
+      "title": "Darshit Pandya (Serko), Agent-in-the-loop: How platform teams scale guardrail enforcement, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "CI linting catches violation before merge, but drift happens after merge. Config changes, manual edits, dependency updates that bypass CI",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "url": "https://www.youtube.com/watch?v=eVid6YJtUPQ&t=479",
+      "title": "Darshit Pandya (Serko), Agent-in-the-loop: How platform teams scale guardrail enforcement, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Open Policy Agent policies in a region. Machine readable, version controlled.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Scan deploy state via AWS APIs. Evaluate against Open Policy Agent.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Surface or remediation PR via GitHub API. Every step is traced with Open Telemetry. The AI agent has SLO, service level objective. It's operated like a platform service. At the bottom, the developer workflow. The PR appears into the service repository. The developer reviews and merges.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "url": "https://www.youtube.com/watch?v=eVid6YJtUPQ&t=887",
+      "title": "Darshit Pandya (Serko), Agent-in-the-loop: How platform teams scale guardrail enforcement, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "every resource checked every 6 hours, pull request raised automatically",
+          "added": "2026-12-16"
+        }
+      ]
     }
   ]
 }

@@ -640,6 +640,102 @@
           "added": "2026-12-16"
         }
       ]
+    },
+    {
+      "id": 41,
+      "url": "https://www.youtube.com/watch?v=jJB6kEv6RyQ&t=748",
+      "title": "Eli Schleifer (Trunk), The outer loop is the bottleneck: Shipping at the speed of AI, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "engineer A renames a function and engineer B uh uses the old function name in their code, right? Those two pull requests are both going to go through CI. Um they're each going to pass.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "that breakage only shows up in main once they all merge together",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "url": "https://www.youtube.com/watch?v=jJB6kEv6RyQ&t=801",
+      "title": "Eli Schleifer (Trunk), The outer loop is the bottleneck: Shipping at the speed of AI, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "if uh pull requests are basically not interacting with each other, they don't need to test one after the other, right? So, we can create dynamically parallel lanes",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "we're taking the two code changes from these two PRs and the changes in the two PRs ahead of it in the queue, testing them together",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "especially with new agentic engineering happening. We see tremendous volume of pull requests",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "url": "https://www.youtube.com/watch?v=CkplyS_ufJA&t=384",
+      "title": "Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Traffic wakes up in stages. 10, 25, 50, 100 with a bake at each step. A sustained breach at any stage sends traffic back to the stable build with no human in loop.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "url": "https://www.youtube.com/watch?v=CkplyS_ufJA&t=339",
+      "title": "Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "So, the gate compares canary against a stable release directly. Pass under one and a half times the baseline. Roll back at two times",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "url": "https://www.youtube.com/watch?v=CkplyS_ufJA&t=427",
+      "title": "Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "The first version of this gate aborted a perfectly healthy release in the middle of the night.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Zero in the denominator turns the ratio into infinity and infinity is not less than two.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "The clamp men flows the baseline at half a percent",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "url": "https://www.youtube.com/watch?v=CkplyS_ufJA&t=630",
+      "title": "Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "You don't roll it out everywhere. You pick one journey",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Then 4 weeks running it in observe only mode, recording what would have fired, tuning before anything enforces.",
+          "added": "2026-12-16"
+        }
+      ]
     }
   ]
 }

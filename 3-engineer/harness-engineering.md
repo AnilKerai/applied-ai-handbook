@@ -4,7 +4,7 @@ type: concept
 created: 2026-11-15
 audience: "Engineers building agents"
 status: checked
-last_checked: 2026-12-14
+last_checked: 2026-12-16
 as_of: "November 2026"
 ---
 
@@ -78,6 +78,8 @@ Her inferential controls, such as AI code review and "LLM as judge", are "Slower
 Böckeler's split resembles two of the grader types in Anthropic's account of agent evaluations, which "typically combine three types of graders: code-based, model-based, and human".[3][6]
 Kief Morris (Thoughtworks) has been experimenting with the delivery pipeline as an *operability harness*: before reporting back, the agent also runs the pipeline stages, deploys, and runs tests on the deployed software (his own experiments).[28]
 Florian Mair (Dynatrace) demonstrates a similar loop, written as a skill: the coding agent deploys its code, tests it, observes it at runtime and makes changes based on what it sees (a vendor engineer's demo).[29]
+Diptamay Sanyal (CrowdStrike) describes a design in which a judge scores each execution of the plan and, below a tuned threshold, has the supervisor replan, generating a new task sequence for the current state rather than retrying (a composite of platforms he has built, with no results).[36][37]
+Henry Andrews of Mezmo, a vendor, shows the same control in Mezmo's open-source harness, where a quality threshold set in versioned config lets the system reject its own output and replan instead of shipping the first answer (a vendor's demo, with no results).[38][39]
 
 **What can go wrong.**
 Böckeler argues that either half alone fails: "Separately, you get either an agent that keeps repeating the same mistakes (feedback-only) or an agent that encodes rules but never finds out whether they worked (feed-forward-only)."[6]
@@ -86,6 +88,7 @@ Morris's deployment loop has its own problems: agents rarely write infrastructur
 Pointing it at production he calls aspirational, something he hasn't done and doesn't advise today for software you care about.[28]
 I recommend a computational sensor wherever one can answer the question, and an inferential one only where judgement is needed.
 I also recommend turning each repeated mistake into a guide or a computational check, using the ladder in [Working with coding agents](../4-build/working-with-coding-agents.md), section 7.
+I also recommend that when a judge rejects a step, the harness replans from the current state rather than repeating the step, and backs that loop with a hard limit from [Budgets and stopping](#budgets-and-stopping).
 
 ## Budgets and stopping
 
@@ -96,6 +99,7 @@ Give every run a machine-checkable stop condition and hard limits on turns, toke
 Lulla et al. define the agent loop as the model's repeated cycle of calling tools and acting on the results "until a stop condition ends it, such as a final response, an achieved goal, or a time limit".[7]
 Anthropic's *Building effective agents* (December 2024) notes that "it’s also common to include stopping conditions (such as a maximum number of iterations) to maintain control".[11]
 As of November 2026, Anthropic's Agent SDK docs advise: "Setting a budget is a good default for production agents."[12]
+Mark Brocato (Tonic.ai) gives cost as the reason: agents keep trying until they succeed and every attempt costs tokens, so he advises limits on turns, tokens or both.[40]
 Anthropic's SDK docs say that when the turn or spend limit is hit, the SDK returns a result "with a corresponding error subtype (error_max_turns or error_max_budget_usd)" in place of a normal finish.[12]
 
 **What can go wrong.**
@@ -136,6 +140,7 @@ As of November 2026, Anthropic's docs say that structured outputs "constrain Cla
 
 **What can go wrong.**
 OpenAI's account of JSON mode shows one trap: well-formed JSON can still miss the schema.[17]
+Darshit Pandya (Serko) reports that his team caught an agent producing a syntactically correct but semantically wrong infrastructure fix, which tagged the VPC instead of the services, and calls a Terraform plan (a preview of the infrastructure change) after every generated fix non-negotiable (one case from his own runs).[41]
 I recommend validating every structured answer where the program reads it, even when the provider constrains generation, and sending a failure back to the model for a small, fixed number of repairs.
 I also recommend treating a schema as a check of shape, not truth: pair it with the checks in [Guides and sensors](#guides-and-sensors), and read the [stop reason](#stop-reasons) first.
 
@@ -234,3 +239,9 @@ Four of the harness's decision records explain specific choices:
 [33] https://www.youtube.com/watch?v=8qaJcrhTraA&t=293 — Francisco Javier Arceo (Baseten), Keep the Harness, Own Your Inference, AI Engineer Code Summit 2026 (workshop)
 [34] https://www.youtube.com/watch?v=8qaJcrhTraA&t=1777 — Francisco Javier Arceo (Baseten), Keep the Harness, Own Your Inference, AI Engineer Code Summit 2026 (workshop)
 [35] https://www.youtube.com/watch?v=8qaJcrhTraA&t=1720 — Francisco Javier Arceo (Baseten), Keep the Harness, Own Your Inference, AI Engineer Code Summit 2026 (workshop)
+[36] https://www.youtube.com/watch?v=XmJMgY0vbpw&t=658 — Diptamay Sanyal (CrowdStrike), Universal agent frameworks at enterprise scale, PlatformCon 2026 (recording)
+[37] https://www.youtube.com/watch?v=XmJMgY0vbpw&t=132 — Diptamay Sanyal (CrowdStrike), Universal agent frameworks at enterprise scale, PlatformCon 2026 (recording)
+[38] https://www.youtube.com/watch?v=2-DDjCAnAH0&t=213 — Henry Andrews (Mezmo), Stop duct-taping AI: Building a system of context for production, PlatformCon 2026 (recording)
+[39] https://www.youtube.com/watch?v=2-DDjCAnAH0&t=469 — Henry Andrews (Mezmo), Stop duct-taping AI: Building a system of context for production, PlatformCon 2026 (recording)
+[40] https://www.youtube.com/watch?v=kRtnnN3mHd4&t=757 — Mark Brocato (Tonic.ai), The AI-native architecture: Building a 'body' for the LLM brain, PlatformCon 2026 (recording)
+[41] https://www.youtube.com/watch?v=eVid6YJtUPQ&t=990 — Darshit Pandya (Serko), Agent-in-the-loop: How platform teams scale guardrail enforcement, PlatformCon 2026 (recording)

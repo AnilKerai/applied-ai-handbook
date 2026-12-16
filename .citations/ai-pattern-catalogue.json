@@ -392,6 +392,230 @@
           "added": "2026-12-14"
         }
       ]
+    },
+    {
+      "id": 49,
+      "url": "https://www.youtube.com/watch?v=eVid6YJtUPQ&t=679",
+      "title": "Darshit Pandya (Serko), Agent-in-the-loop: How platform teams scale guardrail enforcement, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Open Policy Agent handles the deterministic question, is this resource compliant? Pass or fail. No AI, no hallucination risk. Bedrock handles the reasoning question. Why did this drift?",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "what is the remediation? The specific file change that fix it.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "url": "https://www.youtube.com/watch?v=ZVSNDWKCZIc&t=172",
+      "title": "Nik Kale (Cisco), Agentic troubleshooting: One pattern for customer-facing AI, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "this is exactly where the bounded agentic pattern fix fits.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Runbook automations run a fixed playbook against a known scenario.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "But the moment something new happens, a failure mode that no one really wrote a script for or considered before, automation will break completely.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "is something in between, right? The system will actually observe the live realtime state of your platform.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "url": "https://www.youtube.com/watch?v=XmJMgY0vbpw&t=596",
+      "title": "Diptamay Sanyal (CrowdStrike), Universal agent frameworks at enterprise scale, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "The The hardest, you know, issue I've seen in this layer",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Under load, one tenant's look up warms the cache and shifts retrieval ranking for another.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "url": "https://www.youtube.com/watch?v=XmJMgY0vbpw&t=983",
+      "title": "Diptamay Sanyal (CrowdStrike), Universal agent frameworks at enterprise scale, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "design for multi-tenancy on the day one. Namespace level isolation in your data store per tenant cache partitioning, live permission checks, not cached ones. Retrofitting this is one of the worst projects you can inherit.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "url": "https://www.youtube.com/watch?v=XmJMgY0vbpw&t=700",
+      "title": "Diptamay Sanyal (CrowdStrike), Universal agent frameworks at enterprise scale, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "every skill invocation you know, has to pass through a runtime permission check.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "If the agent's scope does not contain the skills required scope, the call is rejected by the supervisor. This is especially critical for external partner skills.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "url": "https://www.youtube.com/watch?v=XmJMgY0vbpw&t=132",
+      "title": "Diptamay Sanyal (CrowdStrike), Universal agent frameworks at enterprise scale, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "think of this as a composite. It's not a single system which is exactly this diagram, but the pattern is pretty consistent across every agent platform I built or worked at scale.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "url": "https://www.youtube.com/watch?v=GKhRC9CmQUA&t=247",
+      "title": "Joe Karlsson (env zero and CloudQuery), Let the agents deploy: Why autonomous infrastructure only works if governance is airtight, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Human approval at machine speed becomes rubber stamping. I'm I'm guilty of this.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "And the solution isn't more approvals. It's having encoded policy baked into your your platform and your deployments.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "url": "https://www.youtube.com/watch?v=c7rsWC8PBHM&t=258",
+      "title": "Abdel Sghiouar (Google), Taming agentic AI with Agent-Sandbox: How to run agent-generated code safely on Kubernetes, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "The agent sandbox is an open source Kubernetes",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "url": "https://www.youtube.com/watch?v=c7rsWC8PBHM&t=527",
+      "title": "Abdel Sghiouar (Google), Taming agentic AI with Agent-Sandbox: How to run agent-generated code safely on Kubernetes, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "the agent actually will generate some code because I prompted it to write code to print its environment variable",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "these are environment variables coming in this particular case, they're actually coming from the ephemeral execution environment. But imagine this was no sandbox. This could be actually the environmental variables coming from inside the agent's runtime itself, which could contain tokens, it could contain sensitive information",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "url": "https://www.youtube.com/watch?v=XmJMgY0vbpw&t=457",
+      "title": "Diptamay Sanyal (CrowdStrike), Universal agent frameworks at enterprise scale, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "each agent execution is essentially an actor.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "transient failures can get a restart. The restarted actor reads its execution state from a KV store. Let's talk about Aerospike here. Aerospike is an amazingly high-performance KV store, so it will tell us which step it it was on, what has completed, what was pending, and resumes from the last successful state. It It does not have to do the whole replay run. It will just restore from where it had failed.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "Persistent failures escalate to the supervisor, so which stops the actor and routes the execution to a dead letter queue.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "url": "https://www.youtube.com/watch?v=WnRgG33hb1w&t=343",
+      "title": "Sumit Kaul (Payjoy), LLM copilots for SRE: Accelerating incident response with production-safe guardrails, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "The model operates in read-only mode and no action is taken without explicit human approval.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "url": "https://www.youtube.com/watch?v=WnRgG33hb1w&t=570",
+      "title": "Sumit Kaul (Payjoy), LLM copilots for SRE: Accelerating incident response with production-safe guardrails, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Every action is proposed by Copilot must be approved by an engineer.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "For high-risk action, you can even require multiple approvals. So, there is never fully autonomous remediation by design.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "url": "https://www.youtube.com/watch?v=ZVSNDWKCZIc&t=385",
+      "title": "Nik Kale (Cisco), Agentic troubleshooting: One pattern for customer-facing AI, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "As the loop runs, it produces a structured artifact. We call this the investigation graph",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "It's actually machine readable. It's auditable. You can replay it.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "You can also hand it off to a human or you can also do that in between in one of those iterations and a human can then pick up exactly where the system left off.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "url": "https://www.youtube.com/watch?v=ZVSNDWKCZIc&t=699",
+      "title": "Nik Kale (Cisco), Agentic troubleshooting: One pattern for customer-facing AI, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "when there are no more hypothesis to refine, when it hits the iteration cap or when the confidence drops below a certain threshold and when it stops you hand it off to the investigation graph.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "the human will pick up where the system left off and there's no scenario where the system silently gives up",
+          "added": "2026-12-16"
+        }
+      ]
     }
   ]
 }

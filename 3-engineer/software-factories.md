@@ -91,8 +91,14 @@ OpenAI's Symphony turns a project board such as Linear into "a control plane for
 Factory's workstreams pause for human review at the spec, the pull request and the merge at L1, and auto-merge everything by default at L4, with the owner setting the level;[2] the bar for L4 is that "AI written changes break things less often than human ones and you can actually measure that".[2]
 AWS's fixers send their fixes "through a merge gate (build, review, security, fidelity)", without which "we wouldn't trust what our agents are building".[25]
 Stripe reports that over a thousand pull requests merged each week are completely minion-produced — human-reviewed, but containing no human-written code (its own count).[19]
+Eli Schleifer of Trunk, which sells a merge queue, explains why one sits between opened pull requests and main: two pull requests can each pass CI and still break main when both land, as when one renames a function the other still calls.[41]
+Trunk's queue tests each pull request together with those ahead of it and runs ones that don't interact in parallel lanes, and he ties the need to the volume of pull requests that agentic engineering brings (the vendor's account of its own product).[42]
 
 **Stage the release, and keep rollback close.** The Claude Code team ships new behaviour "behind a flag to Anthropic employees first", with public releases on the `latest` channel and `stable` trailing it;[24] it admits it does not "yet have circuit breakers that tighten approval when those numbers move".[24]
+Parthiban Rajasekaran (Capital One) describes the canary gate he built for releases: traffic moves through 10, 25, 50 and 100% with a bake at each step, and a sustained breach at any stage sends it back to the stable build with no person involved.[43]
+Its thresholds are relative to the stable release, passing under one and a half times its baseline and rolling back at twice it,[44] and his first version aborted a healthy release in the night because a stable release with no errors made the ratio infinite, fixed by a floor of half a percent under the baseline (his account, with no before-and-after figures).[45]
+He advises bringing such gates in on one journey first and running them in observe-only mode for about four weeks, recording what would have fired and tuning before anything enforces (his advice, with no results).[46]
+I recommend bringing in every new gate on the line the same way, merge gates included: observe-only first, tuned on what it would have blocked, as the [agent PR policy](../5-run/agent-pr-policy.md) already asks of AI reviewers in section 6.
 
 **Name an owner.** The Claude Code team's rule: "Whoever prompted the change is on the hook for it", with a weekly on-call rotation and incident reviews asking "which layer should have caught the issue".[24]
 8090's five tests for a factory end with "someone is accountable for the finished product", and its question for every factory: "when the system breaks in production, who takes the call?"[26]
@@ -178,3 +184,9 @@ Justin McCarthy, StrongDM's co-founder and CTO, whose factory rules this page ci
 [38] https://ai.engineer/code/2026/talks/justin-mccarthy — Justin McCarthy (Diffusion), Brownfield factories keep the promises you already made, AI Engineer Code Summit 2026
 [39] https://overcut.ai/blog/gartner-innovation-insight-ai-software-factories — Overcut, Gartner’s Innovation Insight: AI Software Factories (summary by a vendor named in the report)
 [40] https://yegge.ai/gastown — Steve Yegge, Gas Town project page (as of December 2026)
+[41] https://www.youtube.com/watch?v=jJB6kEv6RyQ&t=748 — Eli Schleifer (Trunk), The outer loop is the bottleneck: Shipping at the speed of AI, PlatformCon 2026 (recording)
+[42] https://www.youtube.com/watch?v=jJB6kEv6RyQ&t=801 — Eli Schleifer (Trunk), The outer loop is the bottleneck: Shipping at the speed of AI, PlatformCon 2026 (recording)
+[43] https://www.youtube.com/watch?v=CkplyS_ufJA&t=384 — Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)
+[44] https://www.youtube.com/watch?v=CkplyS_ufJA&t=339 — Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)
+[45] https://www.youtube.com/watch?v=CkplyS_ufJA&t=427 — Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)
+[46] https://www.youtube.com/watch?v=CkplyS_ufJA&t=630 — Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)

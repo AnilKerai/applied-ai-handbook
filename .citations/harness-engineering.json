@@ -596,6 +596,86 @@
           "added": "2026-12-14"
         }
       ]
+    },
+    {
+      "id": 36,
+      "url": "https://www.youtube.com/watch?v=XmJMgY0vbpw&t=658",
+      "title": "Diptamay Sanyal (CrowdStrike), Universal agent frameworks at enterprise scale, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "The judge evaluates over every or each plan execution, takes the plan, current execution state, and skill output and returns a confidence score. Below a tuned threshold, it signals the supervisor to replan, not retry, but generate a new task sequence for the current state.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "url": "https://www.youtube.com/watch?v=XmJMgY0vbpw&t=132",
+      "title": "Diptamay Sanyal (CrowdStrike), Universal agent frameworks at enterprise scale, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "think of this as a composite. It's not a single system which is exactly this diagram, but the pattern is pretty consistent across every agent platform I built or worked at scale.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "url": "https://www.youtube.com/watch?v=2-DDjCAnAH0&t=213",
+      "title": "Henry Andrews (Mezmo), Stop duct-taping AI: Building a system of context for production, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Aura, an open source agent harness from Mesmo.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "url": "https://www.youtube.com/watch?v=2-DDjCAnAH0&t=469",
+      "title": "Henry Andrews (Mezmo), Stop duct-taping AI: Building a system of context for production, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "The quality threshold, 0.80 means the system can reject its own output and replan instead of shipping the first answer.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "A guardrail you version and review like any other config value.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "url": "https://www.youtube.com/watch?v=kRtnnN3mHd4&t=757",
+      "title": "Mark Brocato (Tonic.ai), The AI-native architecture: Building a 'body' for the LLM brain, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "as they try things and fail and and react and ultimately succeed, each of those attempts costs money.",
+          "added": "2026-12-16"
+        },
+        {
+          "text": "if you're going to keep cost under control, you need to enforce limits on turns or tokens or both. Otherwise, uh, you will have success with agents, but you'll have very expensive success.",
+          "added": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "url": "https://www.youtube.com/watch?v=eVid6YJtUPQ&t=990",
+      "title": "Darshit Pandya (Serko), Agent-in-the-loop: How platform teams scale guardrail enforcement, PlatformCon 2026 (recording)",
+      "accessed": "2026-12-16",
+      "quotes": [
+        {
+          "text": "Validate AI output before acting on it. We caught the agent generating a syntactically correct but semantically wrong fix. It tagged the VPC instead of the services. Terraform plan validation after every generation fix. Non-negotiable.",
+          "added": "2026-12-16"
+        }
+      ]
     }
   ]
 }

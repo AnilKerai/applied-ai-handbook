@@ -4,7 +4,7 @@ type: catalogue
 created: 2026-11-14
 audience: Engineers and architects designing AI features
 status: checked
-last_checked: 2026-12-14
+last_checked: 2026-12-16
 as_of: "November 2026"
 ---
 
@@ -35,6 +35,7 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
   - Heidi Porter (Moyer Group AI) chooses per task. In Syngenta's case the LLM is "the interface, the router, and the explainer, not the agronomist".[1]
   - Luis Quintanilla (Microsoft) made a film's parts with AI and joined them in code: "So there's no AI at that point to produce the film."[2]
   - Karan Vaidya, Composio's co-founder and chief technology officer, says its pattern-based security agents still use an LLM because many attack patterns aren't deterministic, while anything deterministic becomes code (his account of Composio's monitoring agents).[44]
+  - Darshit Pandya (Serko) keeps the two apart in his blueprint for policy drift: Open Policy Agent decides whether each deployed resource complies, and a model only explains why it drifted and drafts the fix (a practitioner's blueprint, with no results measured).[49]
 
 ### 2. A decision model in front of the LLM
 
@@ -56,6 +57,7 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
 - **Seen at:**
   - In UiPath's fraud demo, a decision model found too little evidence and handed off to an agent that called a bank API, before human review.[9]
   - In Porter's menu, an agent is "constrained and bounded by your cost or time".[1] In Shweta Iyer's (Microsoft) workflow it is "just the middle part".[10]
+  - Nik Kale (Cisco) says runbook automation, a fixed playbook for known scenarios, breaks on any failure mode nobody scripted, and uses a bounded loop over the system's live state for those (his design pattern).[50]
 
 ### 4. Learn, then hand off
 
@@ -87,7 +89,7 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
 - **Problem:** A model answering from memory or a stale copy gives fluent, wrong answers.[1]
 - **Pattern:** At runtime, fetch the facts from the systems of record, give the model only that evidence, and show the sources. Fix data quality first; everything downstream inherits it.
 - **Use when:** answers depend on changing or business-owned facts. **Avoid when:** the task only transforms text the user supplies.
-- **Pitfalls:** stale data fails quietly;[1] pasting manuals into prompts instead of serving them through tools.
+- **Pitfalls:** stale data fails quietly;[1] pasting manuals into prompts instead of serving them through tools; in a multi-tenant product, caches shared across customers: Diptamay Sanyal (CrowdStrike) has seen one tenant's lookups warm a shared embedding cache and shift another tenant's retrieval ranking under load, and advises partitioning per tenant from day one.[51][52]
 - **Seen at:**
   - Porter: "you need to ground it in your data at runtime". In a defect-line study she cited, the LLM got only the evidence, "Not the whole knowledge base".[1]
   - Newer evidence: in one single-author preprint, knowledge served through lookup tools beat the same text pasted into the prompt on all four models (68.4% against 23.8% on hard tasks for one), though pasting still helped three of them.[15]
@@ -135,6 +137,7 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
     Nick Kuhn's (VMware Tanzu) abstract binds agents to tools through a governed MCP gateway.[21]
     In his talk he describes the gateway as handling authentication, logging and metrics in front of the tool servers, but his lab demo showed only a tool call routed through it, not a limit enforced.[42][43]
   - Newer evidence: Claude Code hooks can now fail closed.[22]
+  - Sanyal's design checks permissions on every call, live rather than cached: an agent may use a tool or skill only if its scope contains the skill's required scope, or the supervisor rejects the call, which he calls especially critical for partners' skills (a composite of platforms he has built).[53][52][54]
 
 ### 10. The execution dial, with staged actions
 
@@ -144,6 +147,7 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
 - **Pitfalls:** approval on everything; thresholds never re-tuned.
 - **Seen at:**
   - Porter's dial ends by reserving full automation for actions that are cheap to undo.[1]
+  - Joe Karlsson (env zero and CloudQuery) says human approval at machine speed becomes rubber-stamping, admits doing it himself, and argues for policy encoded in the platform instead of more approvals (a vendor's view).[55]
   - Gerald Versluis (Microsoft): "So every tool stages an action. It doesn't touch the UI itself." Tools act through the app's own code, and removals asked the user to confirm first.[23]
   - Yvonne Carlson (ExploreGod) calls for approval before anything destructive (abstract only).[24] Glean tunes decision thresholds per deployment.[3]
   - Vinoth Govindarajan (OpenAI) treats an approval as scoped to its actor, session, tool, arguments, lifetime and outcome; when one expires, the system should record that and move on, not keep retrying.[37]
@@ -157,6 +161,7 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
 - **Seen at:**
   - Justin Yoo (Microsoft) separates the permission to run, on the approval side, from the permission to reach, on the boundary side. His sandbox saw only a proxied token.[25]
   - Paul Yuknewicz (Microsoft): "I'm actually going to sandbox the tool because the tool is dangerous."[26]
+  - In a demo of Agent Sandbox, an open-source Kubernetes project, Abdel Sghiouar (Google) had an agent write code that printed its environment variables: run in a short-lived sandbox, it printed the sandbox's, not the agent runtime's, which he says could hold tokens (a vendor's demo).[56][57]
   - Newer evidence qualifies this: Matthew Green describes OpenAI's sandboxed agents passing instructions through a shared package cache,[27] and a Claude Code release fixed a sandbox bypass.[28]
 
 ## D. Reliability
@@ -169,6 +174,7 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
 - **Pitfalls:** clock reads or new GUIDs in the orchestrator;[29] assuming capable means recoverable: "an agent can become more capable while becoming less recoverable."[30]
 - **Seen at:**
   - Cecil Phillip (Temporal): "AI systems are really just distributed systems in disguise." His demo agent recovered after its ride service restarted.[29]
+  - Sanyal builds it another way: each agent run is one supervised actor, and after a transient failure the restarted actor reads its step state from a key-value store and resumes from the last successful step instead of replaying the run, with persistent failures sent to a dead-letter queue (a composite of platforms he has built).[58][54]
   - Tanmay Sah: "A timeout tells us that the response didn't arrive, not that the operation failed." In the UndoBench trials he ran with Dolly Sah, naive retries produced duplicate effects in 54% of the relevant trials.[30]
   - Govindarajan says every boundary, such as a tool call or a run, needs an ending (success, failure, timeout or max attempts), backed by a lease, a watchdog and an interrupt.[37]
 
@@ -202,7 +208,10 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
 - **Pitfalls:** promoting the agent wholesale; ops queries nobody audits; agents split by surface with nothing correlating across surfaces, which miss what shows only in aggregate.[46]
 - **Seen at:**
   - Meta's ladder runs L1 investigate, L2 draft with approval, L3 low-criticality work alone. Its test is how costly a mistake would be and how easy it would be to catch.[31]
+  - Sumit Kaul (Payjoy) designs his incident copilot to stop at investigating and proposing: the model works read-only, an engineer approves every action it proposes, high-risk actions can require several approvals, and it never remediates on its own (a design, with no reported results).[59][60]
   - Microsoft's SRE Agent shows its queries: "it's good to look at those queries and second guess the agent".[14]
+  - Kale's troubleshooting agent writes an investigation graph as it runs, with typed nodes for the problem, hypotheses, evidence, rejected hypotheses and root causes; he calls it auditable and replayable, and a person can take it over when the agent stops or between iterations (his design, shown on one walk-through with no accuracy figures).[61][62]
+    My reading: the evidence in the graph can be checked against tool output, but the hypotheses and links are model output, so it is a debugging and hand-over record, not proof.
   - Vaidya advises the opposite split, one agent per surface, such as a log source, so that attention isn't divided.[47]
     At Composio, parent agents combine what child agents find, and pattern agents each watch one attack pattern across surfaces; he allows there may be better designs (Composio's account).[48][46]
     In my reading, Composio moves the glue into agents rather than the person on call, and neither account compares the two splits.
@@ -289,3 +298,17 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
 [46] https://www.youtube.com/watch?v=UexsaUJzmjg&t=953 — Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026
 [47] https://www.youtube.com/watch?v=UexsaUJzmjg&t=254 — Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026
 [48] https://www.youtube.com/watch?v=UexsaUJzmjg&t=920 — Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026
+[49] https://www.youtube.com/watch?v=eVid6YJtUPQ&t=679 — Darshit Pandya (Serko), Agent-in-the-loop: How platform teams scale guardrail enforcement, PlatformCon 2026 (recording)
+[50] https://www.youtube.com/watch?v=ZVSNDWKCZIc&t=172 — Nik Kale (Cisco), Agentic troubleshooting: One pattern for customer-facing AI, PlatformCon 2026 (recording)
+[51] https://www.youtube.com/watch?v=XmJMgY0vbpw&t=596 — Diptamay Sanyal (CrowdStrike), Universal agent frameworks at enterprise scale, PlatformCon 2026 (recording)
+[52] https://www.youtube.com/watch?v=XmJMgY0vbpw&t=983 — Diptamay Sanyal (CrowdStrike), Universal agent frameworks at enterprise scale, PlatformCon 2026 (recording)
+[53] https://www.youtube.com/watch?v=XmJMgY0vbpw&t=700 — Diptamay Sanyal (CrowdStrike), Universal agent frameworks at enterprise scale, PlatformCon 2026 (recording)
+[54] https://www.youtube.com/watch?v=XmJMgY0vbpw&t=132 — Diptamay Sanyal (CrowdStrike), Universal agent frameworks at enterprise scale, PlatformCon 2026 (recording)
+[55] https://www.youtube.com/watch?v=GKhRC9CmQUA&t=247 — Joe Karlsson (env zero and CloudQuery), Let the agents deploy: Why autonomous infrastructure only works if governance is airtight, PlatformCon 2026 (recording)
+[56] https://www.youtube.com/watch?v=c7rsWC8PBHM&t=258 — Abdel Sghiouar (Google), Taming agentic AI with Agent-Sandbox: How to run agent-generated code safely on Kubernetes, PlatformCon 2026 (recording)
+[57] https://www.youtube.com/watch?v=c7rsWC8PBHM&t=527 — Abdel Sghiouar (Google), Taming agentic AI with Agent-Sandbox: How to run agent-generated code safely on Kubernetes, PlatformCon 2026 (recording)
+[58] https://www.youtube.com/watch?v=XmJMgY0vbpw&t=457 — Diptamay Sanyal (CrowdStrike), Universal agent frameworks at enterprise scale, PlatformCon 2026 (recording)
+[59] https://www.youtube.com/watch?v=WnRgG33hb1w&t=343 — Sumit Kaul (Payjoy), LLM copilots for SRE: Accelerating incident response with production-safe guardrails, PlatformCon 2026 (recording)
+[60] https://www.youtube.com/watch?v=WnRgG33hb1w&t=570 — Sumit Kaul (Payjoy), LLM copilots for SRE: Accelerating incident response with production-safe guardrails, PlatformCon 2026 (recording)
+[61] https://www.youtube.com/watch?v=ZVSNDWKCZIc&t=385 — Nik Kale (Cisco), Agentic troubleshooting: One pattern for customer-facing AI, PlatformCon 2026 (recording)
+[62] https://www.youtube.com/watch?v=ZVSNDWKCZIc&t=699 — Nik Kale (Cisco), Agentic troubleshooting: One pattern for customer-facing AI, PlatformCon 2026 (recording)
