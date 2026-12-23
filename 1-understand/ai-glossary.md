@@ -4,7 +4,7 @@ type: glossary
 created: 2026-11-14
 audience: anyone at work, technical or not
 status: checked
-last_checked: 2026-12-16
+last_checked: 2026-12-23
 as_of: "November 2026"
 ---
 
@@ -54,6 +54,10 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 **Change fail rate (change failure rate)**
 - DORA's measure of how often deployments go wrong: "The ratio of deployments that require immediate intervention following a deployment", typically a rollback or a hotfix.[63] It is one of DORA's two measures of instability, which it sets beside its measures of throughput.[63]
 - *Why it matters:* DORA finds that speed and stability are not trade-offs: for most teams its measures are correlated.[63] I'd track it for agent-written changes beside human ones, so that faster delivery can't hide more failures. See the [AI metrics scorecard](../5-run/ai-metrics-scorecard.md).
+
+**Chunking**
+- Splitting documents into smaller pieces, called chunks, that a retrieval system (see **RAG (retrieval)**, below) indexes and returns piece by piece.[110] Microsoft's documentation for Azure AI Search says that "Partitioning large documents into smaller chunks can help you stay under the maximum token input limits of chat completion and embedding models", and describes splitting by a fixed size, by a document's own structure such as its sections, or into units of meaning.[110]
+- *Why it matters:* Lan Chu (Rabobank) calls chunking very easy to implement but very difficult to get right.[111] Her hot take is not to chunk if you don't have to: a document of maybe a couple of thousand tokens may not need it; otherwise she advises trying section chunking first, which did best on her own data, though she says it won't always work for others.[111] See pattern 9 in the [AI pattern catalogue](../4-build/ai-pattern-catalogue.md#9-retrieval-over-documents-parse-well-chunk-simply-score-recency).
 
 **Cognitive surrender**
 - Steven Shaw and Gideon Nave's (Wharton) term for "adopting AI outputs with minimal scrutiny, overriding intuition (System 1) and deliberation (System 2)", which their theory predicts.[64] In their three preregistered experiments, with 1,372 participants, accuracy rose when the AI they consulted was right and fell when it was wrong (an SSRN working paper).[64]
@@ -153,7 +157,7 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 
 **Guardrail**
 - A limit that stops an AI system doing something it should not, such as an approval step, an automatic check, a permission or a spending cap.[8]
-- *Why it matters:* only limits built into the system reliably hold; Porter warns that a rule written in a prompt is not guaranteed to be enforced.[8] See pattern 9 in the [AI pattern catalogue](../4-build/ai-pattern-catalogue.md#9-guardrails-outside-the-agents-reach).
+- *Why it matters:* only limits built into the system reliably hold; Porter warns that a rule written in a prompt is not guaranteed to be enforced.[8] See pattern 10 in the [AI pattern catalogue](../4-build/ai-pattern-catalogue.md#10-guardrails-outside-the-agents-reach).
 
 ## H
 
@@ -288,7 +292,7 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 **Sandbox**
 - A sealed-off space, such as a cloned copy of the code, where an AI agent can work without reaching our real systems, files or passwords, so that its mistakes stay contained; outbound network access has to be limited separately.[24]
   For code an agent wrote or downloaded, a plain container is a weaker seal than gVisor, which moves the system interfaces normally provided by the host's kernel into a separate application kernel for each sandbox,[107] or Kata Containers, which runs containers in lightweight virtual machines, using hardware virtualisation as a second layer of defence,[108] though gVisor's documentation adds that a sandbox is not a substitute for a secure architecture.[109]
-- *Why it matters:* approving what an agent may run does not limit what it can reach; Justin Yoo (Microsoft) treats these as separate permissions, one an approval and the other a boundary.[24] See pattern 11 in the [AI pattern catalogue](../4-build/ai-pattern-catalogue.md#11-sandbox-with-default-deny-network-and-proxied-credentials).
+- *Why it matters:* approving what an agent may run does not limit what it can reach; Justin Yoo (Microsoft) treats these as separate permissions, one an approval and the other a boundary.[24] See pattern 12 in the [AI pattern catalogue](../4-build/ai-pattern-catalogue.md#12-sandbox-with-default-deny-network-and-proxied-credentials).
 
 **Semantic layer**
 - A shared set of agreed business definitions, such as what counts as revenue or an active customer, which turns questions into correct database queries.[25]
@@ -456,3 +460,5 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 [107] https://gvisor.dev/docs — gVisor, What is gVisor? (gVisor documentation)
 [108] https://katacontainers.io — Kata Containers, About Kata Containers (katacontainers.io)
 [109] https://gvisor.dev/docs/architecture_guide/security — gVisor, Security Model (gVisor documentation)
+[110] https://learn.microsoft.com/en-us/azure/search/vector-search-how-to-chunk-documents — Microsoft, Chunk large documents for RAG and vector search in Foundry IQ (Azure AI Search) (Microsoft Learn documentation)
+[111] https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals — Lan Chu (Rabobank), Reliable Retrieval for Production AI Systems, QCon London 2026 (InfoQ presentation and transcript)

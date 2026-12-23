@@ -736,6 +736,66 @@
           "added": "2026-12-16"
         }
       ]
+    },
+    {
+      "id": 47,
+      "url": "https://www.youtube.com/watch?v=5jxA7FRxFso&t=430",
+      "title": "Arundeep Nagaraj and Dan Kiuna (AWS), Build Your First Kiro Crew App, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "And our own repo runs this. Um we have like a series of labels.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "Uh but it flows through different stages and different labels. Um as soon as an issue lands, you know, it gets into the needs triage. Um and if if a human is needed, it gets into it. If not, crew goes ahead and autonomously works on that issue.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "url": "https://www.youtube.com/watch?v=bQp756z71R0&t=2675",
+      "title": "Alex Lebedev (PostHog), Our Agents Shipped 6,000 PRs. Now They Build Features, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "we have a stomp hog that an agent for approving simple enough PRs where the person who created the PR has a good history with this part of the codebase.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "So in the end, we got a proper self-driving PR where that was created without any human interaction. And it was kind of good, but we stopped it on the prompt level and on the sandbox restrictions level because A, it's kind of scary.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "url": "https://www.youtube.com/watch?v=bQp756z71R0&t=2592",
+      "title": "Alex Lebedev (PostHog), Our Agents Shipped 6,000 PRs. Now They Build Features, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "And yeah, without memory, it all kind of doesn't make any sense because then you just spend way too much money on repeating the same errors.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "url": "https://www.youtube.com/watch?v=bQp756z71R0&t=3162",
+      "title": "Alex Lebedev (PostHog), Our Agents Shipped 6,000 PRs. Now They Build Features, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "We use lots of sandboxes on model, yeah, that are long living, yeah, and it's just markdown files, basically.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "But in general, just lots of markdown files.",
+          "added": "2026-12-23"
+        }
+      ]
     }
   ]
 }

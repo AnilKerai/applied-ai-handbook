@@ -4,7 +4,7 @@ type: catalogue
 created: 2026-11-14
 audience: Engineers and architects designing AI features
 status: checked
-last_checked: 2026-12-16
+last_checked: 2026-12-23
 as_of: "November 2026"
 ---
 
@@ -58,6 +58,8 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
   - In UiPath's fraud demo, a decision model found too little evidence and handed off to an agent that called a bank API, before human review.[9]
   - In Porter's menu, an agent is "constrained and bounded by your cost or time".[1] In Shweta Iyer's (Microsoft) workflow it is "just the middle part".[10]
   - Nik Kale (Cisco) says runbook automation, a fixed playbook for known scenarios, breaks on any failure mode nobody scripted, and proposes a bounded loop over the system's live state for those (his design pattern).[50]
+  - Olga Mirensky's (Ping Identity) team put a token budget on each run of its diagnostic agent for end-to-end test failures, and limits on its turns and tool calls, before any business logic went in.[63]
+    A demo build she made to illustrate her design principles, not the system her team runs, is a staged graph workflow whose tools are all defined in the agent, with no open-ended shell.[64][65]
 
 ### 4. Learn, then hand off
 
@@ -122,9 +124,21 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
   - AeroCore checks aircraft photos against work orders each morning. Taillie cut the prompt to "Compare and flag." and reports cancelling that month's reconciliation meeting.[13]
   - Stanford's navigator answers yes, maybe or no against the institution's rubric. Stanford reports physicians agreeing with 97% of its "no" answers.[1]
 
+### 9. Retrieval over documents: parse well, chunk simply, score recency
+
+- **Problem:** Retrieval over a collection of documents can go wrong before the model answers: flattening a document into text loses its structure, and a search can return relevant but outdated documents.[66]
+- **Pattern:** Parse documents so that their structure survives, with a vision model reading images and infographics beside ordinary text recognition (OCR) for the text. Avoid [chunking](../1-understand/ai-glossary.md) where you can, since a short document can go whole; otherwise test the simplest splits on your own documents, starting with their own sections. Score each document's recency alongside its match to the query rather than cutting off by date, and keep a hard freshness limit for the facts that decisions rest on (section 3 of [Running AI in production](../5-run/ai-in-production-runbook.md#3-ongoing-quality)).
+- **Use when:** answers come from a collection of documents, such as PDFs and slide decks. **Avoid when:** the facts live in systems of record or structured data (cards 6 and 7).
+- **Pitfalls:** treating parsing as plain text extraction; one chunking technique sold as the best for every case; a hard date cut-off on search.[66]
+- **Seen at** (one practitioner's own benchmarks; their size and grading are not given):
+  - Lan Chu (Rabobank) calls document parsing the step where a retrieval ([RAG](../1-understand/ai-glossary.md)) application is won or lost.[66] On her benchmark of document-processing tools, an extraction that pairs a vision language model with ordinary OCR raised her research assistant's retrieval accuracy from 72% to 90%.[66]
+  - On chunking, Chu says: "This might be my hot take, but please don't chunk if you don't have to."[66] A document of maybe a couple of thousand tokens is, she says, still within the model's good performance range, and then maybe it needn't be chunked.[66] Where chunking is needed, she advises trying section chunking first: it scored 93% on her data, which she says doesn't mean it will always work for others.[66]
+  - On recency, a query about Mexico's monetary policy for 2026 brought back relevant documents from 2020 and 2021.[66] A date filter needs a cut-off that can miss the right document written the day before it, so Chu adds a recency score instead: each document's timestamp becomes a time vector, combined with the text embedding, so recent documents get a boost and very old ones a penalty, and different topics need different decay curves (her design, unmeasured).[66]
+    She keeps old documents, partly because people ask about trends over the past five years, and says the approach isn't a perfect solution yet but is "already much better than how it was before".[66]
+
 ## C. Control and safety
 
-### 9. Guardrails outside the agent's reach
+### 10. Guardrails outside the agent's reach
 
 - **Problem:** Rules in prompts and instruction files are only suggestions.[20]
 - **Pattern:** Enforce limits where the agent can't edit or argue with them: a gateway in front of models and tools, types and compile-time checks, and CI gates or hooks that fail closed. Prompts are for guidance.
@@ -139,7 +153,7 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
   - Newer evidence: Claude Code hooks can now fail closed.[22]
   - Sanyal's design checks permissions on every skill call, live rather than cached: an agent may call a skill only if its scope contains the skill's required scope, or the supervisor rejects the call, which he calls especially critical for partners' skills (a composite of agent platforms he has built or worked on).[53][52][54]
 
-### 10. The execution dial, with staged actions
+### 11. The execution dial, with staged actions
 
 - **Problem:** Approval everywhere breeds rubber-stamping; no approval lets wrong actions through.[1]
 - **Pattern:** Per kind of action, decide who acts by what a mistake costs and whether it can be undone: a person approves; the system acts above a threshold and escalates the rest; it acts with an undo window; or it automates outright. Where a person approves, tools stage the action for them to confirm.
@@ -149,10 +163,11 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
   - Porter's dial ends by reserving full automation for actions that are cheap to undo.[1]
   - Joe Karlsson (env zero and CloudQuery) says human approval at machine speed becomes rubber-stamping, admits doing it himself, and argues for policy encoded in the platform instead of more approvals (a vendor's view).[55]
   - Gerald Versluis (Microsoft): "So every tool stages an action. It doesn't touch the UI itself." Tools act through the app's own code, and removals asked the user to confirm first.[23]
-  - Yvonne Carlson (ExploreGod) calls for approval before anything destructive (abstract only).[24] Glean tunes decision thresholds per deployment.[3]
+  - Yvonne Carlson (ExploreGod) calls for approval before anything destructive, irreversible or costly.[24][67] Glean tunes decision thresholds per deployment.[3]
   - Vinoth Govindarajan (OpenAI) treats an approval as scoped to its actor, session, tool, arguments, lifetime and outcome; when one expires, the system should record that and move on, not keep retrying.[37]
+  - In Chu's system a router picks the tools for each query, including a live-data API, and the model fills in the call's arguments; on vague queries it often guessed them, so when it isn't clear about the next step, her system now asks the user to validate and confirm them.[66] She calls it very simple but really reliable (one practitioner's fix, with no figures).[66]
 
-### 11. Sandbox with default-deny network and proxied credentials
+### 12. Sandbox with default-deny network and proxied credentials
 
 - **Problem:** Approving a command doesn't limit what it can reach.[25]
 - **Pattern:** Run the agent, or its dangerous tools, isolated with egress blocked and no standing identity. Proxy credentials in from outside, open one path at a time after watching denials, and return changes as a reviewed diff.
@@ -166,7 +181,7 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
 
 ## D. Reliability
 
-### 12. Durable runs, retry-safe actions and tested undo
+### 13. Durable runs, retry-safe actions and tested undo
 
 - **Problem:** Long runs crash, blind retries repeat actions, and git revert can't undo API calls, config or data writes.[30]
 - **Pattern:** Run long work as a durable workflow: deterministic orchestration, with each LLM or tool call a retriable, time-limited activity, so it resumes after a crash. Give side-effecting actions idempotency keys and check for a commit before retrying. Record the prior state and test each undo outside production.
@@ -178,7 +193,7 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
   - Tanmay Sah: "A timeout tells us that the response didn't arrive, not that the operation failed." In the UndoBench trials he ran with Dolly Sah, naive retries produced duplicate effects in 54% of the relevant trials.[30]
   - Govindarajan says every boundary, such as a tool call or a run, needs an ending (success, failure, timeout or max attempts), backed by a lease, a watchdog and an interrupt.[37]
 
-### 13. The trace ID on the business record
+### 14. The trace ID on the business record
 
 - **Problem:** An agent's success response doesn't mean the business request succeeded.[10]
 - **Pattern:** Carry one trace context through the request, store its ID on the business record and return it to the caller. Commit agent output and status in one transaction with an explicit final status.
@@ -189,7 +204,7 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
 
 ## E. Delivery
 
-### 14. The agent inside existing tools
+### 15. The agent inside existing tools
 
 - **Problem:** A separate AI app with its own login holds back adoption.[13]
 - **Pattern:** Put the agent where people already work, such as chat, the existing app or the phone, and let it act through the app's own features. Build it with the people who will use it.
@@ -200,7 +215,7 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
   - Versluis' tools reuse the app's own view models and services.[23] Meta pushes digests with one-tap phone approvals.[31]
   - Harvey: "if a person can click it, an agent can call it."[7]
 
-### 15. One agent per on-call rotation, with an autonomy ladder
+### 16. One agent per on-call rotation, with an autonomy ladder
 
 - **Problem:** Separate bots each keep their own context, so the person on call becomes the glue.[31]
 - **Pattern:** Give each rotation one agent teammate with one loop across signals, its own identity and the team's memory. It investigates, then drafts fixes for approval, then clears low-criticality work alone, and is promoted one kind of action at a time, on its track record.
@@ -216,7 +231,7 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
     At Composio, parent agents combine what child agents find, and pattern agents each watch one attack pattern across surfaces; he allows there may be better designs (Composio's account).[48][46]
     In my reading, Composio moves the glue into agents rather than the person on call, and neither account compares the two splits.
 
-### 16. Branchable infrastructure for agents
+### 17. Branchable infrastructure for agents
 
 - **Problem:** Agents experimenting on shared production state are risky, and approving each experiment slows them down.[32]
 - **Pattern:** Give the database, files, sandbox, conversation and memory copy-on-write branches. Agents then test hypotheses in parallel on isolated copies and bring back verified findings, not theories.
@@ -225,7 +240,7 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
 - **Seen at:**
   - Ankit Mathur (Databricks): "we think that your infrastructure needs to be branchable." His agents test rival theories of a security incident on isolated copies.[32]
 
-### 17. Check the spec first: the LLM translates, a solver checks
+### 18. Check the spec first: the LLM translates, a solver checks
 
 - **Problem:** Specs hide ambiguities, conflicts and gaps that become wrong code.[33]
 - **Pattern:** Before coding, an LLM translates the requirements into logic and an SMT solver checks for conflicts and gaps; sampled translations expose ambiguity. A person resolves the rest, or the agent abstains.
@@ -235,7 +250,7 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
   - Rajath Kotyal (AWS): "The LLM translates the solver checks and the human decides." His example was two order rules, fine alone, that conflict together.[33]
   - Newer evidence: DeepMind reports agents proving code in Lean against human-approved specs, with a checker gating every proof (its claims).[34]
 
-### 18. Memory as proposals, consolidated offline
+### 19. Memory as proposals, consolidated offline
 
 - **Problem:** Freely written agent memory piles up noise, conflicts and stale facts that later sessions trust.[32][35]
 - **Pattern:** Treat what an agent learns as a proposal. Score memories on whether they helped, consolidate them offline (*dreaming*), route changes to instruction files through review, and keep one writer per shared page.
@@ -243,6 +258,7 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
 - **Pitfalls:** indiscriminate notes; self-edits that make the agent harder to recover.[30]
 - **Seen at:**
   - Mathur: agents propose memories on a branch that merges back only when needed, since a memory may not generalise, and a job "dreams overnight" to flag conflicts.[32]
+  - In Charlie Meyer's (Cognition) Slack channel, a pass he calls *memory and dreaming* goes back over the channel's work on occasion, at the end of the day, may link related threads, and consolidates the shared memory store so that it doesn't bloat and stays easy to search; his agents add to that store directly (a vendor engineer's own setup, nothing measured).[68]
   - Meta scores and retires memory: "Teach it once, the next on call gets it."[31]
   - Newer evidence (vendor claims): Anthropic saw 41 of 57 facts survive with several writers per page, and all 57 with one.[35] GitHub's Copilot dreaming proposes changes to checked-in skills and instructions as pull requests.[36]
 
@@ -312,3 +328,9 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
 [60] https://www.youtube.com/watch?v=WnRgG33hb1w&t=570 — Sumit Kaul (Payjoy), LLM copilots for SRE: Accelerating incident response with production-safe guardrails, PlatformCon 2026 (recording)
 [61] https://www.youtube.com/watch?v=ZVSNDWKCZIc&t=385 — Nik Kale (Cisco), Agentic troubleshooting: One pattern for customer-facing AI, PlatformCon 2026 (recording)
 [62] https://www.youtube.com/watch?v=ZVSNDWKCZIc&t=699 — Nik Kale (Cisco), Agentic troubleshooting: One pattern for customer-facing AI, PlatformCon 2026 (recording)
+[63] https://www.youtube.com/watch?v=-nKvm1kA8nU&t=666 — Olga Mirensky (Ping Identity), How to build diagnostic AI agents you can trust, Platform Engineering channel (recording)
+[64] https://www.youtube.com/watch?v=-nKvm1kA8nU&t=724 — Olga Mirensky (Ping Identity), How to build diagnostic AI agents you can trust, Platform Engineering channel (recording)
+[65] https://www.youtube.com/watch?v=-nKvm1kA8nU&t=819 — Olga Mirensky (Ping Identity), How to build diagnostic AI agents you can trust, Platform Engineering channel (recording)
+[66] https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals — Lan Chu (Rabobank), Reliable Retrieval for Production AI Systems, QCon London 2026 (InfoQ presentation and transcript)
+[67] https://www.youtube.com/watch?v=umbGIDc0LRI&t=599 — Yvonne Carlson (ExploreGod), The Agent Needs a Leash, Not Just a Brain, Midwest AI Summit 2026 (recording)
+[68] https://www.youtube.com/watch?v=G5HSZdJKzCQ&t=605 — Charlie Meyer and Giovanni D'Antonio (Cognition), Do it All with Devin, AI Engineer Code Summit 2026 (workshop)

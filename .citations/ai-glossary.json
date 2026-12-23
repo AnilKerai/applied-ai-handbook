@@ -1534,6 +1534,58 @@
           "added": "2026-12-16"
         }
       ]
+    },
+    {
+      "id": 110,
+      "url": "https://learn.microsoft.com/en-us/azure/search/vector-search-how-to-chunk-documents",
+      "title": "Microsoft, Chunk large documents for RAG and vector search in Foundry IQ (Azure AI Search) (Microsoft Learn documentation)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "Partitioning large documents into smaller chunks can help you stay under the maximum token input limits of chat completion and embedding models.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "Define a fixed size that's sufficient for semantically meaningful paragraphs",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "Embedded markup, like HTML or Markdown, have heading syntax that can be used to chunk data by sections.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "Break content into meaningful units that preserve context and semantic relationships across sentences and paragraphs.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "Foundry IQ (Azure AI Search) has built-in solutions for chunking content, and also for vectorizing chunked content if you're using vector search.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "If you have large documents, insert a chunking step into indexing and query workflows that breaks up large text.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "url": "https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals",
+      "title": "Lan Chu (Rabobank), Reliable Retrieval for Production AI Systems, QCon London 2026 (InfoQ presentation and transcript)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "The thing about chunking is that it is very easy to implement, but very difficult to get it right.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "This might be my hot take, but please don't chunk if you don't have to. If your document is small enough, maybe a couple thousand tokens, it is still within the good performance range of the LLM, and at that level, cost is not really your concern yet, then maybe you don't need to chunk, and save yourself a headache. If you do chunk, try with structured chunking first and see how it performs.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "I see the strongest performance with section chunkings, and you see a clear margin of 93% accuracy as compared to other configurations. For my case, the structured chunking works really well, but it doesn't mean that it will always work for you.",
+          "added": "2026-12-23"
+        }
+      ]
     }
   ]
 }

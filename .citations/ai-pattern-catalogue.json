@@ -616,6 +616,194 @@
           "added": "2026-12-16"
         }
       ]
+    },
+    {
+      "id": 63,
+      "url": "https://www.youtube.com/watch?v=-nKvm1kA8nU&t=666",
+      "title": "Olga Mirensky (Ping Identity), How to build diagnostic AI agents you can trust, Platform Engineering channel (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "before any business logic landed in this in the system, what we did is the guardrails and limits on every single layer.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "There is a token budgets on the entire run. There is limits on how many turns LLM can take. There is limits on how certain tools, how many times certain tools can be called.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "url": "https://www.youtube.com/watch?v=-nKvm1kA8nU&t=724",
+      "title": "Olga Mirensky (Ping Identity), How to build diagnostic AI agents you can trust, Platform Engineering channel (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "now we don't have demo here, but I I did build something that is uh kind of demonstrate some principles. It's not the system that we obviously run internally",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "url": "https://www.youtube.com/watch?v=-nKvm1kA8nU&t=819",
+      "title": "Olga Mirensky (Ping Identity), How to build diagnostic AI agents you can trust, Platform Engineering channel (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "And the the core agent is a graph, the graph workflow, which is the concept that provided by the framework. We define the stages of the workflow that needs to happen.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "The tools are all defined in the in the agent. It's not uh like there is no unbound bash, there is no free form improvisation.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "url": "https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals",
+      "title": "Lan Chu (Rabobank), Reliable Retrieval for Production AI Systems, QCon London 2026 (InfoQ presentation and transcript)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "Document parsing is not sexy as building an agent running on the internet, but this is where you can lose or win with your RAG application.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "The moment you flatten the document, you lose the structure of the document.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "This is what I received, a very relevant but outdated document.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "The idea is that you can combine traditional OCR with vision language model reasoning.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "I do the benchmarking on the performance of different document processing tools on my retrieval accuracy. As you can see here, I was able to improve my retrieval accuracy from 72% until 90%, so almost more than 16% improvement by just using the agentic document extraction approach.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "If someone is telling you that this is the best technique for all of the use cases, then maybe you should take that with a grain of salt.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "This might be my hot take, but please don't chunk if you don't have to. If your document is small enough, maybe a couple thousand tokens, it is still within the good performance range of the LLM, and at that level, cost is not really your concern yet, then maybe you don't need to chunk, and save yourself a headache. If you do chunk, try with structured chunking first and see how it performs.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "I see the strongest performance with section chunkings, and you see a clear margin of 93% accuracy as compared to other configurations. For my case, the structured chunking works really well, but it doesn't mean that it will always work for you.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "This adds another problem because you need to introduce a cutoff date. It could be the case that the right documents were written one day before your cutoff date and you will miss this completely. A more elegant approach is to add the recency score with your documents.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "The more recent documents, the more boosting it should receive.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "At some point, when the document is so old, you want to give it a penalty because you don't want it to be returned.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "at the time of indexing, you do not just convert the document into the vector, you also convert the timestamp of the document into a temporal vector using sine, cosine functions.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "You combine these two vectors and you search through your vector database.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "I do not say that it is a perfect solution already, but that is already much better than how it was before.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "The thing is, people ask about different topics and different topics need a different decay curve.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "sometimes people want to ask about the trend five years ago, or in the past five years, so we want all of these documents.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "I use this live router, which is really a simple version of agentic RAG.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "Then many times we see that it was failing here. Why? Because the user query is really vague and ambiguous, and then the AI was just blindly guessing what should be the arguments that I should be putting into my API call.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "We just came up with a very simple solution when the AI is not clear about what would be the next step, we introduce this user in the loop where it asks the user to validate and confirm, what is the right arguments I should put into my function? Very simple, but really reliable approach.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "The person was asking about Mexico monetary policy for 2026.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "You see, I have documents that were written in 2020, 2021.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "Instead of treating your document parsing pipeline as a simple text extraction, you can actually use a more complex approach using agentic document understanding.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "You introduce a classifier that given the user query, you classify the topic and the router will decide on which pathway and which tools it should call to answer the user query.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "The problem that was happening in my use case was that now the LLM actually needs to also decide on the arguments, on the other parameters that it need to put into the function to call that tool.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "We remove the old documents, and then only keep the recent ones. It doesn't really work out, because there's no efficient way you can do it.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "url": "https://www.youtube.com/watch?v=umbGIDc0LRI&t=599",
+      "title": "Yvonne Carlson (ExploreGod), The Agent Needs a Leash, Not Just a Brain, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "So this is where we always want to have a human in the loop for high risk actions, meaning requiring approval, right, before an agent does anything destructive, irreversible, or costly.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "url": "https://www.youtube.com/watch?v=G5HSZdJKzCQ&t=605",
+      "title": "Charlie Meyer and Giovanni D'Antonio (Cognition), Do it All with Devin, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "like this like a large slack thread has a persistent memory system that Devon can like add to and append to and then we'll also like on occasion it will go back and do like this thing called like memory and dreaming.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "But basically what that means is like at the end of the day it'll go through and it'll it'll like look at all the work that I've done in that slack thread",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "I'm going to consolidate the memory system so things don't get bloated and it's easier for me to search.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "it'll say like hey you know I've I've seen a couple patterns across this maybe I'm going to link these threads together.",
+          "added": "2026-12-23"
+        }
+      ]
     }
   ]
 }

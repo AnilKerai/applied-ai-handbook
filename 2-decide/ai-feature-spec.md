@@ -4,7 +4,7 @@ type: template
 created: 2026-11-14
 audience: Product owners and engineers proposing an AI feature
 status: checked
-last_checked: 2026-12-11
+last_checked: 2026-12-23
 as_of: "November 2026"
 ---
 
@@ -101,16 +101,17 @@ A written spec matters more when AI does the building or the deciding. Michael W
 
 1. **Problem and user:** Kevin Solorio (Focused) builds *with* frontline workers, not *for* them through a proxy such as a product owner who interprets what users said.[4]
 2. **Why AI:** Mark Lay (Noblis) wants a better or more efficient result, "and if you don't get either of those, you really shouldn't put it in AI."[5]
-3. **Charter check:** Don Barger's organisation, the International Mission Board, wrote its AI charter "Before we ever write one line of code", and still uses it to decide what it will never do.[5]
+3. **Charter check:** Don Barger (International Mission Board) says his team wrote its AI charter "Before we ever write one line of code", and still uses it to decide what it will never do.[5][27]
 4. **Owner and steward:** Lay's premise is that accountability can't be handed over to AI; Noblis named about 30 data stewards for its critical datasets.[5]
 5. **Data:** Heidi Porter (Moyer Group AI) warns that stale data will "quietly give you the wrong answers", and that "Grounding is only as good as the data behind it."[4]
 6. **Mechanism:** Porter chooses rules, classic machine learning, a decision model or an LLM per task,[4] and Chinmay Goyal (Glean) asks whether the output can be listed in advance.[6]
 7. **Acceptance and evals:** Solorio holds that, without evals, an agent is still only a proof of concept, and Porter that averages can mask a bad result.[4] Barlow warns that a misread requirement can put "that same misunderstanding" in code and tests alike, so criteria come from the spec.[3] Brian Kennedy (ZoomInfo): "We had trusted our judge until we measured it."[7]
 8. **Execution dial:** Porter sets autonomy like a dial and reserves full automation for actions that are cheap to undo; people reviewing thousands of items can fall into "rubber stamping fatigue".[4]
 9. **Guardrails:** Porter warns that a rule written in a prompt is not guaranteed to be enforced.[4] Cam Soper (Pulumi) concluded that a rule in an agent's instructions is no more than a suggestion.[8]
-10. **Security:** Yvonne Carlson (ExploreGod) calls for least privilege, time-bound credentials, default-deny boundaries and sandboxes (abstract only).[9] Simon Willison's *lethal trifecta* is private data, untrusted content and a way to send data out in one agent.[10]
+10. **Security:** Yvonne Carlson (ExploreGod) calls for least privilege, time-bound credentials, default-deny boundaries and sandboxes.[9][28] She also wants secrets and personal data kept out of an agent's reach unless the task truly requires them.[29] Simon Willison's *lethal trifecta* is private data, untrusted content and a way to send data out in one agent.[10]
     Advait Patel (Broadcom) argues that each agent is a new identity that needs its own short-lived, scoped tokens, that its limits belong at the tool layer rather than the prompt, and that a structured trace of every action should serve as audit evidence.[17]
     Caroline Wong (Axari, a vendor executive) says one of the commonest mistakes she sees is agents running on shared credentials, such as a shared service account, a reused API key or a person's own login; she advises giving each agent its own identity and, wherever possible, short-lived credentials.[24]
+    Charlie Meyer (Cognition, a vendor engineer) runs his own agent as himself, on a personal access token, by choice: he calls the setup governable, since the agent can't look at threads he shouldn't be in, and says it gets significantly smarter the more access it has; he reports no incident either way.[30][31]
     Eric Paulsen (Coder, a vendor view) advises tying the developer's identity to the agent from sign-in, and logging the agent's own identity beside it.[25]
     Kim Maida (Keycard) shows why the person behind the agent matters too, in a vendor demo: an agent asked to file an expense on her behalf named her in the memo, but she hadn't signed in, so the system recorded the agent as the filer.[19]
     In her fix, the person signs in and consents to delegate a subset of their permissions to the agent,[20] and each tool call gets a token scoped to that call.[21]
@@ -163,3 +164,8 @@ A written spec matters more when AI does the building or the deciding. Michael W
 [24] https://www.youtube.com/watch?v=4aid1uNBLGw&t=1026 — Caroline Wong (Axari), Security by design for agentic AI, PlatformCon 2026 New York (recording)
 [25] https://www.youtube.com/watch?v=Qjw0PSoVsJk&t=1089 — Eric Paulsen (Coder), AI governance for developers: deploying autonomous coding agents, PlatformCon 2026 London (recording)
 [26] https://www.youtube.com/watch?v=7ZtXRUkg7pA&t=2209 — Sriharsha Rayasa (ClearRoute), Who is that agent? Identity and authentication for agentic workloads, PlatformCon 2026 workshop (recording)
+[27] https://www.youtube.com/watch?v=OUGMQFQzATI&t=579 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
+[28] https://www.youtube.com/watch?v=umbGIDc0LRI&t=358 — Yvonne Carlson (ExploreGod), The Agent Needs a Leash, Not Just a Brain, Midwest AI Summit 2026 (recording)
+[29] https://www.youtube.com/watch?v=umbGIDc0LRI&t=886 — Yvonne Carlson (ExploreGod), The Agent Needs a Leash, Not Just a Brain, Midwest AI Summit 2026 (recording)
+[30] https://www.youtube.com/watch?v=G5HSZdJKzCQ&t=1261 — Charlie Meyer and Giovanni D'Antonio (Cognition), Do it All with Devin, AI Engineer Code Summit 2026 (workshop)
+[31] https://www.youtube.com/watch?v=G5HSZdJKzCQ&t=599 — Charlie Meyer and Giovanni D'Antonio (Cognition), Do it All with Devin, AI Engineer Code Summit 2026 (workshop)

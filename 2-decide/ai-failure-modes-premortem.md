@@ -4,7 +4,7 @@ type: checklist
 created: 2026-11-14
 audience: Project teams and leads about to start or launch an AI project
 status: checked
-last_checked: 2026-12-16
+last_checked: 2026-12-23
 as_of: "November 2026"
 ---
 
@@ -81,7 +81,10 @@ Tick what the team can show is handled; plan the rest.
 - **What goes wrong:** Nobody has agreed what AI will never be used for.
 - **Warning sign:** Every idea is argued from scratch.
 - **Prevention:** Agree a short *never* list once ([AI intake checklist](ai-intake-checklist.md), question 1), and keep it in policy and controls, not prompts.
-- **Seen in practice:** The International Mission Board (IMB) wrote its AI charter "before we ever write one line of code". So when asked for an AI counsellor, Don Barger could refuse at once: "Something can be worse than nothing if you're doing the wrong things."[1]
+- **Seen in practice:** Don Barger (International Mission Board) says his team wrote its AI charter "before we ever write one line of code".[1][31]
+  So when asked for an AI counsellor, he could refuse at once: "Something can be worse than nothing if you're doing the wrong things."[1][32]
+  The team that asked "may still be doing that", he says, but not with his help.[32]
+  He also says he could easily have prototyped the counsellor himself that evening and sent it the next day, but because it had been talked through beforehand, he could say no.[33]
 
 #### 2. No named owner
 - **What goes wrong:** Nobody answers for the tool's results or keeps it running.
@@ -233,3 +236,6 @@ Tick what the team can show is handled; plan the rest.
 [28] https://www.youtube.com/watch?v=CkplyS_ufJA&t=207 — Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)
 [29] https://github.com/NVIDIA/SkillSpector/blob/507556b02a3025923859f9e6bc3b539d46ef8c4e/README.md — NVIDIA, SkillSpector README.md (NVIDIA/SkillSpector at commit 507556b, v2.14.0)
 [30] https://www.youtube.com/watch?v=wILvz7E8H2Q&t=1014 — Nihal Kaul (Revscale AI), Building an internal agent platform with Kubernetes primitives, PlatformCon 2026 (recording)
+[31] https://www.youtube.com/watch?v=OUGMQFQzATI&t=730 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
+[32] https://www.youtube.com/watch?v=OUGMQFQzATI&t=836 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
+[33] https://www.youtube.com/watch?v=OUGMQFQzATI&t=859 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)

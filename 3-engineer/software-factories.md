@@ -4,7 +4,7 @@ type: concept
 created: 2026-12-16
 audience: "Engineers and leads running agents across a team's flow of work"
 status: checked
-last_checked: 2026-12-16
+last_checked: 2026-12-23
 as_of: "December 2026"
 ---
 
@@ -82,12 +82,14 @@ flowchart TD
 
 **Start work from a trigger.** Stripe says a typical run of its minion agents "starts in a Slack message and ends in a pull request which passes CI and is ready for human review, with no interaction in between".[19]
 OpenAI's Symphony turns a project board such as Linear into "a control plane for coding agents. Every open task gets an agent";[20] Cognition's automation fires "when anyone adds the Bug label to a ticket";[21] Horthy calls what starts work "forward pressure", asking whether a team can take all of its feature requests and "route them straight to our factory".[3]
+Arundeep Nagaraj (AWS) says the Kiro Crew team runs its own repo's issues through labelled stages: each lands in *needs triage*, any that needs a person goes to one, and Kiro Crew works the rest autonomously (the vendor's account of its own product).[47]
 
 **Give each task its own environment.** Stripe's minions run on devboxes "isolated from production resources and the internet, so we can run minions on devboxes without human permission checks";[19] Ramp runs each session of its background agent in "a sandboxed VM on Modal with everything an engineer would have locally";[22] Symphony's spec guarantees "that an agent is running in its own workspace" for every open task.[20]
 
 **Put the checks outside the agent's reach.** StrongDM judges its agents' work with scenarios, "often stored outside the codebase", like a holdout set in model training, because "A test, stored in the codebase, can be lazily rewritten to match the code";[1] Spotify's verifiers are "not exposed directly to the agent";[23] Factory's risk judge "reads its policy from our mainline branch so that the change can't rewrite the rules that it's being judged by".[2]
 
 **Scale the merge gate to the risk of the change.** Anthropic's Claude Code team: "A classifier reads the change and picks its risk tier", which sets how many people must approve, and "Some paths always need a person";[24] an agent's approval "never counts as a person's".[24]
+Alex Lebedev (PostHog) says an approval agent there approves simple enough pull requests whose author has a good history in that part of the codebase; what PostHog stopped, at the prompt and sandbox level, was only the path with no person in it at all (the company's own account).[48]
 Factory's workstreams pause for human review at the spec, the pull request and the merge at L1, and auto-merge everything by default at L4, with the owner setting the level;[2] the bar for L4 is that "AI written changes break things less often than human ones and you can actually measure that".[2]
 AWS's fixers send their fixes "through a merge gate (build, review, security, fidelity)", without which "we wouldn't trust what our agents are building".[25]
 Stripe reports that over a thousand pull requests merged each week are completely minion-produced — human-reviewed, but containing no human-written code (its own count).[19]
@@ -108,6 +110,7 @@ Ramp opens its agent's pull requests with the requesting user's token rather tha
 OpenAI's harness engineering team captures review comments, refactoring pull requests and user-facing bugs as documentation or tooling, and "When documentation falls short, we promote the rule into code".[27]
 Factory runs an agent that weekly "minds the review comments", pulls out the ones authors acted on, and turns them into review guidelines.[2]
 Nima Karimipour of Sonar, in a sponsored talk in November 2026 (the vendor's own view, its figures unaudited), describes the same loop as a system: every agent run "starts fresh", with no memory of the feedback developers gave before, so the feedback has to be captured as knowledge;[28] a developer committing a fix that resolves a finding is "the strongest signal that we can get from the system that this information is still relevant", while an entry no agent finds useful "should over time decay from the system".[29][30]
+Lebedev says that without memory, agents just spend too much money repeating the same errors, and that PostHog keeps its agents' memory mostly in plain markdown files in long-lived sandboxes (the company's own account).[49][50]
 
 ## What the evidence says
 
@@ -190,3 +193,7 @@ Justin McCarthy, StrongDM's co-founder and CTO, whose factory rules this page ci
 [44] https://www.youtube.com/watch?v=CkplyS_ufJA&t=339 — Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)
 [45] https://www.youtube.com/watch?v=CkplyS_ufJA&t=427 — Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)
 [46] https://www.youtube.com/watch?v=CkplyS_ufJA&t=630 — Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)
+[47] https://www.youtube.com/watch?v=5jxA7FRxFso&t=430 — Arundeep Nagaraj and Dan Kiuna (AWS), Build Your First Kiro Crew App, AI Engineer Code Summit 2026 (workshop)
+[48] https://www.youtube.com/watch?v=bQp756z71R0&t=2675 — Alex Lebedev (PostHog), Our Agents Shipped 6,000 PRs. Now They Build Features, AI Engineer Code Summit 2026 (workshop)
+[49] https://www.youtube.com/watch?v=bQp756z71R0&t=2592 — Alex Lebedev (PostHog), Our Agents Shipped 6,000 PRs. Now They Build Features, AI Engineer Code Summit 2026 (workshop)
+[50] https://www.youtube.com/watch?v=bQp756z71R0&t=3162 — Alex Lebedev (PostHog), Our Agents Shipped 6,000 PRs. Now They Build Features, AI Engineer Code Summit 2026 (workshop)

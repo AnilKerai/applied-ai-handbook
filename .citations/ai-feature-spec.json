@@ -248,6 +248,78 @@
           "added": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": 27,
+      "url": "https://www.youtube.com/watch?v=OUGMQFQzATI&t=579",
+      "title": "Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "And I can look back to that time as something that's impacted everything that our team has done since that time.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "And there's been multiple times that we've come across issues that people have asked us to do and we've been able to say, no, we don't we don't think that's what AI should be doing.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "url": "https://www.youtube.com/watch?v=umbGIDc0LRI&t=358",
+      "title": "Yvonne Carlson (ExploreGod), The Agent Needs a Leash, Not Just a Brain, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "Today, I want to give you eight principles and I'm going to group these into four different categories.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "So least privilege, we we talk about this all the time.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "url": "https://www.youtube.com/watch?v=umbGIDc0LRI&t=886",
+      "title": "Yvonne Carlson (ExploreGod), The Agent Needs a Leash, Not Just a Brain, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "Keep secrets, personal data out of an agent's reach unless the task truly requires it.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "url": "https://www.youtube.com/watch?v=G5HSZdJKzCQ&t=1261",
+      "title": "Charlie Meyer and Giovanni D'Antonio (Cognition), Do it All with Devin, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "that Devon that is created basically has like a like a service user or like a personal access token basically that can like act as me.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "And this is great because this is also like a governable system, right? So it can't go in and look at threads that I shouldn't be in.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "url": "https://www.youtube.com/watch?v=G5HSZdJKzCQ&t=599",
+      "title": "Charlie Meyer and Giovanni D'Antonio (Cognition), Do it All with Devin, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "I give Devon the power to to to see everything that I act uh that I can see. It basically just acts as me and it gets significantly smarter the more access it has.",
+          "added": "2026-12-23"
+        }
+      ]
     }
   ]
 }
