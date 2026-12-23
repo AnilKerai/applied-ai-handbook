@@ -171,7 +171,7 @@ Most practitioner sources in this playbook say little about statistics, so this 
 
 ## 6. Offline and online
 
-**Run Solorio's data flywheel.** Develop against an offline dataset. Once live, online evaluators (code checks or an LLM judge) score a sample of traces, and flagged cases go to an annotation queue; people work out what went wrong and the case joins the offline set.[1] Keep the loop running, he says, because new cases turn up at every stage of release.[1] Asked whether she updates her eval set with cases found in production, Lan Chu (Rabobank) said yes; her only user feedback is thumbs up or down, which her team reviews in the logs.[49]
+**Run Solorio's data flywheel.** Develop against an offline dataset. Once live, online evaluators (code checks or an LLM judge) score a sample of traces, and flagged cases go to an annotation queue; people work out what went wrong and the case joins the offline set.[1] Keep the loop running, he says, because new cases turn up at every stage of release.[1] Asked whether she updates her eval set with cases found in production, Lan Chu (Rabobank) said yes; for now her only user feedback is thumbs up or down, which her team reviews in the logs.[49]
 
 **Shadow mode before switching.**
 - ZoomInfo ran its new judge in shadow mode over 37,000 decisions. Of 728 clearly failed tool steps, the LLM judge caught 294 and the decision model 623 (ZoomInfo's figures).[13]
