@@ -548,6 +548,26 @@
           "added": "2026-12-16"
         }
       ]
+    },
+    {
+      "id": 33,
+      "url": "https://www.youtube.com/watch?v=TqWEJhxcWzk&t=3196",
+      "title": "Elise Gonzales and Bradford Chang (Databricks), Agentic Code Review with Omnigent, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "Policies here are super helpful. You can make sure that they actually apply across different harnesses.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "as we were rolling out coding agents across Databricks that was something that our team actually spent a lot of time on was, let's say you have a Databricks API key and you paste that into Claude Code.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "How do we implement the exact same check in there? It's different. So that really led us to wanting something that sits on top of all of these",
+          "added": "2026-12-23"
+        }
+      ]
     }
   ]
 }

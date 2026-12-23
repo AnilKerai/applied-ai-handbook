@@ -774,6 +774,202 @@
           "added": "2026-12-16"
         }
       ]
+    },
+    {
+      "id": 70,
+      "url": "https://www.youtube.com/watch?v=TqWEJhxcWzk&t=3165",
+      "title": "Elise Gonzales and Bradford Chang (Databricks), Agentic Code Review with Omnigent, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "Now, to be clear, this is not a sandbox. This is a policy. So if there are actions that you absolutely want to want to block, that's when we encourage you to use sandboxes.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "Best strategy is always defense in depth.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "url": "https://www.youtube.com/watch?v=TqWEJhxcWzk&t=3043",
+      "title": "Elise Gonzales and Bradford Chang (Databricks), Agentic Code Review with Omnigent, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "the reason that we have this as a manual step right now is it just does run on top of the GitHub runner. Not a ton of protections there. Codex isn't running in a sandbox there.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "But you may also want to run it in an actual sandbox, like a separate uh machine that you spin up and spin down. That's actually what we do inside the Omnigent repo",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "What we do and what we generally recommend is using sandboxing. So, both sandboxing at the OS level",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "url": "https://www.youtube.com/watch?v=TqWEJhxcWzk&t=2945",
+      "title": "Elise Gonzales and Bradford Chang (Databricks), Agentic Code Review with Omnigent, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "you want to make sure that these workflows are not including any code that you don't trust, right? Because any uh contributor or project owner is going to be able to run these repair tasks and potentially make changes or um you know, modify um the the PR's code.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "So, if I comment that, what that's going to do is it's going to launch this repair agent",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "url": "https://www.youtube.com/watch?v=umbGIDc0LRI&t=358",
+      "title": "Yvonne Carlson (ExploreGod), The Agent Needs a Leash, Not Just a Brain, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "Today, I want to give you eight principles and I'm going to group these into four different categories.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "So least privilege, we we talk about this all the time.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "url": "https://www.youtube.com/watch?v=8DEN90VhnRo&t=172",
+      "title": "Stephen Chin (Neo4j) and Cassandra Chin, Warning: This Pull Request Contains Graphic Content, AI Engineer Code Summit 2026 (workshop-day talk)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "it kind of tries to remember what you did, but actually as you're working it keeps compressing its context and then the more it compresses its context, the more it hallucinates and forgets.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "url": "https://www.youtube.com/watch?v=8DEN90VhnRo&t=456",
+      "title": "Stephen Chin (Neo4j) and Cassandra Chin, Warning: This Pull Request Contains Graphic Content, AI Engineer Code Summit 2026 (workshop-day talk)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "And just because you've fixed something, if you haven't rerun all the checks, your PR could be inaccurate because it states things which were checked before the latest code change.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "you often see that the um AI PRs can't actually confidently say they tested everything because they've tested on a version or with criteria, but they haven't actually checked everything.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "url": "https://www.youtube.com/watch?v=d9EXwn1Eshs&t=1097",
+      "title": "Taylor Luttrell-Williams (Sonar), Hands-on Gitar: An AI Code Verification Agent for Your CI, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "So I do work with Sonar. We're the makers of Sonar Cube. Right now, I'm showcasing our AI code reviewer",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "It's also very important to use this complementarily with rules-based deterministic analysis in the sort that many um SaaS tools uh provide. So this is not by any means meant to replace that.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "url": "https://www.youtube.com/watch?v=bQp756z71R0&t=3087",
+      "title": "Alex Lebedev (PostHog), Our Agents Shipped 6,000 PRs. Now They Build Features, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "if you use like OpenAI there, we use Anthropic there. And again, they are reviewing the stuff in isolation.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "the model can't review the code it it has written. The model can't validate the findings it it reviewed, and the model can't write based on the findings it validated.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "So it's kind of expensive, but in our specific case, I think we merged more than 15,000 PRs already with this solution, and we didn't have any serious accidents.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "url": "https://www.youtube.com/watch?v=bQp756z71R0&t=3050",
+      "title": "Alex Lebedev (PostHog), Our Agents Shipped 6,000 PRs. Now They Build Features, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "The idea is that we roughly keep less than 10% of findings that LLM found as bugs.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "Because first, because we have completely set of isolated agents, right? We have agents reviewing this specific model, reviewing this specific PR in isolated sandbox",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "url": "https://www.youtube.com/watch?v=5jxA7FRxFso&t=1295",
+      "title": "Arundeep Nagaraj and Dan Kiuna (AWS), Build Your First Kiro Crew App, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "one of the things that we want to see is uh bugs um also have the actual real command and output um as an example. That way you can make your decision to allow or or reject it.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "url": "https://www.youtube.com/watch?v=5jxA7FRxFso&t=1851",
+      "title": "Arundeep Nagaraj and Dan Kiuna (AWS), Build Your First Kiro Crew App, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "we had about a 100 issues uh that we mocked uh based on the sample CLI app",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "url": "https://www.youtube.com/watch?v=G5HSZdJKzCQ&t=822",
+      "title": "Charlie Meyer and Giovanni D'Antonio (Cognition), Do it All with Devin, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "a demo environment of like like a separate company that I I I kind of like maintain",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "a great example is like um there was the the the the node RCE",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "without me asking because I already have instructions to trust that if it sees a vulnerability that that we could be potentially vulnerable to, I trust it to go all the way to a merged PR.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "it just merged a version bump just in case um even though we actually weren't actually vulnerable",
+          "added": "2026-12-23"
+        }
+      ]
     }
   ]
 }

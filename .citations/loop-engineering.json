@@ -236,6 +236,38 @@
           "added": "2026-12-16"
         }
       ]
+    },
+    {
+      "id": 17,
+      "url": "https://www.youtube.com/watch?v=5jxA7FRxFso&t=1987",
+      "title": "Arundeep Nagaraj and Dan Kiuna (AWS), Build Your First Kiro Crew App, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "the fix and review ran right in a loop until uh it ran got to a green state.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "the two sub agents, the fixer and the reviewer ran in a loop until we got to the end state that we wanted in order to merge the the code change",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "the agent never merged anything for us. We we would essentially merge it uh after our final review.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "url": "https://www.youtube.com/watch?v=5jxA7FRxFso&t=1851",
+      "title": "Arundeep Nagaraj and Dan Kiuna (AWS), Build Your First Kiro Crew App, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "we had about a 100 issues uh that we mocked uh based on the sample CLI app",
+          "added": "2026-12-23"
+        }
+      ]
     }
   ]
 }

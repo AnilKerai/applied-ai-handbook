@@ -4,7 +4,7 @@ type: concept
 created: 2026-11-15
 audience: "Engineers running agents at scale"
 status: checked
-last_checked: 2026-12-16
+last_checked: 2026-12-23
 as_of: "November 2026"
 ---
 
@@ -57,6 +57,7 @@ Nik Kale (Cisco) designs his troubleshooting loop to stop when no hypotheses are
 **Wrap it in a verification loop.**
 LangChain's second loop "checks the output and sends feedback back to the model when it falls short".[4]
 I recommend making that check deterministic, such as tests, wherever the task allows; see [Eval engineering](eval-engineering.md).
+In AWS's Kiro Crew workshop app, built on about 100 mocked issues, agreeing to an issue starts a fixer and a reviewer subagent that loop until the change reaches a green state; the agent never merged anything, and the presenters merged each change after a final review (a vendor's demo).[17][18]
 
 **Start runs from events, not by hand.**
 In the third, event-driven loop, "An event fires — a new document lands, a schedule triggers, a webhook arrives — and the agent runs."[4]
@@ -107,3 +108,5 @@ The [model-harness primer](https://github.com/AnilKerai/model-harness/blob/7caff
 [14] https://www.youtube.com/watch?v=eVid6YJtUPQ&t=387 — Darshit Pandya (Serko), Agent-in-the-loop: How platform teams scale guardrail enforcement, PlatformCon 2026 (recording)
 [15] https://www.youtube.com/watch?v=eVid6YJtUPQ&t=479 — Darshit Pandya (Serko), Agent-in-the-loop: How platform teams scale guardrail enforcement, PlatformCon 2026 (recording)
 [16] https://www.youtube.com/watch?v=eVid6YJtUPQ&t=887 — Darshit Pandya (Serko), Agent-in-the-loop: How platform teams scale guardrail enforcement, PlatformCon 2026 (recording)
+[17] https://www.youtube.com/watch?v=5jxA7FRxFso&t=1987 — Arundeep Nagaraj and Dan Kiuna (AWS), Build Your First Kiro Crew App, AI Engineer Code Summit 2026 (workshop)
+[18] https://www.youtube.com/watch?v=5jxA7FRxFso&t=1851 — Arundeep Nagaraj and Dan Kiuna (AWS), Build Your First Kiro Crew App, AI Engineer Code Summit 2026 (workshop)

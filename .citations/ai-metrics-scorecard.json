@@ -652,6 +652,38 @@
           "added": "2026-12-16"
         }
       ]
+    },
+    {
+      "id": 57,
+      "url": "https://www.youtube.com/watch?v=-nKvm1kA8nU&t=398",
+      "title": "Olga Mirensky (Ping Identity), How to build diagnostic AI agents you can trust, Platform Engineering channel (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "there is more and more PRs that land in on on the main branch. And that means that the rest of SDLC cycle is now becoming more prominent bottleneck.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "Now with end to end, there's nothing that we can do about speeding it up. It's just by the nature of it, it takes a long time and it is sequential.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "url": "https://www.youtube.com/watch?v=OUGMQFQzATI&t=1079",
+      "title": "Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "I'm also notified of anything that is uh critical and and I can hop into the conversation and take over for the AI.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "That was very possible when we had 5,000 users. It is not possible when you have two and a half million users.",
+          "added": "2026-12-23"
+        }
+      ]
     }
   ]
 }

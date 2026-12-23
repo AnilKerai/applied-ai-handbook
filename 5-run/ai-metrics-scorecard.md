@@ -4,7 +4,7 @@ type: scorecard
 created: 2026-11-14
 audience: "Engineering leads and senior leadership"
 status: checked
-last_checked: 2026-12-16
+last_checked: 2026-12-23
 as_of: "November 2026"
 ---
 
@@ -71,6 +71,7 @@ This scorecard expands section 9 of [Agent-written pull requests and agent auton
 - *Formula:* median time from issue or alert to fix live in production; resolved issues per month.
 - *Watch out for:* issue-splitting (track issues per epic over time); the bottleneck moving elsewhere, as SEP, a firm that builds software for clients, warns.[10][26]
   In a contest project of his own, Gene Kim found that once software development wasn't the bottleneck, it moved to merging, integration and deployment, then upstream to writing good feature requests; he left 72 branches unmerged.[39]
+  Olga Mirensky (Ping Identity) says that, with more and more PRs landing on the main branch, the rest of the delivery cycle is becoming the more prominent bottleneck, and that her team's end-to-end testing, slow and sequential, can't be sped up (her account, with no figures).[57]
   Justin Reock (DX) argues that measured time savings from AI are eclipsed by meetings, context switching, toil and other bottlenecks, many unrelated to AI, and, paraphrasing Eliyahu Goldratt, that an hour saved on something that isn't the bottleneck is worthless (a vendor executive's view).[40]
 - *Evidence:* In the Harvard study, agents raised PRs by 35.7% but resolved issues by only 13.7%, a borderline-significant rise.[5] Meta says about three quarters of its new code is now written with AI, yet on-call did not speed up.[20]
   Jellyfish reports, from another version of its own customer study, epic throughput up about 25% with no change in the number of issues per epic (its own data; no figures shown for the distribution).[41]
@@ -117,7 +118,7 @@ This scorecard expands section 9 of [Agent-written pull requests and agent auton
 - *Tells you:* how often AI hands work to people, and whether they can absorb it.
 - *Formula:* tasks escalated or handed back ÷ tasks; escalations per reviewer per day against capacity.
 - *Watch out for:* too low may be overconfidence; too high saves no time.
-- *Evidence:* Robinhood: "A gate that escalates everything is not actually saving anyone any time."[12] Don Barger (International Mission Board) could take over critical chatbot conversations at 5,000 users: "It is not possible when you have 2,500,000 users."[18]
+- *Evidence:* Robinhood: "A gate that escalates everything is not actually saving anyone any time."[12] Don Barger (International Mission Board) could take over critical chatbot conversations at 5,000 users: "It is not possible when you have 2,500,000 users."[18][58]
 
 **4. Human override rate and time to dismiss a flag**
 - *Tells you:* whether suggestions are useful, and quick to dismiss when wrong.
@@ -262,3 +263,5 @@ Related: [Running AI in production](ai-in-production-runbook.md) · [AI maturity
 [54] https://www.youtube.com/watch?v=ecsbsnHc-V8&t=369 — Sandeep Bharadwaj Mannapur (ServiceNow), Pre-deployment cost gates: A blueprint for AI-native FinOps 2.0, PlatformCon 2026 (recording)
 [55] https://www.youtube.com/watch?v=ecsbsnHc-V8&t=660 — Sandeep Bharadwaj Mannapur (ServiceNow), Pre-deployment cost gates: A blueprint for AI-native FinOps 2.0, PlatformCon 2026 (recording)
 [56] https://www.youtube.com/watch?v=CkplyS_ufJA&t=685 — Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)
+[57] https://www.youtube.com/watch?v=-nKvm1kA8nU&t=398 — Olga Mirensky (Ping Identity), How to build diagnostic AI agents you can trust, Platform Engineering channel (recording)
+[58] https://www.youtube.com/watch?v=OUGMQFQzATI&t=1079 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)

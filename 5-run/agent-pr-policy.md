@@ -4,7 +4,7 @@ type: policy
 created: 2026-11-14
 audience: "Engineering leads, senior engineers and senior management"
 status: checked
-last_checked: 2026-12-16
+last_checked: 2026-12-23
 as_of: "November 2026"
 ---
 
@@ -70,12 +70,15 @@ GitHub's opt-in Copilot dreaming (public preview) now proposes edits to checked-
 - Network access MUST be default-deny, opened per destination.
 - Irreversible actions (force-pushes, data deletion, production deploys, publishing) MUST be blocked by committed deny rules. The test: if the agent got it wrong once, could we take it back?
 - Approvals MUST come from committed configuration or a person, never from text the agent has read.
+  - Who can start an agent that writes to a PR (from a PR comment, say) SHOULD be limited and recorded: whoever triggers it can change the PR's code through it.
 - New package versions SHOULD wait out a cooldown. Everything an agent runs and changes MUST be logged.
 
 Basis:
 - Justin Yoo (Microsoft) separates "the permission to run, which is approval side, and the permission to reach, which is the boundary side".[3]
 - Hallie layers deny rules, an OS sandbox and secret-free cloud sessions: "this machine is disposable, but the things that leave it aren't."[7]
-- Yvonne Carlson's principles include least privilege, time-bound credentials, default-deny boundaries, logging and sandboxes.[13]
+- A Databricks presenter says that a policy in Omnigent, Databricks's own product, is not a sandbox: actions you absolutely want to block need a sandbox, and the best strategy is defence in depth; the presenter recommends sandboxing at the OS level and says you may also want a separate machine spun up and down, as the Omnigent repo does (a vendor's view).[70][71]
+  Bradford Chang (Databricks) warns that any contributor or project owner can run the workshop's repair tasks, started by a PR comment, and modify the PR's code through them, so these workflows mustn't include any code you don't trust (a vendor's warning, with no case described).[72]
+- Yvonne Carlson (ExploreGod) sets out principles that include least privilege, time-bound credentials, default-deny boundaries, logging and sandboxes.[13][73]
 - One vendor panellist warns that a misconfigured network path can let an agent skip its gateway ([What must be true before AI agents can act in production?](../6-lead/before-agents-act-in-production.md)).[41]
 - The NuGet team: "every package that you restore is code that you choose to trust."[14]
 - Abdel Sghiouar (Google) says agents may run code they generated or downloaded and that containers alone don't guarantee isolation;[54] the open-source Agent Sandbox he presents runs such code under gVisor, Kata Containers or another micro-VM (a design premise from a vendor's developer advocate, with no measure of isolation).[55]
@@ -107,7 +110,8 @@ Where description and code disagree, the code wins; reviewers MUST read the diff
 Basis:
 - Andrew Finch (Sonar) argues for gating the merge on recorded evidence, checked against criteria the team sets, not on a test having run.[6]
 - Robinhood: "If the description says it is safe and the code says otherwise, the code wins."[5]
-- Stephen and Cassandra Chin say an agent writing a PR description from its own session "gets more and more inaccurate as it goes along".[15]
+- Stephen and Cassandra Chin say an agent writing a PR description from its own session "gets more and more inaccurate as it goes along".[15][74]
+  Stephen Chin adds that after a fix, a PR can state checks that ran before the latest code change if they weren't all re-run, which he says he often sees in AI PRs on open-source projects he contributes to (no counts).[75]
 - Duolingo closes test-writing agent PRs touching any file that "isn't a test, a mock, a fake, or a stub", because "agents sometimes take the shortest path to green CI."[16]
 - McKenna Barlow (Microsoft) warns that a misread requirement can "show up in both places", code and tests.[17]
 - Liz Fong-Jones (Honeycomb) learnt to be clear about the level of review asked for and how much effort went in, after her principal engineer read a 15-minute Claude PR (meant as a prototype he could reject) as disrespect for his time.[42]
@@ -142,20 +146,26 @@ Basis:
 - Dimitri Vlachos (Spacelift) recommends a fast but still governed path for AI-driven development, perhaps for pipelines into non-production environments, with a different policy for production, and warns that if infrastructure as code can't be governed quickly, people will work around the governance (a vendor's recommendation, with no outcome data).[64]
 - Robinhood reports about 60% of pipeline PRs merging without human review at about a 2% miss rate: "None found is not the same as none exist".[5]
 - ZoomInfo reports its LLM judge was right only 65% of the time; shown a claim and a failed tool call, "it went with the story."[19]
+- Taylor Luttrell-Williams (Sonar), demoing Sonar's AI reviewer, Gitar, calls it a probabilistic way of finding issues and says it is very important to use it alongside rules-based deterministic analysis, which it is by no means meant to replace (a vendor's view; Sonar sells both kinds of tool).[76]
 - Factory's risk judge "reads its policy from our mainline branch so that the change can't rewrite the rules that it's being judged by."[20]
 - Brian Douglas's agent-written Rust scored five out of five in AI review, then drew heavy pushback from human reviewers; when his colleague Matt pushes back, he "has knowledge that the agent does not."[21]
 - Lucas Meijer, a developer describing his own, mostly solo, practice, reviews in a new agent with an empty context rather than the one that did the work, because agents like to stay on the path they started on.[52]
+- Alex Lebedev (PostHog) says PostHog runs reviewing, validating and implementing as separate, isolated agents, with validation on another vendor's model, so that no model reviews code it wrote, validates findings from its own review or implements from findings it validated; he calls it kind of expensive, and thinks more than 15,000 PRs have merged this way with no serious accidents (its own count, with no baseline).[77]
 
 **Current practice notes.**
 A 2026 paper let reviewers overrule only with a mechanically valid violation and a compliant repair, sharply cutting wrongly replaced correct proposals; it used two locally run open-weight models on non-coding tasks, so the rule that a block cites the failing check or broken rule is a SHOULD, not a MUST.[33]
 The common failure in Meijer's reviews, he says, is that an agent asked to find problems finds them whether or not they exist, often super niche ones, so he asks review agents to back every finding with proof that a user can actually hit it, such as an integration test or a Playwright script.[53]
 It really helps stop the agent adding code for fictional edge cases, he finds, but is very slow and costly in tokens, and he hates it.[53]
 That cost is a second reason the rule stays a SHOULD.
+Lebedev says PostHog roughly keeps fewer than 10% of the findings its LLM reviewers report as bugs, which he puts down to its isolated review and validation layers (its own figure, with no breakdown of the rest into false and minor findings).[78]
+In AWS's Kiro Crew workshop app, which works through mocked issues for a sample command-line tool, the app is set up so that each bug carries the real command and its output, so a person can decide from evidence whether to allow or reject it (a vendor's demo).[79][80]
 In a demo app in a ClearRoute workshop, a code-review agent that had only the git diff failed a correct change, a false positive; the presenter gave it the full source code and more tool calls, and says the case can now be re-run against the updated reviewer.[47]
 So a fresh context needn't mean the diff alone: let the AI reviewer read the code around the change.
 Honeycomb auto-approves some categories of PR, dependency upgrades among them.[48] Liz Fong-Jones calls reviewing the many security bumps toil, says the bots would do a better job of judging whether a dependency is safe to merge, and adds that Honeycomb trusted its CI too.[48]
 It aims to auto-approve a quarter of its PRs and is at about 5% (its own counts; no outcome figures, and the PRs aren't said to be agent-written).[48]
+In a demo environment, Charlie Meyer (Cognition, a vendor engineer) has standing instructions that let Devin, his company's agent, take a vulnerability his applications could be exposed to all the way to a merged PR without asking him; for a Node remote-code-execution flaw it merged a version bump just in case, though his applications weren't actually vulnerable (one case, with no outcome data).[81]
 Without outcome data, dependencies stay Risky here, and the cooldown in section 4 still applies.
+A version bump merged straight after a vulnerability report is the hard case for that cooldown.
 
 ## 7. Autonomy levels
 
@@ -309,3 +319,15 @@ Most figures are practitioner or vendor claims without controlled baselines.
 [67] https://www.youtube.com/watch?v=CkplyS_ufJA&t=496 — Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)
 [68] https://www.youtube.com/watch?v=jJB6kEv6RyQ&t=694 — Eli Schleifer (Trunk), The outer loop is the bottleneck: Shipping at the speed of AI, PlatformCon 2026 (recording)
 [69] https://www.youtube.com/watch?v=jJB6kEv6RyQ&t=612 — Eli Schleifer (Trunk), The outer loop is the bottleneck: Shipping at the speed of AI, PlatformCon 2026 (recording)
+[70] https://www.youtube.com/watch?v=TqWEJhxcWzk&t=3165 — Elise Gonzales and Bradford Chang (Databricks), Agentic Code Review with Omnigent, AI Engineer Code Summit 2026 (workshop)
+[71] https://www.youtube.com/watch?v=TqWEJhxcWzk&t=3043 — Elise Gonzales and Bradford Chang (Databricks), Agentic Code Review with Omnigent, AI Engineer Code Summit 2026 (workshop)
+[72] https://www.youtube.com/watch?v=TqWEJhxcWzk&t=2945 — Elise Gonzales and Bradford Chang (Databricks), Agentic Code Review with Omnigent, AI Engineer Code Summit 2026 (workshop)
+[73] https://www.youtube.com/watch?v=umbGIDc0LRI&t=358 — Yvonne Carlson (ExploreGod), The Agent Needs a Leash, Not Just a Brain, Midwest AI Summit 2026 (recording)
+[74] https://www.youtube.com/watch?v=8DEN90VhnRo&t=172 — Stephen Chin (Neo4j) and Cassandra Chin, Warning: This Pull Request Contains Graphic Content, AI Engineer Code Summit 2026 (workshop-day talk)
+[75] https://www.youtube.com/watch?v=8DEN90VhnRo&t=456 — Stephen Chin (Neo4j) and Cassandra Chin, Warning: This Pull Request Contains Graphic Content, AI Engineer Code Summit 2026 (workshop-day talk)
+[76] https://www.youtube.com/watch?v=d9EXwn1Eshs&t=1097 — Taylor Luttrell-Williams (Sonar), Hands-on Gitar: An AI Code Verification Agent for Your CI, AI Engineer Code Summit 2026 (workshop)
+[77] https://www.youtube.com/watch?v=bQp756z71R0&t=3087 — Alex Lebedev (PostHog), Our Agents Shipped 6,000 PRs. Now They Build Features, AI Engineer Code Summit 2026 (workshop)
+[78] https://www.youtube.com/watch?v=bQp756z71R0&t=3050 — Alex Lebedev (PostHog), Our Agents Shipped 6,000 PRs. Now They Build Features, AI Engineer Code Summit 2026 (workshop)
+[79] https://www.youtube.com/watch?v=5jxA7FRxFso&t=1295 — Arundeep Nagaraj and Dan Kiuna (AWS), Build Your First Kiro Crew App, AI Engineer Code Summit 2026 (workshop)
+[80] https://www.youtube.com/watch?v=5jxA7FRxFso&t=1851 — Arundeep Nagaraj and Dan Kiuna (AWS), Build Your First Kiro Crew App, AI Engineer Code Summit 2026 (workshop)
+[81] https://www.youtube.com/watch?v=G5HSZdJKzCQ&t=822 — Charlie Meyer and Giovanni D'Antonio (Cognition), Do it All with Devin, AI Engineer Code Summit 2026 (workshop)

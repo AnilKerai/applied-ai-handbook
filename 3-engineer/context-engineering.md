@@ -4,7 +4,7 @@ type: concept
 created: 2026-11-15
 audience: "Engineers building agents and AI features"
 status: checked
-last_checked: 2026-12-16
+last_checked: 2026-12-23
 as_of: "November 2026"
 ---
 
@@ -99,6 +99,7 @@ He says that for Claude Code, Anthropic tracks the prompt cache hit rate "very v
 Patrick Debois (Tessl) looks past what one agent sees in a run to context as an artifact shared across an organisation, such as AGENTS.md rules and skills, and applies the software lifecycle to it: generate it, evaluate whether it is good, distribute it to teams and agents, and observe whether it works (a vendor's framing).[24]
 He calls this the [context development lifecycle](../1-understand/ai-glossary.md), and argues for sharing context as versioned packages pulled from a registry, not pasted into Slack, though he warns that registries alone are not the solution, since shared skills often come untested.[24]
 Maebh Booth proposes something similar for coding-agent rules: a platform-owned, versioned rule library that engineers pull updates from and extend with local rules, with hook configuration shipped in repository scaffolding and each AI tool's rule files generated from one tool-agnostic source, though hooks may not port (a proposal, not a reported rollout).[30][31][32]
+A Databricks presenter says its team, rolling coding agents out across the company, spent a lot of time making one check (keeping a Databricks API key pasted into Claude Code from being sent to it) work in Codex as well, because it is different in each harness; that led Databricks to want a layer on top of them all, and its own Omnigent policies can apply across harnesses (a vendor on its own rollout and product, with no figures).[33]
 I recommend versioning shared context files, testing each change with and without them (see the [Evals playbook](../4-build/evals-playbook.md)), sharing them from one place with an owner, and watching how they perform; [Working with coding agents](../4-build/working-with-coding-agents.md), section 4, covers what to put in them.
 
 ## Where it shows up in this handbook
@@ -151,3 +152,4 @@ Its [decision record on compaction](https://github.com/AnilKerai/model-harness/b
 [30] https://www.youtube.com/watch?v=xu_alFrqtLA&t=681 — Maebh Booth (mbooth.dev), Enterprise AI guardrails: Preventing silent interpretation errors at scale, PlatformCon 2026 (recording)
 [31] https://www.youtube.com/watch?v=xu_alFrqtLA&t=719 — Maebh Booth (mbooth.dev), Enterprise AI guardrails: Preventing silent interpretation errors at scale, PlatformCon 2026 (recording)
 [32] https://www.youtube.com/watch?v=xu_alFrqtLA&t=773 — Maebh Booth (mbooth.dev), Enterprise AI guardrails: Preventing silent interpretation errors at scale, PlatformCon 2026 (recording)
+[33] https://www.youtube.com/watch?v=TqWEJhxcWzk&t=3196 — Elise Gonzales and Bradford Chang (Databricks), Agentic Code Review with Omnigent, AI Engineer Code Summit 2026 (workshop)
