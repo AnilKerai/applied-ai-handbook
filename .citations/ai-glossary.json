@@ -1584,6 +1584,10 @@
         {
           "text": "I see the strongest performance with section chunkings, and you see a clear margin of 93% accuracy as compared to other configurations. For my case, the structured chunking works really well, but it doesn't mean that it will always work for you.",
           "added": "2026-12-23"
+        },
+        {
+          "text": "Again, I do the benchmark on different simple chunking techniques. You can see here I have multiple configurations of fixed-size chunkings and section chunkings",
+          "added": "2026-12-23"
         }
       ]
     }

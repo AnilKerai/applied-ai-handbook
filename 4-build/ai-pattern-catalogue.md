@@ -58,7 +58,7 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
   - In UiPath's fraud demo, a decision model found too little evidence and handed off to an agent that called a bank API, before human review.[9]
   - In Porter's menu, an agent is "constrained and bounded by your cost or time".[1] In Shweta Iyer's (Microsoft) workflow it is "just the middle part".[10]
   - Nik Kale (Cisco) says runbook automation, a fixed playbook for known scenarios, breaks on any failure mode nobody scripted, and proposes a bounded loop over the system's live state for those (his design pattern).[50]
-  - Olga Mirensky's (Ping Identity) team put a token budget on each run of its diagnostic agent for end-to-end test failures, and limits on its turns and tool calls, before any business logic went in.[63]
+  - Olga Mirensky's (Ping Identity) team put a token budget on each run of its diagnostic agent for end-to-end test failures, and limits on its turns and on how often certain tools can be called, before any business logic went in.[63]
     A demo build she made to illustrate her design principles, not the system her team runs, is a staged graph workflow whose tools are all defined in the agent, with no open-ended shell.[64][65]
 
 ### 4. Learn, then hand off
@@ -132,9 +132,9 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
 - **Pitfalls:** treating parsing as plain text extraction; one chunking technique sold as the best for every case; a hard date cut-off on search.[66]
 - **Seen at** (one practitioner's own benchmarks; their size and grading are not given):
   - Lan Chu (Rabobank) calls document parsing the step where a retrieval ([RAG](../1-understand/ai-glossary.md)) application is won or lost.[66] On her benchmark of document-processing tools, an extraction that pairs a vision language model with ordinary OCR raised her research assistant's retrieval accuracy from 72% to 90%.[66]
-  - On chunking, Chu says: "This might be my hot take, but please don't chunk if you don't have to."[66] A document of maybe a couple of thousand tokens is, she says, still within the model's good performance range, and then maybe it needn't be chunked.[66] Where chunking is needed, she advises trying section chunking first: it scored 93% on her data, which she says doesn't mean it will always work for others.[66]
-  - On recency, a query about Mexico's monetary policy for 2026 brought back relevant documents from 2020 and 2021.[66] A date filter needs a cut-off that can miss the right document written the day before it, so Chu adds a recency score instead: each document's timestamp becomes a time vector, combined with the text embedding, so recent documents get a boost and very old ones a penalty, and different topics need different decay curves (her design, unmeasured).[66]
-    She keeps old documents, partly because people ask about trends over the past five years, and says the approach isn't a perfect solution yet but is "already much better than how it was before".[66]
+  - On chunking, Chu says: "This might be my hot take, but please don't chunk if you don't have to."[66] A document of maybe a couple of thousand tokens is, she says, still within the model's good performance range, and at that size cost isn't yet a concern, so maybe it needn't be chunked.[66] Where chunking is needed, she advises trying section chunking first: it scored 93% on her data, which she says doesn't mean it will always work for others.[66]
+  - On recency, a query about Mexico's monetary policy for 2026 brought back relevant documents from 2020 and 2021.[66] A date filter needs a cut-off that can miss the right document written the day before it, so Chu adds a recency score instead: each document's timestamp becomes a time vector, combined with the text embedding, so recent documents get a boost and very old ones a penalty (her design, unmeasured).[66]
+    She says the recency score isn't a perfect solution yet but is "already much better than how it was before", and adds that different topics need different decay curves.[66] She keeps old documents, partly because people sometimes ask about trends over the past five years.[66]
 
 ## C. Control and safety
 
@@ -258,7 +258,7 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
 - **Pitfalls:** indiscriminate notes; self-edits that make the agent harder to recover.[30]
 - **Seen at:**
   - Mathur: agents propose memories on a branch that merges back only when needed, since a memory may not generalise, and a job "dreams overnight" to flag conflicts.[32]
-  - In Charlie Meyer's (Cognition) Slack channel, a pass he calls *memory and dreaming* goes back over the channel's work on occasion, at the end of the day, may link related threads, and consolidates the shared memory store so that it doesn't bloat and stays easy to search; his agents add to that store directly (a vendor engineer's own setup, nothing measured).[68]
+  - In Charlie Meyer's (Cognition) Slack thread, a pass he calls *memory and dreaming* goes back over his work in that thread on occasion, at the end of the day, may link related threads, and consolidates the shared memory store so that it doesn't bloat and stays easy to search; his agents add to that store directly (a vendor engineer's own setup, nothing measured).[68]
   - Meta scores and retires memory: "Teach it once, the next on call gets it."[31]
   - Newer evidence (vendor claims): Anthropic saw 41 of 57 facts survive with several writers per page, and all 57 with one.[35] GitHub's Copilot dreaming proposes changes to checked-in skills and instructions as pull requests.[36]
 
