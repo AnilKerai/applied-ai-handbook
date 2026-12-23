@@ -4,7 +4,7 @@ type: guide
 created: 2026-11-14
 audience: Software engineers using coding agents day to day (Claude Code, GitHub Copilot, Codex, Cursor and similar); tool-agnostic
 status: checked
-last_checked: 2026-12-16
+last_checked: 2026-12-23
 as_of: "November 2026"
 ---
 
@@ -153,7 +153,7 @@ Hallie's hooks exit with code 2 on a failed check, which sends the agent back to
 Meijer has the agent work out the most convenient way for him to judge its work, and set it up: in two demos, it opened the changed app at the screen that showed the change, once by starting the new build in a terminal and sending it keystrokes.[60][61]
 
 Clean up before review.
-Meijer follows almost every implementation task with the same fixed prompt, something like: review your complete body of work, apply missed simplifications, reuse code worth sharing, remove dead code, and find leftovers from previous attempts and shortcuts you took.[62]
+Meijer follows every implementation task with the same fixed prompt, something like: review your complete body of work, apply missed simplifications, reuse code worth sharing, remove dead code, and find leftovers from previous attempts and shortcuts you took.[62]
 He finds it has a drastic effect in slowing a codebase's slide into a mess (his impression; he gives no measure).[62]
 
 Recommendations:

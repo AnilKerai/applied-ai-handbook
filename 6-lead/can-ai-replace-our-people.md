@@ -4,7 +4,7 @@ type: memo
 created: 2026-11-21
 audience: senior leadership and engineering leads
 status: checked
-last_checked: 2026-12-16
+last_checked: 2026-12-23
 as_of: "November 2026"
 ---
 
@@ -30,7 +30,7 @@ A US study finds no evidence yet of economy-wide job displacement, though employ
 1. **Let AI take over tasks, not accountability, judgement or trust.**
 2. **Set limits in advance;** the system escalates judgement calls and anything beyond them. Genuinely review each significant decision about a person, or meet the legal requirements ([autonomy guide](../2-decide/how-much-autonomy-for-an-agent.md)).
 3. **Name an owner for every outcome.**
-4. **Redesign jobs around checking and judgement.**
+4. **Redesign jobs around checking and judgement.** In software that includes removing complexity. My view: adding complexity is easy and removing it is hard. With AI, a team can add it around the clock, and taking it out is much of what we hired engineers for, so that work matters more now, not less.
 5. **Keep hiring and growing juniors.** While someone is learning a skill, I'd have them use AI to explain things rather than to do the work, and to check their own understanding.
 
 ## Options considered
@@ -95,6 +95,7 @@ A US study finds no evidence yet of economy-wide job displacement, though employ
 - **Practitioners' views.** Mark Lay of Noblis argues "accountability can't be delegated" to AI; Steve Yegge finds that the more agents he deploys, the more people he needs ([Should we aim for a fully automated software factory?](should-we-build-a-software-factory.md)).[22][23]
 - **What one team's coach leaves to people.** Shuji Aoshima (Nulab) says his platform team's AI coach for reliability targets (SLOs) teaches best practice and checks proposals against live monitoring data, but won't tell a team what target to set or judge its choices, flagging only clear violations such as a target above what upstream services allow, because AI can't take responsibility: calling a feature freeze when a service's error budget runs out is a human decision (two pilot teams so far; he says it is too early to declare success).[46][47][48]
 - **Judgement moves to design.** Liz Fong-Jones (Honeycomb) says that, with Honeycomb's own review automation enforcing its standards, she spends more time on design review and the broader system and less on edge cases and off-by-one errors, which she says the robots find better than she does.[27] She says people must be empowered to push back on slop and enforce standards, or standards slip,[28] and that once code review for bugs stops being a thing, review should shift earlier, to building the right thing and specifying it correctly.[29]
+- **Cleaning up after agents.** Lucas Meijer (AgentsInTheCloud.com) says that as agent-built changes keep landing, perhaps from everyone on a team, "before you know it" the codebase is a mess, and that "it happens to everyone".[49] His remedy is one fixed follow-up prompt after every implementation task: review the whole body of work, apply missed simplifications, reuse code worth sharing, remove dead code, and find leftovers from earlier attempts and shortcuts taken.[50] He finds it slows the slide (his impression; he gives no measure).[50] The [coding-agents guide](../4-build/working-with-coding-agents.md) recommends the same step.
 - **A required approval, made cheap.** Kush Shah (Fortescue) says a regulator requires a person in the loop on parts of its mine-site networks.[30] His rule: automate build, scan, sign, replicate and stage; keep promotion to production on site as a named person's decision, in a change window, with a rollback ready; and make that manual step cheap, one click to deploy and one to roll back, with an automated audit trail.[31] To teams trying to remove a human approval step, he says they might want to keep it and make it very cheap, and predicts that with agents those who get it right will automate the control, not the decision.[32] These are deploys to operational sites, not agent actions. In my reading, this answers the *Slow* objection to approving every output: where an approval must stay, make it cheap.
 - **Ownership, and a norm that may be shifting.** A Jellyfish presenter says that in practice a person is still responsible for the code that ships, whether they reviewed it or started the agent, and has seen AI-written code get more scrutiny than people's code, in his own organisation and others (a vendor's anecdote).[33] Jovana Dunisijevic, a platform engineer at Atlassian, still believes no one should merge your pull requests into production without your consent, but feels that is somewhat changing (her impression).[34]
 - **Who controls AI.** Kelsey Hightower argues that people fear the power handed to those in charge of AI, not the software, which can be unplugged, and that it gets serious once AI decides who gets a job or a driver's licence.[35] His argument is about who controls AI, not about reviewing each decision.
@@ -163,3 +164,5 @@ A US study finds no evidence yet of economy-wide job displacement, though employ
 [46] https://www.youtube.com/watch?v=6FHjGiOksS0&t=367 — Shuji Aoshima (Nulab), Tackling SLO cognitive load with AI - coach design, automate the rest, PlatformCon 2026 (recording)
 [47] https://www.youtube.com/watch?v=6FHjGiOksS0&t=429 — Shuji Aoshima (Nulab), Tackling SLO cognitive load with AI - coach design, automate the rest, PlatformCon 2026 (recording)
 [48] https://www.youtube.com/watch?v=6FHjGiOksS0&t=648 — Shuji Aoshima (Nulab), Tackling SLO cognitive load with AI - coach design, automate the rest, PlatformCon 2026 (recording)
+[49] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=69 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)
+[50] https://www.youtube.com/watch?v=-ZQHi-OiED0&t=111 — Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)

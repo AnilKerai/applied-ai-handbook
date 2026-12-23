@@ -2,6 +2,12 @@
 
 Newest first. Every correction lists what changed and the evidence.
 
+## 2026-12-23: removing complexity, in my view, and Meijer's cleanup step on the replacement memo
+
+- **My view** ([can AI replace our people?](6-lead/can-ai-replace-our-people.md), recommendation 4): in software, redesigning jobs around checking and judgement includes removing complexity. Adding complexity is easy and removing it is hard; with AI a team can add it around the clock, so taking it out matters more now, not less. The line is my own; the first half is a long-standing engineering saying with no single source.
+- **Evidence beside it** (the memo's practitioner voices): Lucas Meijer (AgentsInTheCloud.com) says that as agent-built changes keep landing, perhaps from everyone on a team, the codebase becomes a mess, and that it happens to everyone. His remedy is one fixed follow-up prompt after every implementation task, which he finds slows the slide (his impression, no measure). Checked against the recording at 1:09 and 1:51-2:52.
+- **Correction ([working with coding agents](4-build/working-with-coding-agents.md), section 5):** Meijer runs the cleanup prompt after *every* implementation task, as he says at 2:43-2:50, not *almost every*.
+
 ## 2026-12-16: sixty Platform Engineering sessions: release gates, drift, cost gates, shadow mode and four corrections
 
 Sixty AI sessions from the Platform Engineering channel's 2026 back catalogue, mostly PlatformCon 2026 recordings, each checked against its recording and sorted against the handbook. I picked eight new items, four corrections and the second sources that back what the handbook already says; the rest wait. Many speakers sell what they recommend, and their claims are labelled as theirs; where a speaker relayed someone else's work, the primary source is cited instead of the talk.

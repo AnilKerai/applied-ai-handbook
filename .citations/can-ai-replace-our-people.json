@@ -956,6 +956,46 @@
           "added": "2026-12-16"
         }
       ]
+    },
+    {
+      "id": 49,
+      "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0&t=69",
+      "title": "Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "I don't know about you. Actually, I do know because it happens to everyone.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "When you start working with the agent and they make something cool, you land it, you do another one, maybe you work on a team, everyone starts using these agents, feels really cool. And before you know it, your codebase looks like this.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "how we deal with this mess?",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0&t=111",
+      "title": "Lucas Meijer (AgentsInTheCloud.com), Forget AGI. You're Surrounded by Low-Hanging Fruit, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "I basically just have this static prompt that's the same every time that I just fire as a follow-up prompt",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "It reads something like review your complete body of work, identify missed opportunities for simplicity and apply them, reuse code that makes sense to be shared, remove code that now's dead, find leftovers from previous attempts, and find shortcuts you took",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "one static follow-up prompt after every implementation task has a drastic effect",
+          "added": "2026-12-23"
+        }
+      ]
     }
   ]
 }
