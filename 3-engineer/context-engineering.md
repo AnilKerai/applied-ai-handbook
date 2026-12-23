@@ -17,7 +17,7 @@ as_of: "November 2026"
 > - Summaries save space but can drop something that only matters later, so compress with care.
 > - Keep the start of each request the same from one call to the next, so the provider can reuse work it has already done.
 
-*Reading time: about 5 minutes · Best for: engineers building agents*
+*Reading time: about 10 minutes · Best for: engineers building agents*
 
 ## What it is
 

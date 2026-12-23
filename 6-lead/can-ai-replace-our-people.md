@@ -15,7 +15,7 @@ as_of: "November 2026"
 > - Set limits in advance, have judgement calls escalated, and name an owner for each outcome.
 > - Redesign jobs around checking and judgement; keep hiring and growing juniors.
 
-*Reading time: about 10 minutes · Best for: leaders*
+*Reading time: about 15 minutes · Best for: leaders*
 
 ## Question
 
