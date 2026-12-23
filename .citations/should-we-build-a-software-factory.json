@@ -664,6 +664,10 @@
         {
           "text": "There's other ways we learned, a canary release. Let's slowly release and see what happens. Right? We can roll back, which is good. If it's high, it still needs you.",
           "added": "2026-12-23"
+        },
+        {
+          "text": "Now understanding the risk for your business is probably hard sometimes for you as a developer.",
+          "added": "2026-12-23"
         }
       ]
     },
