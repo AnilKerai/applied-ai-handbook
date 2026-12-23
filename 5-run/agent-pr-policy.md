@@ -76,8 +76,8 @@ GitHub's opt-in Copilot dreaming (public preview) now proposes edits to checked-
 Basis:
 - Justin Yoo (Microsoft) separates "the permission to run, which is approval side, and the permission to reach, which is the boundary side".[3]
 - Hallie layers deny rules, an OS sandbox and secret-free cloud sessions: "this machine is disposable, but the things that leave it aren't."[7]
-- A Databricks presenter says that a policy in Omnigent, Databricks's own product, is not a sandbox: actions you absolutely want to block need a sandbox, and the best strategy is defence in depth; the presenter recommends sandboxing at the OS level and says you may also want a separate machine spun up and down, as the Omnigent repo does (a vendor's view).[70][71]
-  Bradford Chang (Databricks) warns that any contributor or project owner can run the workshop's repair tasks, started by a PR comment, and modify the PR's code through them, so these workflows mustn't include any code you don't trust (a vendor's warning, with no case described).[72]
+- A Databricks presenter says that a policy in Omnigent, Databricks's own product, is not a sandbox: for actions you absolutely want to block, Databricks encourages sandboxes, and the best strategy is defence in depth; the presenter generally recommends sandboxing at the OS level and says you may also want a separate machine spun up and down, as the Omnigent repo does (a vendor's view).[70][71]
+  Bradford Chang (Databricks) warns that any contributor or project owner can run the workshop's repair tasks, started by a PR comment, and potentially modify the PR's code through them, so he advises making sure these workflows include no code you don't trust (a vendor's warning, with no case described).[72]
 - Yvonne Carlson (ExploreGod) sets out principles that include least privilege, time-bound credentials, default-deny boundaries, logging and sandboxes.[13][73]
 - One vendor panellist warns that a misconfigured network path can let an agent skip its gateway ([What must be true before AI agents can act in production?](../6-lead/before-agents-act-in-production.md)).[41]
 - The NuGet team: "every package that you restore is code that you choose to trust."[14]
@@ -150,7 +150,7 @@ Basis:
 - Factory's risk judge "reads its policy from our mainline branch so that the change can't rewrite the rules that it's being judged by."[20]
 - Brian Douglas's agent-written Rust scored five out of five in AI review, then drew heavy pushback from human reviewers; when his colleague Matt pushes back, he "has knowledge that the agent does not."[21]
 - Lucas Meijer, a developer describing his own, mostly solo, practice, reviews in a new agent with an empty context rather than the one that did the work, because agents like to stay on the path they started on.[52]
-- Alex Lebedev (PostHog) says PostHog runs reviewing, validating and implementing as separate, isolated agents, with validation on another vendor's model, so that no model reviews code it wrote, validates findings from its own review or implements from findings it validated; he calls it kind of expensive, and thinks more than 15,000 PRs have merged this way with no serious accidents (its own count, with no baseline).[77]
+- Alex Lebedev (PostHog) says PostHog runs reviewing, validating and implementing as separate, isolated agents, with validation on a different vendor's model from review, so that no model reviews code it wrote, validates findings from its own review or implements from findings it validated; he calls it kind of expensive, and thinks more than 15,000 PRs have merged this way with no serious accidents (its own count, with no baseline).[77]
 
 **Current practice notes.**
 A 2026 paper let reviewers overrule only with a mechanically valid violation and a compliant repair, sharply cutting wrongly replaced correct proposals; it used two locally run open-weight models on non-coding tasks, so the rule that a block cites the failing check or broken rule is a SHOULD, not a MUST.[33]
@@ -165,7 +165,7 @@ Honeycomb auto-approves some categories of PR, dependency upgrades among them.[4
 It aims to auto-approve a quarter of its PRs and is at about 5% (its own counts; no outcome figures, and the PRs aren't said to be agent-written).[48]
 In a demo environment, Charlie Meyer (Cognition, a vendor engineer) has standing instructions that let Devin, his company's agent, take a vulnerability his applications could be exposed to all the way to a merged PR without asking him; for a Node remote-code-execution flaw it merged a version bump just in case, though his applications weren't actually vulnerable (one case, with no outcome data).[81]
 Without outcome data, dependencies stay Risky here, and the cooldown in section 4 still applies.
-Decide in advance whether a version bump merged straight after a vulnerability report waits out that cooldown.
+Decide in advance whether a version bump made in answer to a vulnerability report waits out that cooldown.
 
 ## 7. Autonomy levels
 
