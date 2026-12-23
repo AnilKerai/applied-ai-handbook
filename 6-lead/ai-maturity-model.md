@@ -85,7 +85,7 @@ SEP names the individual, shared and orchestrated modes as well as the dark fact
 
 ### B2: Governed pilots
 
-- **Looks like:** a few pilots, each with a charter, an owner and evals. Don Barger's charter came "before we ever write one line of code", and he asks "what will we never do?"[11][54] For Lay, accountability can't be handed over to AI, and data has named stewards.[11]
+- **Looks like:** a few pilots, each with a charter, an owner and evals. The AI charter of Don Barger's team came "before we ever write one line of code", and he asks "what will we never do?"[11][54] For Lay, accountability can't be handed over to AI, and data has named stewards.[11]
 - **Prerequisites:** build *with* the people who do the job, from a deliberately rough version they can correct (Kevin Solorio).[1]
   Beutler's three phases are get it working, get it working right, then get it working efficiently.[23]
   The first is for exposure, not ROI; the second automates the work as people already do it, with them, so that they buy in; only the third rethinks how the work is done.[24][25][26]

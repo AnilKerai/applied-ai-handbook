@@ -384,7 +384,7 @@ Finally, we should measure review time and reverts now, so any decision to give 
 
 **Speaker notes**
 
-Everything on these slides is cited in the outline that goes with the deck, which lists all 39 sources with links.
+Everything on these slides is cited in the outline that goes with the deck, which lists every source with links.
 Six of the case-study talks come from the Practical AI podcast's official transcripts.[5][6]
 The AI-engineering talks each have their own page under ai.engineer/code, and Microsoft's .NET 11 talks are listed on the agenda at dotnetconf.com.[3][4]
 For the independent view, start with the Harvard study and DORA's 2025 report.[37][36]

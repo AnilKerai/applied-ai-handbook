@@ -145,7 +145,7 @@ Most practitioner sources in this playbook say little about statistics, so this 
 - Early on, 20-50 tasks drawn from real failures are a good start, because each change tends to have a large, visible effect.[32]
 - More mature agents may need larger and harder sets to detect smaller effects.[32]
 - Miller recommends a power analysis to check whether an eval can detect the difference that matters at all.[34]
-- Lan Chu (Rabobank) suggests bootstrapping confidence intervals to judge how many cases are enough: in her example, two chunking strategies tested on 20 cases had strongly overlapping intervals even at 80% confidence, so the slightly higher-scoring one couldn't be called better.[49]
+- Lan Chu (Rabobank) suggests bootstrapping confidence intervals to judge how many cases are enough: in her example, two [chunking](../1-understand/ai-glossary.md) strategies tested on 20 cases had strongly overlapping intervals even at 80% confidence, so the slightly higher-scoring one couldn't be called better.[49]
   I'd use her check to size the set, and the paired test above for the comparison itself.
 
 **Calibrate judges with chance-corrected agreement.**

@@ -75,7 +75,7 @@ Anthropic reports that its multi-agent research setup, with Claude Opus 4 leadin
 In the same post it cautioned that "most coding tasks involve fewer truly parallelizable tasks than research, and LLM agents are not yet great at coordinating and delegating to other agents in real time".[2]
 I recommend keeping a second agent only if a test shows the split beats one agent on the same cases.
 Asked about attacks that look fine service by service but show in aggregate, Karan Vaidya (Composio) says Composio runs pattern agents across surfaces beside its per-surface agents (Composio's account).[15]
-In my reading, monitoring split by data source is not fully parallel either, and those pattern agents are the same coordination cost in another form; see pattern 15 in the [pattern catalogue](../4-build/ai-pattern-catalogue.md).
+In my reading, monitoring split by data source is not fully parallel either, and those pattern agents are the same coordination cost in another form; see pattern 16 in the [pattern catalogue](../4-build/ai-pattern-catalogue.md).
 
 **Budget for the tokens.**
 Anthropic reports that agents typically use about 4× the tokens of a chat, and multi-agent systems about 15× (Anthropic's claim).[2]

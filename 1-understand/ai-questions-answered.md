@@ -334,7 +334,7 @@ These questions are for teams building AI features or working with coding agents
   A Databricks presenter says Databricks has started combining different harnesses and models in code review because it finds higher-quality results: in one demo run, Claude Code flagged that a PR's new test couldn't catch its bug and Codex didn't (a vendor's account, with no counts).[142]
   Charlie Meyer (Cognition) has Cognition's agent, Devin, run two subagents on different models that review a PR independently and deduplicate their findings before he looks at it himself (a vendor engineer's own practice, unmeasured).[143]
 
-**How sure I am:** Fairly sure. Several teams agree, but two accounts are Anthropic's own and the figures are the teams' own. The independent study shows only where the bottleneck is.
+**How sure I am:** Fairly sure. Several teams agree, but two accounts are Anthropic's own, two more are vendors' (Databricks and Cognition), and the figures are the teams' own. The independent study shows only where the bottleneck is.
 
 ### Q: What should go in AGENTS.md and similar instruction files?
 

@@ -101,7 +101,7 @@ I'd let learned facts enter automatically at a low rank, and give definitions an
 **Push, then let agents pull.**
 An agent can't search for a warning it doesn't know exists, so I'd match entries to the diff or the plan and push them in, and leave the rest to search.
 
-The question on AGENTS.md files in [AI questions answered](../1-understand/ai-questions-answered.md#q-what-should-go-in-agentsmd-and-similar-instruction-files) gives the short form of this for instruction files, and pattern 18 of the [AI pattern catalogue](../4-build/ai-pattern-catalogue.md#18-memory-as-proposals-consolidated-offline) covers agent memory as proposals, scored and consolidated offline.
+The question on AGENTS.md files in [AI questions answered](../1-understand/ai-questions-answered.md#q-what-should-go-in-agentsmd-and-similar-instruction-files) gives the short form of this for instruction files, and pattern 19 of the [AI pattern catalogue](../4-build/ai-pattern-catalogue.md#19-memory-as-proposals-consolidated-offline) covers agent memory as proposals, scored and consolidated offline.
 
 ## How coding agents come to understand a codebase
 
@@ -177,7 +177,7 @@ The options below come from product and project documentation, a design record, 
 - **One server for many agents.** In the Model Context Protocol's Streamable HTTP transport, the server is an independent process "that can handle multiple client connections".[40]
 - **Precise code navigation.** Sourcegraph, announcing its SCIP index format, says precise code navigation is "compiler-accurate" and works "across repositories", unlike search-based navigation (a vendor blog; the navigation it describes was then built on LSIF, which SCIP was created to replace).[41]
 
-Pattern 16 of the [AI pattern catalogue](../4-build/ai-pattern-catalogue.md#16-branchable-infrastructure-for-agents) covers branchable state for agents more generally.
+Pattern 17 of the [AI pattern catalogue](../4-build/ai-pattern-catalogue.md#17-branchable-infrastructure-for-agents) covers branchable state for agents more generally.
 My view is to own the store: keep the canonical knowledge in a form the team controls and can export, and let vendor tools read it rather than hold it.
 
 ## Where it shows up in this handbook

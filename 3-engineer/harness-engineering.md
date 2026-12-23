@@ -186,7 +186,7 @@ I also recommend making that gate fail closed, so that an error in the check blo
 
 ## Where it shows up in this handbook
 
-- [AI pattern catalogue](../4-build/ai-pattern-catalogue.md), patterns 9 and 11: guardrails outside the agent's reach, and sandboxes for agents that read untrusted documents.
+- [AI pattern catalogue](../4-build/ai-pattern-catalogue.md), patterns 10 and 12: guardrails outside the agent's reach, and sandboxes for agents that read untrusted documents.
 - [Running AI in production](../5-run/ai-in-production-runbook.md), section 4: cost caps, and guardrails that fail closed.
 - [Working with coding agents](../4-build/working-with-coding-agents.md), section 7: turning corrections into checks.
 - [Context engineering](context-engineering.md): what goes into the window, including compaction.

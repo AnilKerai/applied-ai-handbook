@@ -165,7 +165,7 @@ Honeycomb auto-approves some categories of PR, dependency upgrades among them.[4
 It aims to auto-approve a quarter of its PRs and is at about 5% (its own counts; no outcome figures, and the PRs aren't said to be agent-written).[48]
 In a demo environment, Charlie Meyer (Cognition, a vendor engineer) has standing instructions that let Devin, his company's agent, take a vulnerability his applications could be exposed to all the way to a merged PR without asking him; for a Node remote-code-execution flaw it merged a version bump just in case, though his applications weren't actually vulnerable (one case, with no outcome data).[81]
 Without outcome data, dependencies stay Risky here, and the cooldown in section 4 still applies.
-A version bump merged straight after a vulnerability report is the hard case for that cooldown.
+Decide in advance whether a version bump merged straight after a vulnerability report waits out that cooldown.
 
 ## 7. Autonomy levels
 
