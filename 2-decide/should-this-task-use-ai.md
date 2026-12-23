@@ -61,7 +61,7 @@ flowchart TD
   Mark Lay (Noblis) starts with this test, then weighs the risk of an error against its consequence.[2]
 - **Data first.** Porter checks that the data is accurate, complete, consistent and fresh enough *for the task in hand*.[1]
   She warns that stale data will "quietly give you the wrong answers", and advises grounding any [LLM](../1-understand/ai-glossary.md) in the systems of record each time it runs.[1]
-  Lan Chu (Rabobank) advises treating document parsing as a foundational step: on her own benchmark (size and grading not given), combining ordinary OCR (text recognition) with a vision language model raised her retrieval accuracy from 72% to 90% ([pattern catalogue](../4-build/ai-pattern-catalogue.md)).[20]
+  Lan Chu (Rabobank) advises treating document parsing as a foundational step in a retrieval ([RAG](../1-understand/ai-glossary.md)) pipeline: on her own benchmark (size and grading not given), combining ordinary OCR (text recognition) with a vision language model raised her retrieval accuracy from 72% to 90% ([pattern catalogue](../4-build/ai-pattern-catalogue.md)).[20]
 - **Rules or code.** Keep the order of steps fixed in ordinary code, and use a model only for the fuzzy part.
   Chibi Vikram and Kevin Bernstein (UiPath) call a model only at clear decision points in otherwise deterministic steps.[3]
   Stephen Chin (Neo4j) and Cassandra Chin's tool for writing pull-request descriptions builds its evidence brief in deterministic code and uses models only to write and review, and they report small quality gains and lower cost on their own benchmark (self-reported; the graph database it runs on is his employer's).[21][22][23]
