@@ -4,7 +4,7 @@ type: model
 created: 2026-11-14
 audience: senior leadership and engineering leads planning AI adoption
 status: checked
-last_checked: 2026-12-16
+last_checked: 2026-12-23
 as_of: "November 2026"
 ---
 
@@ -65,7 +65,7 @@ SEP names the individual, shared and orchestrated modes as well as the dark fact
 ### E4: Dim factory
 
 - **Looks like:** standing workstreams auto-merge (L4) ordinary-tier changes for named actions and areas only; risky-tier work stays at L2 or below, as in the policy. Factory's Luke Alvoeiro: "The owner gets to set the level, but the confidence to raise it comes from watching the work."[4] Humans audit risky code, handle incidents, review architecture and engineer the factory.[2]
-  Patrick Debois (Tessl) predicts that a platform team's new job is to build for the teams that build the thing that builds the software (a vendor's prediction).[44]
+  Patrick Debois (Tessl) predicts that a platform team's new job is to build for the teams that build the thing that builds the software (a vendor's prediction).[44][53]
 - **Prerequisites:** all six constraints relaxed, plus post-deploy checks and rollback (my reading). None of SEP's three example teams worked in this mode.[1][31]
   Finch says post-deploy verification is still early.[2] Justin McCarthy points factories at brownfield products, not uncertain greenfield ideas.[9]
 - **Exit criteria:** none upward; [the memo](should-we-build-a-software-factory.md) explains why. A traced incident or revert, or a month below the human regret-free baseline, moves an action down at least one rung, as in the policy.
@@ -85,12 +85,12 @@ SEP names the individual, shared and orchestrated modes as well as the dark fact
 
 ### B2: Governed pilots
 
-- **Looks like:** a few pilots, each with a charter, an owner and evals. Don Barger's charter came "before we ever write one line of code", and he asks "what will we never do?"[11] For Lay, accountability can't be handed over to AI, and data has named stewards.[11]
+- **Looks like:** a few pilots, each with a charter, an owner and evals. Don Barger's charter came "before we ever write one line of code", and he asks "what will we never do?"[11][54] For Lay, accountability can't be handed over to AI, and data has named stewards.[11]
 - **Prerequisites:** build *with* the people who do the job, from a deliberately rough version they can correct (Kevin Solorio).[1]
   Beutler's three phases are get it working, get it working right, then get it working efficiently.[23]
   The first is for exposure, not ROI; the second automates the work as people already do it, with them, so that they buy in; only the third rethinks how the work is done.[24][25][26]
 - **Exit criteria:** evals on real cases built with users, because, in Kevin Solorio's view, without evals an agent is still only a proof of concept.[1] A known cost to reverse, and an owner with what Mark Lay calls "the capacity to keep running what they deployed".[11]
-- **Risks:** a tool that crosses the never list; Barger turned down an AI counsellor because "Something can be worse than nothing if you're doing the wrong things."[11]
+- **Risks:** a tool that crosses the never list; Barger turned down an AI counsellor and, when pressed, replied "Something can be worse than nothing if you're doing the wrong things."[11][55]
 
 ### B3: AI inside workflows
 
@@ -107,7 +107,7 @@ SEP names the individual, shared and orchestrated modes as well as the dark fact
 - **Looks like:** each action is set on Porter's dial. A person approves consequential, uncertain actions; high-volume work acts above a confidence threshold; time-sensitive work gets an undo window. Porter's advice is to reserve full automation for actions that are cheap to undo.[1] Meta's on-call ladder is the operations version.[3]
 - **Prerequisites:** see [What must be true before AI agents can act in production?](before-agents-act-in-production.md). For Porter, failing evals block promotion.[1]
 - **Exit criteria:** a track record per action, a tested undo, and a review load people can sustain.
-- **Risks:** reviewers facing thousands of items can fall into what Porter calls "rubber stamping fatigue".[1] Barger's personal takeover of critical conversations stopped being practical as usage grew.[11]
+- **Risks:** reviewers facing thousands of items can fall into what Porter calls "rubber stamping fatigue".[1] Barger's personal takeover of critical conversations stopped being practical as usage grew.[11][56]
 
 ### B5: Learn, then hand off, at scale
 
@@ -210,3 +210,7 @@ A recommendation; swap in each team's own examples.
 [50] https://microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1 — Microsoft, FY27 Q1 earnings call with Satya Nadella and Amy Hood (Microsoft Investor Relations, 28 October 2026)
 [51] https://www.youtube.com/watch?v=yiQLU8RXhyw&t=1300 — Nigel Douglas (Cloudsmith), Liz Rice (Isovalent), Joe Baguley (Broadcom) and a moderator, Security panel: Can your platform survive AI?, PlatformCon 2026 London (recording)
 [52] https://www.youtube.com/watch?v=yCxi_OBJAms&t=2800 — Stephen Kirby & Ben Potter (Coder), The AI agent aha moment: A platform team's playbook, PlatformCon 2026 (recording)
+[53] https://www.youtube.com/watch?v=jff02Et8VvA&t=1422 — Patrick Debois (Tessl), Multiplayer Software Factories, AI Engineer Code Summit 2026 (workshop-day talk)
+[54] https://www.youtube.com/watch?v=OUGMQFQzATI&t=1243 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
+[55] https://www.youtube.com/watch?v=OUGMQFQzATI&t=780 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
+[56] https://www.youtube.com/watch?v=OUGMQFQzATI&t=1079 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)

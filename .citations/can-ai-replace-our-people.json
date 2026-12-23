@@ -996,6 +996,46 @@
           "added": "2026-12-23"
         }
       ]
+    },
+    {
+      "id": 51,
+      "url": "https://www.youtube.com/watch?v=OUGMQFQzATI&t=699",
+      "title": "Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "probably the one that has we've said no to the most is handling what I would consider soul care over to an algorithm. And for us, from a Christian standpoint, I I don't want AI to be taking on pastoral responsibilities. I don't want it to do counseling because I really think that people need to be interacting with other people.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "We use AI a lot to help screen things and to and to help encourage people. But when it comes down to counseling people and sharing with people, we really want that to be a human. I like to see AI is actually freeing me up to do more of that, not replacing me in doing that.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "we drew the boundaries before we wrote the code.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "url": "https://www.youtube.com/watch?v=jff02Et8VvA&t=1326",
+      "title": "Patrick Debois (Tessl), Multiplayer Software Factories, AI Engineer Code Summit 2026 (workshop-day talk)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "When we turned on the factory, everybody felt out of the loop because there's so much changing. Nobody could keep up.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "So I started seeing more uh kind of summaries. Today the factory did this",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "Okay, engineering, we build these features, technical, blah blah blah. Sales, this is the new features that are available. Support, here is your new documentation that you need to kind of understand.",
+          "added": "2026-12-23"
+        }
+      ]
     }
   ]
 }

@@ -4,7 +4,7 @@ created: 2026-11-14
 type: decision-tree
 audience: "Anyone about to let an AI agent take actions"
 status: checked
-last_checked: 2026-12-16
+last_checked: 2026-12-23
 as_of: "November 2026"
 ---
 
@@ -113,6 +113,7 @@ Meta's rule: an action climbs only when "mistakes are cheap", they're caught by 
 So the agent can close a noisy alert on its own "while a production mitigation still waits for a human".[7]
 Kale's rule is similar: graduate one phase at a time, and above all don't rush from read-only to limited action, where he sees many organisations fail; end-to-end autonomy is only for routine, well-characterised issues that have run successfully in the previous phase for a set period (his design and observation, with no data).[30][32]
 Liz Fong-Jones (Honeycomb) also draws the line by action: broad read-only access is generally safe (subject to quota exhaustion), and an agent may pause deploys, but should it deploy code on its own? "Maybe not."[22]
+Aser Blanco (NVIDIA, a vendor executive) runs agents for many everyday tasks but won't tell one to manage his money without asking, because, he says, the risk of failure is incredibly high.[34]
 Kale advises deciding by action too: always start read-only, make any automated action a per-team opt-in (restarting a non-critical service, maybe), and require human approval every time for a change such as a firewall rule that affects many teams.[33]
 Karan Vaidya, Composio's chief technology officer, advises scoped access for agents but no write access to production systems, however smart they are, because they are still open to prompt injection and, as probabilistic machines, can still make errors (a vendor's advice; Composio sells access controls for agents).[29]
 
@@ -120,7 +121,8 @@ Karan Vaidya, Composio's chief technology officer, advises scoped access for age
 
 - **Review by risk,** matched to the cost of a mistake.
   Caroline Wong (Axari, a vendor executive) advises human oversight not everywhere but where the consequences justify it: high-impact, high-risk or hard-to-reverse actions.[23]
-  Personal review stops scaling: Don Barger (International Mission Board) could take over his chatbot's critical conversations at 5,000 users, but not at 2,500,000.[8]
+  The test Yvonne Carlson (ExploreGod) uses is simple: if a junior employee doing an action for the first time would need a second set of eyes, so does the agent; she reserves that approval for destructive, irreversible or costly actions, and says most of what an agent does needs no human intervention.[35][36]
+  Personal takeover stops scaling: Don Barger (International Mission Board) could take over his chatbot's critical conversations at 5,000 users, but not at 2,500,000.[8][37]
 - **Cap what it can start,** and switch it off after repeated failures.
   Harvey's automations switch off after five failures in a row and can carry a budget or expiry date.[9]
   SEP found that naming a too-small token budget as a constraint showed the organisation that it needed to weigh in.[4][16]
@@ -182,3 +184,7 @@ For how automated a whole software team should be, see the [software factory mem
 [31] https://www.youtube.com/watch?v=WnRgG33hb1w&t=697 — Sumit Kaul (Payjoy), LLM copilots for SRE: Accelerating incident response with production-safe guardrails, PlatformCon 2026 (recording)
 [32] https://www.youtube.com/watch?v=ZVSNDWKCZIc&t=863 — Nik Kale (Cisco), Agentic troubleshooting: One pattern for customer-facing AI, PlatformCon 2026 (recording)
 [33] https://www.youtube.com/watch?v=ZVSNDWKCZIc&t=662 — Nik Kale (Cisco), Agentic troubleshooting: One pattern for customer-facing AI, PlatformCon 2026 (recording)
+[34] https://practicalai.show/385/transcript — Chris Benson with Aser Blanco (NVIDIA), An AI Agent Walks Into a Bank…, Practical AI podcast episode 385 (17 Dec 2026, transcript), from 37:11
+[35] https://www.youtube.com/watch?v=umbGIDc0LRI&t=603 — Yvonne Carlson (ExploreGod), The Agent Needs a Leash, Not Just a Brain, Midwest AI Summit 2026 (recording)
+[36] https://www.youtube.com/watch?v=umbGIDc0LRI&t=626 — Yvonne Carlson (ExploreGod), The Agent Needs a Leash, Not Just a Brain, Midwest AI Summit 2026 (recording)
+[37] https://www.youtube.com/watch?v=OUGMQFQzATI&t=1079 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)

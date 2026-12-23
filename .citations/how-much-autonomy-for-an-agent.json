@@ -648,6 +648,58 @@
           "added": "2026-12-16"
         }
       ]
+    },
+    {
+      "id": 34,
+      "url": "https://practicalai.show/385/transcript",
+      "title": "Chris Benson with Aser Blanco (NVIDIA), An AI Agent Walks Into a Bank…, Practical AI podcast episode 385 (17 Dec 2026, transcript), from 37:11",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "I run agents for a lot of things I do every single day, right? But I don't tell my agent manage my money and do whatever without asking. Right? Why? Because the risk of failure is incredibly high.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "url": "https://www.youtube.com/watch?v=umbGIDc0LRI&t=603",
+      "title": "Yvonne Carlson (ExploreGod), The Agent Needs a Leash, Not Just a Brain, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "requiring approval, right, before an agent does anything destructive, irreversible, or costly.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "url": "https://www.youtube.com/watch?v=umbGIDc0LRI&t=626",
+      "title": "Yvonne Carlson (ExploreGod), The Agent Needs a Leash, Not Just a Brain, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "The test I use is simple. If a junior employee doing this for the first time would need a second set of eyes, the agent needs one, too.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "Most of what an agent does doesn't need human intervention.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "url": "https://www.youtube.com/watch?v=OUGMQFQzATI&t=1079",
+      "title": "Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "I'm also notified of anything that is uh critical and and I can hop into the conversation and take over for the AI. That was very possible when we had 5,000 users. It is not possible when you have two and a half million users.",
+          "added": "2026-12-23"
+        }
+      ]
     }
   ]
 }

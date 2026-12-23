@@ -630,6 +630,58 @@
           "added": "2026-12-16"
         }
       ]
+    },
+    {
+      "id": 46,
+      "url": "https://www.youtube.com/watch?v=wJuAJO0eQQE&t=1315",
+      "title": "Darshit Pandya (Serko), Agents just automate ambiguity faster, Platform Engineering channel (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "Agents do not replace the socio technical foundations that your organizations required. Agents are depends on that one and without identity, policy, context, ownership and trusted signals, agents simply automated ambiguity very much faster.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "url": "https://www.youtube.com/watch?v=jff02Et8VvA&t=1176",
+      "title": "Patrick Debois (Tessl), Multiplayer Software Factories, AI Engineer Code Summit 2026 (workshop-day talk)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "What you should do additionally is understand the risk.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "If you know the risk is low, let's say update the documentation page is a completely order of difference than your authentication. It is very easy to know because one is in the folder docs being touched, and the other one is in the folder authentication.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "you kind of remember the file structure and the code owners.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "There's other ways we learned, a canary release. Let's slowly release and see what happens. Right? We can roll back, which is good. If it's high, it still needs you.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "url": "https://www.youtube.com/watch?v=bQp756z71R0&t=1496",
+      "title": "Alex Lebedev (PostHog), Our Agents Shipped 6,000 PRs. Now They Build Features, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "it's called CI improvement. What it does? It checks our CI",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "our CI is kind of failing on one specific tests every couple of days because the data date time isn't frozen, yeah? So it went there, found the issue, frozen, created a PR",
+          "added": "2026-12-23"
+        }
+      ]
     }
   ]
 }

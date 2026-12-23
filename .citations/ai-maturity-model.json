@@ -622,6 +622,74 @@
           "added": "2026-12-16"
         }
       ]
+    },
+    {
+      "id": 53,
+      "url": "https://www.youtube.com/watch?v=jff02Et8VvA&t=1422",
+      "title": "Patrick Debois (Tessl), Multiplayer Software Factories, AI Engineer Code Summit 2026 (workshop-day talk)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "the maintenance of the factory itself is almost like a platform team. Not for cloud, but for coding.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "So the factory engineer is designing the factory and maintaining the factory as well. So that might be a fun new job for you to roll into.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "url": "https://www.youtube.com/watch?v=OUGMQFQzATI&t=1243",
+      "title": "Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "Always start with how might we?",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "And then the last thing I would leave you with is what will we never do?",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "url": "https://www.youtube.com/watch?v=OUGMQFQzATI&t=780",
+      "title": "Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "So, the soul care question, like the pastoral care, the prayer, the counseling, discipleship, deep personal relationships, crises, dealing with people that are dealing with a crisis, we want people to be dealing with those.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "Can you help us build an AI chatbot that would basically become their counselor?",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "And I didn't have to think long and hard about it because we'd already made that decision before.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "they still pushed back and said, you don't understand, the need is so great, something is better than nothing. And my response was, something can be worse than nothing if you're doing the wrong things.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "url": "https://www.youtube.com/watch?v=OUGMQFQzATI&t=1079",
+      "title": "Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "I'm also notified of anything that is uh critical and and I can hop into the conversation and take over for the AI. That was very possible when we had 5,000 users. It is not possible when you have two and a half million users.",
+          "added": "2026-12-23"
+        }
+      ]
     }
   ]
 }
