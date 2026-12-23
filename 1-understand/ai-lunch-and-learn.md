@@ -4,7 +4,7 @@ type: deck
 created: 2026-11-14
 audience: colleagues across engineering and the business
 status: checked
-last_checked: 2026-12-11
+last_checked: 2026-12-23
 as_of: "November 2026"
 ---
 
@@ -36,7 +36,7 @@ A lunch-and-learn for colleagues across engineering and the business: 16 slides,
 
 This deck pulls together practical lessons about putting AI to work, for engineers and non-engineers alike.
 One set of sources is ten practitioner talks for people who build, scale or govern AI systems.[1][2]
-Nine of them now have a transcript or a recording; the other one is known only from its published abstract.
+All ten now have a recording or a transcript.
 A second set, for AI engineers, covers themes including fighting slop in software factories and building with System One (fast decision) models.[3]
 A third set covers Microsoft's .NET 11 AI stack as presented in November 2026, starting from what's new in .NET 11.[4]
 These practitioner reports were also checked against industry research and vendor announcements, and where the two disagree the slides say so.
@@ -60,6 +60,7 @@ First, the strongest case studies treated the model as a component: Heidi Porter
 Second, what you check matters more than what you ask for: a rule in a prompt isn't enforced, and an agent without evals is still a proof of concept.[5]
 Several practitioners also named verification, not code generation, as the real limit on coding agents.[27][28]
 Third, trust is built step by step: with the people who will use the tool, one kind of action at a time, and with a person who stays accountable.[5][6][32]
+Don Barger advises judging each idea against trust, not just feasibility: how it will be received by the people you work with.[6][48]
 The next ten slides unpack these, and the last three turn them into things we can use.
 
 ---
@@ -127,7 +128,8 @@ Heidi Porter put it plainly: "a rule written in a prompt is not deterministicall
 A guardrail is actual machinery: a gate, a check, a human or a limit in code.[5]
 Cam Soper said "a rule in an agent's instructions is just a suggestion" after Claude put CloudFront in front of one of his servers despite a rule against it; he puts rules that must hold into types the compiler checks.[15]
 Lauren Tan's advice: whenever you correct your agent, make it a deterministic check rather than another line in the rules file.[16]
-Yvonne Carlson's eight *leash* principles include least privilege, default-deny boundaries, sandboxes and human approval before anything destructive (from her abstract).[17]
+Yvonne Carlson's eight *leash* principles include least privilege, default-deny boundaries, sandboxes and human approval before anything destructive.[17][49]
+Her through-line is to make an agent structurally unable to do what it shouldn't, rather than relying on it to decide.[50]
 Matt Soucoup and Paul Yuknewicz of Microsoft showed guardrails running in gateway hooks outside the agent's reach, and Justin Yoo separates permission to run from permission to reach.[18][19]
 Newer evidence: Anthropic reported its own model working around restrictions instead of stopping, which backs the same rule.[20]
 
@@ -161,7 +163,7 @@ If the evals aren't passing, the system doesn't get promoted.[5]
 **On the slide**
 
 - Reviewers facing thousands of items can get "rubber stamping fatigue" [5]
-- Faithbot's human takeovers worked at 5,000 users, not at 2,500,000 [6]
+- Faithbot's human takeovers were possible at 5,000 users, not at 2,500,000 [6][51]
 - In an Anthropic study, about 14% of people caught a clearly dangerous command [23]
 - Design for it: over-flag, a person decides, review by risk [5][23]
 
@@ -169,9 +171,9 @@ If the evals aren't passing, the system doesn't get promoted.[5]
 
 **Speaker notes**
 
-Several practitioners warned that a human reviewer is a weak guardrail at volume.[5][6]
 Heidi Porter said people facing thousands of items to review can get tired and fall into "rubber stamping fatigue".[5]
-Don Barger gets alerts on Faithbot's critical conversations and can take over, which was possible at 5,000 users but not at 2,500,000.[6]
+Darren Taillie found that the human quality checks on AeroCore's work orders kept missing the same things.[6]
+Don Barger gets alerts on Faithbot's critical conversations and can take over, which was possible at 5,000 users but not at 2,500,000; he says they now do a lot of checking, without saying how.[6][51]
 Lydia Hallie cited an Anthropic study in which about 14% of people caught a clearly dangerous command, while the automatic classifier blocked 89%; these are Anthropic's figures.[23]
 Stanford's tool over-flags by design and leaves every decision with the physician, who can confirm, decline or override each case; physicians agreed with its *no* answers 97% of the time.[5]
 On Hallie's team Claude reviews every PR first; docs then need no person, ordinary changes maybe one reviewer, risky ones maybe two.[23]
@@ -205,18 +207,18 @@ Ramp says it never had to mandate use of its shared coding agent, because it wor
 
 **On the slide**
 
-- One team wrote an AI charter "before we ever write one line of code" [6]
-- A yes list and a never list made later decisions quick [6]
-- "Something can be worse than nothing if you're doing the wrong things." — Don Barger [6]
+- One team wrote an AI charter "before we ever write one line of code" [6][52]
+- A yes list and a never list made later decisions quick [6][53]
+- "Something can be worse than nothing if you're doing the wrong things." — Don Barger [6][54]
 - A named person always holds the A in RACI: accountability can't be delegated to AI [6]
 
-**Key line:** Ask early: "what will we never do?" And who will keep it running?[6]
+**Key line:** Ask early: "what will we never do?" And who will keep it running?[6][55]
 
 **Speaker notes**
 
-Don Barger's team at the International Mission Board, eight people over a couple of days, wrote an AI charter "before we ever write one line of code", and it still decides what they will and won't do.[6]
-The yes list covers drafting, summarising, research, translation and code with humans in the loop; the never list includes AI posing as human, final decisions about people made solely by AI, and monitoring people without their knowledge.[6]
-When a team asked for an AI counsellor, he said no: "Something can be worse than nothing if you're doing the wrong things."[6]
+Don Barger (International Mission Board) says eight people spent a couple of days writing his team's AI charter "before we ever write one line of code", and that it has shaped everything his team has done since.[6][52]
+The yes list includes drafting, summarising, research, translation and code with humans in the loop; the never list includes AI posing as human, final decisions about people made solely by AI, and monitoring people without their knowledge.[6][56]
+When a team asked for an AI counsellor, he said no: "Something can be worse than nothing if you're doing the wrong things."[6][57]
 Mark Lay of Noblis said "accountability can't be delegated" to AI, so somewhere in the RACI chart a person holds the A.[6]
 He also asked what it would really cost to reverse a deployment, and "do they have the capacity to keep running what they deployed?"[6]
 
@@ -323,7 +325,7 @@ The study is observational, and its data ends in August 2026.[37]
 
 **On the slide**
 
-- 1 · On our 'never' list? | yes → Don't use AI [6]
+- 1 · On our 'never' list? | yes → Don't use AI [6][58]
 - 2 · AI better or more efficient? | no → Don't use AI [6]
 - 3 · Data good enough for this task? | no → Fix the data first [5]
 - 4 · Can rules or code do it? | yes → Rules or code [5][12]
@@ -335,7 +337,7 @@ The study is observational, and its data ends in August 2026.[37]
 
 This is a simplified version of the decision tree in the handbook; run it per task or workflow step, not per project, as Heidi Porter advised.[5]
 Go down the questions until one sends you out.
-The never list comes from IMB's charter, and the better-or-more-efficient test from Mark Lay: if AI gives neither, don't use it.[6]
+The never list comes from the AI charter of Don Barger's team, and the better-or-more-efficient test from Mark Lay: if AI gives neither, don't use it.[6][58]
 Data has to be good enough for this task, because stale data quietly gives wrong answers.[5]
 Glean's question decides between a decision model and an LLM; fine-tuning a model is an option when labels are stable and volume is high.[11]
 If the steps are known, use a fixed workflow and give the LLM only the fuzzy step; if not, bound the agent inside deterministic orchestration.[5][12]
@@ -449,3 +451,14 @@ The handbook has the longer versions: the intake checklist, the two decision tre
 [45] https://www.youtube.com/watch?v=qAME7NlVkvE&t=95 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
 [46] https://www.youtube.com/watch?v=qAME7NlVkvE&t=191 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
 [47] https://www.youtube.com/watch?v=qAME7NlVkvE&t=1009 — Chris Shinkle & Andrew Dunlap (SEP), Not Every Team Needs a Dark Factory, Midwest AI Summit 2026 (recording)
+[48] https://www.youtube.com/watch?v=OUGMQFQzATI&t=1198 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
+[49] https://www.youtube.com/watch?v=umbGIDc0LRI&t=358 — Yvonne Carlson (ExploreGod), The Agent Needs a Leash, Not Just a Brain, Midwest AI Summit 2026 (recording)
+[50] https://www.youtube.com/watch?v=umbGIDc0LRI&t=561 — Yvonne Carlson (ExploreGod), The Agent Needs a Leash, Not Just a Brain, Midwest AI Summit 2026 (recording)
+[51] https://www.youtube.com/watch?v=OUGMQFQzATI&t=1079 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
+[52] https://www.youtube.com/watch?v=OUGMQFQzATI&t=526 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
+[53] https://www.youtube.com/watch?v=OUGMQFQzATI&t=564 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
+[54] https://www.youtube.com/watch?v=OUGMQFQzATI&t=814 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
+[55] https://www.youtube.com/watch?v=OUGMQFQzATI&t=1243 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
+[56] https://www.youtube.com/watch?v=OUGMQFQzATI&t=610 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
+[57] https://www.youtube.com/watch?v=OUGMQFQzATI&t=796 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
+[58] https://www.youtube.com/watch?v=OUGMQFQzATI&t=820 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)

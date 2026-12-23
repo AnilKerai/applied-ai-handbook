@@ -35,7 +35,13 @@
       "id": 6,
       "url": "https://practicalai.show/379/transcript",
       "title": "Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't; Mark Lay (Noblis), AI Moves Fast: Four Decisions You Own; Darren Taillie (AeroCore Technologies), From Photos to Queries: Practical AI Agents for Real Workflows; Midwest AI Summit 2026 (Practical AI E379 transcript)",
-      "accessed": "2026-11-14"
+      "accessed": "2026-11-14",
+      "quotes": [
+        {
+          "text": "We found that the same things were being missed over and over again by the human QC going through and checking these work orders.",
+          "added": "2026-12-23"
+        }
+      ]
     },
     {
       "id": 7,
@@ -384,6 +390,178 @@
         {
           "text": "Review is going to be a sticking point. If review is a sticking point, you need to make it not a bottleneck. And once you do that, it's going to move somewhere else. You have to keep chasing them.",
           "added": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "url": "https://www.youtube.com/watch?v=OUGMQFQzATI&t=1198",
+      "title": "Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "I would say that you should evaluate against trust, not just feasibility. So when you're choosing what you're going to do, you're going to evaluate how's this going to be received by the people you're you're working with.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "url": "https://www.youtube.com/watch?v=umbGIDc0LRI&t=358",
+      "title": "Yvonne Carlson (ExploreGod), The Agent Needs a Leash, Not Just a Brain, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "Today, I want to give you eight principles and I'm going to group these into four different categories.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "url": "https://www.youtube.com/watch?v=umbGIDc0LRI&t=561",
+      "title": "Yvonne Carlson (ExploreGod), The Agent Needs a Leash, Not Just a Brain, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "So here's the through line. Don rely on the agent to decide if it shouldn't do something. Make it structurally unable to do so.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "url": "https://www.youtube.com/watch?v=OUGMQFQzATI&t=1079",
+      "title": "Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "I'm also notified of anything that is uh critical and and I can hop into the conversation and take over for the AI.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "That was very possible when we had 5,000 users. It is not possible when you have two and a half million users. So we do a lot of checking.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "url": "https://www.youtube.com/watch?v=OUGMQFQzATI&t=526",
+      "title": "Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "Before we ever write one line of code, let's come up with a charter about what we believe AI is. And we did that.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "We spent a couple of days with eight people and we hammered out this agreement to what we would do with AI. And I can look back to that time as something that's impacted everything that our team has done since that time.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "url": "https://www.youtube.com/watch?v=OUGMQFQzATI&t=564",
+      "title": "Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "Because it allows us to know what is what is possible and what we're going to say no to without even have to think about it.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "url": "https://www.youtube.com/watch?v=OUGMQFQzATI&t=814",
+      "title": "Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "you don't understand, the need is so great, something is better than nothing. And my response was, something can be worse than nothing if you're doing the wrong things.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "url": "https://www.youtube.com/watch?v=OUGMQFQzATI&t=1243",
+      "title": "Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "Always start with how might we?",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "And then the last thing I would leave you with is what will we never do? So make that decision early on.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "url": "https://www.youtube.com/watch?v=OUGMQFQzATI&t=610",
+      "title": "Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "let me just give you some examples of things that we said we would do and what we wouldn't do.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "The easy things would be drafting and editing, summarizing and research. These are things that all of us do. Translation, we use a lot of translation tools.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "And we create code and we always have humans in the loop when we write code.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "So the things that we said no to for us were really important was AI presenting itself as a human in ministry.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "Final decisions where uh people about people that would be made solely by AI. We don't ever want to see that.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "Monitoring people without their knowledge, that's happening all around us.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "url": "https://www.youtube.com/watch?v=OUGMQFQzATI&t=796",
+      "title": "Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "we have this urgent need. We have people who really need counseling, but we don't have counselors. There's no way to get them counseling. Can you help us build an AI chatbot that would basically become their counselor?",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "And I didn't have to think long and hard about it because we'd already made that decision before.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "And my response was, something can be worse than nothing if you're doing the wrong things.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "url": "https://www.youtube.com/watch?v=OUGMQFQzATI&t=820",
+      "title": "Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "No, we can't help you with that. And let me share with you the charter, our AI charter about what we believe about AI.",
+          "added": "2026-12-23"
         }
       ]
     }

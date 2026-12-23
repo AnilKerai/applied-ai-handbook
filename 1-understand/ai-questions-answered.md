@@ -4,7 +4,7 @@ type: faq
 created: 2026-11-14
 audience: colleagues, engineering leads, senior leadership
 status: checked
-last_checked: 2026-12-16
+last_checked: 2026-12-23
 as_of: "November 2026"
 ---
 
@@ -52,7 +52,7 @@ See also [Will AI replace our developers?](#q-will-ai-replace-our-developers) fo
 **Why:**
 - Heidi Porter (Moyer Group AI) chooses a mechanism per task: rules, machine learning, a decision model (which picks from fixed answers) or an LLM (the AI behind chat assistants).[1]
   She says data quality sets the ceiling.[1]
-- Mark Lay (Noblis): if AI gives neither a better nor a more efficient result, don't use it. Don Barger's organisation wrote its AI charter "before we ever write one line of code".[2]
+- Mark Lay (Noblis): if AI gives neither a better nor a more efficient result, don't use it. Don Barger's team wrote its AI charter "before we ever write one line of code".[2][140]
   Lucas Meijer, a developer who works mostly alone, calls being at the frontier of AI a poor goal in itself: something from the frontier is great if it helps a company's goals, as a means to an end, though he calls curiosity and continuous learning amazing (his opinion).[121]
 - **For software teams:** Jarred Sumner (Anthropic) chose a project he could check against existing tests.[3]
   Newer evidence agrees: AWS's Swami Sivasubramanian reports an agent rebuilding a replication engine far faster once it had a spec and a test environment to check its results against (AWS's account; the details are in [Working with coding agents](../4-build/working-with-coding-agents.md#2-before-you-start-decide-how-it-will-be-checked)).[4]
@@ -91,6 +91,7 @@ See also [Will AI replace our developers?](#q-will-ai-replace-our-developers) fo
 **Why:**
 - Mark Lay saw one vendor upgrade break every app built on the old version.[2]
 - Satya Nadella, Microsoft's chief executive, argues in a December 2026 essay that firms using the same models in the same way risk arriving at the same answers, and that advantage will come from what each builds around the models: the evals, context and feedback loops no model provider can replicate (a vendor CEO's argument about competitive advantage).[123]
+  Aser Blanco (NVIDIA) says giving every employee a tool such as Copilot or ChatGPT is a first step every bank has taken, and that because everyone has the same tools, it is now the baseline, not the way to transform an industry (a vendor executive's view).[141]
 - **For software teams:** Harvey runs off-the-shelf coding agents and invests in the harness around them: "We don't compete with it. We run them."[7]
   Liz Fong-Jones (Honeycomb) says Honeycomb built its own ticket-to-pull-request agent, calling it undifferentiated heavy lifting, then replaced it with a third-party agent, Amp, once upkeep outgrew the benefit; it builds its own automated review instead, because it understands its own standards best (Honeycomb's account).[102]
   Nick Kuhn (VMware Tanzu, which sells such a platform) called bespoke agent plumbing a platform problem that platform engineering already solved for ordinary apps,[8] and in his talk says his team sees an agent reaching production much as an application does.[87]
@@ -330,6 +331,8 @@ These questions are for teams building AI features or working with coding agents
 - In the 655-firm study, time from review submission to approval rose 56.1%.[11] Anthropic's Claude Code team sets human approval by risk tier, and after three rounds of agent review the reviewer asks the author to rethink the approach (Anthropic's account).[37]
 - ZoomInfo measured its LLM judge and found it often wrong ([Evals playbook](../4-build/evals-playbook.md#4-graders)); given both receipts and the agent's report, "it went with the story."[25] Robinhood: "If the description says it is safe and the code says otherwise, the code wins."[38]
 - On Lydia Hallie's team (Anthropic) an AI reviews every PR first; docs need no person once automated checks are green, ordinary changes perhaps one reviewer and risky ones might need two.[39] In a small pilot, a reviewer from a different model provider made a material finding on 8 of 20 coding turns.[40]
+  A Databricks presenter says Databricks has started combining different harnesses and models in code review because it finds higher-quality results: in one demo run, Claude Code flagged that a PR's new test couldn't catch its bug and Codex didn't (a vendor's account, with no counts).[142]
+  Charlie Meyer (Cognition) has Cognition's agent, Devin, run two subagents on different models that review a PR independently and deduplicate their findings before he looks at it himself (a vendor engineer's own practice, unmeasured).[143]
 
 **How sure I am:** Fairly sure. Several teams agree, but two accounts are Anthropic's own and the figures are the teams' own. The independent study shows only where the bottleneck is.
 
@@ -350,7 +353,7 @@ These questions are for teams building AI features or working with coding agents
 **My recommendation:** Limit what agents can reach, not just what they may run. Require approval for anything that can't be undone, and test the undo.
 
 **Why:**
-- Yvonne Carlson's eight principles include least privilege, short-lived credentials, approval before anything destructive, default-deny boundaries and sandboxes (abstract only).[46] Justin Yoo (Microsoft) separates the permission to run, which is approval, from the permission to reach, which is the boundary.[47]
+- Yvonne Carlson's eight principles include least privilege, short-lived credentials, approval before anything destructive, default-deny boundaries and sandboxes.[46][144] Justin Yoo (Microsoft) separates the permission to run, which is approval, from the permission to reach, which is the boundary.[47]
   In Mezmo's demo of its own harness, Henry Andrews gives each worker agent only the tools its job needs, set in config rather than code, such as metrics queries for one and log searches for another, and advises governing tool access this way rather than with open-ended glue code.[137][138]
   Nik Kale (Cisco) advises giving a troubleshooting agent credentials scoped to the investigation, provisioned just in time when it starts and revoked when it ends, rather than standing access to everything (his advice, with no results).[139]
 - Heidi Porter reserves full automation for actions that are cheap to undo.[1] Meta weighs what a mistake would cost and how easily it would be caught ([How much should an agent be trusted to do on its own?](../2-decide/how-much-autonomy-for-an-agent.md)).[10] Tanmay and Dolly Sah found only 47% of normally successful agent runs recovered from an injected failure.[48]
@@ -522,3 +525,8 @@ These questions are for teams building AI features or working with coding agents
 [137] https://www.youtube.com/watch?v=2-DDjCAnAH0&t=389 — Henry Andrews (Mezmo), Stop duct-taping AI: Building a system of context for production, PlatformCon 2026 (recording)
 [138] https://www.youtube.com/watch?v=2-DDjCAnAH0&t=566 — Henry Andrews (Mezmo), Stop duct-taping AI: Building a system of context for production, PlatformCon 2026 (recording)
 [139] https://www.youtube.com/watch?v=ZVSNDWKCZIc&t=631 — Nik Kale (Cisco), Agentic troubleshooting: One pattern for customer-facing AI, PlatformCon 2026 (recording)
+[140] https://www.youtube.com/watch?v=OUGMQFQzATI&t=526 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
+[141] https://practicalai.show/385/transcript — Chris Benson with Aser Blanco (NVIDIA), An AI Agent Walks Into a Bank…, Practical AI podcast episode 385 (17 Dec 2026, transcript), from 8:28
+[142] https://www.youtube.com/watch?v=TqWEJhxcWzk&t=2024 — Elise Gonzales and Bradford Chang (Databricks), Agentic Code Review with Omnigent, AI Engineer Code Summit 2026 (workshop)
+[143] https://www.youtube.com/watch?v=G5HSZdJKzCQ&t=703 — Charlie Meyer and Giovanni D'Antonio (Cognition), Do it All with Devin, AI Engineer Code Summit 2026 (workshop)
+[144] https://www.youtube.com/watch?v=umbGIDc0LRI&t=358 — Yvonne Carlson (ExploreGod), The Agent Needs a Leash, Not Just a Brain, Midwest AI Summit 2026 (recording)
