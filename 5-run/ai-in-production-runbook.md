@@ -4,7 +4,7 @@ type: runbook
 created: 2026-11-14
 audience: engineering and operations teams running AI features and agents in production
 status: checked
-last_checked: 2026-12-16
+last_checked: 2026-12-23
 as_of: "November 2026"
 ---
 
@@ -37,10 +37,11 @@ Tick every item before the first production run, and file the evidence with the 
 ## 2. Observability
 
 - **Trace the business journey, not the model call.** Shweta Iyer (Microsoft): "the unit that we want to investigate as an on call engineer is not just one agent invocation".[1] In her demo the agent call succeeded while the business write failed and rolled back.[1]
+  Lan Chu (Rabobank) traces every step of her pipeline, about ten, with each step's input, output and execution time, because she is monitoring the whole system, not just the model.[65]
 - **Put the trace ID on the business record.** Iyer saves it with the business records, returns it with every response and records an explicit final status.[1] Girish Konda (Microsoft) gives every run a named end state, and treats a timeout as unknown.[2]
 - **Use one telemetry standard.** Claude Code now emits OpenTelemetry GenAI attributes and records whether its auto-mode classifier or a permission rule decided each tool call.[3] Sandeep Bharadwaj Mannapur (ServiceNow) advises using OpenTelemetry's GenAI semantic conventions and the trace formats the SRE team already runs, not a separate AI log.[42] Send AI spans to the same store as the rest of the telemetry.
 - **Track cost and tokens per outcome.** Cecil Phillip (Temporal) checkpoints each model and tool call so a crashed run resumes: "The last thing you want to do is to reissue that prompt and use those tokens again."[4] Microsoft's AI Gateway sets token and money budgets per client.[5] Report cost per successful business outcome, failed runs included.
-- **Log what the agent did and who decided.** Yvonne Carlson's principles include logging what agents actually access and do.[6] Juergen Gutsch logs every message.[7] Microsoft's SRE Agent shows the queries it ran: "it's good to look at those queries and second guess the agent".[5] A panellist treats the model's reasoning summaries as a debugging aid, not an audit record, because they come out of the model and can't be trusted.[31]
+- **Log what the agent did and who decided.** Yvonne Carlson's (ExploreGod) principles include logging what agents actually access and do.[6][66] She asks whether a team could show an auditor, a regulator or a customer what the agent touched last Tuesday.[67] Juergen Gutsch logs every message.[7] Microsoft's SRE Agent shows the queries it ran: "it's good to look at those queries and second guess the agent".[5] A panellist treats the model's reasoning summaries as a debugging aid, not an audit record, because they come out of the model and can't be trusted.[31]
   Anuj Tyagi (RingCentral) notes that calls to an MCP server can all go through one endpoint, where monitoring may see only success codes and one latency figure for many tools.[43]
   His recommended minimum for every tool call is the tool's name, the client ID and whether it succeeded, which begins an audit trail, then execution time, errors and timeouts, and the sequence of calls per session.[44]
   Where the team runs its own MCP servers, label their metrics by tool and session, not only by endpoint.
@@ -151,8 +152,11 @@ On-call should be able to pull each lever in minutes, without a deploy, and each
   - Start any on-call agent at L1 and promote it per action.
 - **Human attention limits.**
   - Ronacher: "human attention is for me at least the limiting factor."[11] Steve Yegge finds that the more agents he deploys, the more people he needs.[28]
+    Elise Gonzales (Databricks) says a lot of the bottleneck is now human attention: Omnigent, the open-source project she works on, saw about 4,400 PRs in a month, too many for people to review one by one (her figure).[68][69]
+    Alex Lebedev (PostHog) says a pipeline that generates lots of fixes is easy to build, but one that highlights only what deserves a person's attention is hard, because attention span is probably the largest problem in their work now.[70]
   - Porter warns of "rubber stamping fatigue".[10] *Newer evidence:* Anthropic reports users accept 93% of permission prompts (vendor figure).[29]
   - Harvey stopped alert storms by joining new alerts to the open investigation.[12]
+    Lebedev says PostHog generates PRs 15 minutes after an issue is submitted, and recommends the wait: a significant problem usually brings reports from many clients, and the wait lets PostHog fold them into roughly one report instead of 300 PRs fixing the same thing (PostHog's own account).[71]
   - Karan Vaidya, Composio's co-founder and chief technology officer, says its security swarm pages a person as soon as something looks suspicious, and puts what is worth a look but not very suspicious in a queue published the next morning, so a person can check it without being woken (Composio's account; no outcomes reported).[39]
   - Cap review load per person and send digests, not pages, for routine items.
 
@@ -163,7 +167,9 @@ Andrew Finch (Sonar) says the software factory "runs dim, not dark": people stay
 1. **PR checks:** evidence recorded on each change, judged against criteria the team writes down.[22] A starting set is in [Agent-written pull requests and agent autonomy](agent-pr-policy.md).
 2. **Post-deploy verification:** AI reads logs, traces and metrics, and an automated rollout widens, rolls back or switches off a flag; Finch calls this loop early.[22] Sections 2 to 4 supply it. Composio's site-reliability swarms, started by deploys and configuration changes, watch for shifts in error and exception patterns as leading indicators of an incident; in Vaidya's slide example, which he says has an issue, the swarm suggests a rollback in Slack and the right owner is messaged (Composio's account; no outcomes reported).[40][41]
    Rajasekaran's [canary](../1-understand/ai-glossary.md) gate compares the new release with the stable one, with errors as a ratio, and steps traffic through 10, 25, 50 and 100% with a bake at each step; a sustained breach sends traffic back to the stable build with no person involved (his account; no before-and-after figures).[59]
+   Lebedev says PostHog follows every merged fix with a cheap check that the problem cleared, such as one CI call showing the failing test now passes, and iterates again if it didn't, because it can't guarantee one model works well across 10,000 organisations' very different codebases (PostHog's own account).[72]
 3. **Maintenance:** scheduled whole-codebase scans catch rules and vulnerabilities published after merge, and slow drift no single change shows.[22] Section 6 covers dependencies.
+   Patrick Debois (Tessl), asked what his team is working on, says another piece is probably more maintenance automation for the factory itself: context, skills and coding standards go stale, and while some of that could be checked per commit, sometimes a maintenance loop has to run every week or night and look more holistically (a vendor's work in progress; no results).[73]
    Joe Karlsson, a developer advocate for env zero and CloudQuery, argues that something always gets past deploy-time policy, such as a console click or an agent with slightly broader permissions than maybe intended, so the whole live estate needs evaluating continuously (a vendor's view).[60]
    Darshit Pandya (Serko) notes that [drift](../1-understand/ai-glossary.md) happens after merge, and his blueprint agent scans deployed state against version-controlled policies and opens a remediation PR for a developer to review and merge (no drift figures).[61][62]
    Check the live estate on a schedule against the same policies as at merge, and raise each finding to its owner as a ticket or PR.
@@ -247,3 +253,12 @@ Andrew Finch (Sonar) says the software factory "runs dim, not dark": people stay
 [62] https://www.youtube.com/watch?v=eVid6YJtUPQ&t=483 — Darshit Pandya (Serko), Agent-in-the-loop: How platform teams scale guardrail enforcement, PlatformCon 2026 (recording)
 [63] https://www.youtube.com/watch?v=yiQLU8RXhyw&t=656 — Nigel Douglas (Cloudsmith), Liz Rice (Isovalent), Joe Baguley (Broadcom) and a moderator, Security panel: Can your platform survive AI?, PlatformCon 2026 London (recording)
 [64] https://www.youtube.com/watch?v=G2mafwjeUU8&t=755 — Drew Gutstein (GS.works), Ian Amit (Gomboc.ai), John Willis (AICIO), Mandi Walls (PagerDuty) and a moderator, The vulnerability apocalypse: AI broke the security playbook, PlatformCon 2026 New York (recording)
+[65] https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals — Lan Chu (Rabobank), Reliable Retrieval for Production AI Systems, QCon London 2026 (InfoQ presentation and transcript)
+[66] https://www.youtube.com/watch?v=umbGIDc0LRI&t=665 — Yvonne Carlson (ExploreGod), The Agent Needs a Leash, Not Just a Brain, Midwest AI Summit 2026 (recording)
+[67] https://www.youtube.com/watch?v=umbGIDc0LRI&t=760 — Yvonne Carlson (ExploreGod), The Agent Needs a Leash, Not Just a Brain, Midwest AI Summit 2026 (recording)
+[68] https://www.youtube.com/watch?v=TqWEJhxcWzk&t=79 — Elise Gonzales and Bradford Chang (Databricks), Agentic Code Review with Omnigent, AI Engineer Code Summit 2026 (workshop)
+[69] https://www.youtube.com/watch?v=TqWEJhxcWzk&t=166 — Elise Gonzales and Bradford Chang (Databricks), Agentic Code Review with Omnigent, AI Engineer Code Summit 2026 (workshop)
+[70] https://www.youtube.com/watch?v=bQp756z71R0&t=546 — Alex Lebedev (PostHog), Our Agents Shipped 6,000 PRs. Now They Build Features, AI Engineer Code Summit 2026 (workshop)
+[71] https://www.youtube.com/watch?v=bQp756z71R0&t=1890 — Alex Lebedev (PostHog), Our Agents Shipped 6,000 PRs. Now They Build Features, AI Engineer Code Summit 2026 (workshop)
+[72] https://www.youtube.com/watch?v=bQp756z71R0&t=2215 — Alex Lebedev (PostHog), Our Agents Shipped 6,000 PRs. Now They Build Features, AI Engineer Code Summit 2026 (workshop)
+[73] https://www.youtube.com/watch?v=jff02Et8VvA&t=1678 — Patrick Debois (Tessl), Multiplayer Software Factories, AI Engineer Code Summit 2026 (workshop-day talk)

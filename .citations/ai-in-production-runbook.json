@@ -788,6 +788,166 @@
           "added": "2026-12-16"
         }
       ]
+    },
+    {
+      "id": 65,
+      "url": "https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals",
+      "title": "Lan Chu (Rabobank), Reliable Retrieval for Production AI Systems, QCon London 2026 (InfoQ presentation and transcript)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "we are not just monitoring the model, we are monitoring the whole system",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "You need a way to track every single step in your pipeline.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "I have like 10 different steps in my pipeline, and I can see the input, output of each step, and the execution time.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "url": "https://www.youtube.com/watch?v=umbGIDc0LRI&t=665",
+      "title": "Yvonne Carlson (ExploreGod), The Agent Needs a Leash, Not Just a Brain, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "And of course, there's auditability.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "Logging what the agent actually accessed and what actions it took.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "url": "https://www.youtube.com/watch?v=umbGIDc0LRI&t=760",
+      "title": "Yvonne Carlson (ExploreGod), The Agent Needs a Leash, Not Just a Brain, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "The question is the same everywhere.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "if an auditor, a regulator, or a customer asks us to prove what the agent touched last Tuesday, could you actually show them?",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "url": "https://www.youtube.com/watch?v=TqWEJhxcWzk&t=79",
+      "title": "Elise Gonzales and Bradford Chang (Databricks), Agentic Code Review with Omnigent, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "I think like 4,400 PRs over the last just month, which is a lot for a team to manage.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "It's really not tenable to have a human go and review 4,400 PRs over the course of a month.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "url": "https://www.youtube.com/watch?v=TqWEJhxcWzk&t=166",
+      "title": "Elise Gonzales and Bradford Chang (Databricks), Agentic Code Review with Omnigent, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "At this point, I think a lot of the bottleneck we have is in human attention.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "url": "https://www.youtube.com/watch?v=bQp756z71R0&t=546",
+      "title": "Alex Lebedev (PostHog), Our Agents Shipped 6,000 PRs. Now They Build Features, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "it's really hard to build stuff that highlights only things that worth your attention as a human.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "Because the attention span, the mental capacity is probably the largest problem in our work right now.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "url": "https://www.youtube.com/watch?v=bQp756z71R0&t=1890",
+      "title": "Alex Lebedev (PostHog), Our Agents Shipped 6,000 PRs. Now They Build Features, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "In general, we generate PRs after 15 minutes after the issue submitted because, and again, it's something that I would recommend.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "if the problem is significant, usually there's not just one client creating issue about it.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "So having this 15 minute buffer allows us to consume all of the stuff and in the end generate roughly one report that covers all the stuff instead of just trying to create 300 PRs fixing the same thing",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "url": "https://www.youtube.com/watch?v=bQp756z71R0&t=2215",
+      "title": "Alex Lebedev (PostHog), Our Agents Shipped 6,000 PRs. Now They Build Features, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "Uh we have follow up checks, yeah?",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "And checking that the text that actually stopped failing is extremely cheap. You just go there, you do one call to CI",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "If it didn't, like then you need to go and try to reiterate",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "we can't guarantee that the same model works extremely well",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "url": "https://www.youtube.com/watch?v=jff02Et8VvA&t=1678",
+      "title": "Patrick Debois (Tessl), Multiplayer Software Factories, AI Engineer Code Summit 2026 (workshop-day talk)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "Um the other piece is probably more maintenance automation from the factory itself.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "context goes stale, um skills, uh the coding standards go away.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "while you could look at that on a maybe on a commit level and check it there, sometimes you need to do the maintenance loop more let, let's say like every week or every night",
+          "added": "2026-12-23"
+        }
+      ]
     }
   ]
 }

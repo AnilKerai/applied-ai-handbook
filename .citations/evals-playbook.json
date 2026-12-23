@@ -416,6 +416,90 @@
           "added": "2026-12-16"
         }
       ]
+    },
+    {
+      "id": 48,
+      "url": "https://www.youtube.com/watch?v=bQp756z71R0&t=2946",
+      "title": "Alex Lebedev (PostHog), Our Agents Shipped 6,000 PRs. Now They Build Features, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "We got PRs that caused these incidents, and we got the PRs that fixed these incidents.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "how many of these incidents would be prevented by using our code solution?",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "url": "https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals",
+      "title": "Lan Chu (Rabobank), Reliable Retrieval for Production AI Systems, QCon London 2026 (InfoQ presentation and transcript)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "you can really start very small, but start with real user queries and covering the key use case that you want to check for your system.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "Let's just start with a small sample dataset, and then you can always iterate and expand it over time.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "Think about bootstrapping when you need to decide how much samples do you need for your evaluation dataset.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "I'm testing the performance of these two systems using only 20 samples in my dataset.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "they have this strong overlap, which is not a good sign. Then you cannot really say that B is better than A, and for now, it is also even at an 80% confidence level.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "I only have the thumbs up and thumbs down. Then we look at the user feedback from our log.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "You update your eval dataset from the actual production? Do you go into the actual production and find certain cases, and then you update your dataset from that? Lan Chu: Yes.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "I update my vector database every day, so, yes, my documents change over time, but that is why you also need to do the evaluation after you launch the product.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "You start testing with the new documents, on a daily basis.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "Once I am in the production phase, I don't really look at the old evaluation dataset that I have in my pre-deployment phase anymore. I do this to run experiments before launching.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "url": "https://www.youtube.com/watch?v=G5HSZdJKzCQ&t=2571",
+      "title": "Charlie Meyer and Giovanni D'Antonio (Cognition), Do it All with Devin, AI Engineer Code Summit 2026 (workshop)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "the reality is that you can't really trust any model right now, from the smartest to the not smartest.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "verifiers are extremely hard, and that's probably the main component of closing the loop, right?",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "you will be surprised about the amount of human review and human grading that we do internally.",
+          "added": "2026-12-23"
+        }
+      ]
     }
   ]
 }

@@ -676,6 +676,90 @@
           "added": "2026-12-16"
         }
       ]
+    },
+    {
+      "id": 42,
+      "url": "https://www.youtube.com/watch?v=-nKvm1kA8nU&t=722",
+      "title": "Olga Mirensky (Ping Identity), How to build diagnostic AI agents you can trust, Platform Engineering channel (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "I I did build something that is uh kind of demonstrate some principles. It's not the system that we obviously run internally",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "url": "https://www.youtube.com/watch?v=-nKvm1kA8nU&t=949",
+      "title": "Olga Mirensky (Ping Identity), How to build diagnostic AI agents you can trust, Platform Engineering channel (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "Before anything leaves the agent, we run it by by a stage the the verifier stage.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "It a stage that has a clean context. It only has the output from synthesizer and it has a rule book.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "going one by one by one through the rules that we provided. These rules are known to synthesize as well. The same LLM, different outcomes.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "Because that LLM that synthesized it was uh maybe overwhelmed with the context with this investigation state",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "url": "https://www.youtube.com/watch?v=-nKvm1kA8nU&t=1063",
+      "title": "Olga Mirensky (Ping Identity), How to build diagnostic AI agents you can trust, Platform Engineering channel (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "Now, we send it back and the the report comes rephrased, the the recommendations come rephrased and probability is downgraded.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "url": "https://www.youtube.com/watch?v=-nKvm1kA8nU&t=655",
+      "title": "Olga Mirensky (Ping Identity), How to build diagnostic AI agents you can trust, Platform Engineering channel (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "before any business logic landed in this in the system, what we did is the guardrails and limits on every single layer.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "There is a token budgets on the entire run. There is limits on how many turns LLM can take. There is limits on how certain tools, how many times certain tools can be called.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "And there is limits on like API gateway sort of limits, how how often can you can you trigger to protect from floods.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "as a side effect of that, we actually got also the time bound execution.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "url": "https://www.youtube.com/watch?v=-nKvm1kA8nU&t=933",
+      "title": "Olga Mirensky (Ping Identity), How to build diagnostic AI agents you can trust, Platform Engineering channel (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "if the budget ever hit during this investigation, it's also recorded that we've got that far and this is where we stopped and why we stopped.",
+          "added": "2026-12-23"
+        }
+      ]
     }
   ]
 }

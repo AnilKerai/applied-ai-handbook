@@ -4,7 +4,7 @@ type: concept
 created: 2026-11-15
 audience: "Engineers building agents"
 status: checked
-last_checked: 2026-12-16
+last_checked: 2026-12-23
 as_of: "November 2026"
 ---
 
@@ -80,6 +80,8 @@ Kief Morris (Thoughtworks) has been experimenting with the delivery pipeline as 
 Florian Mair (Dynatrace) demonstrates a similar loop, written as a skill: the coding agent deploys its code, tests it, observes it at runtime and makes changes based on what it sees (a vendor engineer's demo).[29]
 Diptamay Sanyal (CrowdStrike) describes a design in which a judge scores each execution of the plan and, below a tuned threshold, has the supervisor replan, generating a new task sequence for the current state rather than retrying (a composite of agent platforms he has built or worked on, with no results).[36][37]
 Henry Andrews of Mezmo, a vendor, shows a similar control in Mezmo's open-source harness, where a quality threshold set in versioned config lets the system reject its own output and replan instead of shipping the first answer (a vendor's demo, with no results).[38][39]
+Olga Mirensky (Ping Identity) shows a verifier stage in a demo build she says is not the system her team runs: before anything leaves the agent, a stage with a clean context, holding only the report and a rule book its writer also knows, checks the report rule by rule; the same model reaches a different outcome there, she says, because the one that wrote the report was maybe overwhelmed by the investigation's context.[42][43]
+In her one example, the report was sent back and returned reworded, with its probability downgraded (no rates).[44]
 
 **What can go wrong.**
 Böckeler argues that either half alone fails: "Separately, you get either an agent that keeps repeating the same mistakes (feedback-only) or an agent that encodes rules but never finds out whether they worked (feed-forward-only)."[6]
@@ -100,7 +102,9 @@ Lulla et al. define the agent loop as the model's repeated cycle of calling tool
 Anthropic's *Building effective agents* (December 2024) notes that "it’s also common to include stopping conditions (such as a maximum number of iterations) to maintain control".[11]
 As of November 2026, Anthropic's Agent SDK docs advise: "Setting a budget is a good default for production agents."[12]
 Mark Brocato (Tonic.ai) gives cost as the reason: agents keep trying until they succeed and every attempt costs tokens, so he advises limits on turns, tokens or both.[40]
+Olga Mirensky (Ping Identity) says her team put a token budget on each run of its diagnostic agent, limits on the model's turns and on how often certain tools can be called, and gateway rate limits, before any business logic went in, and got time-bound runs as a side effect.[45]
 Anthropic's SDK docs say that when the turn or spend limit is hit, the SDK returns a result "with a corresponding error subtype (error_max_turns or error_max_budget_usd)" in place of a normal finish.[12]
+In the demo build Mirensky showed, which she says is not the system her team runs, a run that hits a budget records how far it got, where it stopped and why.[42][46]
 
 **What can go wrong.**
 Anthropic's SDK docs warn that "Without limits, the loop runs until Claude finishes on its own", which "is fine for well-scoped tasks but can run long on open-ended prompts".[12]
@@ -245,3 +249,8 @@ Four of the harness's decision records explain specific choices:
 [39] https://www.youtube.com/watch?v=2-DDjCAnAH0&t=469 — Henry Andrews (Mezmo), Stop duct-taping AI: Building a system of context for production, PlatformCon 2026 (recording)
 [40] https://www.youtube.com/watch?v=kRtnnN3mHd4&t=757 — Mark Brocato (Tonic.ai), The AI-native architecture: Building a 'body' for the LLM brain, PlatformCon 2026 (recording)
 [41] https://www.youtube.com/watch?v=eVid6YJtUPQ&t=990 — Darshit Pandya (Serko), Agent-in-the-loop: How platform teams scale guardrail enforcement, PlatformCon 2026 (recording)
+[42] https://www.youtube.com/watch?v=-nKvm1kA8nU&t=722 — Olga Mirensky (Ping Identity), How to build diagnostic AI agents you can trust, Platform Engineering channel (recording)
+[43] https://www.youtube.com/watch?v=-nKvm1kA8nU&t=949 — Olga Mirensky (Ping Identity), How to build diagnostic AI agents you can trust, Platform Engineering channel (recording)
+[44] https://www.youtube.com/watch?v=-nKvm1kA8nU&t=1063 — Olga Mirensky (Ping Identity), How to build diagnostic AI agents you can trust, Platform Engineering channel (recording)
+[45] https://www.youtube.com/watch?v=-nKvm1kA8nU&t=655 — Olga Mirensky (Ping Identity), How to build diagnostic AI agents you can trust, Platform Engineering channel (recording)
+[46] https://www.youtube.com/watch?v=-nKvm1kA8nU&t=933 — Olga Mirensky (Ping Identity), How to build diagnostic AI agents you can trust, Platform Engineering channel (recording)

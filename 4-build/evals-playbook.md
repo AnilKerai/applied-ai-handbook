@@ -4,7 +4,7 @@ type: playbook
 created: 2026-11-14
 audience: "Engineering teams and product owners building AI features"
 status: checked
-last_checked: 2026-12-16
+last_checked: 2026-12-23
 as_of: "November 2026"
 ---
 
@@ -39,12 +39,14 @@ Kevin Solorio (Focused) puts it bluntly: "an agent without evals is a proof of c
 **Include edge and worst cases.**
 - Anthropic's Claude Code team turns every incident into an eval case, with each bug confirmed by engineers who know the code, and runs its reviewer against the set daily.[6]
 - It also runs the reviewer on PRs known to be clean, to count false alarms (Anthropic's account).[6]
+- Alex Lebedev says PostHog took 33 of its past incidents, with the PRs that caused and fixed each, and counts how many its default code review would have prevented (PostHog's own account; no results given).[48]
 - In reinforcement learning (RL) training rather than evals, Melvin Johnson (Google DeepMind) turns failures from internal use into new training tasks and prunes tasks the model always solves, because "Easy task give you zero learning signal".[7]
 
 **How big to start.**
 - Solorio's sets are small and curated: "You're not gonna have millions of them."[1]
 - The examples run from about 100 cases (Syngenta) to about 170 (Microsoft), and ZoomInfo hand-checked 500 production steps to test one judge.[1][5][13]
 - Susan Chang (Elastic), citing advice from Eugene Yan's blog, says a first test dataset can in some situations start at 20 to 50 records and grow later.[37]
+- Lan Chu (Rabobank) also advises starting very small, with real user queries that cover the key use cases, and expanding the set over time; she gives no count for her own.[49]
 - I recommend starting with 30-50 real cases, at least a quarter of them edge or worst cases, then growing the set from real failures. Coverage matters more than count.
 
 ## 3. What to score
@@ -102,6 +104,7 @@ Kevin Solorio (Focused) puts it bluntly: "an agent without evals is a proof of c
 
 **Calibrate judges against people.**
 - Brian Kennedy (ZoomInfo): "We had trusted our judge until we measured it."[13]
+- A Cognition presenter, probably Giovanni D'Antonio, says no model can yet be trusted to design verifiers that resist reward hacking, which he calls extremely hard and probably the main part of closing the loop, and that Cognition does a surprising amount of human review and grading internally (a vendor's view; no figures).[50]
 - Nikolay Petrov uses a judge or panel, ideally from a different model family, and checks that questions don't leak their answers.[17]
 - Susan Chang (Elastic) reports that in cybersecurity evals a judge from the same model family, such as Llama grading Llama, rated that family's models higher, as Meta and CrowdStrike also found.[37]
 - Chang says Elastic leaves calibration to each team rather than its shared eval framework, because checking that judges agree with human evaluators, and give a repeated scenario roughly the same score, depends on each team's domain expertise.[37]
@@ -116,7 +119,7 @@ Kevin Solorio (Focused) puts it bluntly: "an agent without evals is a proof of c
 
 ## 5. Measurement rigour
 
-The practitioner sources in this playbook say little about statistics, so this section draws on published practice. A pass rate from a handful of runs can look far more precise than it is.
+Most practitioner sources in this playbook say little about statistics, so this section draws mainly on published practice. A pass rate from a handful of runs can look far more precise than it is.
 
 **Run each case several times.**
 - Model outputs vary between runs, so Anthropic runs several trials of each task and measures how often the agent succeeds.[32]
@@ -142,6 +145,8 @@ The practitioner sources in this playbook say little about statistics, so this s
 - Early on, 20-50 tasks drawn from real failures are a good start, because each change tends to have a large, visible effect.[32]
 - More mature agents may need larger and harder sets to detect smaller effects.[32]
 - Miller recommends a power analysis to check whether an eval can detect the difference that matters at all.[34]
+- Lan Chu (Rabobank) suggests bootstrapping confidence intervals to judge how many cases are enough: in her example, two chunking strategies tested on 20 cases had strongly overlapping intervals even at 80% confidence, so the slightly higher-scoring one couldn't be called better.[49]
+  I'd use her check to size the set, and the paired test above for the comparison itself.
 
 **Calibrate judges with chance-corrected agreement.**
 - The Judge's Verdict benchmark found that correlation alone is not enough to evaluate a judge, and measured agreement with humans using Cohen's kappa; 27 of 54 judge models reached its top tier.[35]
@@ -166,7 +171,7 @@ The practitioner sources in this playbook say little about statistics, so this s
 
 ## 6. Offline and online
 
-**Run Solorio's data flywheel.** Develop against an offline dataset. Once live, online evaluators (code checks or an LLM judge) score a sample of traces, and flagged cases go to an annotation queue; people work out what went wrong and the case joins the offline set.[1] Keep the loop running, he says, because new cases turn up at every stage of release.[1]
+**Run Solorio's data flywheel.** Develop against an offline dataset. Once live, online evaluators (code checks or an LLM judge) score a sample of traces, and flagged cases go to an annotation queue; people work out what went wrong and the case joins the offline set.[1] Keep the loop running, he says, because new cases turn up at every stage of release.[1] Asked whether she updates her eval set with cases found in production, Lan Chu (Rabobank) said yes; her only user feedback is thumbs up or down, which her team reviews in the logs.[49]
 
 **Shadow mode before switching.**
 - ZoomInfo ran its new judge in shadow mode over 37,000 decisions. Of 728 clearly failed tool steps, the LLM judge caught 294 and the decision model 623 (ZoomInfo's figures).[13]
@@ -231,6 +236,7 @@ Re-run the full set and compare against the last baseline whenever one of these 
 - **A gate that escalates everything.** Robinhood: "A gate that escalates everything is not actually saving anyone any time."[15]
 - **A set that never changes.** Graduate capability cases that always pass into the regression suite, and add each new failure.[32][7]
   In a ClearRoute workshop demo, the presenter advises harvesting every successful end-to-end run into the regression pack, and captures cases where the agent itself failed so that, once it is fixed, they guard against a regression.[44] Runs that passed show only what the agent already does, so in my view they guard against regression without widening coverage.
+  Lan Chu (Rabobank), who updates her index daily as documents change, keeps evaluating after launch on production signals and new documents, but once in production no longer looks at her pre-launch set, which she used for experiments before launch (one practitioner's practice, with nothing on what it catches or misses).[49]
 - **One run per case.** A single pass can be luck, so run several trials.[32]
 - **Error bars that treat every check as independent.** Runs and checks on the same case are related, so cluster them.[34]
 
@@ -307,3 +313,6 @@ As a talk: [Talk: building AI features](talk-building-ai-features.md), slides an
 [45] https://snscratchpad.com/posts/two-frontiers-of-intelligence — Satya Nadella (Microsoft), The Two Frontiers of Intelligence (snscratchpad.com, 6 December 2026)
 [46] https://www.youtube.com/watch?v=ZVSNDWKCZIc&t=762 — Nik Kale (Cisco), Agentic troubleshooting: One pattern for customer-facing AI, PlatformCon 2026 (recording)
 [47] https://www.youtube.com/watch?v=ZVSNDWKCZIc&t=738 — Nik Kale (Cisco), Agentic troubleshooting: One pattern for customer-facing AI, PlatformCon 2026 (recording)
+[48] https://www.youtube.com/watch?v=bQp756z71R0&t=2946 — Alex Lebedev (PostHog), Our Agents Shipped 6,000 PRs. Now They Build Features, AI Engineer Code Summit 2026 (workshop)
+[49] https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals — Lan Chu (Rabobank), Reliable Retrieval for Production AI Systems, QCon London 2026 (InfoQ presentation and transcript)
+[50] https://www.youtube.com/watch?v=G5HSZdJKzCQ&t=2571 — Charlie Meyer and Giovanni D'Antonio (Cognition), Do it All with Devin, AI Engineer Code Summit 2026 (workshop)
