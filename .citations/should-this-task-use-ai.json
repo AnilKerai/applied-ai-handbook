@@ -370,6 +370,178 @@
           "added": "2026-11-24"
         }
       ]
+    },
+    {
+      "id": 15,
+      "url": "https://www.youtube.com/watch?v=OUGMQFQzATI&t=526",
+      "title": "Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "Before we ever write one line of code, let's come up with a charter about what we believe AI is.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "I can look back to that time as something that's impacted everything that our team has done since that time.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "url": "https://www.youtube.com/watch?v=OUGMQFQzATI&t=742",
+      "title": "Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "we drew the boundaries before we wrote the code.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "I challenge you to stop writing code, stop building, and at least spend some time with some people and think about what you're going to do",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "url": "https://www.youtube.com/watch?v=OUGMQFQzATI&t=654",
+      "title": "Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "the things that we said no to for us were really important was AI presenting itself as a human in ministry.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "Final decisions where uh people about people that would be made solely by AI.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "Monitoring people without their knowledge, that's happening all around us.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "Autonomous actions in high risk and in high stakes context.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "I don't want it to do counseling because I really think that people need to be interacting with other people.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "url": "https://www.youtube.com/watch?v=OUGMQFQzATI&t=836",
+      "title": "Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "they still pushed back and said, you don't understand, the need is so great, something is better than nothing.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "And my response was, something can be worse than nothing if you're doing the wrong things.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "So, the no is easy because the no asked long before that person had asked me to help them.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "url": "https://www.youtube.com/watch?v=OUGMQFQzATI&t=1198",
+      "title": "Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "I would say that you should evaluate against trust, not just feasibility.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "So when you're choosing what you're going to do, you're going to evaluate how's this going to be received by the people you're you're working with.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "a lot of how we've been able to build trust in a very conservative, very old, very risk and change averse organization is we've proven time and time again to make really good trustworthy decisions.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "url": "https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals",
+      "title": "Lan Chu (Rabobank), Reliable Retrieval for Production AI Systems, QCon London 2026 (InfoQ presentation and transcript)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "Document parsing is not sexy as building an agent running on the internet, but this is where you can lose or win with your RAG application.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "The idea is that you can combine traditional OCR with vision language model reasoning.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "I was able to improve my retrieval accuracy from 72% until 90%, so almost more than 16% improvement by just using the agentic document extraction approach.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "Please treat your document parsing as a foundational step for your RAG pipelines",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "url": "https://www.youtube.com/watch?v=8DEN90VhnRo&t=1089",
+      "title": "Stephen Chin (Neo4j) and Cassandra Chin, Warning: This Pull Request Contains Graphic Content, AI Engineer Code Summit 2026 (workshop-day talk)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "The whole graph front end which builds the brief is deterministic.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "that all is deterministic logic. It's not LLM logic.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "url": "https://www.youtube.com/watch?v=8DEN90VhnRo&t=966",
+      "title": "Stephen Chin (Neo4j) and Cassandra Chin, Warning: This Pull Request Contains Graphic Content, AI Engineer Code Summit 2026 (workshop-day talk)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "So the optimal strategy is you use a Sonic class model for the writing and then you use a haiku class model for the reviewer and you do multiple reviewers in parallel.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "url": "https://www.youtube.com/watch?v=8DEN90VhnRo&t=1157",
+      "title": "Stephen Chin (Neo4j) and Cassandra Chin, Warning: This Pull Request Contains Graphic Content, AI Engineer Code Summit 2026 (workshop-day talk)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "And we have empirical benchmarks to show that this actually works.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "you get a two point qualitative lead on a scale of one to 100 with Claude, a 4.4 qualitative lead on Codex with the graph implementation versus the original implementation.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "So the cost of the PRs went down on Claude about 31% 38% on Codex 41%.",
+          "added": "2026-12-23"
+        }
+      ]
     }
   ]
 }

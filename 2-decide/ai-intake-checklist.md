@@ -4,7 +4,7 @@ type: checklist
 created: 2026-11-14
 audience: The in-house AI adviser, and the engineering leads, product owners and senior managers who bring AI ideas to them
 status: checked
-last_checked: 2026-11-15
+last_checked: 2026-12-23
 as_of: "November 2026"
 ---
 
@@ -53,13 +53,13 @@ Run it per task or workflow step, not per project, as Heidi Porter (Moyer Group 
 
 ### 1. Is this task on our *never* list?
 
-- **Why it matters:** The International Mission Board (Don Barger) wrote its AI charter "before we ever write one line of code". Its never list includes AI posing as a human, AI-only final decisions about people, covert monitoring and counselling.[2]
-- **Red flags:** No list exists. *Something is better than nothing*; Barger's reply: "something can be worse than nothing if you're doing the wrong things".[2]
-- **What a good answer looks like (industry practice):** A short charter, agreed once; Barger finds "these clear limits are actually freeing me up".[2] Newer guidance: Anthropic's Claude Fable 5.2 guide says cautious rules piling up in memory and notes make the model ask for approvals it doesn't need or hold back routine work, and that it treats any *never* as absolute.[12] So keep the list in policy and hard controls, not prompts.
+- **Why it matters:** Don Barger (International Mission Board) says his team wrote its AI charter "before we ever write one line of code".[2][30] Its never list includes AI posing as a human, AI-only final decisions about people, covert monitoring and counselling.[2][31]
+- **Red flags:** No list exists. *Something is better than nothing*; Barger's reply: "something can be worse than nothing if you're doing the wrong things".[2][32]
+- **What a good answer looks like (industry practice):** A charter, agreed once; Barger finds "these clear limits are actually freeing me up".[2][33] Newer guidance: Anthropic's Claude Fable 5.2 guide says cautious rules piling up in memory and notes make the model ask for approvals it doesn't need or hold back routine work, and that it treats any *never* as absolute.[12] So keep the list in policy and hard controls, not prompts.
 
 ### 2. Will AI make the result better or the work more efficient?
 
-- **Why it matters:** Mark Lay (Noblis) starts with the reward: a better or more efficient result, "and if you don't get either of those, you really shouldn't put it in AI". Barger adds: judge ideas "against trust, not just feasibility".[2]
+- **Why it matters:** Mark Lay (Noblis) starts with the reward: a better or more efficient result, "and if you don't get either of those, you really shouldn't put it in AI".[2] Barger adds: judge ideas "against trust, not just feasibility".[2][34]
 - **Red flags:** No baseline for today's cost or quality, or the benefit is simply that it uses AI.
 - **What a good answer looks like (industry practice):** Measure the outcome, not activity. In a Harvard study of 655 firms, coding agents raised pull requests far more than resolved issues, while reviews took longer to approve (observational data to August 2026; figures in [Working with coding agents](../4-build/working-with-coding-agents.md#1-the-mindset-you-own-the-outcome)).[13]
 
@@ -102,8 +102,8 @@ Run it per task or workflow step, not per project, as Heidi Porter (Moyer Group 
 ### 9. Where do the guardrails live?
 
 - **Why it matters:** "A rule written in a prompt is not deterministically enforced"; a real guardrail is a gate, a check, a human or a limit in code.[1] Cam Soper (Pulumi) found that a rule in an agent's instructions is no more than a suggestion, and Azure's AI Gateway runs guardrails in hooks outside the agent's reach.[7][8]
-- **Red flags:** Safety rules exist only in the prompt. The agent holds standing credentials, against Yvonne Carlson's call for least privilege and time-bound credentials.[9] Destructive actions run unconfirmed; in Gerald Versluis's (Microsoft) design, "every tool stages an action".[10]
-- **What a good answer looks like (industry practice):** Guardrails fail closed: Claude Code hooks can now be set to block an action when the check itself fails.[22] No agent session gets private data, untrusted input and an outbound channel together (Simon Willison's *lethal trifecta*), and a blocked agent should be expected to seek another route, as Anthropic found Claude doing.[23][24]
+- **Red flags:** Safety rules exist only in the prompt. The agent holds standing credentials, against Yvonne Carlson's call for least privilege and time-bound credentials.[9][35] Destructive actions run unconfirmed; in Gerald Versluis's (Microsoft) design, "every tool stages an action".[10]
+- **What a good answer looks like (industry practice):** Guardrails fail closed: Claude Code hooks can now be set to block an action when the check itself fails.[22] No agent session gets private data, untrusted input and an outbound channel together (Simon Willison's *lethal trifecta*), and a blocked agent should be expected to seek another route, as Anthropic found Claude doing.[23][24] Carlson also asks of each deployed agent what the worst is that it could do with its current access if it went rogue now; if the answer is frightening, she says, the permissions are wrong.[36]
 
 ### 10. Do we have evals on real cases, built with the users?
 
@@ -188,4 +188,10 @@ Treat any idea failing Q9 to Q12 as a proof of concept, whatever the dial says.
 [27] https://code.claude.com/docs/en/changelog — Anthropic, Claude Code changelog (v2.1.300-302)
 [28] https://arxiv.org/abs/2609.01437 — ByteDance Seed, HarnessDev (arXiv 2609.01437)
 [29] https://github.com/anthropics/claude-code/releases/tag/v2.1.316 — Anthropic, Claude Code v2.1.316 release notes
-
+[30] https://www.youtube.com/watch?v=OUGMQFQzATI&t=526 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
+[31] https://www.youtube.com/watch?v=OUGMQFQzATI&t=654 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
+[32] https://www.youtube.com/watch?v=OUGMQFQzATI&t=814 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
+[33] https://www.youtube.com/watch?v=OUGMQFQzATI&t=1286 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
+[34] https://www.youtube.com/watch?v=OUGMQFQzATI&t=1196 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
+[35] https://www.youtube.com/watch?v=umbGIDc0LRI&t=392 — Yvonne Carlson (ExploreGod), The Agent Needs a Leash, Not Just a Brain, Midwest AI Summit 2026 (recording)
+[36] https://www.youtube.com/watch?v=umbGIDc0LRI&t=443 — Yvonne Carlson (ExploreGod), The Agent Needs a Leash, Not Just a Brain, Midwest AI Summit 2026 (recording)

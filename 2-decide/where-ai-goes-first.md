@@ -4,7 +4,7 @@ type: memo
 created: 2026-11-14
 audience: senior leadership and engineering leads
 status: checked
-last_checked: 2026-12-14
+last_checked: 2026-12-23
 as_of: "November 2026"
 ---
 
@@ -25,7 +25,7 @@ We have more candidate uses for AI than capacity to build them. Where should we 
 
 ## Short answer
 
-Start with narrow, repeated steps inside work people already do, where AI makes the result better or more efficient and a mistake is cheap to catch or undo. For each step, use the simplest mechanism that works, keep the LLM to the fuzzy part, and build it with the people who do the job, as the strongest case studies did.[1][2] Before choosing anything, we should write down what we will never use AI for, as one organisation did before writing any code.[2]
+Start with narrow, repeated steps inside work people already do, where AI makes the result better or more efficient and a mistake is cheap to catch or undo. For each step, use the simplest mechanism that works, keep the LLM to the fuzzy part, and build it with the people who do the job, as the strongest case studies did.[1][2] Before choosing anything, we should write down what we will never use AI for, as one team did before writing any code.[2][13][14]
 
 ## Recommendation
 
@@ -37,7 +37,7 @@ Start with narrow, repeated steps inside work people already do, where AI makes 
 
 ## Options considered
 
-- **A general chatbot or assistant first.** Visible and quick to demo, but broad, hard to evaluate and risky for trust; a poorly bounded tool can do more harm than none.[2]
+- **A general chatbot or assistant first.** Visible and quick to demo, but broad, hard to evaluate and risky for trust; a tool put to the wrong use can do more harm than none.[2][15]
 - **End-to-end autonomous agents for whole processes.** The largest prize on paper, but pilots stall when the LLM is asked to hold the data, act as the system of record, make the decision and check its own work.[1]
 - **Narrow, checkable steps inside existing workflows (my recommendation).** Less headline value at first, but measurable, low-risk and quick to adopt, and it builds the data, evals and trust larger uses need.
 
@@ -45,7 +45,7 @@ Start with narrow, repeated steps inside work people already do, where AI makes 
 
 - **Pick a mechanism per task, and keep the LLM's job narrow.** Heidi Porter picks rules, classical ML, a decision model or an LLM per task, not per project, and warns that a rule written in a prompt is not guaranteed to be enforced.[1] In Syngenta's seed tool the LLM is "the interface, the router, and the explainer, not the agronomist". Stanford's surgical co-management screening tool applies an institution-owned rubric and answers yes, maybe or no; before launch, human triage missed half of eligible patients.[1]
 - **Delegate on reward and risk.** Mark Lay weighs reward (a better or more efficient result) against the risk and consequence of error: "if you don't get either of those, you really shouldn't put it in AI".[2] Porter would reserve full automation for actions that are cheap to undo, with a person approving consequential, uncertain actions.[1] Karan Vaidya, Composio's co-founder and chief technology officer, says coding agents became almost autonomous because code gives good verifiability (one repo holding the context, tests the agent can run, git history and human code review), whereas company work spread across more than 100 apps has almost no verifiability and no undo like reverting a commit, a somewhat harder problem (a vendor executive's view; Composio runs agent swarms itself).[11]
-- **Decide the boundaries before you build.** Don Barger's organisation wrote an AI charter "before we ever write one line of code". Its yes list includes drafting, summarising, research, translation and code with humans in the loop; its never list includes AI posing as human, final decisions about people, covert monitoring and autonomous high-stakes action. Declining to build an AI counsellor, he said: "Something can be worse than nothing if you're doing the wrong things."[2]
+- **Decide the boundaries before you build.** Don Barger's team wrote an AI charter "before we ever write one line of code".[2][13] Its yes list includes drafting, summarising, research, translation and code with humans in the loop; its never list includes AI posing as human, final decisions about people made solely by AI, covert monitoring and autonomous high-stakes action.[2][16] Declining to build an AI counsellor, he said: "Something can be worse than nothing if you're doing the wrong things."[2][15]
 - **Build with the people who do the job.** Kevin Solorio found tools fail when built *for* users through a proxy; he shows them a deliberately rough version, because people correct a wrong answer faster than they describe a right one. In his view, without evals an agent is still only a proof of concept, and a data flywheel keeps evals growing after release.[1]
 - **Two practical agents from a two-person team.** AeroCore put a text-to-SQL agent into Microsoft Teams, where adoption took off ("No one likes an extra login"). It shows the query it ran, and requests that, in Darren Taillie's words, "used to take thirty minutes, an hour, a week for complex stuff" now get an answer in a couple of minutes. A daily vision check compares work-order photos with what technicians typed and flags mismatches, with the prompt "Compare and flag". AeroCore reports cancelling that month's reconciliation meeting, five to six person-hours, because there were no incorrect work orders.[2]
 - **Most steps are decisions, not writing.** Chinmay Goyal: "most AI product steps are bounded decisions and not generation problems." His test is whether the output can be listed in advance. If so, Glean uses a decision model returning probabilities, not text, and reports zero invalid outputs on one ranking task.[3] Cloudflare's live demo moved tool pruning and log extraction to such models and cut six LLM calls to one (its claim).[4] UiPath keeps control flow deterministic, in its fraud demo hands off to an agent only when evidence is missing, and reports that its replacements for LLM calls run about 50x faster and 7.1x cheaper.[5]
@@ -79,3 +79,7 @@ Start with narrow, repeated steps inside work people already do, where AI makes 
 [10] https://github.com/Parcha-ai/agentrun/blob/main/docs/case-studies/merchant-classification.md — AgentRun (Parcha), Opus learns the job, a cheap model runs it (merchant-classification case study)
 [11] https://www.youtube.com/watch?v=UexsaUJzmjg&t=133 — Karan Vaidya (Composio), What It Takes to Run a Company on Agent Swarms, AI Engineer Code Summit 2026
 [12] https://snscratchpad.com/posts/two-frontiers-of-intelligence — Satya Nadella (Microsoft), The Two Frontiers of Intelligence (essay, snscratchpad.com, 6 December 2026)
+[13] https://www.youtube.com/watch?v=OUGMQFQzATI&t=526 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
+[14] https://www.youtube.com/watch?v=OUGMQFQzATI&t=1265 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
+[15] https://www.youtube.com/watch?v=OUGMQFQzATI&t=798 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
+[16] https://www.youtube.com/watch?v=OUGMQFQzATI&t=610 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)

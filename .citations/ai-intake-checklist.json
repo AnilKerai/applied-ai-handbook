@@ -174,6 +174,122 @@
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.316",
       "title": "Anthropic, Claude Code v2.1.316 release notes",
       "accessed": "2026-11-14"
+    },
+    {
+      "id": 30,
+      "url": "https://www.youtube.com/watch?v=OUGMQFQzATI&t=526",
+      "title": "Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "Before we ever write one line of code, let's come up with a charter about what we believe AI is.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "I can look back to that time as something that's impacted everything that our team has done since that time.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "url": "https://www.youtube.com/watch?v=OUGMQFQzATI&t=654",
+      "title": "Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "the things that we said no to for us were really important was AI presenting itself as a human in ministry.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "Final decisions where uh people about people that would be made solely by AI.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "Monitoring people without their knowledge, that's happening all around us.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "Autonomous actions in high risk and in high stakes context.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "I don't want it to do counseling because I really think that people need to be interacting with other people.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "url": "https://www.youtube.com/watch?v=OUGMQFQzATI&t=814",
+      "title": "Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "they still pushed back and said, you don't understand, the need is so great, something is better than nothing.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "And my response was, something can be worse than nothing if you're doing the wrong things.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "url": "https://www.youtube.com/watch?v=OUGMQFQzATI&t=1286",
+      "title": "Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "I've actually found these limits, these clear limits are actually freeing me up to be able to do way more than I could do before.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "url": "https://www.youtube.com/watch?v=OUGMQFQzATI&t=1196",
+      "title": "Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "I would say that you should evaluate against trust, not just feasibility.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "url": "https://www.youtube.com/watch?v=umbGIDc0LRI&t=392",
+      "title": "Yvonne Carlson (ExploreGod), The Agent Needs a Leash, Not Just a Brain, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "So first, shrink what the agent can do before anything happens.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "So least privilege, we we talk about this all the time.",
+          "added": "2026-12-23"
+        },
+        {
+          "text": "Scoped, time-bound access takes this a a step further.",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "url": "https://www.youtube.com/watch?v=umbGIDc0LRI&t=443",
+      "title": "Yvonne Carlson (ExploreGod), The Agent Needs a Leash, Not Just a Brain, Midwest AI Summit 2026 (recording)",
+      "accessed": "2026-12-23",
+      "quotes": [
+        {
+          "text": "Ask yourself, for every agent you've deployed, if it went rogue right now, what's the worst thing it possibly could do given the access it has? If that answer scares you, then your permissions are wrong.",
+          "added": "2026-12-23"
+        }
+      ]
     }
   ]
 }

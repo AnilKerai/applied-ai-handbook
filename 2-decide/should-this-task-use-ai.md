@@ -4,7 +4,7 @@ created: 2026-11-14
 type: decision-tree
 audience: "Anyone proposing, building or reviewing AI work"
 status: checked
-last_checked: 2026-11-22
+last_checked: 2026-12-23
 as_of: "November 2026"
 ---
 
@@ -53,16 +53,18 @@ flowchart TD
 
 ## The steps
 
-- **'Never' list.** Write a charter of what AI will never do *before* any code; Don Barger (International Mission Board) says his organisation did.[2]
-  Its never list covers AI posing as a human, final decisions about people made solely by AI, monitoring people without their knowledge, autonomous action in high-stakes settings, and counselling.[2]
-  Pressed to build an AI counsellor, Barger refused: "Something can be worse than nothing if you're doing the wrong things."[2]
-  He advises judging each use on trust, not just feasibility.[2]
+- **'Never' list.** Write a charter of what AI will never do *before* any code; Don Barger (International Mission Board) says his team did.[2][15][16]
+  Its never list includes AI posing as a human, final decisions about people made solely by AI, monitoring people without their knowledge, autonomous action in high-stakes settings, and counselling.[2][17]
+  Pressed to build an AI counsellor, Barger refused: "Something can be worse than nothing if you're doing the wrong things."[2][18]
+  He advises judging each use on trust, not just feasibility.[2][19]
 - **Better or more efficient?** If AI gives neither a better outcome nor less effort, don't use it.
   Mark Lay (Noblis) starts with this test, then weighs the risk of an error against its consequence.[2]
 - **Data first.** Porter checks that the data is accurate, complete, consistent and fresh enough *for the task in hand*.[1]
   She warns that stale data will "quietly give you the wrong answers", and advises grounding any [LLM](../1-understand/ai-glossary.md) in the systems of record each time it runs.[1]
+  Lan Chu (Rabobank) advises treating document parsing as a foundational step: on her own benchmark (size and grading not given), combining ordinary OCR (text recognition) with a vision language model raised her retrieval accuracy from 72% to 90% ([pattern catalogue](../4-build/ai-pattern-catalogue.md)).[20]
 - **Rules or code.** Keep the order of steps fixed in ordinary code, and use a model only for the fuzzy part.
   Chibi Vikram and Kevin Bernstein (UiPath) call a model only at clear decision points in otherwise deterministic steps.[3]
+  Stephen Chin (Neo4j) and Cassandra Chin's tool for writing pull-request descriptions builds its evidence brief in deterministic code and uses models only to write and review, and they report small quality gains and lower cost on their own benchmark (self-reported; the graph database it runs on is his employer's).[21][22][23]
   Luis Quintanilla (Microsoft) has AI generate a film's parts, then stitches them together with standard code.[4]
   Alex Porcelli, co-founder of Aletyx (a vendor executive's view), argues for keeping high-stakes business rules in decision tables written in DMN, an open standard, run by a deterministic rules engine that an agent calls as a tool instead of deciding itself.[14]
 - **Is the answer a pick from a fixed list?** Ask whether every possible answer could be written down before the task runs: which team gets a ticket, which label an email gets, approve or reject.
@@ -117,3 +119,12 @@ flowchart TD
 [12] https://www.youtube.com/watch?v=utUNTsYMkWs&t=18558 — Cecil Phillip (Temporal), Beyond Prototypes: Building Production Ready AI Workflows, .NET Conf 2026
 [13] https://dotnet.microsoft.com/en-us/conf/2026/agenda/brk033 — Gerald Versluis (Microsoft), Less Chat, More Action: AI-Powered .NET MAUI Apps, session abstract, .NET Conf 2026
 [14] https://www.infoq.com/presentations/decision-models-agentic-ai — Alex Porcelli (Aletyx), Decision Models in Agentic Architectures: from Production to Agent Skills, QCon AI Boston 2026
+[15] https://www.youtube.com/watch?v=OUGMQFQzATI&t=526 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
+[16] https://www.youtube.com/watch?v=OUGMQFQzATI&t=742 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
+[17] https://www.youtube.com/watch?v=OUGMQFQzATI&t=654 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
+[18] https://www.youtube.com/watch?v=OUGMQFQzATI&t=836 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
+[19] https://www.youtube.com/watch?v=OUGMQFQzATI&t=1198 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
+[20] https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals — Lan Chu (Rabobank), Reliable Retrieval for Production AI Systems, QCon London 2026 (InfoQ presentation and transcript)
+[21] https://www.youtube.com/watch?v=8DEN90VhnRo&t=1089 — Stephen Chin (Neo4j) and Cassandra Chin, Warning: This Pull Request Contains Graphic Content, AI Engineer Code Summit 2026 (workshop-day talk)
+[22] https://www.youtube.com/watch?v=8DEN90VhnRo&t=966 — Stephen Chin (Neo4j) and Cassandra Chin, Warning: This Pull Request Contains Graphic Content, AI Engineer Code Summit 2026 (workshop-day talk)
+[23] https://www.youtube.com/watch?v=8DEN90VhnRo&t=1157 — Stephen Chin (Neo4j) and Cassandra Chin, Warning: This Pull Request Contains Graphic Content, AI Engineer Code Summit 2026 (workshop-day talk)
