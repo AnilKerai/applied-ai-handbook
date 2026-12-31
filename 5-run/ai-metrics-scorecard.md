@@ -4,7 +4,7 @@ type: scorecard
 created: 2026-11-14
 audience: "Engineering leads and senior leadership"
 status: checked
-last_checked: 2026-12-23
+last_checked: 2026-12-31
 as_of: "November 2026"
 ---
 
@@ -89,7 +89,7 @@ This scorecard expands section 9 of [Agent-written pull requests and agent auton
 **7. Human override and pushback rate**
 - *Tells you:* where people know more than the agent, and whether they still check.
 - *Formula:* agent PRs with changes requested or closed unmerged ÷ agent PRs; AI review comments marked wrong ÷ all; false escalations ÷ escalations.
-- *Watch out for:* near-zero pushback may be fatigue: Anthropic reports users accept 93% of permission prompts,[14] and in an Anthropic study Lydia Hallie cited, only about 14% caught a clearly dangerous command.[15]
+- *Watch out for:* near-zero pushback may be fatigue: Anthropic said in March 2026 that users accept 93% of permission prompts,[14] and in August 2026 that they approve 97%;[59] in an Anthropic study Lydia Hallie cited, only about 14% caught a clearly dangerous command.[15]
   Separate pushback from duplicate attempts and abandoned fixes among the PRs closed unmerged.
 - *Evidence:* Brian Douglas reads an expert colleague's pushback as a sign "he has knowledge that the agent does not."[13] Anthropic sorts each AI review comment by response: fixed, wrong, intentional or not mattering.[4]
   Jellyfish reports about 80-85% of human-opened PRs getting merged and agent PRs going unmerged about twice as often as human ones; among possible reasons it lists several versions of one change and proactive fixes nobody prioritised (its own data; no sample given).[46]
@@ -265,3 +265,4 @@ Related: [Running AI in production](ai-in-production-runbook.md) · [AI maturity
 [56] https://www.youtube.com/watch?v=CkplyS_ufJA&t=685 — Parthiban Rajasekaran (Capital One), From Copilot to canary: Platform guardrails for AI-accelerated delivery, PlatformCon 2026 (recording)
 [57] https://www.youtube.com/watch?v=-nKvm1kA8nU&t=398 — Olga Mirensky (Ping Identity), How to build diagnostic AI agents you can trust, Platform Engineering channel (recording)
 [58] https://www.youtube.com/watch?v=OUGMQFQzATI&t=1079 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
+[59] https://claude.com/resources/articles/auto-mode-default-in-claude-code — Anthropic (Claude), Auto mode is now the default in Claude Code for Pro, Max, Ultra, and Team plans (7 August 2026)

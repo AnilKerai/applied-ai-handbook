@@ -4,7 +4,7 @@ type: checklist
 created: 2026-11-14
 audience: Project teams and leads about to start or launch an AI project
 status: checked
-last_checked: 2026-12-23
+last_checked: 2026-12-31
 as_of: "November 2026"
 ---
 
@@ -17,7 +17,7 @@ as_of: "November 2026"
 > - Blame the plan, not people, and record the results in the feature spec.
 > - Common causes: no named owner, rules kept only in the AI's instructions, too much freedom too soon, and no spending caps.
 
-*Reading time: about 10 minutes · Best for: project teams before kick-off or launch*
+*Reading time: about 15 minutes · Best for: project teams before kick-off or launch*
 
 Each failure mode below is a way AI projects went wrong, or nearly did, in practitioners' accounts, studies and company reports. Company figures are their own claims; warning signs and prevention steps are advice.
 
@@ -124,7 +124,7 @@ Tick what the team can show is handled; plan the rest.
 
 #### 7. Rubber-stamp review
 - **What goes wrong:** Reviewers approve nearly everything without really checking.
-- **Warning sign:** Approval rates near 100%; Anthropic reports users approve 93% of permission prompts.[6]
+- **Warning sign:** Approval rates near 100%; Anthropic said in March 2026 that users accept 93% of permission prompts,[6] and in August 2026 that they approve 97%.[34]
 - **Prevention:** Tier review by risk, and enforce limits in the environment; for why review can thin at volume, see [Review fatigue](../3-engineer/review-fatigue.md).
 - **Seen in practice:** In Anthropic's own study, cited by Lydia Hallie, only about 14% of people caught a clearly dangerous command.[7]
 
@@ -239,3 +239,4 @@ Tick what the team can show is handled; plan the rest.
 [31] https://www.youtube.com/watch?v=OUGMQFQzATI&t=730 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
 [32] https://www.youtube.com/watch?v=OUGMQFQzATI&t=836 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
 [33] https://www.youtube.com/watch?v=OUGMQFQzATI&t=859 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
+[34] https://claude.com/resources/articles/auto-mode-default-in-claude-code — Anthropic (Claude), Auto mode is now the default in Claude Code for Pro, Max, Ultra, and Team plans (7 August 2026)

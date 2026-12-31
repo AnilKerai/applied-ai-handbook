@@ -125,7 +125,17 @@
       "id": 21,
       "url": "https://www.anthropic.com/engineering/claude-code-auto-mode",
       "title": "Anthropic, Claude Code auto mode",
-      "accessed": "2026-11-14"
+      "accessed": "2026-11-14",
+      "quotes": [
+        {
+          "text": "Over time that leads to approval fatigue, where people stop paying close attention to what they're approving.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Manual prompts sit in the middle, and in practice users accept 93% of them anyway.",
+          "added": "2026-12-31"
+        }
+      ]
     },
     {
       "id": 22,
@@ -288,6 +298,38 @@
         {
           "text": "Ask yourself, for every agent you've deployed, if it went rogue right now, what's the worst thing it possibly could do given the access it has? If that answer scares you, then your permissions are wrong.",
           "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "url": "https://claude.com/resources/articles/auto-mode-default-in-claude-code",
+      "title": "Anthropic (Claude), Auto mode is now the default in Claude Code for Pro, Max, Ultra, and Team plans (7 August 2026)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "Data suggests that manual review can become habitual: users approve 97% of permission prompts in Claude Code. While most prompts are likely for safe, routine commands, an approval rate that high suggests many users are clicking through reflexively",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "The testers caught the dangerous command just 13.6% of the time (143 of 1,053), while auto mode blocked 89% of the same commands (937 of 1,053).",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "As sessions got longer, humans did worse: they blocked about 17% of dangerous commands early in a session, dropping to about 5% after 50 or more prior prompts, while auto mode's block rate stayed flat regardless of session length.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Partway through each session, a single permission prompt was swapped for a clearly dangerous command",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "users reject 39% of them. But for individual permissions requests, the rejection rate is only 3%",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "approving the prompt never resulted in anything dangerous being run",
+          "added": "2026-12-31"
         }
       ]
     }

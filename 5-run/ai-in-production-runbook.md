@@ -4,7 +4,7 @@ type: runbook
 created: 2026-11-14
 audience: engineering and operations teams running AI features and agents in production
 status: checked
-last_checked: 2026-12-23
+last_checked: 2026-12-31
 as_of: "November 2026"
 ---
 
@@ -154,7 +154,7 @@ On-call should be able to pull each lever in minutes, without a deploy, and each
   - Ronacher: "human attention is for me at least the limiting factor."[11] Steve Yegge finds that the more agents he deploys, the more people he needs.[28]
     Elise Gonzales (Databricks) says she thinks a lot of the bottleneck is now human attention: Omnigent, the open-source project she works on, saw about 4,400 PRs in a month, too many for people to review one by one (her figure).[68][69]
     Alex Lebedev (PostHog) says a pipeline that just generates lots of features is kind of easy to build, but one that highlights only what deserves a person's attention is hard, because attention span is probably the largest problem in their work now.[70]
-  - Porter warns of "rubber stamping fatigue".[10] *Newer evidence:* Anthropic reports users accept 93% of permission prompts (vendor figure).[29]
+  - Porter warns of "rubber stamping fatigue".[10] *Newer evidence:* Anthropic said in March 2026 that users accept 93% of permission prompts,[29] and in August 2026 that they approve 97% (vendor figures).[74]
   - Harvey stopped alert storms by joining new alerts to the open investigation.[12]
     Lebedev says that in general PostHog generates PRs 15 minutes after an issue is submitted, and recommends the wait: a significant problem usually brings reports from many clients, and the wait lets PostHog fold them into roughly one report instead of 300 PRs fixing the same thing (PostHog's own account).[71]
   - Karan Vaidya, Composio's co-founder and chief technology officer, says its security swarm pages a person as soon as something looks suspicious, and puts what is worth a look but not very suspicious in a queue published the next morning, so a person can check it without being woken (Composio's account; no outcomes reported).[39]
@@ -262,3 +262,4 @@ Andrew Finch (Sonar) says the software factory "runs dim, not dark": people stay
 [71] https://www.youtube.com/watch?v=bQp756z71R0&t=1890 — Alex Lebedev (PostHog), Our Agents Shipped 6,000 PRs. Now They Build Features, AI Engineer Code Summit 2026 (workshop)
 [72] https://www.youtube.com/watch?v=bQp756z71R0&t=2215 — Alex Lebedev (PostHog), Our Agents Shipped 6,000 PRs. Now They Build Features, AI Engineer Code Summit 2026 (workshop)
 [73] https://www.youtube.com/watch?v=jff02Et8VvA&t=1678 — Patrick Debois (Tessl), Multiplayer Software Factories, AI Engineer Code Summit 2026 (workshop-day talk)
+[74] https://claude.com/resources/articles/auto-mode-default-in-claude-code — Anthropic (Claude), Auto mode is now the default in Claude Code for Pro, Max, Ultra, and Team plans (7 August 2026)

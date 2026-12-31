@@ -4,7 +4,7 @@ type: checklist
 created: 2026-11-14
 audience: The in-house AI adviser, and the engineering leads, product owners and senior managers who bring AI ideas to them
 status: checked
-last_checked: 2026-12-23
+last_checked: 2026-12-31
 as_of: "November 2026"
 ---
 
@@ -97,7 +97,7 @@ Run it per task or workflow step, not per project, as Heidi Porter (Moyer Group 
 
 - **Why it matters:** Porter sets autonomy like a dial, by consequence, confidence and reversibility, and reserves full automation for actions that are cheap to undo.[1] Meta's test for more autonomy is how costly a mistake would be and how easy it would be to catch.[5]
 - **Red flags:** *A person will check everything*, at volumes where reviewers can fall into "rubber stamping fatigue".[1] Nobody has tested the undo, although "A timeout tells us that the response didn't arrive, not that the operation failed."[6]
-- **What a good answer looks like (industry practice):** The Claude Code team's PR template asks how to undo each change, and low, medium and high risk need none, one or two human approvals.[14] Porter's fatigue warning now has a number: Anthropic reports users approve 93% of permission prompts.[21]
+- **What a good answer looks like (industry practice):** The Claude Code team's PR template asks how to undo each change, and low, medium and high risk need none, one or two human approvals.[14] Porter's fatigue warning now has a number: Anthropic said in March 2026 that users accept 93% of permission prompts,[21] and in August 2026 that they approve 97%.[37]
 
 ### 9. Where do the guardrails live?
 
@@ -195,3 +195,4 @@ Treat any idea failing Q9 to Q12 as a proof of concept, whatever the dial says.
 [34] https://www.youtube.com/watch?v=OUGMQFQzATI&t=1196 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
 [35] https://www.youtube.com/watch?v=umbGIDc0LRI&t=392 — Yvonne Carlson (ExploreGod), The Agent Needs a Leash, Not Just a Brain, Midwest AI Summit 2026 (recording)
 [36] https://www.youtube.com/watch?v=umbGIDc0LRI&t=443 — Yvonne Carlson (ExploreGod), The Agent Needs a Leash, Not Just a Brain, Midwest AI Summit 2026 (recording)
+[37] https://claude.com/resources/articles/auto-mode-default-in-claude-code — Anthropic (Claude), Auto mode is now the default in Claude Code for Pro, Max, Ultra, and Team plans (7 August 2026)
