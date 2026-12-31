@@ -47,7 +47,7 @@ Add the .NET guide if you work in .NET, and the rest of the Engineer section for
 
 - **[1. Understand](1-understand/README.md)**: Start here if AI is new to you: what modern AI is and isn't, the words you will hear, and the questions people keep asking.
 - **[2. Decide](2-decide/README.md)**: Before anything gets built: is this a job for AI, which kind, how could it fail, and how much should it be trusted to do alone?
-- **[3. Engineer](3-engineer/README.md)**: The disciplines under every AI system: context engineering (prompts included), harness, loop and eval engineering, software factories, domain knowledge for coding agents, and multi-agent orchestration; review fatigue, the risk in relying on people to check agent output; how they fit together, when they arrived, and first-hand lessons from building them.
+- **[3. Engineer](3-engineer/README.md)**: The disciplines under every AI system: context engineering (prompts included), harness, loop and eval engineering, software factories, domain knowledge for coding agents, and multi-agent orchestration; how they fit together, when they arrived, and first-hand lessons from building them; and review fatigue, the risk when people are asked to check more agent output than they have time for.
 - **[4. Build](4-build/README.md)**: How to build AI features well: patterns seen in practice, how to test them, and how developers should work with coding agents.
 - **[5. Run](5-run/README.md)**: Once it's live: operating AI safely, governing agent-written code, and measuring whether it's working.
 - **[6. Lead](6-lead/README.md)**: For leaders: the big decisions about agents, automation and people, and a maturity model for planning adoption.
