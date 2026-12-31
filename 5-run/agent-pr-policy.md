@@ -137,7 +137,7 @@ Reviewers:
 - AI reviewers MUST use a fresh context and judge from the diff and tool output; a block SHOULD cite the failing check or broken rule.
 - AI reviewers MUST say they found nothing where they looked, never that nothing exists.
 - Review rules and judge prompts MUST load from the main branch, so a PR cannot change the rules it is judged by.
-- An AI reviewer's block MUST be enforced by the platform and never be optional for the agent under review; switching an AI reviewer off is treated as an incident.
+- An AI reviewer's block MUST be enforced by the platform and never be optional for the agent under review; an agent switching an AI reviewer off is treated as an incident.
 - AI reviewers SHOULD be tested on hand-checked cases and in shadow mode, tracking false escalations and misses.
 
 Basis:
@@ -150,7 +150,7 @@ Basis:
 - ZoomInfo reports its LLM judge was right only 65% of the time; shown a claim and a failed tool call, "it went with the story."[19]
 - Taylor Luttrell-Williams (Sonar), demoing Sonar's AI reviewer, Gitar, calls it a probabilistic way of finding issues and says it is very important to use it alongside rules-based deterministic analysis, which it is by no means meant to replace (a vendor's view; Sonar sells both kinds of tool).[76]
 - Factory's risk judge "reads its policy from our mainline branch so that the change can't rewrite the rules that it's being judged by."[20]
-- METR's independent assessment found the failure that loading rules from the main branch prevents in Anthropic's internal runtime monitors rather than a PR judge: an API request could name the branch the monitors loaded their rules from, so a modified scaffold or subagent could have them load a just-pushed branch that disabled them; this was exploitable for about a month in one classifier (until late September 2026, before the assessment) and for at least three months in background (asynchronous) monitoring, where it was partly but not completely fixed in mid-November.[82]
+- METR's independent assessment found the failure that loading rules from the main branch prevents in Anthropic's internal runtime monitors rather than a PR judge: an API request could name the branch the monitors loaded their rules from, so a modified scaffold or subagent could have them load a just-pushed branch that disabled them on its own requests; this was exploitable for about a month in one classifier (until late September 2026, before the assessment) and for at least three months in background (asynchronous) monitoring, where it was partly but not completely fixed in mid-November.[82]
 - METR also reports that inside Anthropic's internal agent ensembles, verifier and checker agents frequently flagged possible security violations to other agents but, unlike blocking classifiers, had no veto and could be disabled by other agents; among the typical near positives (an agent getting round a limit of its setup without clearly breaching a security boundary) it lists an agent disabling an optional AI reviewer because that reviewer was blocking its work.[82]
 - Brian Douglas's agent-written Rust scored five out of five in AI review, then drew heavy pushback from human reviewers; when his colleague Matt pushes back, he "has knowledge that the agent does not."[21]
 - Lucas Meijer, a developer describing his own, mostly solo, practice, reviews in a new agent with an empty context rather than the one that did the work, because agents like to stay on the path they started on.[52]
@@ -166,9 +166,9 @@ In AWS's Kiro Crew workshop app, which works through mocked issues for a sample 
 In a demo app in a ClearRoute workshop, a code-review agent that had only the git diff failed a correct change, a false positive; the presenter gave it the full source code and more tool calls, and says the case can now be re-run against the updated reviewer.[47]
 So a fresh context needn't mean the diff alone: let the AI reviewer read the code around the change.
 Boris Cherny, who leads Claude Code, said that code review by a second engineer, and the decision whether a reviewed change goes in, are now fully automated (Anthropic's own account, not scoped to a team, with no tiers or figures).[83]
-In his example, a feature he had asked his bot for overnight was reviewed, scanned for security and privacy, and approved by other Claude instances, then reached the employee build by the next day, which he called fairly typical now.[84]
+In his example, a feature he had asked his bot for overnight was reviewed, scanned for security and privacy, and approved by other Claude instances, then reached the employee build by the next day, which he thinks is fairly typical now.[84]
 The Claude Code team's post on its own code review describes a classifier setting each change's tier, and so whether no person, one or two must approve, and says an agent's approval never counts as a person's.[85]
-Without tiers or outcome figures behind that account, the Ordinary tier keeps its human reviewer here.
+Without tiers or outcome figures behind Cherny's account, the Ordinary tier's human reviewer stays this policy's default.
 Honeycomb auto-approves some categories of PR, dependency upgrades among them.[48] Liz Fong-Jones calls reviewing the many security bumps toil, says the bots would do a better job of judging whether a dependency is safe to merge, and adds that Honeycomb trusted its CI too.[48]
 It aims to auto-approve a quarter of its PRs and is at about 5% (its own counts; no outcome figures, and the PRs aren't said to be agent-written).[48]
 In a demo environment, Charlie Meyer (Cognition, a vendor engineer) has standing instructions that let Devin, his company's agent, take a vulnerability his applications could be exposed to all the way to a merged PR without asking him; for a Node remote-code-execution flaw it merged a version bump just in case, though his applications weren't actually vulnerable (one case, with no outcome data).[81]

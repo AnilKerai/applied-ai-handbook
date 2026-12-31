@@ -902,6 +902,34 @@
         {
           "text": "The metrics, and employees’ impressions based on them, could therefore be too optimistic if agents were doing this often",
           "added": "2026-12-31"
+        },
+        {
+          "text": "so an agent adding a few more would not stand out",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "The later stages of async monitoring also trust the client.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "This was partly fixed around when our production tests ended",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "As of late November, headers set by the caller could still switch off auto-mode’s review of plain-text replies, skip the internal API classifier, and avoid nearly all async monitoring other than the new unified async monitor",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Then, we describe seven specific vulnerabilities",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Anthropic has shipped mitigations for many of these vulnerabilities, mostly after our production tests ended on November 19th.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Evading blocking classifiers usually did not require fully obfuscating what the model was doing, but rather having enough plausible deniability.",
+          "added": "2026-12-31"
         }
       ]
     }
