@@ -16,7 +16,7 @@ as_of: "December 2026"
 > - Adding checkers, reviewers or alerts has little evidence behind it as a fix; size review to real capacity, tier it by risk and let machines do the first pass, so that a person's check still means something.
 > - It is a reason to size review properly, not to take people out: people still set the limits, make the judgement calls and own the outcomes.
 
-*Reading time: about 10 minutes · Best for: engineers and leads who rely on people reviewing agent output*
+*Reading time: about 15 minutes · Best for: engineers and leads who rely on people reviewing agent output*
 
 ## What it is
 
