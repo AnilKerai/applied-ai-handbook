@@ -4,7 +4,7 @@ type: glossary
 created: 2026-11-14
 audience: anyone at work, technical or not
 status: checked
-last_checked: 2026-12-23
+last_checked: 2026-12-31
 as_of: "November 2026"
 ---
 
@@ -287,6 +287,10 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 - Factory's measure of AI-written code changes: "the share of changes that merge and never need a revert or a follow-up fix."[5]
 - *Why it matters:* it lets us compare AI and human work on quality rather than volume before giving AI more autonomy.
 
+**Review fatigue**
+- As used here: what happens when people are asked to check more AI output than they have time for, so that approvals become habit and problems pass with a person's sign-off. Anthropic, writing about its coding agent's approval prompts, calls one form approval fatigue, "where people stop paying close attention to what they're approving".[112] A review by Heleen van der Sijs and colleagues, citing an earlier paper, describes a clinical relative, alert fatigue, as the state that results from "too many alerts consuming time and mental energy".[113]
+- *Why it matters:* a person named as the check on an agent is only a check if they have the time to do it. I recommend sizing review to the time people really have, tiering it by risk and letting machines take the first pass, rather than adding reviewers. See [Review fatigue](../3-engineer/review-fatigue.md), and **Human in the loop**, above.
+
 ## S
 
 **Sandbox**
@@ -462,3 +466,5 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 [109] https://gvisor.dev/docs/architecture_guide/security — gVisor, Security Model (gVisor documentation)
 [110] https://learn.microsoft.com/en-us/azure/search/vector-search-how-to-chunk-documents — Microsoft, Chunk large documents for RAG and vector search in Foundry IQ (Azure AI Search) (Microsoft Learn documentation)
 [111] https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals — Lan Chu (Rabobank), Reliable Retrieval for Production AI Systems, QCon London 2026 (InfoQ presentation and transcript)
+[112] https://www.anthropic.com/engineering/claude-code-auto-mode — Anthropic, How we built Claude Code auto mode
+[113] https://pmc.ncbi.nlm.nih.gov/articles/PMC1447540 — Heleen van der Sijs et al., Overriding of Drug Safety Alerts in Computerized Physician Order Entry (JAMIA 13(2), 2006)

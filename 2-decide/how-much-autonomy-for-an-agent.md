@@ -119,7 +119,7 @@ Karan Vaidya, Composio's chief technology officer, advises scoped access for age
 
 ### At every step
 
-- **Review by risk,** matched to the cost of a mistake.
+- **Review by risk,** matched to the cost of a mistake, and sized to the time reviewers really have ([review fatigue](../3-engineer/review-fatigue.md)).
   Caroline Wong (Axari, a vendor executive) advises human oversight not everywhere but where the consequences justify it: high-impact, high-risk or hard-to-reverse actions.[23]
   The test Yvonne Carlson (ExploreGod) uses is simple: if a junior employee doing an action for the first time would need a second set of eyes, so does the agent; she reserves that approval for destructive, irreversible or costly actions, and says most of what an agent does needs no human intervention.[35][36]
   Personal takeover stops scaling: Don Barger (International Mission Board) could take over his chatbot's critical conversations at 5,000 users, but not at 2,500,000.[8][37]

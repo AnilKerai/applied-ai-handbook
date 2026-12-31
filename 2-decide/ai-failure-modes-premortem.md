@@ -125,7 +125,7 @@ Tick what the team can show is handled; plan the rest.
 #### 7. Rubber-stamp review
 - **What goes wrong:** Reviewers approve nearly everything without really checking.
 - **Warning sign:** Approval rates near 100%; Anthropic reports users approve 93% of permission prompts.[6]
-- **Prevention:** Tier review by risk, and enforce limits in the environment.
+- **Prevention:** Tier review by risk, and enforce limits in the environment; for why review thins at volume, see [Review fatigue](../3-engineer/review-fatigue.md).
 - **Seen in practice:** In Anthropic's own study, cited by Lydia Hallie, only about 14% of people caught a clearly dangerous command.[7]
 
 #### 8. Evals that hide failures

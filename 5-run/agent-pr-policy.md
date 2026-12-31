@@ -140,6 +140,7 @@ Reviewers:
 - AI reviewers SHOULD be tested on hand-checked cases and in shadow mode, tracking false escalations and misses.
 
 Basis:
+- Why review stops catching problems at volume, and what keeps it working: [Review fatigue](../3-engineer/review-fatigue.md).
 - Hallie's team tiers review by risk: docs and copy need no person, ordinary changes perhaps one reviewer, and risky changes might need two.[7]
 - Liz Fong-Jones (Honeycomb): with about a hundred engineers and two to three times as much code, Honeycomb can't review everything with equal rigour, so it has concluded that some PRs need minimal or no review and others very detailed review.[46]
 - In the framework Parthiban Rajasekaran (Capital One) describes for AI-assisted delivery, which covers all changes and not only agent PRs, the system sets the tier from a deliberately boring path map: migrations are always high, unknown paths fail upwards, and teams don't pick their own tier; payments and auth changes get an extended canary plus human approval.[63]

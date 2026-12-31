@@ -1590,6 +1590,38 @@
           "added": "2026-12-23"
         }
       ]
+    },
+    {
+      "id": 112,
+      "url": "https://www.anthropic.com/engineering/claude-code-auto-mode",
+      "title": "Anthropic, How we built Claude Code auto mode",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "Over time that leads to approval fatigue, where people stop paying close attention to what they're approving.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Manual prompts sit in the middle, and in practice users accept 93% of them anyway.",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1447540",
+      "title": "Heleen van der Sijs et al., Overriding of Drug Safety Alerts in Computerized Physician Order Entry (JAMIA 13(2), 2006)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "described as the mental state that is the result of too many alerts consuming time and mental energy, which can cause important alerts to be ignored along with clinically unimportant ones",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Alert fatigue is as yet not thoroughly studied",
+          "added": "2026-12-31"
+        }
+      ]
     }
   ]
 }

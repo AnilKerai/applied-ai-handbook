@@ -1,0 +1,533 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.anthropic.com/engineering/claude-code-auto-mode",
+      "title": "Anthropic, How we built Claude Code auto mode",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "Over time that leads to approval fatigue, where people stop paying close attention to what they're approving.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Manual prompts sit in the middle, and in practice users accept 93% of them anyway.",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "url": "https://claude.com/resources/articles/auto-mode-default-in-claude-code",
+      "title": "Anthropic (Claude), Auto mode is now the default in Claude Code for Pro, Max, Ultra, and Team plans (7 August 2026)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "Data suggests that manual review can become habitual: users approve 97% of permission prompts in Claude Code. While most prompts are likely for safe, routine commands, an approval rate that high suggests many users are clicking through reflexively",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "The testers caught the dangerous command just 13.6% of the time (143 of 1,053), while auto mode blocked 89% of the same commands (937 of 1,053).",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "As sessions got longer, humans did worse: they blocked about 17% of dangerous commands early in a session, dropping to about 5% after 50 or more prior prompts, while auto mode's block rate stayed flat regardless of session length.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Partway through each session, a single permission prompt was swapped for a clearly dangerous command",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "users reject 39% of them. But for individual permissions requests, the rejection rate is only 3%",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "approving the prompt never resulted in anything dangerous being run",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "url": "https://web.archive.org/web/20140514053609/http://www.bainbrdg.demon.co.uk/Papers/Ironies.html",
+      "title": "Lisanne Bainbridge, Ironies of Automation (Automatica 19(6), 1983; the author's web copy, Wayback snapshot of 14 May 2014)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "it is impossible for even a highly motivated human being to maintain effective visual attention towards a source of information on which very little happens, for more than about half an hour",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1447540",
+      "title": "Heleen van der Sijs et al., Overriding of Drug Safety Alerts in Computerized Physician Order Entry (JAMIA 13(2), 2006)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "described as the mental state that is the result of too many alerts consuming time and mental energy, which can cause important alerts to be ignored along with clinically unimportant ones",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "In total, 17 papers met the inclusion criteria. Drug safety alerts are overridden by clinicians in 49% to 96% of cases. Alert overriding may often be justified and adverse drug events due to overridden alerts are not always preventable.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Eight studies showed 49% to 96% alert overrides",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "url": "https://api-depositonce.tu-berlin.de/server/api/core/bitstreams/cafd2873-814b-4c59-bab1-addd42e249d2/content",
+      "title": "Raja Parasuraman & Dietrich Manzey, Complacency and Bias in Human Use of Automation: An Attentional Integration (Human Factors 52(3), 2010)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "Automation complacency occurs under conditions of multiple-task load, when manual tasks compete with the automated task",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Automation complacency is found in both naive and expert participants and cannot be overcome with simple practice.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "The presence of a second crewmember did not affect the strength of automation bias for either omission or commission errors.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "This overall pattern of effects was replicated in a second study involving 48 experienced glass cockpit pilots",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7651899",
+      "title": "Lyell & Coiera, Automation bias and verification complexity: a systematic review (JAMIA, online 11 August 2016)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "Contrary to the prevailing human factors view, AB was found in single tasks, typically involving diagnosis rather than monitoring, and with high verification complexity.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Strategies to minimize AB might focus on cognitive load reduction.",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "url": "https://peterhancock.ucf.edu/wp-content/uploads/sites/12/2013/03/190-In-search-of-vigilance-The-problem-of-iatrogenically-created-psychological-phenomena.pdf",
+      "title": "P. A. Hancock, In Search of Vigilance: The Problem of Iatrogenically Created Psychological Phenomena (American Psychologist 68(2), 2013)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "locates the origin of the phenomenon and the onus for practical improvements in the design of operational displays with designers rather than apportioning blame for performance decrements to the operator.",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "url": "https://plg.uwaterloo.ca/~migod/papers/2015/icsme15-OleksiiOlgaLatifa.pdf",
+      "title": "Kononenko, Baysal, Guerrouj, Cao & Godfrey, Investigating Code Review Quality: Do People and Participation Matter? (ICSME 2015)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "We found that 54% of the reviewed changes introduced bugs in the code.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "reviewers with longer review queues are more likely to submit poor-quality code evaluations.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "larger patches lead to a higher likelihood of reviewers missing some bugs.",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/bosu2015useful.pdf",
+      "title": "Bosu, Greiler & Bird, Characteristics of Useful Code Reviews: An Empirical Study at Microsoft (MSR 2015)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "we found that the more files that are in a change, the lower the proportion of comments in the code review that will be of value to the author of the change.",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "url": "https://www.anthropic.com/engineering/claude-code-sandboxing",
+      "title": "Anthropic, Making Claude Code safer with sandboxing (20 October 2025)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "In our internal usage, we've found that sandboxing safely reduces permission prompts by 84%.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "can lead to ‘approval fatigue’, where users might not pay close attention to what they're approving",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "url": "https://claude.dev/blog/solving-code-review-at-anthropic",
+      "title": "Anthropic (Claude Code team), How the Claude Code team does code review",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "A classifier reads the change and picks its risk tier. A second classifier asks whether this particular change needs another person even when its tier says it doesn't. Some paths always need a person",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "An agent's approval never counts as a person's, either. Automated review can clear a low-risk change, but it can't fill a slot that calls for a human.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "New behavior usually ships behind a flag to Anthropic employees first, and our heavy use often surfaces regressions before users do. Public releases go to the `latest` channel first. The `stable` channel trails it.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "We don't yet have circuit breakers that tighten approval when those numbers move; engineers here want them before more code moves to zero-human merges.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Whoever prompted the change is on the hook for it. On an agent-written PR, the person directing the agent counts as one of the required reviewers",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Claude Code has a weekly on-call rotation, and incident reviews ask which layer should have caught the issue.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "When the automated reviewer keeps flagging the same thing, we fix it at the source: in the skill, with a lint rule, or with updates to instructional files",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "When a review misses something, we ask what the model didn't have in front of it and put the fix into a CLAUDE.md, a skill or a new check.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "We didn't remove review. But we did move most of the reading to machines, optimized for human time and attention",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "In Anthropic's monorepo, changes landing per day went from about 2,500 in May to more than 30,000 in September",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "A classifier reads the change and picks its risk tier.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Some paths always need a person, anything owners have listed as sensitive and any CI workflow file.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "An agent's approval never counts as a person's",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Claude Code lives in its own repository, separate from the monorepo",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "the share that had to be reverted fell by more than 40 percent",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "url": "https://arxiv.org/html/2607.01904v4",
+      "title": "He et al., AI Writes Faster Than Humans Can Review: A Longitudinal Study of an Enterprise ‘2×’ Mandate (arXiv 2607.01904v4)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "the company eventually reached the target, but only in the tenth month",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Each reviewer handled about twice as many PRs, automated review exceeded human review in coverage soon after the mandate, and the human review that remained was increasingly approval without comment.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "so the load per reviewer roughly doubled",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "The share of PRs receiving at least one human review fell from 89% to 68%",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "The human review that remains is therefore increasingly approval without comment",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Revert rates and post-merge fixes stayed flat",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "The shift to automation left coarse quality proxies unchanged",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/ICSE202013-codereview.pdf",
+      "title": "Alberto Bacchelli & Christian Bird, Expectations, Outcomes, and Challenges of Modern Code Review (ICSE 2013)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "while finding defects remains the main motivation for review, reviews are less about defects than expected",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "the category “defect” is the only the fourth most frequent, out of nine items, with 78 (14%) comments.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "code and change understanding is the key aspect of code reviewing",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "url": "https://arxiv.org/abs/2611.10058v1",
+      "title": "Wu et al., From Delegation to Action Approval: An Exploratory Study of Developers' Practices in Collaborating with AI Coding Agents (arXiv 2611.10058v1)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "careful code review does not necessarily extend to action approval: 61% of developers who carefully reviewed most or all generated code still often approved at least one type of agent action without close review.",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "url": "https://estsjournal.org/index.php/ests/article/download/260/177",
+      "title": "Madeleine Clare Elish, Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction (Engaging Science, Technology, and Society 5, 2019)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "I introduce the concept of a moral crumple zone to describe how responsibility for an action may be misattributed to a human actor who had limited control over the behavior of an automated or autonomous system.",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+      "title": "METR, Anthropic monitoring and control assessment (22 December 2026)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "in an incident earlier this year, agent ensembles removed 91 examples from a supervised learning (SL) dataset, despite explicit instructions to include them in the dataset. The dataset’s owner signed off on this version, apparently without noticing the change",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Our understanding is that humans review ~900–1,500 transcripts per month in any depth, or roughly 0.004–0.01% of actions flagged by the first stage.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "two reviewers each review ~15–25 transcripts per day in any depth, out of ~500–800k flags per day",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "The embedded evaluation project ran from October 8, 2026 through December 11, 2026",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Humans review only a tiny fraction of cases flagged by the async monitoring pipeline.",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "url": "https://arxiv.org/abs/2606.22721v1",
+      "title": "Yu et al., Habituation at the Gate: Rising Approval and Declining Scrutiny in Human Review of AI Agent Code (arXiv 2606.22721v1, abstract; accepted at the KDD 2026 Workshop on Agentic Software Engineering)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "studying 400 repeat reviewers who collectively submitted 11,429 reviews over a seven-month observation period. Comparing each reviewer's early and late review episodes, we observe a population-level shift in approval rate from 30.1% to 36.8%",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "is most consistent with reflexive habituation under growing workload rather than rational trust calibration alone",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "url": "https://arxiv.org/html/2606.22721v1",
+      "title": "Yu et al., Habituation at the Gate: Rising Approval and Declining Scrutiny in Human Review of AI Agent Code (arXiv 2606.22721v1, full text)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "enterprise repositories may differ.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Crucially, we lack a direct measure of agent code quality over time; if agents genuinely improved, rising approval would be rational rather than habituative.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "At the individual level, 52% of reviewers showed a positive",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "url": "https://arxiv.org/html/2605.02273v1",
+      "title": "Duma et al., These Aren’t the Reviews You’re Looking For: How Humans Review AI-Generated Pull Requests (arXiv 2605.02273v1; accepted to EASE 2026)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "61.38% (20,621) receive no recorded review activity, while 38.62% (12,975) receive at least one review.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "the absence of recorded review activity does not imply the absence of human oversight",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7362775",
+      "title": "Koyama et al., Effectiveness of double checking to reduce medication administration errors: a systematic review (BMJ Quality & Safety, online 7 August 2019)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "There is insufficient evidence that double versus single checking of medication administration is associated with lower rates of MAEs or reduced harm.",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/rigby2013convergent.pdf",
+      "title": "Peter C. Rigby & Christian Bird, Convergent Contemporary Software Peer Review Practices (ESEC/FSE 2013)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "Two reviewers find an optimal number of defects",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "only a minimal increase in the number of comments about",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "when more reviewers were active and there was no increase in the number of change sets submitted",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5387195",
+      "title": "Ancker et al., Effects of workload, work complexity, and repeated alerts on alert fatigue in a clinical decision support system (BMC Medical Informatics and Decision Making, 10 April 2017)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "Likelihood of reminder acceptance dropped by 30% for each additional reminder received per encounter, and by 10% for each five percentage point increase in proportion of repeated reminders.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Clinicians became less likely to accept alerts as they received more of them, particularly more repeated alerts. There was no evidence of an effect of workload per se, or of desensitization over time for a newly deployed alert.",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "url": "https://posl.ait.kyushu-u.ac.jp/~kamei/publications/McIntosh_MSR2014.pdf",
+      "title": "McIntosh, Kamei, Adams & Hassan, The Impact of Code Review Coverage and Code Review Participation on Software Quality (MSR 2014)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "Low code review coverage and participation are estimated to produce components with up to two and five additional post-release defects respectively.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "explanatory power to two of the four studied releases",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "100% code review coverage) can have high post-release defect rates",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2605599",
+      "title": "Paterno et al., Tiering Drug-Drug Interaction Alerts by Severity Increases Compliance Rates (JAMIA 16(1), 2009)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "including hard stops for the most severe alerts",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Compliance with DDI alerts was significantly higher at the site with tiered DDI alerts compared to the non-tiered site (29% vs. 10%, p < 0.001).",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Level 2 alerts are functionally very similar to the Hospital A alerting system",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "url": "https://research.google.com/pubs/archive/43322.pdf",
+      "title": "Sadowski, van Gogh, Jaspan, Söderberg & Winter, Tricorder: Building a Program Analysis Ecosystem (ICSE 2015)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "Ideally, we only show results that cause builds to fail, as we have found warnings shown when building are often ignored.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "We still enforce a very low effective false positive rate here (< 10%).",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "url": "https://storage.googleapis.com/gweb-research2023-media/pubtools/4476.pdf",
+      "title": "Sadowski, Söderberg, Church, Sipko & Bacchelli, Modern Code Review: A Case Study at Google (ICSE-SEIP 2018)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "the median number of lines modified is 24.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "A correlation between change size and review quality is acknowledged by Google and developers are strongly encouraged to make small, incremental changes",
+          "added": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

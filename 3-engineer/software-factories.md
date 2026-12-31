@@ -142,6 +142,7 @@ Justin McCarthy, StrongDM's co-founder and CTO, whose factory rules this page ci
 - [Agent PR policy](../5-run/agent-pr-policy.md), section 6: review by risk tier — the merge gate this page describes.
 - [Running AI in production](../5-run/ai-in-production-runbook.md), section 8: the verification loops around a live system, including after each release.
 - [Context engineering](context-engineering.md): the rules and skills the knowledge loop turns findings into.
+- [Review fatigue](review-fatigue.md): why the people auditing a factory's changes stop catching problems as its output grows.
 
 **Read next:** [Domain knowledge for coding agents](domain-knowledge-for-agents.md), or go back to the [handbook home](../README.md).
 

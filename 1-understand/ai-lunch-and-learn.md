@@ -172,6 +172,7 @@ If the evals aren't passing, the system doesn't get promoted.[5]
 **Speaker notes**
 
 Heidi Porter said people facing thousands of items to review can get tired and fall into "rubber stamping fatigue".[5]
+For the wider evidence on this, see the handbook's [Review fatigue](../3-engineer/review-fatigue.md) page.
 Darren Taillie found that the human quality checks on AeroCore's work orders kept missing the same things.[6]
 Don Barger gets alerts on Faithbot's critical conversations and can take over, which was possible at 5,000 users but not at 2,500,000; he says they now do a lot of checking, without saying how.[6][51]
 Lydia Hallie cited an Anthropic study in which about 14% of people caught a clearly dangerous command, while the automatic classifier blocked 89%; these are Anthropic's figures.[23]

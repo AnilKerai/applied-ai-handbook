@@ -83,6 +83,7 @@ I recommend measuring each new loop against a baseline before scaling it up, and
 - [How much should an agent be trusted to do on its own?](../2-decide/how-much-autonomy-for-an-agent.md): how much a loop may do without a person.
 - [Working with coding agents](../4-build/working-with-coding-agents.md), section 7: turning corrections into checks.
 - [Multi-agent orchestration](multi-agent-orchestration.md): connecting several agents, and the debate over loops and graphs.
+- [Review fatigue](review-fatigue.md): why the person reviewing a loop's pull requests stops catching problems at volume.
 
 ## See it built
 
