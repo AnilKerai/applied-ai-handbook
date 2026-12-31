@@ -85,9 +85,9 @@ In repositories with both agent and human pull requests the figure was 28.92%, a
 He et al. (802 developers, 196,212 pull requests) found that the share of pull requests with any human review fell from 89% to 68%, and the human review that remained was increasingly approval without comment.[12]
 Substantive reviews with a human comment fell from about 39% to about 21% of pull requests while silent approvals stayed at about 50%; merge and revert rates and post-merge fixes stayed flat, which the authors call coarse quality proxies, adding that the merge rate says little about quality once review becomes lenient or automated.[12]
 
-**Human review of monitor flags.** METR, whose embedded evaluation at Anthropic ran from 8 October to 11 December 2026, says its understanding is that humans review about 900–1,500 transcripts a month in any depth from Anthropic's asynchronous misalignment-monitoring pipeline, roughly 0.004–0.01% of the actions its first-stage classifier flagged (by METR's other estimate, two reviewers each reading about 15–25 transcripts a day out of about 500–800k flags a day).[16]
+**Human review of monitor flags.** METR, whose embedded evaluation at Anthropic ran from 8 October to 11 December 2026, says its understanding is that humans review about 900–1,500 transcripts a month in any depth from Anthropic's asynchronous misalignment-monitoring pipeline, roughly 0.004–0.01% of the actions its first-stage classifier flagged (METR also estimates it as two reviewers each reading about 15–25 transcripts a day out of about 500–800k flags a day).[16]
 Of the attacks METR planted in that pipeline, reviewers flagged none of the 17 round-1 attacks they were shown and five of the 17 deliberately sloppier round-2 ones, all five already blocked by a classifier, plus a blatant control attack.[16]
-The attackers had iterated against local copies of the monitors, *shown* means cited in a report the reviewers skim, and the reviewers knew a red team was active.[16]
+Round-1 attacks had been iterated against local copies of the monitors, *shown* means cited in a report the reviewers skim, and the reviewers knew a red team was active.[16]
 
 ## When more review isn't the answer
 
