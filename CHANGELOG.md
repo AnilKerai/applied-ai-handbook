@@ -2,6 +2,21 @@
 
 Newest first. Every correction lists what changed and the evidence.
 
+## 2026-12-31: review fatigue, a new Engineer page
+
+A new [Review fatigue](3-engineer/review-fatigue.md) page covers, as a risk to understand, why human review stops catching problems once agents produce work at volume, and what keeps it working. Each cited claim was checked against a saved copy of its source.
+
+- **What it covers:**
+  - review fatigue and its near relatives: approval fatigue, rubber-stamping, alert fatigue, and automation complacency and bias;
+  - the older research it rests on, each finding with its setting: Bainbridge on vigilance in process control, Hancock, Parasuraman and Manzey, Lyell and Coiera, and van der Sijs and colleagues on drug-safety alerts;
+  - code review at volume (Kononenko et al., Bosu et al.), and why agents make it worse;
+  - the agent-era evidence, each item labelled: Anthropic's approval figures, given with their dates (93% of permission prompts accepted, March 2026; 97% approved, August 2026), its tester study, Yu et al., Duma et al., He et al., Wu et al. and METR's account of human review at Anthropic;
+  - when more review isn't the answer: a second checker, more reviewers, more alerts, people against a classifier, coverage that isn't care, and McIntosh et al.'s other side, that low coverage does go with more defects;
+  - warning signs a team can see, my recommendations for keeping review working, and a small diagram of where each one acts.
+- **Glossary:** a new *Review fatigue* entry, defined from Anthropic's account of approval fatigue and van der Sijs and colleagues' description of alert fatigue, with a pointer to the page.
+- **Links in,** one line each: the [pre-mortem](2-decide/ai-failure-modes-premortem.md) (mode 7), the [agent PR policy](5-run/agent-pr-policy.md) (section 6), the [autonomy guide](2-decide/how-much-autonomy-for-an-agent.md) (*At every step*), [software factories](3-engineer/software-factories.md), [loop engineering](3-engineer/loop-engineering.md), and the speaker notes of slide 7 in the [lunch-and-learn](1-understand/ai-lunch-and-learn.md), whose deck is rebuilt.
+- **Reading order:** the page follows Multi-agent orchestration in the Engineer section; the engineer route is unchanged.
+
 ## 2026-12-23: Carlson's and Barger's full recordings, retrieval over documents, two access checks and the 22 Dec sources
 
 Fifteen sources from 13-21 December, each checked against its recording or transcript and sorted against the handbook. I picked three new items, the correction checks on two talks the handbook had cited only from an abstract and a podcast excerpt, six corrections and qualifications, and the second sources that back what the handbook already says; the rest wait.

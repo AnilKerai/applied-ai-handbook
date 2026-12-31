@@ -1,6 +1,6 @@
 # 3. Engineer
 
-The disciplines under every AI system: context engineering (prompts included), harness, loop and eval engineering, software factories, domain knowledge for coding agents, and multi-agent orchestration; how they fit together, when they arrived, and first-hand lessons from building them.
+The disciplines under every AI system: context engineering (prompts included), harness, loop and eval engineering, software factories, domain knowledge for coding agents, and multi-agent orchestration; review fatigue, the risk in relying on people to check agent output; how they fit together, when they arrived, and first-hand lessons from building them.
 
 Read in this order:
 
@@ -14,8 +14,9 @@ Read in this order:
 8. **[Domain knowledge for coding agents](domain-knowledge-for-agents.md)** (10 min): What coding agents should be told about a business domain and what to leave to the code, how agents come to understand a codebase, and why prose about code goes stale.
 9. **[Eval engineering](eval-engineering.md)** (4 min): What eval engineering is: measuring AI runs so changes can be judged, with a pointer to the evals playbook for the practice.
 10. **[Multi-agent orchestration](multi-agent-orchestration.md)** (5 min): How several agents are connected and coordinated, and the principles for when and how to do it.
-11. **[Lessons from my harness](lessons-from-my-harness.md)** (5 min): First-person lessons from building an agent harness: what held up, what didn't, and why.
-12. **[Lessons from my evals framework](lessons-from-my-evals-framework.md)** (5 min): First-person lessons from building an evals framework, written as general principles.
-13. **[Lessons from running agent squads](lessons-from-running-agent-squads.md)** (5 min): First-person lessons from running teams of AI agents that work together on real tasks.
+11. **[Review fatigue](review-fatigue.md)** (10 min): Why human review stops catching problems once agents produce work at volume, what the evidence says, and what keeps review working.
+12. **[Lessons from my harness](lessons-from-my-harness.md)** (5 min): First-person lessons from building an agent harness: what held up, what didn't, and why.
+13. **[Lessons from my evals framework](lessons-from-my-evals-framework.md)** (5 min): First-person lessons from building an evals framework, written as general principles.
+14. **[Lessons from running agent squads](lessons-from-running-agent-squads.md)** (5 min): First-person lessons from running teams of AI agents that work together on real tasks.
 
 [Back to the handbook home](../README.md)
