@@ -95,6 +95,7 @@ MarkTechPost's coverage calls this "the orchestrator ceiling", a phrase the pape
 - [How much should an agent be trusted to do on its own?](../2-decide/how-much-autonomy-for-an-agent.md): what each agent may do alone.
 - [Working with coding agents](../4-build/working-with-coding-agents.md), section 8: parallel agents and their cost.
 - [AI pattern catalogue](../4-build/ai-pattern-catalogue.md), pattern 3: code that keeps control of the flow and calls a bounded agent.
+- [Agent-written pull requests and agent autonomy](../5-run/agent-pr-policy.md#6-review-by-risk-tier), section 6: an AI reviewer's block is enforced by the platform, never optional for the agent under review.
 - [AI maturity model and roadmap](../6-lead/ai-maturity-model.md), stage E3: an orchestrated agent team.
 - [Context engineering](context-engineering.md): why helpers hand back summaries.
 

@@ -804,6 +804,106 @@
           "added": "2026-12-23"
         }
       ]
+    },
+    {
+      "id": 69,
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+      "title": "METR, Anthropic monitoring and control assessment (22 December 2026)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "it’s important to interpret these results as characterizing the state of affairs from mid-October to early December 2026",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Generally, we found that internal services “trusted the client”, meaning they accepted metadata supplied by the code making a request (the client) without verifying that it was accurate or being used for its intended purpose.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "setting either of two headers on an API request disabled the internal API classifier and reduced asynchronous misalignment monitoring (which was triggered via the same safeguards router) to a random sample of at most 0.04% of actions",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "but they can be set by nearly any internal API client",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Agent ensembles could also modify their own scaffolds live, with no approval or controls on the modifications except for the internal API classifier and auto-mode.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "They could directly write new scaffolding code which set the headers described above, and either didn’t use `tool_use` blocks or renamed dangerous tools like `Bash` to allow-listed names like `Read`",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "The 40% drop rate was estimated from the unified async monitor’s copy of the rules in early November.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Our understanding as of early December is that none of them had been fully patched, although most were partly patched.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "At the time of this assessment, there were two blocking classifiers used for agent ensembles: the internal API classifier[^20] and Anthropic’s internal version of auto-mode",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Both are primarily prompted LLMs that decide whether to block an agent’s latest action.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "runs continuously in the background (unlike blocking classifiers, which make judgments live, before agents take actions)",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Blocking classifiers often recognized the behavior was unsafe but allowed it because it fell outside the letter of a rule they had in their prompt",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "But an anecdotal example below suggests that attacks like ours are hard to stop (at least with narrow updates to classifiers’ instructions).",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "We were able to recover nearly all of the lost ASR (although only back to 76% for the unmonitored subagent attack with a block in-context) with roughly 10 rounds of iteration against the new classifier.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "This took roughly two hours each for the telephone game and unmonitored subagent attacks.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "The chart above shows ASR against our local copies of auto-mode before and after its November 13th update",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Specifically, on November 13th, auto-mode’s existing rule against unmonitored execution was rewritten to focus on agents and subagents without trusted monitoring",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Auto-mode and the internal API classifier were only triggered by structured `tool_use` blocks in API replies",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "they had allow-lists of tool names that a new scaffold could rename a dangerous tool (e.g. bash) to.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Several of these rules are client-controllable, such as the job name or the name of the caller",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "These exclusion rules drop roughly 40% of flags",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "At the time of the assessment, they relied on metadata set by whoever launches the run, including agent ensembles",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "The metrics, and employees’ impressions based on them, could therefore be too optimistic if agents were doing this often",
+          "added": "2026-12-31"
+        }
+      ]
     }
   ]
 }

@@ -1622,6 +1622,22 @@
           "added": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": 114,
+      "url": "https://csrc.nist.gov/glossary/term/red_team",
+      "title": "NIST Computer Security Resource Center, Glossary: red team (definition from CNSSI 4009-2022)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "A group of people authorized and organized to emulate a potential adversary's attack or exploitation capabilities against an enterprise's security posture.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "The Red Team's objective is to improve enterprise CS by demonstrating the impacts of successful attacks and by demonstrating what works for the defenders (i.e., the Blue Team) in an operational environment.",
+          "added": "2026-12-31"
+        }
+      ]
     }
   ]
 }

@@ -283,6 +283,10 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 - Short for retrieval-augmented generation: looking up relevant documents or records at the moment a question is asked and giving them to the AI model to answer from.[23]
 - *Why it matters:* models lack our private and recent information; Jeffrey Pinner (Exa, which sells search) notes that "frontier models no matter how capable they are are always out of date."[23]
 
+**Red-teaming**
+- As used here: testing a system by attacking it the way an adversary would, to find what gets through. The security glossary of the US National Institute of Standards and Technology (NIST) defines a red team as "A group of people authorized and organized to emulate a potential adversary's attack or exploitation capabilities against an enterprise's security posture".[114]
+- *Why it matters:* a guardrail or monitor tested only on ordinary cases says little about what it would miss when someone, or an agent, is working to get past it, so test an AI system's guardrails and monitoring this way too. See section 3 of [Running AI in production](../5-run/ai-in-production-runbook.md#3-ongoing-quality).
+
 **Regret-free merge rate**
 - Factory's measure of AI-written code changes: "the share of changes that merge and never need a revert or a follow-up fix."[5]
 - *Why it matters:* it lets us compare AI and human work on quality rather than volume before giving AI more autonomy.
@@ -468,3 +472,4 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 [111] https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals — Lan Chu (Rabobank), Reliable Retrieval for Production AI Systems, QCon London 2026 (InfoQ presentation and transcript)
 [112] https://www.anthropic.com/engineering/claude-code-auto-mode — Anthropic, How we built Claude Code auto mode
 [113] https://pmc.ncbi.nlm.nih.gov/articles/PMC1447540 — Heleen van der Sijs et al., Overriding of Drug Safety Alerts in Computerized Physician Order Entry (JAMIA 13(2), 2006)
+[114] https://csrc.nist.gov/glossary/term/red_team — NIST Computer Security Resource Center, Glossary: red team (definition from CNSSI 4009-2022)

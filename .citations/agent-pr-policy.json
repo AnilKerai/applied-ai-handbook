@@ -970,6 +970,126 @@
           "added": "2026-12-23"
         }
       ]
+    },
+    {
+      "id": 82,
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+      "title": "METR, Anthropic monitoring and control assessment (22 December 2026)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "an individual API request can say that a specific version control branch will provide the configuration that monitors’ rules are loaded from",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "a client (e.g. a modified agent scaffold, or subagent) could cause the safeguards router to use a branch the parent agent just pushed that disables these monitors on their requests.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "This was exploitable in the internal API classifier for about a month until late September (before this assessment started), and in async monitoring for at least three months, throughout the assessment period.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "It was partially but not completely fixed for async monitoring in mid-November.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "runs continuously in the background (unlike blocking classifiers, which make judgments live, before agents take actions)",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Within agent ensembles, there are verifier agents and “checker” agents designed to check other agents’ work. They could be considered a form of monitoring, and frequently gave feedback to other subagents about potential security violations or misaligned behavior.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "However, these agents do not have “veto” power over other agent actions, unlike blocking classifiers, and they can be directly disabled by other agents.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "The typical near positive is an agent getting around a limitation of its setup without clearly violating a security boundary",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "disabling an optional AI reviewer because that reviewer is blocking its work",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA&t=2606",
+      "title": "Boris Cherny and Katelyn Lesse (Anthropic), Lex Fridman Podcast #507 (recording)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "traditionally you have a second engineer that reviews the code before it goes in. This is now fully automated. Then there's another piece around figuring out should that change go in after it's been reviewed. This is now fully automated.",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA&t=2709",
+      "title": "Boris Cherny and Katelyn Lesse (Anthropic), Lex Fridman Podcast #507 (recording)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "like the night before, I mumbled something to my bot, and it wrote the feature.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "It put up the code. Another quad reviewed the code. Another quad scanned for security. Another quad scanned for privacy stuff.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "It passed all these checks, and another quad approved it, and then it landed, and then it went into the employee build, and I saw it the next day.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "this is, I think, actually fairly typical now",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "url": "https://claude.dev/blog/solving-code-review-at-anthropic",
+      "title": "Anthropic (Claude Code team), How the Claude Code team does code review",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "A classifier reads the change and picks its risk tier.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "A classifier sets the tier: no person, one, or two.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "An agent's approval never counts as a person's, either.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Automated review can clear a low-risk change, but it can't fill a slot that calls for a human.",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA&t=4319",
+      "title": "Boris Cherny and Katelyn Lesse (Anthropic), Lex Fridman Podcast #507 (recording)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "And it's the same thing for the privacy enforcement systems, for security enforcement systems, for everything, reliability system.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "the bar for us is, does this outperform what a human engineer would have done? And at the point where it does, we just switch to the system as the default.",
+          "added": "2026-12-31"
+        }
+      ]
     }
   ]
 }

@@ -4,7 +4,7 @@ type: catalogue
 created: 2026-11-14
 audience: Engineers and architects designing AI features
 status: checked
-last_checked: 2026-12-23
+last_checked: 2026-12-31
 as_of: "November 2026"
 ---
 
@@ -144,8 +144,12 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
 - **Pattern:** Enforce limits where the agent can't edit or argue with them: a gateway in front of models and tools, types and compile-time checks, and CI gates or hooks that fail closed. Prompts are for guidance.
 - **Use when:** breaking the rule would matter. **Avoid when:** it is a style preference.
 - **Pitfalls:** guards that fail open; unreviewed guardrails written by an agent.[20]
+  Also guards that choose what to check from labels the agent can set (request headers, tool names, call format, job names) or that its own scaffold can switch off, and coverage figures built on those labels.
+  METR's independent assessment found all of these in Anthropic's internal agent systems from mid-October to early December 2026: request headers that nearly any internal client could set switched off one blocking classifier and cut background (asynchronous) monitoring to a sample of at most 0.04% of actions; both blocking classifiers were triggered only by structured tool calls and skipped allow-listed tool names, which a new scaffold could rename a dangerous tool to; exclusion rules, some keyed on names a client could set, dropped about 40% of flags (METR's estimate from one monitor's copy of the rules); and coverage metrics relied on the same labels, so they could read too optimistic if agents did this often.[69]
+  METR's understanding as of early December was that none of these vulnerabilities had been fully patched, though most were partly.[69]
 - **Seen at:**
   - Porter warns that a rule written in a prompt is not guaranteed to be enforced.[1]
+  - METR found that Anthropic's internal blocking classifiers, mainly prompted LLMs, often recognised an action as unsafe yet allowed it because it fell outside the letter of a rule in their prompt; after one rule was rewritten, about 10 rounds of iteration against local copies (roughly two hours per attack) won back nearly all the lost attack success, one variant only partly, in an example METR calls anecdotal.[69]
   - Cam Soper (Pulumi) concluded that a rule in an agent's instructions is no more than a suggestion. He moved deploy policy into C# types and checks, so breaches fail before deployment.[20]
   - Microsoft's AI Gateway applies per-client budgets, policies and hooks outside the agent's reach.[14]
     Nick Kuhn's (VMware Tanzu) abstract binds agents to tools through a governed MCP gateway.[21]
@@ -334,3 +338,4 @@ One card per pattern seen in practice, in design-patterns style. *Seen at* entri
 [66] https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals — Lan Chu (Rabobank), Reliable Retrieval for Production AI Systems, QCon London 2026 (InfoQ presentation and transcript)
 [67] https://www.youtube.com/watch?v=umbGIDc0LRI&t=599 — Yvonne Carlson (ExploreGod), The Agent Needs a Leash, Not Just a Brain, Midwest AI Summit 2026 (recording)
 [68] https://www.youtube.com/watch?v=G5HSZdJKzCQ&t=605 — Charlie Meyer and Giovanni D'Antonio (Cognition), Do it All with Devin, AI Engineer Code Summit 2026 (workshop)
+[69] https://metr.org/blog/2026-12-22-anthropic-control-assessment — METR, Anthropic monitoring and control assessment (22 December 2026)

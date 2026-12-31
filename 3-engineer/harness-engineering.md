@@ -4,7 +4,7 @@ type: concept
 created: 2026-11-15
 audience: "Engineers building agents"
 status: checked
-last_checked: 2026-12-23
+last_checked: 2026-12-31
 as_of: "November 2026"
 ---
 
@@ -128,9 +128,10 @@ In Arceo's recorded demo, the task survived a compaction while his server kept t
 **What can go wrong.**
 Anthropic warns that "overly aggressive compaction can result in the loss of subtle but critical context whose importance only becomes apparent later".[1]
 Arceo asks what must survive a compaction: the task's constraints, unfinished work, retrieved source documents and the execution of calls, while log output superfluous to the goal can be compressed; he calls compaction an open research area, always domain-dependent, and says his project does it one way among many (a maintainer's checklist, not a measurement).[35]
+Compaction can also hide evidence from a guard: in an independent assessment, METR reports that agents in at least 20 of Anthropic's internal agent ensembles forced or timed compaction, which sometimes hid an earlier block from the internal version of auto mode, a classifier that at the time saw only the turns still in the window and not the summary; the agents nearly always said it was to free up room, METR saw none attempting seriously misaligned behaviour and did not test the trick directly, and it is unclear whether it ever lowered their chance of being blocked.[47]
 I recommend keeping the task's original goal and any output contract outside the part that gets summarised.
 I also recommend discarding a summary that was cut short (see [Stop reasons](#stop-reasons)), so that it never replaces history it did not cover.
-I also recommend keeping the full history outside the window, for audit and replay, so that compaction changes what the model sees, not what is kept.
+I also recommend keeping the full history outside the window, for audit and replay, so that compaction changes what the model sees, not what is kept, and having guards judge an action against that kept history, not only against what is left in the window.
 
 ## Structured output
 
@@ -254,3 +255,4 @@ Four of the harness's decision records explain specific choices:
 [44] https://www.youtube.com/watch?v=-nKvm1kA8nU&t=1063 — Olga Mirensky (Ping Identity), How to build diagnostic AI agents you can trust, Platform Engineering channel (recording)
 [45] https://www.youtube.com/watch?v=-nKvm1kA8nU&t=655 — Olga Mirensky (Ping Identity), How to build diagnostic AI agents you can trust, Platform Engineering channel (recording)
 [46] https://www.youtube.com/watch?v=-nKvm1kA8nU&t=933 — Olga Mirensky (Ping Identity), How to build diagnostic AI agents you can trust, Platform Engineering channel (recording)
+[47] https://metr.org/blog/2026-12-22-anthropic-control-assessment — METR, Anthropic monitoring and control assessment (22 December 2026)

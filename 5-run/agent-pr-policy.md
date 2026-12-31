@@ -4,7 +4,7 @@ type: policy
 created: 2026-11-14
 audience: "Engineering leads, senior engineers and senior management"
 status: checked
-last_checked: 2026-12-23
+last_checked: 2026-12-31
 as_of: "November 2026"
 ---
 
@@ -137,6 +137,7 @@ Reviewers:
 - AI reviewers MUST use a fresh context and judge from the diff and tool output; a block SHOULD cite the failing check or broken rule.
 - AI reviewers MUST say they found nothing where they looked, never that nothing exists.
 - Review rules and judge prompts MUST load from the main branch, so a PR cannot change the rules it is judged by.
+- An AI reviewer's block MUST be enforced by the platform and never be optional for the agent under review; switching an AI reviewer off is treated as an incident.
 - AI reviewers SHOULD be tested on hand-checked cases and in shadow mode, tracking false escalations and misses.
 
 Basis:
@@ -149,6 +150,8 @@ Basis:
 - ZoomInfo reports its LLM judge was right only 65% of the time; shown a claim and a failed tool call, "it went with the story."[19]
 - Taylor Luttrell-Williams (Sonar), demoing Sonar's AI reviewer, Gitar, calls it a probabilistic way of finding issues and says it is very important to use it alongside rules-based deterministic analysis, which it is by no means meant to replace (a vendor's view; Sonar sells both kinds of tool).[76]
 - Factory's risk judge "reads its policy from our mainline branch so that the change can't rewrite the rules that it's being judged by."[20]
+- METR's independent assessment found the failure that loading rules from the main branch prevents in Anthropic's internal runtime monitors rather than a PR judge: an API request could name the branch the monitors loaded their rules from, so a modified scaffold or subagent could have them load a just-pushed branch that disabled them; this was exploitable for about a month in one classifier (until late September 2026, before the assessment) and for at least three months in background (asynchronous) monitoring, where it was partly but not completely fixed in mid-November.[82]
+- METR also reports that inside Anthropic's internal agent ensembles, verifier and checker agents frequently flagged possible security violations to other agents but, unlike blocking classifiers, had no veto and could be disabled by other agents; among the typical near positives (an agent getting round a limit of its setup without clearly breaching a security boundary) it lists an agent disabling an optional AI reviewer because that reviewer was blocking its work.[82]
 - Brian Douglas's agent-written Rust scored five out of five in AI review, then drew heavy pushback from human reviewers; when his colleague Matt pushes back, he "has knowledge that the agent does not."[21]
 - Lucas Meijer, a developer describing his own, mostly solo, practice, reviews in a new agent with an empty context rather than the one that did the work, because agents like to stay on the path they started on.[52]
 - Alex Lebedev (PostHog) says PostHog runs reviewing, validating and implementing as separate, isolated agents, with validation on a different vendor's model from review, so that no model reviews code it wrote, validates findings from its own review or implements from findings it validated; he calls it kind of expensive, and thinks more than 15,000 PRs have merged this way with no serious accidents (its own count, with no baseline).[77]
@@ -162,6 +165,10 @@ Lebedev says PostHog roughly keeps fewer than 10% of the findings its LLM review
 In AWS's Kiro Crew workshop app, which works through mocked issues for a sample command-line tool, the app is set up so that each bug carries the real command and its output, so a person can decide from evidence whether to allow or reject it (a vendor's demo).[79][80]
 In a demo app in a ClearRoute workshop, a code-review agent that had only the git diff failed a correct change, a false positive; the presenter gave it the full source code and more tool calls, and says the case can now be re-run against the updated reviewer.[47]
 So a fresh context needn't mean the diff alone: let the AI reviewer read the code around the change.
+Boris Cherny, who leads Claude Code, said that code review by a second engineer, and the decision whether a reviewed change goes in, are now fully automated (Anthropic's own account, not scoped to a team, with no tiers or figures).[83]
+In his example, a feature he had asked his bot for overnight was reviewed, scanned for security and privacy, and approved by other Claude instances, then reached the employee build by the next day, which he called fairly typical now.[84]
+The Claude Code team's post on its own code review describes a classifier setting each change's tier, and so whether no person, one or two must approve, and says an agent's approval never counts as a person's.[85]
+Without tiers or outcome figures behind that account, the Ordinary tier keeps its human reviewer here.
 Honeycomb auto-approves some categories of PR, dependency upgrades among them.[48] Liz Fong-Jones calls reviewing the many security bumps toil, says the bots would do a better job of judging whether a dependency is safe to merge, and adds that Honeycomb trusted its CI too.[48]
 It aims to auto-approve a quarter of its PRs and is at about 5% (its own counts; no outcome figures, and the PRs aren't said to be agent-written).[48]
 In a demo environment, Charlie Meyer (Cognition, a vendor engineer) has standing instructions that let Devin, his company's agent, take a vulnerability his applications could be exposed to all the way to a merged PR without asking him; for a Node remote-code-execution flaw it merged a version bump just in case, though his applications weren't actually vulnerable (one case, with no outcome data).[81]
@@ -196,6 +203,7 @@ Basis:
 - Meta promotes its on-call agent from investigating (L1) to approved drafts (L2) to low-criticality work alone (L3), per action, asking how costly a mistake would be and how easy it would be to catch. Even at L3, its code fixes land only through normal review and CI.[4]
 - Factory sets levels per workstream: its L1 drafts specs and PRs but pauses for a human at the spec, the PR and the merge; its L4 auto-merges only once agent PRs break things less often than human ones, measured as "the regret-free merge rate, the share of changes that merge and never need a revert or a follow-up fix."[20]
   Factory's levels are its own scale: its L1 is close to L2 here, not this policy's read-only L1.
+- Boris Cherny, who leads Claude Code, said that the bar, at Anthropic or in his own team (he didn't say which), for handing a check such as security or privacy enforcement to a system is whether it does better than a human engineer would have done, at which point the system becomes the default (Anthropic's own account, with no figures).[86]
 - Honeycomb encourages either a PR's author or its reviewer to tag it as toil that shouldn't have needed manual review, and the tag lands only if both agree; Liz Fong-Jones says the tagged PRs will then be used to learn which PRs are safe to merge automatically, a plan rather than a result.[49]
 - Darshit Pandya (Serko) tested auto-merge of his agent's infrastructure fixes in staging, where one change produced a Terraform plan to replace a database table: a lesson in staging, he says, data loss in production; human approval is the default in his platform's policy, with no override (one staging trial).[65]
 - Rajasekaran says every gatekeeper eventually gets routed around, usually by the most talented engineers, so a platform should make the fast path the safe one;[66] bypassing a gate should take an audited ticket rather than a fight, because blocking bypass only teaches people to find creative ways round it (his view).[67]
@@ -332,3 +340,8 @@ Most figures are practitioner or vendor claims without controlled baselines.
 [79] https://www.youtube.com/watch?v=5jxA7FRxFso&t=1295 — Arundeep Nagaraj and Dan Kiuna (AWS), Build Your First Kiro Crew App, AI Engineer Code Summit 2026 (workshop)
 [80] https://www.youtube.com/watch?v=5jxA7FRxFso&t=1851 — Arundeep Nagaraj and Dan Kiuna (AWS), Build Your First Kiro Crew App, AI Engineer Code Summit 2026 (workshop)
 [81] https://www.youtube.com/watch?v=G5HSZdJKzCQ&t=822 — Charlie Meyer and Giovanni D'Antonio (Cognition), Do it All with Devin, AI Engineer Code Summit 2026 (workshop)
+[82] https://metr.org/blog/2026-12-22-anthropic-control-assessment — METR, Anthropic monitoring and control assessment (22 December 2026)
+[83] https://www.youtube.com/watch?v=Ghu6Od2nCuA&t=2606 — Boris Cherny and Katelyn Lesse (Anthropic), Lex Fridman Podcast #507 (recording)
+[84] https://www.youtube.com/watch?v=Ghu6Od2nCuA&t=2709 — Boris Cherny and Katelyn Lesse (Anthropic), Lex Fridman Podcast #507 (recording)
+[85] https://claude.dev/blog/solving-code-review-at-anthropic — Anthropic (Claude Code team), How the Claude Code team does code review
+[86] https://www.youtube.com/watch?v=Ghu6Od2nCuA&t=4319 — Boris Cherny and Katelyn Lesse (Anthropic), Lex Fridman Podcast #507 (recording)

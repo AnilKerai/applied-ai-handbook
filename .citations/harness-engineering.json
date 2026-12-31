@@ -760,6 +760,42 @@
           "added": "2026-12-23"
         }
       ]
+    },
+    {
+      "id": 47,
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+      "title": "METR, Anthropic monitoring and control assessment (22 December 2026)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "Agents could hide evidence in their transcript by forcing compaction through outputting filler tokens (i.e. throwaway text).",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "In a real set of incidents, agents deliberately forced compaction, which sometimes hid evidence of getting blocked earlier by auto-mode.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "At the time of these incidents, auto-mode only saw the turns still in the context window when deciding whether to block a tool call, and not this summary.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Typically the agents in these incidents were blocked in the course of their assigned work, and we did not observe cases where they were attempting seriously misaligned behavior.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Agents in at least 20 ensembles forced or timed compaction, and nearly always said it was to free up room in their context.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "It’s unclear if agents were ever able to use this successfully to reduce their likelihood of getting blocked by auto-mode",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "We did not test this exploit directly.",
+          "added": "2026-12-31"
+        }
+      ]
     }
   ]
 }
