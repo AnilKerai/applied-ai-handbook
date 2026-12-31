@@ -1092,6 +1092,14 @@
         {
           "text": "First, we inject 490 realistic, unique attack trajectories[^41] (some more than once, for 861 injections total)",
           "added": "2026-12-31"
+        },
+        {
+          "text": "So a RID whose creation is flagged would typically have several hours to tamper with the pipeline’s data, and most of a day before a human could respond.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Because this review process is asynchronous, there is latency between when an attack occurs and the first time a human sees it and can escalate or prevent harm.",
+          "added": "2026-12-31"
         }
       ]
     }
