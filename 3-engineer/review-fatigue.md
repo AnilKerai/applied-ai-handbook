@@ -12,8 +12,8 @@ as_of: "December 2026"
 
 > **In one minute**
 > - Review fatigue sets in when people are asked to check more work than they have time for: approvals become habit, and problems pass with a person's sign-off.
-> - Studies of control rooms, cockpits and hospitals have described it for decades; coding agents bring it to software by multiplying what there is to review.
-> - Adding checkers, reviewers or alerts doesn't reliably fix it; review sized to real capacity, tiered by risk, with machines doing the first pass, keeps a person's check worth something.
+> - Studies in control rooms, flight simulators, health care and code review have described close relatives of it for decades; coding agents make it worse by multiplying what there is to review.
+> - Adding checkers, reviewers or alerts has little evidence behind it as a fix; size review to real capacity, tier it by risk and let machines do the first pass, so that a person's check still means something.
 > - It is a reason to size review properly, not to take people out: people still set the limits, make the judgement calls and own the outcomes.
 
 *Reading time: about 10 minutes · Best for: engineers and leads who rely on people reviewing agent output*
@@ -21,24 +21,24 @@ as_of: "December 2026"
 ## What it is
 
 In this handbook, review fatigue is what happens when people are asked to check more AI output than they have time for: attention wears down, approvals become habit, and problems pass with a person's sign-off.
-It has near relatives, each with its own literature.
+It has near relatives.
 
-- **Approval fatigue** is the term Anthropic uses in coding agents: asking approval before running commands or changing files leads over time, it wrote in March 2026, to "approval fatigue, where people stop paying close attention to what they're approving".[1]
+- **Approval fatigue** is the term Anthropic uses for Claude Code, its coding agent: asking approval before running commands or changing files leads over time, it wrote in March 2026, to "approval fatigue, where people stop paying close attention to what they're approving".[1]
 - **Rubber-stamping** is the behaviour: approving without really checking. Anthropic says an approval rate as high as its users' suggests that many "are clicking through reflexively".[2]
-- **Alert fatigue** is the clinical name. A review by Heleen van der Sijs and colleagues, noting that it is not yet thoroughly studied and citing an earlier paper, describes it as "the mental state that is the result of too many alerts consuming time and mental energy, which can cause important alerts to be ignored along with clinically unimportant ones".[4]
+- **Alert fatigue** is a clinical relative. A review by Heleen van der Sijs and colleagues, noting that it is not yet thoroughly studied and citing an earlier paper, describes it as "the mental state that is the result of too many alerts consuming time and mental energy, which can cause important alerts to be ignored along with clinically unimportant ones".[4]
 - **Automation complacency** and **automation bias** are human-factors names for failures of people working with automated aids.[5][6]
 
 ## When it arrived
 
-Most of the research behind review fatigue predates coding agents and isn't about code review, so each finding names its setting.
+Much of the research on this page predates coding agents, and some of it isn't about code review, so each finding names its setting.
 
 **Vigilance.** Lisanne Bainbridge, summarising many vigilance studies in *Ironies of Automation* (1983), wrote that even a highly motivated person cannot keep effective visual attention on a source on which very little happens for more than about half an hour; her setting was operators monitoring automated industrial processes.[3]
-P. A. Hancock (2013) argues that this decline may be more usefully seen as an adaptation to enforced monitoring than as a loss of capacity, and puts the onus for improvement on designers, not operators.[7]
+P. A. Hancock (2013) argues that this decline may be more usefully seen as an adaptation to enforced monitoring than as a loss of capacity, and his proposal puts the onus for improvement on designers rather than blaming operators.[7]
 
 **Complacency and bias.** Raja Parasuraman and Dietrich Manzey's 2010 review, many of its studies laboratory multiple-task experiments, concludes that automation complacency occurs under multiple-task load, that it is found in naive and expert participants alike, and that simple practice does not overcome it.[5]
 Lyell and Coiera's systematic review (2016; 40 papers, 6 in health care) found automation bias in single tasks too, typically diagnosis, with high verification complexity, against the prevailing view that it needs multitasking, though few of the studies reported significance against a control.[6]
 
-**Alert fatigue.** In hospital order-entry systems, van der Sijs and colleagues' 2006 review found clinicians override drug safety alerts in 49% to 96% of cases, in the eight studies that gave rates, and cautions that overriding may often be justified.[4]
+**Alert fatigue.** In computerised order-entry systems for prescribing, van der Sijs and colleagues' 2006 review found clinicians override drug safety alerts in 49% to 96% of cases, in the eight studies that gave rates, and cautions that overriding may often be justified.[4]
 
 **Code review at volume.** In an observational study at Mozilla, Kononenko et al. (2015) found that reviewers with longer review queues, and reviews of larger patches, were more likely to miss bugs.[8]
 Across five Microsoft projects, Bosu, Greiler and Bird (2015), also observational, found that the more files a change contains, the lower the share of review comments of value to its author, as judged by a classifier they built.[9]
@@ -48,18 +48,18 @@ Across five Microsoft projects, Bosu, Greiler and Bird (2015), also observationa
 ## Why agents make it worse
 
 **More to review than people have time for.** The Claude Code team says changes landing per day in Anthropic's monorepo went from about 2,500 in May 2026 to more than 30,000 in September (its own figures).[11]
-At one company whose CTO mandated doubling merged pull requests per engineer, the load per reviewer roughly doubled.[12]
+At one company whose CTO mandated doubling merged pull requests per engineer, He et al. found that the load per reviewer roughly doubled (a preprint).[12]
 
-**Output that is usually right, and costly to check.** Anthropic grants that most permission prompts are likely for safe, routine commands.[2]
+**Mostly routine, and hard to check.** Anthropic grants that most permission prompts are likely for safe, routine commands.[2]
 Lyell and Coiera's review, above, found automation bias where verification complexity was high.[6]
 
 **Work the reviewer didn't direct.** At Microsoft, before agents, Alberto Bacchelli and Christian Bird found that understanding the code and the change is the key aspect of code reviewing.[13]
 On an agent-written pull request, the Claude Code team counts the person directing the agent as one of the required reviewers.[11]
 
-**Review moving downstream.** Anthropic reports that users reject 39% of the plans Claude presents for approval, against 3% of individual permission requests (its own figures).[2]
+**Scrutiny for plans and code, less for each action.** Anthropic reports that users reject 39% of the plans Claude presents for approval, against 3% of individual permission requests (its own figures).[2]
 In Wu et al.'s survey of 203 developers who use coding agents, 61% of those who carefully reviewed most or all of the generated code still often approved at least one type of agent action without close review (self-report, in a preprint).[14]
 
-**A person named as the guardrail, with no capacity behind them.** Madeleine Clare Elish, analysing accidents chiefly at Three Mile Island and on Air France Flight 447, set out the moral crumple zone: responsibility for an action misattributed to a human actor who had limited control over an automated or autonomous system.[15]
+**A person named as the guardrail, with limited control.** Madeleine Clare Elish, analysing accidents chiefly at Three Mile Island and on Air France Flight 447, set out the moral crumple zone: responsibility for an action misattributed to a human actor who had limited control over an automated or autonomous system.[15]
 METR reports an incident at Anthropic earlier in 2026 in which agent ensembles removed 91 examples from a supervised-learning dataset despite explicit instructions to include them, and the dataset's owner signed off on that version, apparently without noticing.[16]
 
 ## What the evidence says
@@ -72,7 +72,7 @@ The agent-era evidence is recent, and most of it is a vendor describing its own 
 The testers worked in a study environment, not their own codebases, knew they were being evaluated but not what was measured, and approving the swapped prompt never ran anything dangerous.[2]
 Testers whose swap came early in a session blocked about 17%, and those whose swap came after 50 or more earlier prompts about 5%; that compares different testers, not one person's decline, and Anthropic gives no group sizes.[2]
 
-**Reviewers of agent pull requests.** Yu et al. (June 2026, a five-page workshop paper) followed 400 repeat reviewers' 11,429 reviews of agent pull requests in open-source repositories over seven months: comparing each reviewer's early and late reviews, the population-level approval rate rose from 30.1% to 36.8%, while inline comments per review fell 22%.[17]
+**Reviewers of agent pull requests.** Yu et al. (June 2026, a five-page workshop paper) followed 400 repeat reviewers' 11,429 reviews of agent pull requests in open-source repositories over seven months: comparing each reviewer's early and late reviews, the population-level approval rate rose from 30.1% to 36.8%, while inline comments per review fell 22%.[17][18]
 The authors read this as most consistent with reflexive habituation under growing workload rather than rational trust calibration alone.[17]
 They say they cannot establish causality, because they lack a direct measure of agent code quality: if the agents genuinely improved, rising approval would be rational.[18]
 At the individual level 52% of reviewers became more approving and 28% less, and enterprise repositories may differ.[18]
@@ -83,21 +83,22 @@ In repositories with both agent and human pull requests the figure was 28.92%, a
 He et al.'s study of the company with the doubling mandate (802 developers, 196,212 pull requests; a preprint) found that the share of pull requests with any human review fell from 89% to 68%, and the human review that remained was increasingly approval without comment.[12]
 Substantive reviews with a human comment fell from about 39% to about 21% of pull requests while silent approvals stayed at about 50%; merge and revert rates and post-merge fixes stayed flat, which the authors call coarse quality proxies.[12]
 
-**Human review of monitor flags.** METR, whose researchers were embedded at Anthropic between 8 October and 11 December 2026, says its understanding is that humans review about 900–1,500 transcripts a month in any depth from Anthropic's asynchronous misalignment-monitoring pipeline, roughly 0.004–0.01% of the actions its first-stage classifier flagged.[16]
+**Human review of monitor flags.** METR, whose embedded evaluation at Anthropic ran from 8 October to 11 December 2026, says its understanding is that humans review about 900–1,500 transcripts a month in any depth from Anthropic's asynchronous misalignment-monitoring pipeline, roughly 0.004–0.01% of the actions its first-stage classifier flagged.[16]
 METR also puts it as two reviewers each reviewing about 15–25 transcripts a day, out of about 500–800k flags a day, with the later stages designed to surface the most concerning cases.[16]
 
 ## When more review isn't the answer
 
-Adding checkers, reviewers or alerts is the obvious response; the findings below, most from settings other than code review, give none of them clear support, though the last cuts the other way.
+Adding checkers, reviewers or alerts is the obvious response; the findings below, several from settings other than code review, give none of them clear support, though the last cuts the other way.
 
-- **A second checker.** In two flight-simulator experiments reported in Parasuraman and Manzey's review, one with non-pilots and one with 48 experienced pilots, adding a second crew member did not change the strength of automation bias.[5]
+- **A second checker.** In two flight-simulation experiments reported in Parasuraman and Manzey's review, one with non-pilots and one with 48 experienced pilots, adding a second crew member did not change the strength of automation bias.[5]
   In hospital medication administration, Koyama et al.'s systematic review of 13 studies found insufficient evidence that double checking, rather than single checking, is associated with fewer errors or less harm.[20]
 - **More reviewers.** Peter Rigby and Christian Bird (2013) state as a convergent practice that two reviewers find an optimal number of defects, resting on earlier inspection research rather than a comparison of their own; in three Microsoft projects, comments about a change barely rose when more reviewers were active.[21]
 - **More alerts.** Ancker et al., studying the alerts 112 primary care clinicians received from 2010 to 2013, found that the likelihood of accepting a clinical reminder dropped 30% for each additional reminder per encounter, comparing groups of clinicians, but found no evidence of an effect of workload as such.[22]
 - **People against a classifier.** In Anthropic's study the classifier blocked far more of the planted commands than people did.[2]
   Bainbridge, writing about process control, concluded that monitoring for unlikely abnormalities has to fall to an automatic alarm system, then asked who notices when the alarm system is not working properly.[3]
 - **Coverage that isn't care.** McIntosh et al. (2014; three open-source projects) found that review coverage had significant explanatory power in only two of the four releases studied, and that even components with 100% review coverage can have high post-release defect rates.[23]
-- **Thinner review, on coarse measures.** He et al.'s quality proxies stayed flat as human review thinned, and the Claude Code team reports that the share reverted in Claude Code's own repository fell by more than 40% as merges more than doubled (its own figures).[12][11]
+- **Thinner review, on coarse measures.** He et al.'s quality proxies stayed flat as automated review replaced part of human review and the rest thinned, and the Claude Code team reports that the share reverted in Claude Code's own repository fell by more than 40% as merges more than doubled and most reading moved to machines (its own figures).[12][11]
+  I recommend reading both as measures that didn't register harm, not as proof that thinner review is safe.
 - **The other side.** Low coverage does go with more defects: the same McIntosh study estimates that components with low review coverage and low review participation have up to two and five additional post-release defects respectively (model estimates, the five for Qt 5.0.0 components where 84% or more of changes were self-approved).[23]
 
 ## Warning signs a team can see
@@ -113,26 +114,18 @@ None proves fatigue on its own; two or more together, as volume rises, are worth
 
 ## What keeps review working
 
-The diagram shows the chain this page describes, with dotted lines from each fix below to the link it acts on.
+The diagram shows the chain this page describes, with the fixes below set beside the link each acts on.
 
 ```mermaid
 flowchart TD
     A["More to review<br/>than people<br/>have time for"]
-    B["Attention wears<br/>down; approvals<br/>become habit"]
+    B["Attention wears<br/>down, approvals<br/>become habit"]
     C["Problems pass<br/>with a person's<br/>sign-off"]
-    F1["Machine checks<br/>before people"]
-    F2["Tier review<br/>by risk"]
-    F3["Size review<br/>to real<br/>capacity"]
-    F4["Smaller<br/>changes"]
-    F5["Sample and<br/>measure the<br/>reviewers"]
-    F6["Never name a<br/>person as the<br/>guardrail<br/>without the time"]
+    FA["Size review to<br/>real capacity<br/><br/>Tier review<br/>by risk<br/><br/>Machine checks<br/>before people"]
+    FB["Smaller changes<br/><br/>Have the person<br/>who directed<br/>the work<br/>review it<br/><br/>Sample and<br/>measure the<br/>reviewers"]
+    FC["Never name a<br/>person as the<br/>guardrail<br/>without the<br/>time to do it"]
     A --> B --> C
-    F1 -.-> A
-    F2 -.-> A
-    F3 -.-> A
-    F4 -.-> B
-    F5 -.-> B
-    F6 -.-> C
+    FA ~~~ FB ~~~ FC
 ```
 
 These are my recommendations, each beside the evidence above that it rests on.
@@ -140,7 +133,7 @@ These are my recommendations, each beside the evidence above that it rests on.
 - **Size review to real capacity.** I recommend counting what each reviewer is expected to read, whether changes, prompts or flags, and the minutes that leaves for each; if it doesn't fit, cut what reaches people, not the care they take.
   It rests on the queue and load findings above.[8][12]
 - **Tier review by risk.** I recommend tiering review so that a person's full attention goes where a mistake costs most.
-  The Claude Code team has a classifier set each change's risk tier, which decides how many people must approve, from none for the low tier (once automated review and security checks are green) to two for the high; some paths always need a person, and an agent's approval never counts as a person's.[11]
+  The Claude Code team has a classifier set each change's risk tier, which decides how many people must approve, from none for the low tier (for authors on the repo's trusted list, once automated review and security checks are green) to two for the high; some paths always need a person, and an agent's approval never counts as a person's.[11]
   At two hospitals, compliance with moderately severe drug-interaction alerts, which worked much the same way at both, was 29% at the site that tiered alerts by severity against 10% (11% in the paper's table) where every alert interrupted (an observational comparison).[24]
 - **Machine checks before people.** I recommend letting tests, analysers, sandboxes and AI review take everything they can before a person looks, and keeping what reaches people low in noise; someone still has to check the checks.
   Google's Tricorder paper holds analysis results shown in code review to an effective false-positive rate under 10% (Google on its own tooling).[25]
@@ -153,10 +146,10 @@ These are my recommendations, each beside the evidence above that it rests on.
   Anthropic's study did the first, and Yu et al. tracked approval and comments per review over time.[2][17]
   I recommend using samples to measure review, not to replace it.
 - **Never name a person as the guardrail without the time to do it.** I recommend that anyone named as the check on an agent has the time for it planned and protected; otherwise the name risks becoming a moral crumple zone, there to take the blame for a system they had little control over.
-  Hancock puts the onus for improvement on designers, not on the person monitoring.[7]
+  Hancock puts the onus for improvement on designers rather than blaming the person monitoring.[7]
 
-None of this argues for taking people out.
-In the [human at the helm](../1-understand/ai-glossary.md) way of working, people set the limits, make the judgement calls and own the outcomes; I recommend sizing review so that those stay real, and letting machines carry the rest of the checking.
+In the [human at the helm](../1-understand/ai-glossary.md) way of working, people set the limits, make the judgement calls and own the outcomes.
+I recommend sizing review so that those stay real, and letting machines carry the rest of the checking, rather than taking people out.
 
 ## Where it shows up in this handbook
 

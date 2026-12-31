@@ -289,7 +289,7 @@ Each term comes with a practitioner or industry source that uses it. *Why it mat
 
 **Review fatigue**
 - As used here: what happens when people are asked to check more AI output than they have time for, so that approvals become habit and problems pass with a person's sign-off. Anthropic, writing about its coding agent's approval prompts, calls one form approval fatigue, "where people stop paying close attention to what they're approving".[112] A review by Heleen van der Sijs and colleagues, citing an earlier paper, describes a clinical relative, alert fatigue, as the state that results from "too many alerts consuming time and mental energy".[113]
-- *Why it matters:* a person named as the check on an agent is only a check if they have the time to do it. I recommend sizing review to the time people really have, tiering it by risk and letting machines take the first pass, rather than adding reviewers. See [Review fatigue](../3-engineer/review-fatigue.md), and **Human in the loop**, above.
+- *Why it matters:* a person named as the check on an agent is only a check if they have the time to do it. I recommend sizing review to the time people really have, tiering it by risk and letting machines take the first pass, rather than simply adding reviewers. See [Review fatigue](../3-engineer/review-fatigue.md), and **Human in the loop**, above.
 
 ## S
 

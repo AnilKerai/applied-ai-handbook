@@ -58,6 +58,14 @@
         {
           "text": "it is impossible for even a highly motivated human being to maintain effective visual attention towards a source of information on which very little happens, for more than about half an hour",
           "added": "2026-12-31"
+        },
+        {
+          "text": "monitoring for unlikely abnormalities, which therefore has to be done by an automatic alarm system",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "This raises the question of who notices when the alarm system is not working properly.",
+          "added": "2026-12-31"
         }
       ]
     },
@@ -102,6 +110,10 @@
         {
           "text": "This overall pattern of effects was replicated in a second study involving 48 experienced glass cockpit pilots",
           "added": "2026-12-31"
+        },
+        {
+          "text": "Neither detrimental nor beneficial effects of crew versus individual performance were found with respect to omission and commission errors.",
+          "added": "2026-12-31"
         }
       ]
     },
@@ -117,6 +129,10 @@
         },
         {
           "text": "Strategies to minimize AB might focus on cognitive load reduction.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Few studies reported the statistical significance of AB compared to a control condition.",
           "added": "2026-12-31"
         }
       ]
@@ -246,6 +262,18 @@
         {
           "text": "the share that had to be reverted fell by more than 40 percent",
           "added": "2026-12-31"
+        },
+        {
+          "text": "Only authors on the repo's trusted list get the lighter paths",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "None required once automated review and security checks are green",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "merged pull requests to Claude Code's codebase more than doubled",
+          "added": "2026-12-31"
         }
       ]
     },
@@ -281,6 +309,18 @@
         },
         {
           "text": "The shift to automation left coarse quality proxies unchanged",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Automated review thus replaced part of human review rather than only adding to it.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "substantive human review fell from 39% to 21% of PRs",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "The merge rate stayed essentially flat",
           "added": "2026-12-31"
         }
       ]
@@ -370,6 +410,10 @@
         {
           "text": "is most consistent with reflexive habituation under growing workload rather than rational trust calibration alone",
           "added": "2026-12-31"
+        },
+        {
+          "text": "inline comment volume decreases (-22%, p=0.0014)",
+          "added": "2026-12-31"
         }
       ]
     },
@@ -390,6 +434,14 @@
         {
           "text": "At the individual level, 52% of reviewers showed a positive",
           "added": "2026-12-31"
+        },
+        {
+          "text": "the mean number of inline comments per review drops from 1.01 (first decile) to 0.79 (tenth decile), a 22% decline",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "We cannot establish causality",
+          "added": "2026-12-31"
         }
       ]
     },
@@ -405,6 +457,10 @@
         },
         {
           "text": "the absence of recorded review activity does not imply the absence of human oversight",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "when reviewed, are largely dominated by AI agents rather than humans",
           "added": "2026-12-31"
         }
       ]
@@ -493,6 +549,10 @@
         },
         {
           "text": "Level 2 alerts are functionally very similar to the Hospital A alerting system",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "moderately severe alerts were also more likely to be accepted at the tiered site (29% vs. 10%)",
           "added": "2026-12-31"
         }
       ]
