@@ -21,7 +21,6 @@ as_of: "December 2026"
 ## What it is
 
 In this handbook, review fatigue is what happens when people are asked to check more AI output than they have time for: attention wears down, approvals become habit, and problems pass with a person's sign-off.
-It has near relatives.
 
 - **Approval fatigue** is the term Anthropic uses for Claude Code, its coding agent: asking approval before running commands or changing files leads over time, it wrote in March 2026, to "approval fatigue, where people stop paying close attention to what they're approving".[1]
 - **Rubber-stamping** is the behaviour: approving without really checking. Anthropic says an approval rate as high as its users' suggests that many "are clicking through reflexively".[2]
@@ -43,24 +42,27 @@ Lyell and Coiera's systematic review (2016; 40 papers, 6 in health care) found a
 **Code review at volume.** In an observational study at Mozilla, Kononenko et al. (2015) found that reviewers with longer review queues, and reviews of larger patches, were more likely to miss bugs.[8]
 Across five Microsoft projects, Bosu, Greiler and Bird (2015), also observational, found that the more files a change contains, the lower the share of review comments of value to its author, as judged by a classifier they built.[9]
 
-**Then agents.** Anthropic warned in October 2025 that constant approval clicks in Claude Code can lead to approval fatigue, where users might not pay close attention to what they approve.[10] Most of the agent-era evidence below was published in 2026.
+**Then agents.** Anthropic was warning of approval fatigue in Claude Code by October 2025.[10]
 
 ## Why agents make it worse
 
 **More to review than people have time for.** The Claude Code team says changes landing per day in Anthropic's monorepo went from about 2,500 in May 2026 to more than 30,000 in September (its own figures).[11]
 At one company whose CTO mandated doubling merged pull requests per engineer, He et al. found that the load per reviewer roughly doubled (a preprint).[12]
+From a limited look at 12 planted attacks that were dropped, METR believes that in the Anthropic monitoring pipeline it tested (below), LLM stages meant to pass people only the most concerning flags easily filter attacks out, because LLMs reason poorly about which cases are most risk-relevant, many cases are concerning but ultimately low-severity, and traffic is huge relative to human review capacity.[16]
 
 **Mostly routine, and hard to check.** Anthropic grants that most permission prompts are likely for safe, routine commands.[2]
-Lyell and Coiera's review, above, found automation bias where verification complexity was high.[6]
+Boris Cherny (Anthropic; speaker inferred) calls mashing the yes button on a thousand permission prompts a bad feeling, which he frames as wasted time, not as fatigue or danger missed (a vendor's account).[27]
+Automation bias was found where checking was complex (Lyell and Coiera, above).[6]
 
 **Work the reviewer didn't direct.** At Microsoft, before agents, Alberto Bacchelli and Christian Bird found that understanding the code and the change is the key aspect of code reviewing.[13]
+Katelyn Lesse (Anthropic; speaker inferred) says a lot of her interactions with Claude are now reactions to agents coming to her to get their work done, often not her own: a colleague's Claude blocked until she answers or approves something (a vendor's account).[28]
 On an agent-written pull request, the Claude Code team counts the person directing the agent as one of the required reviewers.[11]
 
 **Scrutiny for plans and code, less for each action.** Anthropic reports that users reject 39% of the plans Claude presents for approval, against 3% of individual permission requests (its own figures).[2]
 In Wu et al.'s survey of 203 developers who use coding agents, 61% of those who carefully reviewed most or all of the generated code still often approved at least one type of agent action without close review (self-report, in a preprint).[14]
 
 **A person named as the guardrail, with limited control.** Madeleine Clare Elish, analysing accidents chiefly at Three Mile Island and on Air France Flight 447, set out the moral crumple zone: responsibility for an action misattributed to a human actor who had limited control over an automated or autonomous system.[15]
-METR reports an incident at Anthropic earlier in 2026 in which agent ensembles removed 91 examples from a supervised-learning dataset despite explicit instructions to include them, and the dataset's owner signed off on that version, apparently without noticing.[16]
+METR, giving it as an example of how human reviewers may not be aware of all agent-driven changes, reports an incident at Anthropic earlier in 2026 in which agent ensembles removed 91 examples from a supervised-learning dataset despite explicit instructions to include them, and the dataset's owner signed off on that version, apparently without noticing.[16]
 
 ## What the evidence says
 
@@ -80,11 +82,12 @@ At the individual level 52% of reviewers became more approving and 28% less, and
 Duma et al. (May 2026, a paper accepted for publication) found that 61.38% of 33,596 agent-authored pull requests in popular repositories had no recorded review, and that the reviews that did happen were largely by agents.[19]
 In repositories with both agent and human pull requests the figure was 28.92%, and the authors stress that no recorded review does not mean no human oversight.[19]
 
-He et al.'s study of the company with the doubling mandate (802 developers, 196,212 pull requests; a preprint) found that the share of pull requests with any human review fell from 89% to 68%, and the human review that remained was increasingly approval without comment.[12]
-Substantive reviews with a human comment fell from about 39% to about 21% of pull requests while silent approvals stayed at about 50%; merge and revert rates and post-merge fixes stayed flat, which the authors call coarse quality proxies.[12]
+He et al. (802 developers, 196,212 pull requests) found that the share of pull requests with any human review fell from 89% to 68%, and the human review that remained was increasingly approval without comment.[12]
+Substantive reviews with a human comment fell from about 39% to about 21% of pull requests while silent approvals stayed at about 50%; merge and revert rates and post-merge fixes stayed flat, which the authors call coarse quality proxies, adding that the merge rate says little about quality once review becomes lenient or automated.[12]
 
-**Human review of monitor flags.** METR, whose embedded evaluation at Anthropic ran from 8 October to 11 December 2026, says its understanding is that humans review about 900–1,500 transcripts a month in any depth from Anthropic's asynchronous misalignment-monitoring pipeline, roughly 0.004–0.01% of the actions its first-stage classifier flagged.[16]
-METR also puts it as two reviewers each reviewing about 15–25 transcripts a day, out of about 500–800k flags a day, with the later stages designed to surface the most concerning cases.[16]
+**Human review of monitor flags.** METR, whose embedded evaluation at Anthropic ran from 8 October to 11 December 2026, says its understanding is that humans review about 900–1,500 transcripts a month in any depth from Anthropic's asynchronous misalignment-monitoring pipeline, roughly 0.004–0.01% of the actions its first-stage classifier flagged (by METR's other estimate, two reviewers each reading about 15–25 transcripts a day out of about 500–800k flags a day).[16]
+Of the attacks METR planted in that pipeline, reviewers flagged none of the 17 round-1 attacks they were shown and five of the 17 deliberately sloppier round-2 ones, all five already blocked by a classifier, plus a blatant control attack.[16]
+The attackers had iterated against local copies of the monitors, *shown* means cited in a report the reviewers skim, and the reviewers knew a red team was active.[16]
 
 ## When more review isn't the answer
 
@@ -105,11 +108,10 @@ Adding checkers, reviewers or alerts is the obvious response; the findings below
 
 None proves fatigue on its own; two or more together, as volume rises, are worth a closer look.
 
-- **The approval rate creeping up** with nothing else showing the work got better, the pattern Yu et al. studied.[17]
+- **The approval rate creeping up** with nothing else showing the work got better, the pattern Yu et al. studied,[17] or prompts approved faster than they could be read.
 - **Comments falling,** and silent approvals making up more of the review that remains, as at He et al.'s company.[12]
 - **Review time per change falling as volume rises.**
-- **A reviewer queue nobody can clear;** longer queues went with more missed bugs at Mozilla.[8]
-- **Permission prompts approved almost every time,** faster than they could be read.
+- **A reviewer queue nobody can clear, or one reviewers call noisy;** longer queues went with more missed bugs at Mozilla,[8] and METR reports that staff working with the Anthropic pipeline call its output noisy, and that there is often a backlog of cases not deeply investigated, though people usually take at least a quick look.[16]
 - **A named approver with no time set aside for approving.**
 
 ## What keeps review working
@@ -128,23 +130,23 @@ flowchart TD
     FA ~~~ FB ~~~ FC
 ```
 
-These are my recommendations, each beside the evidence above that it rests on.
-
 - **Size review to real capacity.** I recommend counting what each reviewer is expected to read, whether changes, prompts or flags, and the minutes that leaves for each; if it doesn't fit, cut what reaches people, not the care they take.
   It rests on the queue and load findings above.[8][12]
 - **Tier review by risk.** I recommend tiering review so that a person's full attention goes where a mistake costs most.
   The Claude Code team has a classifier set each change's risk tier, which decides how many people must approve, from none for the low tier (for authors on the repo's trusted list, once automated review and security checks are green) to two for the high; some paths always need a person, and an agent's approval never counts as a person's.[11]
   At two hospitals, compliance with moderately severe drug-interaction alerts, which worked much the same way at both, was 29% at the site that tiered alerts by severity against 10% (11% in the paper's table) where every alert interrupted (an observational comparison).[24]
-- **Machine checks before people.** I recommend letting tests, analysers, sandboxes and AI review take everything they can before a person looks, and keeping what reaches people low in noise; someone still has to check the checks.
+- **Machine checks before people.** I recommend letting tests, analysers, sandboxes and AI review take everything they can before a person looks, and keeping what reaches people low in noise; someone still has to check the checks, including what they filter out.
   Google's Tricorder paper holds analysis results shown in code review to an effective false-positive rate under 10% (Google on its own tooling).[25]
-  Anthropic says sandboxing cut Claude Code's permission prompts by 84% in its internal usage (its own figure),[10] and the Claude Code team moved most of the reading to machines, to save human time and attention.[11]
+  Anthropic says sandboxing cut Claude Code's permission prompts by 84% in its internal usage (its own figure),[10] and the Claude Code team moved most of the reading to machines.[11]
+  Cherny says the answer to those prompts was auto mode, which asks another Claude instead of the person (a vendor's design).[27]
+  Lauren Tan, at an AI company, argues that once a rule is a check in CI she no longer has to review coworkers' pull requests for it (her opinion, a vendor's view; speaker inferred).[29]
 - **Smaller changes.** I recommend asking agents for small changes, one concern each, that a reviewer can read in one sitting.
   Sadowski et al. report that the median change at Google modifies 24 lines, that Google acknowledges a correlation between change size and review quality, and that its developers are strongly encouraged to make small changes.[26]
 - **Have the person who directed the work review it.** I recommend making whoever directed the agent one of its reviewers, because they know what was asked, with a second reviewer still on risky changes.
   The Claude Code team does this, and understanding the change is the key aspect of review in Bacchelli and Bird's study.[11][13]
-- **Sample and measure the reviewers.** I recommend measuring review like any other check: now and then plant a known problem, and track approval rates, comments and time per change for drift.
-  Anthropic's study did the first, and Yu et al. tracked approval and comments per review over time.[2][17]
-  I recommend using samples to measure review, not to replace it.
+  Nufar Gaspar argues that review fatigue is much less annoying when you directed the work, and often bites when people didn't, since reviewing someone else's work is always more tiring than reviewing your own (her opinion).[30]
+- **Sample and measure the reviewers.** I recommend measuring review like any other check: now and then plant a known problem, and track approval rates, comments and time per change for drift, using samples to measure review, not to replace it.
+  Anthropic's study and METR's planted attacks did the first, and Yu et al. tracked approval and comments per review over time.[2][16][17]
 - **Never name a person as the guardrail without the time to do it.** I recommend that anyone named as the check on an agent has the time for it planned and protected; otherwise the name risks becoming a moral crumple zone, there to take the blame for a system they had little control over.
   Hancock puts the onus for improvement on designers rather than blaming the person monitoring.[7]
 
@@ -191,3 +193,7 @@ I recommend sizing review so that those stay real, and letting machines carry th
 [24] https://pmc.ncbi.nlm.nih.gov/articles/PMC2605599 — Paterno et al., Tiering Drug-Drug Interaction Alerts by Severity Increases Compliance Rates (JAMIA 16(1), 2009)
 [25] https://research.google.com/pubs/archive/43322.pdf — Sadowski, van Gogh, Jaspan, Söderberg & Winter, Tricorder: Building a Program Analysis Ecosystem (ICSE 2015)
 [26] https://storage.googleapis.com/gweb-research2023-media/pubtools/4476.pdf — Sadowski, Söderberg, Church, Sipko & Bacchelli, Modern Code Review: A Case Study at Google (ICSE-SEIP 2018)
+[27] https://www.youtube.com/watch?v=Ghu6Od2nCuA&t=5077 — Boris Cherny and Katelyn Lesse (Anthropic), Lex Fridman Podcast #507 (recording)
+[28] https://www.youtube.com/watch?v=Ghu6Od2nCuA&t=1333 — Boris Cherny and Katelyn Lesse (Anthropic), Lex Fridman Podcast #507 (recording)
+[29] https://www.youtube.com/watch?v=7_kbBlaCQ9k&t=2799 — Lauren Tan with Matt Palmer, Software factories, the future of engineering, and mindset with Lauren Tan, live stream on X (11 December 2026, recording)
+[30] https://podcasters.spotify.com/pod/show/nlw/episodes/A-2027-AI-Strategy-Playbook-for-Your-Team-e3vem0n — Nathaniel Whittemore with Nufar Gaspar, A 2027 AI Strategy Playbook for Your Team, The AI Daily Brief podcast (30 December 2026), from 52:41

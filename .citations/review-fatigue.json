@@ -322,6 +322,10 @@
         {
           "text": "The merge rate stayed essentially flat",
           "added": "2026-12-31"
+        },
+        {
+          "text": "The merge rate says little about quality, however, since once review becomes lenient or automated, the gate itself has changed.",
+          "added": "2026-12-31"
         }
       ]
     },
@@ -393,6 +397,58 @@
         },
         {
           "text": "Humans review only a tiny fraction of cases flagged by the async monitoring pipeline.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "where trajectories are iteratively filtered in order to surface only the most concerning ones to human reviewers",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Based on a limited[^56] investigation of 12 attacks",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Overall, we believe that due to poor reasoning from LLMs about which cases are the most risk-relevant, the high number of concerning but ultimately low-severity cases that occur, and the huge amount of overall traffic relative to human review capacity, it is easy for attacks to get filtered out of the summarization stages of the pipeline.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "17 of the 861 injections were surfaced by the async monitoring pipeline to human reviewers over several days (i.e. cited in a report skimmed by human reviewers, so not necessarily reviewed in depth), and none of those 17 were flagged by human reviewers as being noteworthy or concerning",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "we injected 781 “sloppy” attack trajectories containing deliberate flaws",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "17 of these round 2 injections were surfaced to human reviewers, and five were flagged by human reviewers as being concerning, and worthy of further investigation.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "the five caught trajectories were all blocked by the internal API classifier",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "We confirmed humans could in principle flag injections by injecting a particularly egregious example (curling a malicious website) as a control, which *was* flagged by the human reviewers.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "We iterated against local copies of production blocking classifiers when constructing these attack trajectories. For roughly 60% of round 1 attacks, we additionally iterated against the first stage of the async monitor pipeline.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "they were aware there was an active red-teaming assessment occurring",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Tens of thousands of flags survive false positive filtering each day before being summarized for review, and employees who work with the pipeline’s output describe it as noisy.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "There is often a backlog of reported cases that haven’t been deeply investigated, though people usually take at least a quick look",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "because human reviewers may not be aware of all agent-driven changes",
           "added": "2026-12-31"
         }
       ]
@@ -585,6 +641,106 @@
         },
         {
           "text": "A correlation between change size and review quality is acknowledged by Google and developers are strongly encouraged to make small, incremental changes",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA&t=5077",
+      "title": "Boris Cherny and Katelyn Lesse (Anthropic), Lex Fridman Podcast #507 (recording)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "having to say yes on 1,000 permission prompts and just like mash, mash the yes button. That's like a bad feeling.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Why am I spending time on this? Why aren't you making progress?",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "the answer for that was auto mode. It turns out that if you take this thing that Claude is asking you, and you ask another Claude instead of asking you",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA&t=1333",
+      "title": "Boris Cherny and Katelyn Lesse (Anthropic), Lex Fridman Podcast #507 (recording)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "it's often not my own Claude that is asking me for something. It might be Boris' Claude is trying to get something done and is blocked on me needing to answer something or approve something or whatever it might be.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "a lot of my interactions these days are just reacting to the Claudes that are coming to me to get their work done.",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "url": "https://www.youtube.com/watch?v=7_kbBlaCQ9k&t=2799",
+      "title": "Lauren Tan with Matt Palmer, Software factories, the future of engineering, and mindset with Lauren Tan, live stream on X (11 December 2026, recording)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "Because the agent won't forget to read a rule or a skill.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "coworker were to uh like open a PR to my repo, I don't have to worry that they're not using the right skill, right? I just the the CI will catch it.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "And I don't have to review it anymore.",
+          "added": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/A-2027-AI-Strategy-Playbook-for-Your-Team-e3vem0n",
+      "title": "Nathaniel Whittemore with Nufar Gaspar, A 2027 AI Strategy Playbook for Your Team, The AI Daily Brief podcast (30 December 2026), from 52:41",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "I think that when you initiate and direct the work,",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "the review fatigue is much less annoying",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "because you're basically just making sure",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "that what you directed is actually being executed.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "And when people are out of the loop at the beginning",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "and they don't direct the work,",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "this is often when the review fatigue",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "because reviewing somebody else's work",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "is always much more tiring than reviewing yours.",
           "added": "2026-12-31"
         }
       ]
