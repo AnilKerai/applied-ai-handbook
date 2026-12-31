@@ -81,6 +81,8 @@ This scorecard expands section 9 of [Agent-written pull requests and agent auton
 - *Tells you:* what got past every gate.
 - *Formula:* incidents and bugs traced to agent PRs ÷ merged agent PRs, by severity, beside the human figure; DORA's [change fail rate](../1-understand/ai-glossary.md) (deployments needing immediate intervention ÷ deployments),[43] agent vs human.
 - *Watch out for:* without provenance on each PR, the agent column reads zero.
+  Claude Code's attribution text in pull request descriptions is a setting that can be replaced or turned off.[60]
+  Record the agent as metadata when the PR is opened, such as a bot account or a label, not from the PR's text.
 - *Evidence:* Andrew Finch (Sonar) describes post-deploy checks (still early) and scheduled scans that catch slow drift, quoting Sonar's CEO: "code is abundant, confidence is not."[11] Robinhood reports about a 2% miss rate for its review agent, mostly rule gaps (its claim).[12]
   Justin Reock (DX) reports some organisations' change failure rate rising by as much as 2% in one presentation[53] and by 2% or even more in another a few days later, against an industry benchmark of about 4%, potentially 50% more defects; he says this can't purely be laid at AI's feet, though he sees slop starting to show in quality metrics (a vendor's observation; no sample given).[44]
   Jellyfish, by contrast, finds no dramatic difference in its customers' revert rates across levels of AI adoption, and no strong signal that quality in the wild is affected (its own data).[45]
@@ -266,3 +268,4 @@ Related: [Running AI in production](ai-in-production-runbook.md) · [AI maturity
 [57] https://www.youtube.com/watch?v=-nKvm1kA8nU&t=398 — Olga Mirensky (Ping Identity), How to build diagnostic AI agents you can trust, Platform Engineering channel (recording)
 [58] https://www.youtube.com/watch?v=OUGMQFQzATI&t=1079 — Don Barger (International Mission Board), Building AI Trust: What We Said Yes To, and What We Didn't, Midwest AI Summit 2026 (recording)
 [59] https://claude.com/resources/articles/auto-mode-default-in-claude-code — Anthropic (Claude), Auto mode is now the default in Claude Code for Pro, Max, Ultra, and Team plans (7 August 2026)
+[60] https://code.claude.com/docs/en/settings-reference — Anthropic, Claude Code settings reference: attribution

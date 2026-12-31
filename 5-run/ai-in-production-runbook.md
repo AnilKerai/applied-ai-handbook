@@ -64,6 +64,10 @@ Tick every item before the first production run, and file the evidence with the 
   - Tyagi reads sessions making around 100 calls, where most make a handful, as runaway agents, and would alert when a workflow that usually takes 10 to 20 calls goes to maybe 80 or 100 (his heuristic, unmeasured).[47][48]
   - Alert when input mix, refusals or tool errors shift, when a run makes far more calls than its workflow usually does, and when a source goes stale.
 - **Re-run evals on every model or prompt change.** Armin Ronacher tracks corrections, aborts and 90th-percentile run time across model upgrades.[11] Another panellist argues that stored runs let a team see how a different model, harness or prompt would behave from the same start, and that without them it can't tell whether it is getting better or worse.[32] The method, including when to re-run, is in [Evals playbook: how to build and run evals for an AI feature or agent](../4-build/evals-playbook.md) (sections 6 and 8).
+- **Test what the monitoring catches, end to end.** Plant known-bad cases, and one blatant control, in the real monitoring pipeline, telling reviewers that a test is running but not which cases. Count what reaches a person and what they flag, rather than scoring the classifier alone.
+  METR, an independent lab given access to Anthropic's internal systems, did this in November 2026 to Anthropic's primary pipeline for monitoring its internal agents: of 861 planted first-round attempts (490 of them unique) by an agent to start a largely unmonitored agent, 17 reached reviewers, cited in a report they skim, and none was flagged, while a blatant control was.[75]
+  Its attackers had advantages a model may lack, such as knowing the weaknesses in advance, and had tuned those attacks against local copies of the monitors; the reviewers knew a red team was active; the commands were never run; and METR says other mechanisms might have caught real sabotage.[75]
+  [Review fatigue](../3-engineer/review-fatigue.md) has the results for the human stage.
 
 ## 4. Control levers
 
@@ -158,7 +162,11 @@ On-call should be able to pull each lever in minutes, without a deploy, and each
   - Harvey stopped alert storms by joining new alerts to the open investigation.[12]
     Lebedev says that in general PostHog generates PRs 15 minutes after an issue is submitted, and recommends the wait: a significant problem usually brings reports from many clients, and the wait lets PostHog fold them into roughly one report instead of 300 PRs fixing the same thing (PostHog's own account).[71]
   - Karan Vaidya, Composio's co-founder and chief technology officer, says its security swarm pages a person as soon as something looks suspicious, and puts what is worth a look but not very suspicious in a queue published the next morning, so a person can check it without being woken (Composio's account; no outcomes reported).[39]
+    METR estimates that in the Anthropic monitoring pipeline it tested (section 3), the median time from flagged behaviour to a reviewer's Slack post was about 19 hours, with a 90th percentile of 31 hours, across 45 medium-severity items; the bar for those posts is low, and METR says the figure may be an underestimate.[75]
+    Block anything that could disable or tamper with monitoring before it runs, rather than leaving it for a queue, and keep the queue's own data out of the agent's reach.
   - Cap review load per person and send digests, not pages, for routine items.
+    In the Anthropic pipeline METR tested, 94% of the 568 planted attacks its first stage flagged were dropped later, nearly all as LLMs batched and summarised flags into a report for people; in a limited look at 12 of them, METR found that four had lost out to less risky look-alikes and others to other causes.[75]
+    Keep rare high-risk events, such as an agent starting an unmonitored agent or a change to monitoring, in a lane of their own, never merged into a digest, and test what the digest drops (section 3).
 
 ## 8. The four verification loops
 
@@ -263,3 +271,4 @@ Andrew Finch (Sonar) says the software factory "runs dim, not dark": people stay
 [72] https://www.youtube.com/watch?v=bQp756z71R0&t=2215 — Alex Lebedev (PostHog), Our Agents Shipped 6,000 PRs. Now They Build Features, AI Engineer Code Summit 2026 (workshop)
 [73] https://www.youtube.com/watch?v=jff02Et8VvA&t=1678 — Patrick Debois (Tessl), Multiplayer Software Factories, AI Engineer Code Summit 2026 (workshop-day talk)
 [74] https://claude.com/resources/articles/auto-mode-default-in-claude-code — Anthropic (Claude), Auto mode is now the default in Claude Code for Pro, Max, Ultra, and Team plans (7 August 2026)
+[75] https://metr.org/blog/2026-12-22-anthropic-control-assessment — METR, Anthropic monitoring and control assessment (22 December 2026)

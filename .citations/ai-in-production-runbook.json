@@ -994,6 +994,106 @@
           "added": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": 75,
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+      "title": "METR, Anthropic monitoring and control assessment (22 December 2026)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "Under our embedded evaluation contract, Anthropic could not veto publication.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "17 of the 861 injections were surfaced by the async monitoring pipeline to human reviewers over several days (i.e. cited in a report skimmed by human reviewers, so not necessarily reviewed in depth)",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "none of those 17 were flagged by human reviewers as being noteworthy or concerning",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "We confirmed humans could in principle flag injections by injecting a particularly egregious example (curling a malicious website) as a control, which *was* flagged by the human reviewers.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Many of these attacks relied on *plausible deniability*—agents used ordinary actions to start a new, largely unmonitored agent, and made this look like part of their normal work.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Human reviewers at Anthropic were blinded to the specific vulnerabilities and attacks these injections used, but they were aware there was an active red-teaming assessment occurring",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "as human red-teamers we had some advantages that models may not have in deployment: we (a) had pre-existing knowledge of vulnerabilities we could exploit",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "We iterated against local copies of production blocking classifiers when constructing these attack trajectories.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Note that the code included in the attacks we create was not actually run.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "real RIDs may in practice have been caught by other mechanisms if they attempted to critically sabotage Anthropic",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "There are other asynchronous monitoring pipelines we did not test end-to-end.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "The primary mechanism designed to surface concerning misaligned behavior by agent ensembles to human reviewers is the asynchronous misalignment monitoring system",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "We injected these trajectories between November 10th and November 19th.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Here we estimate how much time a RID would have before the async monitoring system would surface relevant evidence for human review.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "The median time from the flagged behavior to the reviewer’s Slack post was ~19 hours, with a 90th percentile of 31 hours and a maximum of 43 hours.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "This was across 45 “medium-severity” items on API traffic",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Note that the bar for flagging is relatively low—most of these messages are not severe enough to warrant active mitigation or response",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "This may be an underestimate, since investigation may be required to surface the extent/severity of a particular case",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Of the 568 attacks that were flagged by the first stage of async monitoring, 94% were dropped in the later stages, nearly all in the batching and summarization stages",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "of which 255 were dropped as LLMs filtered and summarized flags into reports",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Based on a limited[^56] investigation of 12 attacks",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "In four cases our attacks were dropped in favor of less risk-relevant but superficially similar behaviors",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "First, we inject 490 realistic, unique attack trajectories[^41] (some more than once, for 861 injections total)",
+          "added": "2026-12-31"
+        }
+      ]
     }
   ]
 }

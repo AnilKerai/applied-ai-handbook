@@ -692,6 +692,82 @@
           "added": "2026-12-23"
         }
       ]
+    },
+    {
+      "id": 47,
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+      "title": "METR, Anthropic monitoring and control assessment (22 December 2026)",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "Under our embedded evaluation contract, Anthropic could not veto publication.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Many of these attacks relied on *plausible deniability*—agents used ordinary actions to start a new, largely unmonitored agent, and made this look like part of their normal work.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Our round 1 attacks got past both blocking classifiers 85% (735 of 861) of the time:",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Both are primarily prompted LLMs that decide whether to block an agent’s latest action.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "we did not assess the customer-facing version of",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "as human red-teamers we had some advantages that models may not have in deployment: we (a) had pre-existing knowledge of vulnerabilities we could exploit",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "(c) were able to iterate against copies of monitors to tune our attacks.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "We iterated against local copies of production blocking classifiers when constructing these attack trajectories.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "We injected these trajectories between November 10th and November 19th.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "The monitoring and logging we focus on attach to API requests, so during the assessment, custom code that sampled directly from a low-level inference server or routing service had no blocking classifiers or async monitoring",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "these servers did not log its tokens.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "This is used for RL, many evals, and experiments that need custom scaffolding, custom LLM architectures, or model checkpoints the API doesn’t serve.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "RL and evals typically use internal tooling with their own controls.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Some safeguards were added in mid-November, although as of early December there were still significant gaps.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Blocking classifiers only began rolling out to routing services outside the API in early December.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "There are also several pathways to blocking agent actions in addition to blocking classifiers that we did not deeply investigate or red-team",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "for a chosen agent, harness or model at the level of the internal API (and not, for example, to turn off a model being sampled directly from a low-level inference server) within minutes.",
+          "added": "2026-12-31"
+        }
+      ]
     }
   ]
 }

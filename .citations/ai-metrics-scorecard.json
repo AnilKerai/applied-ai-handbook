@@ -726,6 +726,30 @@
           "added": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": 60,
+      "url": "https://code.claude.com/docs/en/settings-reference",
+      "title": "Anthropic, Claude Code settings reference: attribution",
+      "accessed": "2026-12-31",
+      "quotes": [
+        {
+          "text": "Customize the attribution Claude Code adds to git commits and pull requests.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "pull request descriptions get plain text",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "To turn off the commit trailer, pull request text, and session link that Claude Code adds, set `attribution` to `false`.",
+          "added": "2026-12-31"
+        },
+        {
+          "text": "Set the attribution text Claude Code adds to pull request descriptions. Set it to an empty string to hide that text.",
+          "added": "2026-12-31"
+        }
+      ]
     }
   ]
 }
